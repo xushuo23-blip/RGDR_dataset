@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_520",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram depicting KS domain-mediated chain translocation within Pyr25, showing modular architecture labeled 'M1' and 'M2', with M1 containing KS domain, AT domain, and ACP domain arranged linearly; chlorinated pyrrole intermediate covalently linked to ACP via acyl-thioester linkage; labels 'KS', 'AT', 'ACP', 'Cl', 'HN', 'O', 'S' rendered for clarity.",
+  "checklist": [
+    "Is the label 'M1' spelled correctly and associated with the first module?",
+    "Is the label 'M2' spelled correctly and associated with the second module?",
+    "Is the label 'KS' spelled correctly and associated with the KS domain?",
+    "Is the label 'AT' spelled correctly and associated with the AT domain?",
+    "Is the label 'ACP' spelled correctly and associated with the ACP domain?",
+    "Is the label 'Cl' spelled correctly and associated with the chemical structure?",
+    "Is the label 'HN' spelled correctly and associated with the chemical structure?",
+    "Is the label 'O' spelled correctly and associated with the chemical structure?",
+    "Is the label 'S' spelled correctly and associated with the chemical structure?",
+    "Are the KS, AT, and ACP domains arranged linearly within the visual representation of module M1?",
+    "Is the chlorinated pyrrole intermediate depicted as a distinct chemical structure attached to the ACP domain?",
+    "Are the KS, AT, and ACP domains clearly separated as distinct units, ensuring they are not fused into a single amorphous shape?",
+    "Does the connection between the chlorinated pyrrole intermediate and the ACP domain visually represent an acyl-thioester linkage?",
+    "Is the chemical structure free of impossible bonds (e.g., pentavalent carbons) and are all connections logically consistent without floating, disconnected components?"
+  ]
+}

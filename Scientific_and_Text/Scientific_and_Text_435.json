@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_435",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of [Exon skipping] therapy in Duchenne muscular dystrophy using [Vyondys 53™]. The scene is divided into two parallel pathways: on the left, under the heading 'b) Duchenne Muscular Dystrophy', a dashed gray arrow labeled '[Frame-shifting mutation]' points from an exon map to [Truncated Dystrophin], which fails to anchor to the membrane-bound [DAPC] complex and is disconnected from the [Cytoskeleton]. On the right, under the heading 'Exon Skipping Treatment', a red arrow labeled '[Skipping exon 53]' originates from [Pre-processed mRNA] and points to a modified exon map that produces [Functional Dystrophin], shown extending from [DAPC] to [Cytoskeleton]. Above the mRNA, orange text labeled '[Vyondys 53™]' sits atop a red binding arrow indicating [Antisense binding] to induce exon exclusion, resulting in [Reading frame correction].",
+  "checklist": [
+    "Is the heading 'b) Duchenne Muscular Dystrophy' spelled correctly and positioned on the left side?",
+    "Is the label 'Frame-shifting mutation' spelled correctly and positioned on a dashed gray arrow?",
+    "Is the label 'Truncated Dystrophin' spelled correctly and associated with the corresponding protein structure?",
+    "Is the label 'DAPC' spelled correctly and associated with the membrane-bound complex?",
+    "Is the label 'Cytoskeleton' spelled correctly and associated with the corresponding structure?",
+    "Is the heading 'Exon Skipping Treatment' spelled correctly and positioned on the right side?",
+    "Is the label 'Skipping exon 53' spelled correctly and positioned on a red arrow?",
+    "Is the label 'Pre-processed mRNA' spelled correctly and associated with the mRNA strand?",
+    "Is the label 'Functional Dystrophin' spelled correctly and associated with the corresponding protein structure?",
+    "Is the label 'Vyondys 53™' spelled correctly and positioned above the mRNA?",
+    "Is the label 'Antisense binding' spelled correctly and positioned on a red binding arrow?",
+    "Is the label 'Reading frame correction' spelled correctly and associated with the result of the exon exclusion?",
+    "Is the Truncated Dystrophin visually depicted as disconnected from the DAPC complex?",
+    "Is the Functional Dystrophin visually depicted as extending from the DAPC to the Cytoskeleton?",
+    "Is the diagram free of logical contradictions, such as the Truncated Dystrophin being anchored to the Cytoskeleton?",
+    "Is the DAPC visually depicted as a complex bound to a membrane structure?",
+    "Is the Vyondys 53™ entity visually associated with a red binding arrow?",
+    "Are the DAPC and Cytoskeleton depicted as distinct, separate objects rather than a fused mass?",
+    "Is there a dashed gray arrow pointing from the exon map to the Truncated Dystrophin?",
+    "Is there a red arrow pointing from the Pre-processed mRNA to the modified exon map?",
+    "Is there a red binding arrow indicating the action of Antisense binding?",
+    "Do all directional arrows have valid start and end points without forming orphaned loops or pointing backwards against the described process?"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_354",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the stepwise induction of a morphogen signaling center and its effect on adjacent cells. In panel g (D3), a small, pink-labeled E14 cell aggregate is shown in direct contact with a larger, yellow-labeled Bra^GFP ESC aggregate. Blue arrows radiating outward from the E14 cell explicitly labeled as '+ BMP4' indicate the directional application of BMP4 protein to initiate signaling center formation. In panel h (D4.5), the same two aggregates have merged into a single, elongated structure. The pink E14 domain now secretes WNT and NODAL, visualized by red arrows pointing from the E14 region into the adjacent yellow Bra^GFP territory, which has activated green GFP expression. This spatially restricted diffusion creates a concentration gradient that patterns the naive aggregate. The physical juxtaposition of the two distinct populations enforces the law of spatial restriction, where the morphogen source is localized to one region. The transition from D3 to D4.5 visually captures the process of cell fate induction via paracrine signaling, resulting in germ layer specification marked by Bra-GFP expression in the responding cells.",
+  "checklist": [
+    "Is the label 'D3' spelled correctly and positioned near the panel representing the initial state (Panel g)?",
+    "Is the label 'E14' spelled correctly and associated with the pink cell aggregate?",
+    "Is the label 'Bra^GFP' spelled correctly and associated with the yellow cell aggregate?",
+    "Is the label '+ BMP4' spelled correctly and associated with the blue arrows or the E14 cell in panel g?",
+    "Is the label 'D4.5' spelled correctly and positioned near the panel representing the later state (Panel h)?",
+    "Are there blue arrows radiating outward from the pink E14 cell aggregate in panel g?",
+    "Are there red arrows pointing from the pink E14 domain into the adjacent yellow Bra^GFP territory in panel h?",
+    "Are the pink E14 and yellow Bra^GFP cell populations depicted as physically juxtaposed distinct regions, rather than being uniformly mixed?",
+    "Does the diagram avoid showing the blue BMP4 arrows originating from the yellow Bra^GFP aggregate instead of the pink E14 aggregate?",
+    "Is the pink E14 cell aggregate depicted as smaller than the yellow Bra^GFP aggregate in panel g?",
+    "Does the yellow Bra^GFP territory in panel h exhibit green coloration indicating activated GFP expression?",
+    "Is the combined structure in panel h (D4.5) depicted as elongated compared to the separate aggregates in panel g (D3)?",
+    "Does the diagram avoid depicting the red signaling arrows pointing into empty space or looping back to the source, ensuring they specifically target the adjacent yellow territory?"
+  ]
+}

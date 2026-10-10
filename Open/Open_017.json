@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_017",
+  "category": "Open",
+  "prompt": "An ethereal bouquet of soft pink roses cradles the promise of love and new beginnings, evoking a tender blend of serenity and anticipation, while the delicate scent of blossoms whispers the timeless beauty of connection.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A bouquet of soft pink roses is depicted.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image evokes tenderness, love, serenity, anticipation, and new beginnings."
+  ]
+}

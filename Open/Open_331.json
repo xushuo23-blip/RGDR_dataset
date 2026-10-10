@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_331",
+  "category": "Open",
+  "prompt": "A vintage-inspired vector illustration featuring a classic clock with Roman numerals, ornate detailing, and surrounding decorative keys, evoking a timeless steampunk aesthetic.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A classic clock has Roman numerals and ornate details.",
+    "Does the image satisfy the following visual requirement? Decorative keys surround the clock.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The illustration uses vintage-inspired vector art with a steampunk aesthetic."
+  ]
+}

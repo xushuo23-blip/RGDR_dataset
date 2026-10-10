@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_450",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating imbalanced charge transport, surface generation of carriers, and carrier transit time in a CsPbBr3 single crystal photodetector. The structure includes an Anode labeled 'ANODE', a Cathode labeled 'CATHODE', a CsPbBr3 single crystal layer labeled 'd2≈1 mm', a Hole transport layer adjacent to the anode labeled 'd1≈200 nm', and an implied Electron transport layer. Photocurrent generation initiates near the anode, leading to Charge separation and asymmetric Carrier extraction: holes traverse d1≈200 nm (fast process tr1), while electrons traverse d2≈1 mm (slow process tr2). Temporal response dynamics are represented by two phases labeled 'tr1' and 'tr2'.",
+  "checklist": [
+    "Is the text 'ANODE' spelled correctly and associated with the Anode structure?",
+    "Is the text 'CATHODE' spelled correctly and associated with the Cathode structure?",
+    "Is the text 'd2≈1 mm' spelled correctly and associated with the CsPbBr3 single crystal layer?",
+    "Is the text 'd1≈200 nm' spelled correctly and associated with the Hole transport layer?",
+    "Is the text 'tr1' spelled correctly and associated with the fast process phase?",
+    "Is the text 'tr2' spelled correctly and associated with the slow process phase?",
+    "Does the diagram visually depict carrier generation occurring predominantly near the anode side rather than uniformly throughout the crystal?",
+    "Does the visualization distinguish between the short transport path for holes (d1 region) and the long transport path for electrons (d2 region) to represent imbalanced transport?",
+    "Is the diagram free of fundamental contradictions, such as charge carriers moving towards the wrong electrodes (e.g., electrons moving to the anode)?",
+    "Is the Anode depicted as a distinct structural element located at one end of the device?",
+    "Is the Cathode depicted as a distinct structural element located at the opposite end from the Anode?",
+    "Is the CsPbBr3 single crystal layer shown as the bulk region between the transport layers/electrodes?",
+    "Is the Hole transport layer visually distinguishable as a thinner region adjacent to the Anode compared to the bulk crystal?",
+    "Are the distinct layers (Anode, Hole transport layer, Crystal, Cathode) clearly separated without visually fusing into a single undefined block?",
+    "Are there visual indicators (such as arrows or symbols) representing the initiation of photocurrent generation?",
+    "Does the diagram illustrate charge separation with carriers moving in opposite directions (holes towards anode, electrons towards cathode)?",
+    "Are the temporal response dynamics visually represented, showing distinct phases for the fast (tr1) and slow (tr2) processes?",
+    "Do all directional flow indicators (arrows for carrier movement) have clear start and end points relative to the electrodes, avoiding orphaned loops or ambiguous directions?"
+  ]
+}

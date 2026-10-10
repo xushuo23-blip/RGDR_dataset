@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_306",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Mg2+-ATP binding regulation and conformational cycle of a transmembrane ion transporter. The visualization is structured as a three-panel sequence from left to right, depicting the transition from inactive to active states. In the leftmost panel, labeled 'no Mg2+-ATP bound inactive transporter', the transmembrane domain (cyan) is shown in a V-shape opening towards the cytosolic side ('in'), with two pink Mg2+ ions trapped within its cavity; the cytosolic regulatory domain (light green) is in direct contact with the transmembrane domain, and no ATP is bound, indicating an inhibited state. The middle panel, labeled 'Mg2+-ATP bound active transporter', shows the same protein with the cytosolic domain now physically separated from the transmembrane domain; a yellow ATP molecule, explicitly labeled '+ATP', is bound to the cytosolic domain, and the transmembrane helices have begun to open into a wider Y-shape, signifying activation. The rightmost panel, also labeled 'Mg2+-ATP bound active transporter', depicts the fully outward-facing conformation: the transmembrane domain is wide open, oriented toward the extracellular side ('out'), with two pink Mg2+ ions moving upward through the pore, indicated by an upward arrow; no additional ions or charge gradients are shown across the membrane, visually supporting electroneutral transport. The entire sequence illustrates a regulatory cycle where Mg2+-ATP binding relieves inhibition, triggers a large-scale conformational change from V-shaped closed to Y-shaped open, and enables ion permeation.",
+  "checklist": [
+    "Is the label 'no Mg2+-ATP bound inactive transporter' spelled correctly and associated with the leftmost panel?",
+    "Is the label 'in' spelled correctly and positioned near the cytosolic side in the leftmost panel?",
+    "Is the label 'Mg2+-ATP bound active transporter' spelled correctly and associated with the middle panel?",
+    "Is the label '+ATP' spelled correctly and positioned near the yellow ATP molecule in the middle panel?",
+    "Is the label 'Mg2+-ATP bound active transporter' spelled correctly and associated with the rightmost panel?",
+    "Is the label 'out' spelled correctly and positioned near the extracellular side in the rightmost panel?",
+    "Is the transmembrane domain in the leftmost panel colored cyan and depicted in a V-shape opening towards the bottom?",
+    "Are there two pink Mg2+ ions visible within the cavity of the transmembrane domain in the leftmost panel?",
+    "Is the light green cytosolic regulatory domain shown in direct contact with the transmembrane domain in the leftmost panel?",
+    "Does the middle panel show the cytosolic domain physically separated from the transmembrane domain?",
+    "Is a yellow ATP molecule depicted bound to the cytosolic domain in the middle panel?",
+    "Is the rightmost panel free of additional ions or charge gradients across the membrane, visually supporting electroneutral transport?",
+    "Is the diagram free of logical contradictions, such as ATP appearing in the 'inactive' panel or the cytosolic domain being detached in the leftmost panel?",
+    "Is the visualization structured as a three-panel sequence arranged from left to right?",
+    "Does the sequence depict a conformational change where the transmembrane helices transition from a narrow V-shape in the left panel to a wider Y-shape in the subsequent panels?",
+    "Does the rightmost panel depict two pink Mg2+ ions moving upward through the pore?",
+    "Is there an upward arrow indicating ion movement in the rightmost panel?",
+    "Is the process flow depicted without hallucinated intermediate steps or 'ghost' objects that are not part of the described three-panel sequence?"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_021",
+  "category": "Open",
+  "prompt": "Amidst a vibrant celebration of joy and unity, three bears gather around a festive table, their laughter echoing like the warmth of friendship, while the air is filled with the sweet aroma of cake and the gentle rustle of colorful balloons, symbolizing the timeless magic of shared moments.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Three bears gather around a festive table.",
+    "Does the image satisfy the following visual requirement? A cake appears in the scene.",
+    "Does the image satisfy the following visual requirement? Colorful balloons decorate the celebration.",
+    "Does the image satisfy the following visual requirement? The bears appear to laugh together.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes joy, unity, friendship, and warmth."
+  ]
+}

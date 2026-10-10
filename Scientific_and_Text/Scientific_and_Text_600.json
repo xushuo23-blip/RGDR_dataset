@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_600",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the PDS 70 protoplanetary disk system, rendered in a clean, illustrative style with distinct blue tones for disk components and dark blue circular markers for planetary companions. Diagram showing [inner disk] labeled 'inner disk ~18 au', [PDS 70b] labeled 'PDS 70b ~22 au', [PDS 70c] labeled 'PDS 70c 34 au', and [outer disk] labeled 'outer disk ~54-87 au'. The system is oriented along a spatial coordinate axis labeled 'ΔDec [\"]' with tick marks at '-1.0\"', '0.0\"', and '1.0\"'. The layout implies a deprojected view consistent with [disk inclination] of 51.7°, while [gas kinematics] and [Keplerian radius] are contextually supported by the compact inner emission region and kinematic modeling.",
+  "checklist": [
+    "Is the label 'inner disk ~18 au' spelled correctly and located near the inner disk structure?",
+    "Is the label 'PDS 70b ~22 au' spelled correctly and located near the PDS 70b marker?",
+    "Is the label 'PDS 70c 34 au' spelled correctly and located near the PDS 70c marker?",
+    "Is the label 'outer disk ~54-87 au' spelled correctly and located near the outer disk structure?",
+    "Is the axis label 'ΔDec [\"]' spelled correctly and associated with a spatial axis?",
+    "Is the tick mark '-1.0\"' spelled correctly and positioned on the axis?",
+    "Is the tick mark '0.0\"' spelled correctly and positioned on the axis?",
+    "Is the tick mark '1.0\"' spelled correctly and positioned on the axis?",
+    "Is the inner disk rendered with distinct blue tones?",
+    "Is the outer disk rendered with distinct blue tones?",
+    "Is the outer disk visually separated from the inner disk by a gap?",
+    "Is PDS 70b depicted as a dark blue circular marker?",
+    "Is PDS 70c depicted as a dark blue circular marker?",
+    "Are the planetary markers (PDS 70b and PDS 70c) distinct and clearly separated from each other, rather than fused or overlapping?",
+    "Does the diagram display a spatial coordinate axis?",
+    "Does the disk geometry appear elliptical or deprojected, consistent with an inclined view?",
+    "Is the spatial ordering of components (inner disk, PDS 70b, PDS 70c, outer disk) preserved without physically impossible inversions (e.g., outer disk inside inner disk)?"
+  ]
+}

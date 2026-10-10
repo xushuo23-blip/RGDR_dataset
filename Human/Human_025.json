@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_025",
+  "category": "Human",
+  "prompt": "Amidst a vibrant, starlit backdrop of whimsy and rebellion, two spirited characters stand defiantly, their playful camaraderie and shared wands symbolizing a bold resistance against the enchanting yet oppressive allure of Fairyland.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two characters stand defiantly in a vibrant, starlit Fairyland setting.",
+    "Does the image satisfy the following visual requirement? Wands appear with the characters.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes playful camaraderie and rebellion against an enchanting but oppressive setting."
+  ]
+}

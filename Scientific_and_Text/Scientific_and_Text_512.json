@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_512",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of two AC-S Gratings labeled 'AC-S Gratings', each consisting of a chirped square-wave phase grating with spatially varying ac-Stark shifts, represented by alternating π-phase (black) and 0-phase (white) bars increasing in density from left to right; top row marked '-' and bottom row marked '+', illustrating diffraction orders separated by wavevector spacing proportional to κz.",
+  "checklist": [
+    "Is the label 'AC-S Gratings' spelled correctly and associated with the diagram?",
+    "Is the mark '-' visible and positioned near the top row?",
+    "Is the mark '+' visible and positioned near the bottom row?",
+    "Does the density of the bars in the gratings increase from left to right to represent the chirped parameter?",
+    "Does the diagram display a pattern of alternating bars representing the square-wave phase grating?",
+    "Is the bar pattern structured and consistent, avoiding chaotic noise or impossible overlaps that violate the square-wave logic?",
+    "Are there exactly two distinct horizontal rows representing the gratings?",
+    "Is one grating row positioned vertically above the other?",
+    "Are the bars rendered specifically in black and white colors?",
+    "Are the two rows of gratings clearly separated, ensuring they are not fused into a single entity?"
+  ]
+}

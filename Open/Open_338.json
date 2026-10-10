@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_338",
+  "category": "Open",
+  "prompt": "A vibrant 3D-rendered illustration depicts a group of Ewoks, inspired by \"Ewoks: The Battle for Endor,\" standing in a lush forest setting with detailed textures, dynamic lighting, and a high-definition quality that brings their furry forms and adventurous gear to life.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A group of Ewoks stands in a lush forest.",
+    "Does the image satisfy the following visual requirement? Their fur and adventure gear have detailed textures.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses vibrant, detailed 3D rendering and dynamic lighting inspired by \"Ewoks: The Battle for Endor\"."
+  ]
+}

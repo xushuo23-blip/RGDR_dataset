@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_268",
+  "category": "Open",
+  "prompt": "A colossal spherical beehive, brimming with hexagonal cells, floats serenely against a cosmic backdrop, as bees dance in synchronized patterns, scattering golden pollen like stardust across the void.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A colossal spherical beehive with hexagonal cells floats in space.",
+    "Does the image satisfy the following visual requirement? Bees fly in synchronized patterns around it.",
+    "Does the image satisfy the following visual requirement? Golden pollen scatters like stardust."
+  ]
+}

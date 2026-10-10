@@ -1,0 +1,14 @@
+{
+  "sample_id": "Human_141",
+  "category": "Human",
+  "prompt": "Sunlight filters down from the rippling surface, creating ethereal, god-like rays of light that pierce the water and illuminate the scene, along with beautiful bokeh effects. A female freediver is suspended gracefully in the water, her long, reddish-brown hair floating freely around her. She is wearing a dark bikini, a diving mask, and a pair of long, black freediving fins. Her body is oriented vertically as she extends her left hand, palm open, in a gentle offering to a massive school of fish that surrounds her. These fish, identified as Sergeant Major damselfish, are characterized by their silvery-white bodies with bold, black vertical stripes and touches of yellow on their upper body. They swarm inquisitively around her, with several gathering near her outstretched hand. To the left, a large, dark, and rugged rock formation covered in marine growth anchors the composition, providing a stark contrast to the vibrant blue of the open water. In her other hand, the diver holds a black selfie stick, capturing this intimate and peaceful interaction with the abundant marine life. The overall image is a stunning display of the beauty of the underwater world and the harmonious connection possible between humans and nature.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Sun rays filter through the rippling water surface with underwater bokeh.",
+    "Does the image satisfy the following visual requirement? A female freediver floats vertically with long reddish-brown hair spreading in the water.",
+    "Does the image satisfy the following visual requirement? She wears a dark bikini, diving mask, and long black freediving fins.",
+    "Does the image satisfy the following visual requirement? Her left hand is extended with an open palm toward fish gathering nearby.",
+    "Does the image satisfy the following visual requirement? A large school of Sergeant Major damselfish with silvery-white bodies, black vertical stripes, and yellow upper-body markings surrounds her.",
+    "Does the image satisfy the following visual requirement? A large dark rugged rock covered in marine growth occupies the left against vivid blue open water.",
+    "Does the image satisfy the following visual requirement? She holds a black selfie stick in her other hand."
+  ]
+}

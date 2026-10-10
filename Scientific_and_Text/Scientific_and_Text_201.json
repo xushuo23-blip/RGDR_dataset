@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_201",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the conformational states of a membrane-embedded protein during its functional cycle, explicitly labeled as 'State α', 'State β', 'State γ', and 'State δ' above each respective panel. The visualization depicts a lipid bilayer composed of two rows of light blue spheres representing phospholipid headgroups, with wavy lines indicating hydrophobic tails. Embedded within this bilayer is a single transmembrane protein shown in four distinct conformational states: State α displays a green, kinked helical structure with red spheres at key positions; State β shows a more extended, yellow-green helix with a red sphere near the extracellular side; State γ presents a pale green, partially unfolded conformation with a red sphere near the cytoplasmic interface; and State δ reveals an orange, fully extended linear conformation with multiple red spheres along its length. Each state is enclosed by a brown outline tracing the protein’s boundary relative to the membrane plane. The progression from left to right implies a dynamic transition pathway, with no explicit arrows or labels for directionality beyond the state nomenclature.",
+  "checklist": [
+    "Is the label 'State α' spelled correctly and positioned above the respective panel?",
+    "Is the label 'State β' spelled correctly and positioned above the respective panel?",
+    "Is the label 'State γ' spelled correctly and positioned above the respective panel?",
+    "Is the label 'State δ' spelled correctly and positioned above the respective panel?",
+    "Does the lipid bilayer consist of two rows of light blue spheres with wavy lines indicating hydrophobic tails?",
+    "Is the protein in State α depicted as a green, kinked helical structure with red spheres?",
+    "Is the protein in State β shown as a yellow-green, extended helix with a red sphere near the extracellular side?",
+    "Does the protein in State γ appear as a pale green, partially unfolded conformation with a red sphere near the cytoplasmic interface?",
+    "Is the protein in State δ depicted as an orange, fully extended linear conformation with multiple red spheres?",
+    "Is each protein state enclosed by a brown outline tracing its boundary?",
+    "Are the protein structures depicted as coherent units without being structurally fused into the surrounding lipid bilayer spheres?",
+    "Are the four conformational states arranged in a linear progression from left to right?",
+    "Is the diagram free of explicit arrows or directional labels between the states, as requested?"
+  ]
+}

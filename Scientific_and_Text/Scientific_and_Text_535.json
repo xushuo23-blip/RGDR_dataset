@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_535",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, minimalistic scientific illustration style with distinct color-coded elements and precise spatial annotations. The figure depicts the Il33 genomic locus with Il33-001 and Il33-002 isoforms, highlighting the Il33-002 promoter region spanning -844 to +171 relative to the TSS. CpG dinucleotides labeled 'CpG # 1' through 'CpG # 11' are positioned along the promoter, with gRNA1, gRNA2, and gRNA3 shown as colored arrows targeting CpGs 1–3, CpG 5, and CpGs 9–11 respectively. The TSS is labeled at +171, overlapping CpGs 9–11. This encodes steric blockage of DNA methyltransferase by gRNAs, enabling targeted demethylation without enzymatic activity, and illustrates that CpG methylation silences promoter activity.",
+  "checklist": [
+    "Is the label 'Il33-001' or 'Il33-002' spelled correctly?",
+    "Is the label 'CpG' (or specific enumerations like 'CpG # 1') spelled correctly?",
+    "Is the label 'gRNA1', 'gRNA2', or 'gRNA3' spelled correctly?",
+    "Is the label 'TSS' spelled correctly and positioned near the region corresponding to CpGs 9-11?",
+    "Is the label '+171' spelled correctly?",
+    "Are the Il33-001 and Il33-002 isoforms visually represented as distinct linear structures?",
+    "Are the gRNA elements depicted specifically as colored arrows?",
+    "Are there distinct visual markers (such as dots or ticks) arranged sequentially along the promoter line to represent the CpG dinucleotides?",
+    "Are the gRNA arrows and the DNA strand depicted as clearly separate objects, ensuring they are not fused into a single amorphous shape?",
+    "Does the visual arrangement show the first gRNA arrow targeting the initial cluster of CpG sites (corresponding to 1–3)?",
+    "Does the visual arrangement show the second gRNA arrow targeting the middle CpG site (corresponding to 5)?",
+    "Does the visual arrangement show the third gRNA arrow targeting the final cluster of CpG sites (corresponding to 9–11) near the TSS?",
+    "Is the diagram free of additional enzymatic protein structures (such as DNA methyltransferase) attached to the gRNAs, strictly adhering to the steric blockage mechanism?"
+  ]
+}

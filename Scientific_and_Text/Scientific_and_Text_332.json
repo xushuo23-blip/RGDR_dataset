@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_332",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the tunneling spectroscopy of a quantum dot formed by local doping variation. On the left, a red rectangular block labeled 'Tip' is separated from the sample by a triangular vacuum barrier labeled 'Vac.'. The central region, labeled 'Quantum dot', contains a green parabolic curve explicitly labeled as 'E_CNP', representing the potential well shape created by local doping variation; its curvature and depth visually define the spatial extent and energy scale of carrier confinement. Within this well, five evenly spaced horizontal red lines represent discrete energy levels, indicating quantization due to confinement, with the lowest level positioned near the Fermi level (blue dashed line labeled 'E_F'). A blue arrow originates from the tip, traverses the vacuum barrier, enters one of the confined states within the quantum dot, and proceeds through a thin insulating barrier labeled 'I.S.' into the bulk region on the right. A second, thicker red arrow shows direct tunneling from the tip to higher energy bands in the bulk, bypassing the quantum dot. The vertical energy axis is marked by an arrow labeled 'eV_b', indicating the applied bias voltage. The Fermi level 'E_F' is shown as a blue dashed horizontal line intersecting the E_CNP curve at its minimum, visually demonstrating that the quantum dot forms where E_CNP dips below E_F, while surrounding regions are insulating as E_CNP rises above E_F. This contrast illustrates how local chemical potential variation creates isolated conducting islands. The entire diagram visualizes the sequence: tip applies bias (eV_b), electrons tunnel through vacuum barrier ('Vac.'), enter quantum dot defined by E_CNP potential, then tunnel through insulating barrier ('I.S.') to bulk, with arrows indicating direction and energy pathways of electron transport.",
+  "checklist": [
+    "Is the label 'Tip' spelled correctly and positioned near the red rectangular block on the left?",
+    "Is the label 'Vac.' spelled correctly and positioned near the triangular vacuum barrier?",
+    "Is the label 'Quantum dot' spelled correctly and positioned in the central region?",
+    "Is the label 'E_CNP' spelled correctly and positioned near the green parabolic curve?",
+    "Is the label 'I.S.' spelled correctly and positioned near the thin insulating barrier?",
+    "Is the label 'eV_b' spelled correctly and positioned near the vertical energy axis arrow?",
+    "Is the label 'E_F' spelled correctly and positioned near the blue dashed horizontal line?",
+    "Is the potential well visually represented by a green parabolic curve?",
+    "Are there five evenly spaced horizontal red lines positioned within the potential well?",
+    "Is the Fermi level visually depicted as a blue dashed horizontal line?",
+    "Does the green parabolic curve visually dip below the blue dashed line, avoiding the impossible state where the potential well is entirely above the Fermi level?",
+    "Is the tip visually represented as a red rectangular block on the left side?",
+    "Is the vacuum barrier visually depicted as a triangular shape separating the tip from the sample?",
+    "Is there a blue arrow originating from the tip that traverses the vacuum barrier and enters the quantum dot?",
+    "Is there a thicker red arrow indicating a path from the tip to the bulk region, bypassing the quantum dot?",
+    "Are the directional arrows (blue and red) clearly connected to the tip structure without forming isolated loops or originating from empty space?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_363",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the CRISPR-Cas9 strategy to disrupt the Hand2 gene in axolotls. The top panel depicts a microinjection needle penetrating a single-cell axolotl egg, labeled 'Egg', with an arrow indicating the delivery of Cas9 protein and two distinct sgRNAs (one blue, one red strand) into the cytoplasm. Below this, a horizontal line separates the injection step from the genetic outcome, labeled 'Hand2 CRISPant'. The bottom panel shows a linear representation of the Hand2 gene as a grey rectangular box labeled 'Hand2', with a pair of scissors icon cutting at its left end, explicitly labeled 'No ATG'. A broken arrow extends from this cut site to a second grey box labeled 'No Hand2 protein', visually representing the loss of functional Hand2 transcription factor due to frameshift mutation preventing translation initiation. All key components are explicitly labeled as shown: 'Egg', 'Cas9', 'sgRNAs', 'Hand2', 'No ATG', and 'No Hand2 protein'.",
+  "checklist": [
+    "Is the label 'Egg' spelled correctly and positioned near the single-cell axolotl egg?",
+    "Is the label 'Cas9' spelled correctly and positioned near the representation of the Cas9 protein or injection flow?",
+    "Is the label 'sgRNAs' spelled correctly and positioned near the depicted RNA strands?",
+    "Is the label 'Hand2 CRISPant' spelled correctly and positioned near the genetic outcome section or separating line?",
+    "Is the label 'Hand2' spelled correctly and positioned near the grey rectangular gene box?",
+    "Is the label 'No ATG' spelled correctly and positioned near the scissors icon or the left end of the gene box?",
+    "Is the label 'No Hand2 protein' spelled correctly and positioned near the second grey box?",
+    "Is a microinjection needle depicted penetrating a single-cell object representing the egg?",
+    "Is there a directional indicator (arrow) showing the delivery of components into the egg's cytoplasm?",
+    "Are there two distinct sgRNA strands visible, with one colored blue and one colored red?",
+    "Is the Hand2 gene visually represented as a grey rectangular box?",
+    "Is a scissors icon depicted specifically cutting at the left end of the Hand2 gene box?",
+    "Is there a broken or interrupted arrow extending from the cut site to the second grey box?",
+    "Does the diagram avoid showing a solid, continuous arrow between the gene and the protein box, ensuring the logic of 'disruption' is maintained?",
+    "Does the injection schematic avoid showing the needle passing completely through the egg or arrows pointing outward, strictly maintaining inward delivery flow?"
+  ]
+}

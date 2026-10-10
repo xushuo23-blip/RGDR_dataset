@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_077",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the analog Multiply-Accumulate (MAC) operation within a Phase-change Memory (PCM) crossbar array, employing the MAC asymmetry balance (AB) method and weight stationary architecture. The visualization features a 2D grid structure with two horizontal rows and multiple vertical columns, forming a crossbar array where each intersection hosts a PCM device represented as a black circular node connected to a zigzag resistor symbol. The top row is explicitly labeled 'WP2 = -W', indicating it encodes the negative of the weight stored in the bottom row. Each column contains two pairs of PCM devices: G+ (positive conductance) and G- (negative conductance), arranged symmetrically per row. Input signals are depicted as colored arrows entering from the left: a yellow arrow labeled 'Input' directed to the bottom row, and an orange arrow labeled '-Input' directed to the top row. These inputs activate the PCM devices, causing current to flow through the G+ and G- resistors, visualized by blue arrows pointing downward from each device. All currents converge into a single peripheral capacitor at the bottom, shown as a standard capacitor symbol grounded via a downward-pointing triangle, representing analog integration without intermediate digitization. The dashed blue line connecting the capacitor to the output implies that the summation occurs entirely in the analog domain. Asymmetry cancellation is visually demonstrated: the same input magnitude is applied to both rows with opposite signs, such that the top row’s negative weight and negative input yield a positive contribution (x * (-W) * (-1) = x * W), which cancels fixed peripheral circuitry asymmetries when summed with the bottom row’s contribution. The static layout of all PCM devices implies the 'weight stationary' constraint — weights are pre-programmed and fixed before inference, with no visible reprogramming mechanism. Analog-to-digital conversion (ADC) is not depicted, consistent with the text stating that digitization occurs externally at the OLP. All labels and directional flows are rendered to emphasize the parallel, analog nature of the computation.",
+  "checklist": [
+    "Is the label 'WP2 = -W' spelled correctly and positioned near the top row?",
+    "Is the label 'Input' spelled correctly and positioned near the yellow arrow directed to the bottom row?",
+    "Is the label '-Input' spelled correctly and positioned near the orange arrow directed to the top row?",
+    "Is the label 'G+' spelled correctly and positioned near the corresponding PCM devices?",
+    "Is the label 'G-' spelled correctly and positioned near the corresponding PCM devices?",
+    "Does the diagram visually distinguish the top row as the destination for the negative input (orange arrow)?",
+    "Does the diagram visually distinguish the bottom row as the destination for the positive input (yellow arrow)?",
+    "Is the principle of analog integration depicted by the convergence of currents from multiple PCM devices into a single shared capacitor?",
+    "Is the analog summation path free of digital logic gates or binary code representations, ensuring the depiction adheres to the analog domain constraint?",
+    "Are the PCM devices visually represented as black circular nodes?",
+    "Are the PCM devices connected to zigzag resistor symbols?",
+    "Is the peripheral capacitor depicted as a standard capacitor symbol (two parallel lines)?",
+    "Is the peripheral capacitor connected to a downward-pointing triangle ground symbol?",
+    "Are the input signals depicted as yellow and orange arrows?",
+    "Do the input arrows enter the diagram from the left side?",
+    "Are the PCM devices located strictly at the intersections of the crossbar grid without floating in empty space or being fused together?",
+    "Do blue arrows visually indicate current flowing downward from the PCM devices?",
+    "Is there a dashed blue line connecting the peripheral capacitor to the output?",
+    "Is the flow of operation shown as strictly unidirectional (input to capacitor), avoiding any backward loops or arrows pointing from the capacitor back to the crossbar?"
+  ]
+}

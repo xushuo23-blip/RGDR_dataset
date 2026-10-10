@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_513",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the molecule (R,R)-3da, rendered in 2D skeletal style with explicit stereochemical indicators. The structure features an oxindole core, a phenyl group, a CO2Me group, and an alkyne group. Two chiral centers are marked by orange and cyan dots with solid and dashed bonds indicating 3D configuration. The label '(R,R)-3da' appears below the structure with 'R' in cyan and 'R' in orange, followed by '73% yield'. Below that, '>95:5 d.r.' and '>99% e.e.' are displayed, associated with the stereocenters and absolute configuration, respectively.",
+  "checklist": [
+    "Is the label '(R,R)-3da' spelled correctly and positioned below the molecular structure?",
+    "Is the text '73% yield' spelled correctly and positioned following the label '(R,R)-3da'?",
+    "Is the text '>95:5 d.r.' spelled correctly and positioned below the label and yield information?",
+    "Is the text '>99% e.e.' spelled correctly and positioned near the diastereomeric ratio text?",
+    "Is the oxindole core depicted as a six-membered aromatic ring fused to a five-membered lactam ring?",
+    "Is a phenyl group visually attached to the nitrogen atom of the oxindole core?",
+    "Is the CO2Me group visually represented as a substituent on the structure?",
+    "Is the alkyne group depicted as a triple bond extending from the molecule?",
+    "Are there exactly two chiral centers marked with distinct orange and cyan dots?",
+    "Are solid and dashed bonds used to indicate the 3D configuration of the chiral centers?",
+    "Are the letters 'R' within the label '(R,R)-3da' colored cyan and orange respectively?",
+    "Are the distinct chemical groups (phenyl, oxindole, substituents) clearly separated without being fused into an amorphous or disconnected structure?",
+    "Is the molecular structure free of chemically impossible states, such as pentavalent carbons or inconsistent bonding logic?"
+  ]
+}

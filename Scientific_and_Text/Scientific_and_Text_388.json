@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_388",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, explicitly labeled as 'a', depicting two parallel computational pathways for chromatic integration modeling: 'Linear integration' on the left and 'Nonlinear integration' on the right. Each pathway receives identical inputs from a 'Stimulus' panel at the bottom, which shows alternating rectangular pulses of green and UV color, representing temporal dichromatic stimulus presentation. In the 'Linear integration' model, green and UV input waveforms (green and purple sine-like curves) converge on a summation node (+), followed by a single half-wave rectification box (square with diagonal line), producing a flat 'Response' trace labeled 'Response'. In the 'Nonlinear integration' model, each green and UV input waveform first passes through its own separate half-wave rectification box before being summed, resulting in a stepped square-wave 'Response' trace. The opposing contrast between green and UV channels is visually encoded by the inverted phase of their respective waveforms above the summation nodes. Response cancellation in the linear model is evident from its flat output trace under balanced inputs. The entire schematic uses consistent labeling: 'Green' and 'UV' boxes are explicitly labeled as such, the summation node is marked with '+', and the rectification boxes contain a diagonal line. The final outputs are explicitly labeled as 'Response' with distinct traces for each model, enabling direct visual comparison of model responses to the same stimulus.",
+  "checklist": [
+    "Is the label 'a' spelled correctly?",
+    "Is the text 'Linear integration' spelled correctly and positioned on the left?",
+    "Is the text 'Nonlinear integration' spelled correctly and positioned on the right?",
+    "Is the text 'Stimulus' spelled correctly and positioned near the bottom panel?",
+    "Is the text 'Response' spelled correctly and associated with the output traces?",
+    "Is the text 'Green' spelled correctly?",
+    "Is the text 'UV' spelled correctly?",
+    "Is the symbol '+' clearly visible on the summation nodes?",
+    "In the left pathway, do the visual input signals converge into a summation node before entering a single rectification box?",
+    "Is the final visual output of the left pathway depicted as a flat line?",
+    "In the right pathway, do the visual input signals pass through separate rectification boxes before entering a summation node?",
+    "Is the final visual output of the right pathway depicted as a stepped square-wave pattern?",
+    "Do the input waveforms visually demonstrate inverted phases relative to each other (one increasing while the other decreases)?",
+    "Are the rectification components visually depicted as squares containing a diagonal line?",
+    "Is the diagram free of logically impossible connections, such as outputs connecting back to inputs or components floating without connection lines?",
+    "Does the bottom section visually depict alternating rectangular pulses of green and UV colors?",
+    "Are the two computational pathways visually arranged side-by-side?",
+    "Is the directional flow of the diagram strictly from the bottom inputs to the top outputs without any hallucinated circular loops or backward arrows?"
+  ]
+}

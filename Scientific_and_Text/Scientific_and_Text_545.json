@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_545",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the enzymatic action of nuclease P1 on pApA and cA2, both yielding 2X AMP as product. The top pathway shows pApA as a linear dinucleotide with a 3′–5′ phosphodiester bond; a bold arrow labeled 'nuclease P1' points to two AMP molecules. The bottom pathway shows cA2 as a cyclic dinucleotide with two phosphodiester bonds forming a ring; another arrow labeled 'nuclease P1' leads to two AMP molecules. Labels 'pApA', 'cA2', 'nuclease P1', '2X', and 'AMP' are rendered.",
+  "checklist": [
+    "Is the label 'pApA' spelled correctly and associated with the linear dinucleotide in the top pathway?",
+    "Is the label 'cA2' spelled correctly and associated with the cyclic dinucleotide in the bottom pathway?",
+    "Is the label 'nuclease P1' spelled correctly and associated with the reaction arrows?",
+    "Is the label '2X' spelled correctly and associated with the AMP products?",
+    "Is the label 'AMP' spelled correctly and associated with the product molecules?",
+    "Is the pApA molecule visually depicted as a linear structure?",
+    "Is the cA2 molecule visually depicted as a closed ring (cyclic) structure?",
+    "Are the product molecules visually depicted as distinct AMP units?",
+    "Are the linear pApA and cyclic cA2 structures clearly distinguishable from each other without structural fusion or morphological ambiguity?",
+    "Does the top pathway visually indicate a reaction flow from pApA to AMP molecules?",
+    "Does the bottom pathway visually indicate a reaction flow from cA2 to AMP molecules?",
+    "Does the diagram avoid logical contradictions such as arrows pointing from products back to substrates or unconnected components floating without logical relation?"
+  ]
+}

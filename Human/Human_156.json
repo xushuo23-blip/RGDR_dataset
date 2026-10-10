@@ -1,0 +1,17 @@
+{
+  "sample_id": "Human_156",
+  "category": "Human",
+  "prompt": "A group of barefoot contemporary dancers, uniformly clad in loose-fitting black long-sleeved shirts and black trousers, execute a synchronized and powerful routine on an outdoor concrete rooftop. Under a vast, pale, and slightly overcast sky, the dancers create a fluid, cascading line of movement from left to right. The setting is minimalist and somewhat raw, with a low, weathered white wall marking the edge of the space in the background. The dancers, who appear to be young Asian adults, are captured in a series of interconnected, expressive poses that suggest a single, rippling motion. At the front and center of the composition, a male dancer is the focal point, his body contorted in a display of strength and flexibility. His back is arched dramatically, his head is turned to the side with an expression of intense concentration, and his shirt is partially open, revealing his clavicle. His feet demonstrate the precision of his movement; one is planted firmly on the ground while the other is elegantly pointed, the arch of his foot taut with energy. To his left, another dancer is bent over in a deep bow. To his right and behind him, the line continues with a female dancer crouched low to the ground, her hands pressed flat against the concrete and her dark hair obscuring her face. Further back, other dancers extend their arms and twist their torsos, their forms overlapping to create a complex visual tapestry. The final dancer on the far right breaks the horizontal line, reaching an arm gracefully towards the sky, culminating the wave of motion with a gesture of expressive release. The bright, diffused daylight casts soft shadows, highlighting the sculptural quality of their forms and the stark contrast between their black attire and the pale surroundings.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Barefoot young Asian adult dancers wear loose black long-sleeved shirts and black trousers on a concrete rooftop.",
+    "Does the image satisfy the following visual requirement? Their overlapping expressive poses form a cascading line from left to right.",
+    "Does the image satisfy the following visual requirement? A pale slightly overcast sky and low weathered white wall form a minimal background.",
+    "Does the image satisfy the following visual requirement? A central foreground male dancer arches his back with his head turned sideways and a focused expression.",
+    "Does the image satisfy the following visual requirement? His partially open shirt reveals his clavicle; one foot is planted and the other pointed.",
+    "Does the image satisfy the following visual requirement? A dancer to his left bends deeply forward.",
+    "Does the image satisfy the following visual requirement? A woman to his right and behind crouches low with palms flat on the ground and dark hair covering her face.",
+    "Does the image satisfy the following visual requirement? Farther dancers extend their arms and twist their torsos.",
+    "Does the image satisfy the following visual requirement? The far-right dancer reaches an arm upward, breaking the horizontal line.",
+    "Does the image satisfy the following visual requirement? Bright diffuse daylight casts soft shadows and contrasts black clothing with pale surroundings."
+  ]
+}

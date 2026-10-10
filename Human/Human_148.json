@@ -1,0 +1,13 @@
+{
+  "sample_id": "Human_148",
+  "category": "Human",
+  "prompt": "Bustling attendees navigate a vibrant exhibition floor at Blockchain Life 2018, where a series of branded booths stand out against a backdrop of industrial-style lighting and high ceilings. The scene is alive with activity, as visitors in business attire engage in discussions and networking, their movements guided by the contrasting red and blue carpeted pathways. Prominent among the booths are those representing well-known companies such as Google, GoldJob, BIGIX, sechialelp, and Icotop, each displaying their logos and branding prominently. Additional startups like Lilgild are also showcased, offering detailed information about their offerings through printed materials and digital screens. The composition captures the dynamic energy of the event, with attendees interacting closely with exhibitors, some standing near informational displays while others walk between booths. The overall atmosphere is professional yet inviting, highlighting the collaborative spirit of the blockchain industry. The image is photorealistic, capturing the vivid colors and structured layout of the event space, emphasizing the importance of networking and innovation within this technological domain.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A photorealistic busy exhibition floor has high ceilings and industrial lighting.",
+    "Does the image satisfy the following visual requirement? Business-dressed visitors stand at booths, converse with exhibitors, and walk along red and blue carpeted pathways.",
+    "Does the image satisfy the following visual requirement? Booth branding includes Google, GoldJob, BIGIX, sechialelp, and Icotop.",
+    "Does the image satisfy the following visual requirement? A Lilgild booth or display is also present.",
+    "Does the image satisfy the following visual requirement? Printed materials, information displays, and digital screens appear at the booths.",
+    "Does the image satisfy the following visual requirement? The arrangement conveys a professional technology-exhibition setting."
+  ]
+}

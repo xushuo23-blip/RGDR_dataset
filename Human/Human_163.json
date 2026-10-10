@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_163",
+  "category": "Human",
+  "prompt": "A sculpture-like depiction of the Greek myth of Pygmalion and Galatea, capturing the moment the statue comes to life. The figures are idealized, with perfect proportions and serene expressions, embodying the classical pursuit of beauty and perfection. The composition is balanced and harmonious, with a focus on the clarity of form and the graceful lines of the human body.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Pygmalion and Galatea are depicted as the statue comes to life.",
+    "Does the image satisfy the following visual requirement? The figures have idealized proportions and serene expressions.",
+    "Does the image satisfy the following visual requirement? The composition is balanced with clear forms and graceful body lines.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has a classical sculpture-like style emphasizing beauty and harmony."
+  ]
+}

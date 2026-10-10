@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_132",
+  "category": "Open",
+  "prompt": "Vibrant two-tiered birthday cake themed after Disney's The Lion King, featuring three cheerful Simba figurines perched atop smooth yellow tiers adorned with orange accents and pearl-like decorations, complemented by a large yellow '1' candle, all presented on a white platter against a warm backdrop.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Lion King-themed birthday cake has two smooth yellow tiers.",
+    "Does the image satisfy the following visual requirement? Three cheerful Simba figurines perch on the cake.",
+    "Does the image satisfy the following visual requirement? Orange accents and pearl-like decorations adorn the tiers.",
+    "Does the image satisfy the following visual requirement? A large yellow number \"1\" candle appears on the cake.",
+    "Does the image satisfy the following visual requirement? The cake rests on a white platter against a warm-colored backdrop."
+  ]
+}

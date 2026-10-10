@@ -1,0 +1,13 @@
+{
+  "sample_id": "Open_131",
+  "category": "Open",
+  "prompt": "Rustic Christmas tree decor featuring a small evergreen tree adorned with natural jute ornaments, white spherical baubles, and a star-topped crown, complemented by pinecones and a woven base, set against a cozy backdrop with a framed key artwork and soft natural light streaming through a window.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A small evergreen Christmas tree has natural jute ornaments and white spherical baubles.",
+    "Does the image satisfy the following visual requirement? A star tops the tree.",
+    "Does the image satisfy the following visual requirement? Pinecones and a woven base accompany the tree.",
+    "Does the image satisfy the following visual requirement? Framed key artwork appears in the background.",
+    "Does the image satisfy the following visual requirement? Soft natural light enters through a window.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The decor has a rustic, cozy style."
+  ]
+}

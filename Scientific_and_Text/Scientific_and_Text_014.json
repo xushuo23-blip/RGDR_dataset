@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_014",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the process of translation elongation at the ribosome. The scene is dominated by a large, light-blue oval structure labeled 'Ribosome', which encompasses a linear black strand of mRNA oriented from 5' to 3'. The mRNA features a series of gray circles representing codons, positioned beneath the ribosome for sequential reading. Inside the ribosome, three distinct tRNA binding sites are explicitly labeled: the A site, P site, and E site. The A site, located on the right, is shown accepting an incoming tRNA represented as a purple circle, visualizing 'tRNA recruitment'. The P site, centrally located, holds a black cloverleaf-shaped tRNA carrying a growing peptide chain depicted as a short sequence of colored blocks (purple, blue, green, purple), which illustrates 'Peptide bond formation' through the proximity of the amino acids. The E site, on the left, is labeled and shown as the exit point for a deacylated tRNA, represented by a gray cloverleaf molecule moving outwards with a curved arrow, indicating 'Translocation'. A dashed arrow within the ribosome shows the movement of the tRNA from the A site to the P site, completing the translocation step. An overarching horizontal arrow labeled 'Translation' points from left to right along the mRNA, signifying the directional progression of the ribosome from 5' to 3', which visualizes 'Ribosomal dwell time' as the duration of pause at each codon. The entire schematic represents 'Codon-specific translational efficiency' by showing that the rate of elongation depends on the successful entry of the correct tRNA into the A site.",
+  "checklist": [
+    "Is the label 'Ribosome' spelled correctly and associated with the large oval structure?",
+    "Is the label 'A site' spelled correctly and positioned near the binding site on the right?",
+    "Is the label 'P site' spelled correctly and positioned near the central binding site?",
+    "Is the label 'E site' spelled correctly and positioned near the binding site on the left?",
+    "Is the label 'Translation' spelled correctly and associated with the horizontal arrow pointing left to right?",
+    "Does the diagram depict an overarching horizontal arrow pointing from left to right along the mRNA to represent directional progression?",
+    "Is the A site visually depicted as accepting an incoming tRNA (represented as a purple circle)?",
+    "Is the diagram free of logical contradictions, such as the incoming tRNA in the A site already carrying the long peptide chain (which should be in the P site)?",
+    "Is the ribosome depicted as a large, light-blue oval structure?",
+    "Is the mRNA shown as a linear black strand featuring gray circles representing codons?",
+    "Is the tRNA in the P site depicted as a black cloverleaf-shaped molecule?",
+    "Is the growing peptide chain shown as a sequence of colored blocks (purple, blue, green, purple)?",
+    "Are the binding sites arranged spatially with the A site on the right, P site in the center, and E site on the left?",
+    "Are the distinct tRNA molecules clearly separated from the ribosome structure, ensuring they are not fused into the ribosome wall?",
+    "Is there a dashed arrow within the ribosome indicating the movement of tRNA from the A site to the P site?",
+    "Is the deacylated tRNA at the E site shown moving outwards with a curved arrow?",
+    "Do all directional arrows (such as the exit arrow) follow a logical flow out of the ribosome, ensuring no arrows point backwards into the E site or form orphaned loops?"
+  ]
+}

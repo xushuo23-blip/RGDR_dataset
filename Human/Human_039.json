@@ -1,0 +1,13 @@
+{
+  "sample_id": "Human_039",
+  "category": "Human",
+  "prompt": "Lindsey Wixson stands confidently in a golden wheat field, donning a wide-brimmed straw hat, bold red sunglasses, and a vibrant red fur-trimmed top, accessorized with a sparkling diamond necklace, embodying summer elegance.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Lindsey Wixson stands in a golden wheat field.",
+    "Does the image satisfy the following visual requirement? She wears a wide-brimmed straw hat.",
+    "Does the image satisfy the following visual requirement? She wears bold red sunglasses.",
+    "Does the image satisfy the following visual requirement? She wears a vibrant red fur-trimmed top.",
+    "Does the image satisfy the following visual requirement? She wears a sparkling diamond necklace.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? Her pose and styling convey confidence and summer elegance."
+  ]
+}

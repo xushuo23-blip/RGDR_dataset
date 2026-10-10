@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_310",
+  "category": "Open",
+  "prompt": "A vibrant illustration of a classic maroon 1930s sedan cruising through a golden, sunlit landscape, rendered in a retro style with detailed chrome accents and dramatic lighting effects reminiscent of Jack Pumphrey's automotive artistry.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A maroon 1930s sedan travels through a golden sunlit landscape.",
+    "Does the image satisfy the following visual requirement? Detailed chrome accents appear on the car.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The illustration uses retro automotive styling, vibrant colors, and dramatic lighting reminiscent of Jack Pumphrey."
+  ]
+}

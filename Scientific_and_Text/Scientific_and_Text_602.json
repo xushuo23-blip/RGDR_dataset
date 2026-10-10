@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_602",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating PVC-mediated cytotoxicity. On the left, three PVC particles labeled 'PVCs loaded with WT payloads (Pdp1, Pnf)'. A gray arrow points to the middle panel showing target cell binding: a single PVC particle contacting Sf9 cells labeled 'Add to Sf9 cells'. Another arrow leads to the final panel depicting payload delivery and cell death, with shriveled cells labeled 'Cell death'.",
+  "checklist": [
+    "Is the label 'PVCs loaded with WT payloads (Pdp1, Pnf)' spelled correctly and positioned near the PVC particles on the left?",
+    "Is the label 'Add to Sf9 cells' spelled correctly and positioned near the Sf9 cells in the middle panel?",
+    "Is the label 'Cell death' spelled correctly and positioned near the shriveled cells in the final panel?",
+    "Are exactly three PVC particles depicted in the left panel?",
+    "Do the PVC particles exhibit an elongated, syringe-like structure?",
+    "Are the cells in the final panel visually depicted with a shriveled morphology?",
+    "Are the PVC particles and cells depicted as structurally coherent objects without impossible fusion or fragmentation?",
+    "Is there a gray arrow pointing from the left panel to the middle panel?",
+    "Does the middle panel visually represent binding by showing a single PVC particle in physical contact with an Sf9 cell?",
+    "Is there a directional arrow leading from the middle panel to the final panel?",
+    "Do the arrows connect the stages in a logical sequence without pointing to empty space or forming orphaned loops?"
+  ]
+}

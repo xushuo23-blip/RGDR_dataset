@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_639",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating dynamical symmetry breaking and high-harmonic generation process: a 'fs laser pulse' enters from the left toward a 'Solid sample', with 'Voltage' applied across it, resulting in emission of 'High harmonic generation' to the right.",
+  "checklist": [
+    "Is the label 'fs laser pulse' spelled correctly and positioned near the wave entering from the left?",
+    "Is the label 'Solid sample' spelled correctly and associated with the central material structure?",
+    "Is the label 'Voltage' spelled correctly and associated with the applied field mechanism or connections?",
+    "Is the label 'High harmonic generation' spelled correctly and positioned near the emission on the right?",
+    "Is there a visual representation of a laser pulse (e.g., a wave or beam) entering from the left side of the image?",
+    "Is there a distinct visual object representing the solid sample positioned as the target of the incoming pulse?",
+    "Is there a visual indication of voltage application (e.g., circuit lines, symbols, or electrodes) connected to or across the solid sample?",
+    "Is there a visual representation of emitted radiation or waves emerging from the right side of the solid sample?",
+    "Are the distinct entities (laser pulse, solid sample, voltage source, emitted waves) clearly separated without being structurally fused into a single amorphous object?",
+    "Does the diagram depict a clear directional flow starting with the input pulse on the left and ending with the emission on the right?",
+    "Are all directional indicators (such as arrows or wave propagation directions) consistent with the left-to-right flow, ensuring no indicators point backwards from the output to the input?"
+  ]
+}

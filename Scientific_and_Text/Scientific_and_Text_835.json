@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_835",
+  "category": "Scientific & Text",
+  "prompt": "On a bright, sunny day, an energetic and crowded political rally is taking place outdoors. The stage is professionally set with a powerful-looking lectern at its center, adorned with the official-looking seal of a political office, which reads \"Office of the President\" around the edge and \"E Pluribus Unum\" on a scroll. Below the seal, a placard is affixed to the lectern with the campaign's core message in a bold, blue font: \"Building a Stronger America.\" A massive banner serves as the backdrop, stretching the entire width of the stage and proclaiming, \"PROSPERITY, UNITY, AND PROGRESS\" in large, capital letters against a patriotic red, white, and blue design. The diverse crowd is a sea of enthusiastic supporters holding a variety of signs. One professionally printed sign says \"LEADERSHIP FOR THE FUTURE.\" Another, a handmade cardboard sign, has the words \"Our Children Deserve Better\" scrawled in marker. A woman in the front row wears a t-shirt that says \"VOTE 2024\" on the front. To the side of the stage, a news camera crew is set up; the camera has a sticker on it that says \"Channel 7 News,\" and the reporter is holding a microphone with a flag that reads \"GNN LIVE,\" which stands for \"Global News Network.\"",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A crowded outdoor political rally takes place in bright sunshine.",
+    "Does the image satisfy the following visual requirement? A central lectern has an official-looking seal with Office of the President around its edge and E Pluribus Unum on a scroll.",
+    "Does the image satisfy the following visual requirement? Below the seal, a placard reads Building a Stronger America in bold blue.",
+    "Does the image satisfy the following visual requirement? A stage-width red-white-and-blue backdrop reads PROSPERITY, UNITY, AND PROGRESS in large capitals.",
+    "Does the image satisfy the following visual requirement? The crowd holds signs including a professionally printed LEADERSHIP FOR THE FUTURE and a handmade cardboard sign with Our Children Deserve Better scrawled in marker.",
+    "Does the image satisfy the following visual requirement? A front-row woman wears a VOTE 2024 shirt.",
+    "Does the image satisfy the following visual requirement? A camera crew stands beside the stage, with Channel 7 News on the camera.",
+    "Does the image satisfy the following visual requirement? The reporter holds a microphone whose flag reads GNN LIVE."
+  ]
+}

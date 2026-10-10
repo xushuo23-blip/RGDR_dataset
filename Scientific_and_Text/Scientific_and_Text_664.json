@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_664",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the biomechanical response of an arthropod-inspired leg under compression, showing [Tibia] and [Tarsus] connected by a [Rotation joint], with a distal [Rotation stopper]. The process [Asymmetrical rotation under compression] is depicted across two panels: panel b shows axial compressive forces and initial alignment; panel c shows [Segmental deformation] with counter-clockwise bending around the [Rotation joint], resulting in axial displacement labeled 'δ', while the [Rotation stopper] remains anchored. Labels 'Tibia', 'Tarsus', 'Rotation joint', 'Rotation stopper', and 'δ' are rendered in black sans-serif font.",
+  "checklist": [
+    "Is the label 'Tibia' spelled correctly and associated with the proximal leg segment?",
+    "Is the label 'Tarsus' spelled correctly and associated with the distal leg segment?",
+    "Is the label 'Rotation joint' spelled correctly and associated with the connection point between the Tibia and Tarsus?",
+    "Is the label 'Rotation stopper' spelled correctly and associated with the distal end of the leg structure?",
+    "Is the label 'δ' visible and associated with the axial displacement in panel c?",
+    "Is the Tibia visually depicted as a proximal segment connected to the Tarsus?",
+    "Is the Rotation joint visually distinguishable as the interface or hinge between the Tibia and Tarsus?",
+    "Is the Rotation stopper depicted as a distinct feature located at the distal end of the Tarsus?",
+    "Are the Tibia and Tarsus segments structurally distinct, ensuring they are not fused into a single continuous amorphous shape?",
+    "Does panel b visually depict axial compressive forces acting on the leg structure (e.g., via arrows or alignment)?",
+    "Does panel c show the Tarsus undergoing counter-clockwise bending or rotation around the Rotation joint?",
+    "Is the Rotation stopper depicted as remaining anchored or stationary in panel c despite the deformation of the leg segments?",
+    "Does the diagram maintain a logical kinematic sequence between panel b and c without hallucinated 'ghost' steps or physically impossible disconnected floating parts?"
+  ]
+}

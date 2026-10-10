@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_113",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a RuO4 plaquette in the xy-plane, explicitly labeled with x and y axes at the bottom left. The central entity is a square-shaped RuO4 plaquette composed of one red sphere (Ru atom) at the geometric center and four blue spheres (O atoms) at the vertices, connected by thin black lines forming a diamond shape. The Ru atom is depicted as larger and more saturated in color than the surrounding O atoms, which are smaller and lighter in color, symmetrically arranged around the central Ru atom. Asymmetric orbital loop currents are shown as black arrows flowing along the bonds within the plaquette: clockwise in the lower-left triangular region (shaded yellow and marked with a '−' symbol) and counterclockwise in the upper-right triangular region (shaded grey and marked with a '+' symbol), indicating opposing magnetic flux directions perpendicular to the plane. This visual configuration breaks time-reversal symmetry, as the fixed direction of orbital currents prevents the system from being invariant under time reversal. The alternating '+' and '−' flux regions across adjacent triangular sectors illustrate staggered magnetic flux, preventing net current flow or charge accumulation. Although not directly drawn, the distinct energy curves for LC+ (dashed) and LC− (solid) states in panel d implicitly reflect the role of spin-orbit coupling in lifting degeneracy between these states, dependent on U and ϕ.",
+  "checklist": [
+    "Is the label 'x' spelled correctly and positioned near the bottom left?",
+    "Is the label 'y' spelled correctly and positioned near the bottom left?",
+    "Is the symbol '−' visible and positioned near the lower-left triangular region?",
+    "Is the symbol '+' visible and positioned near the upper-right triangular region?",
+    "Are there black arrows depicted flowing along the bonds within the plaquette?",
+    "Do the arrows indicate a clockwise flow in the lower-left triangular region and a counterclockwise flow in the upper-right triangular region?",
+    "Is the lower-left triangular region shaded yellow?",
+    "Is the upper-right triangular region shaded grey?",
+    "Does the diagram avoid showing identical current flow directions (e.g., both clockwise) in the opposing triangular regions, ensuring the depiction of staggered flux?",
+    "Is there a red sphere located at the geometric center of the plaquette?",
+    "Is the central red sphere depicted as larger and more saturated in color than the surrounding blue spheres?",
+    "Are there four blue spheres located at the vertices of the square plaquette?",
+    "Are the central sphere and the four vertex spheres connected by thin black lines forming a diamond shape?",
+    "Are the x and y axes visually represented at the bottom left of the diagram?",
+    "Are the central Ru atom and the surrounding O atoms clearly separated as distinct objects, rather than overlapping or fused?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_555",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a Circos plot visualizing [Chromosomal translocation] in the [C. elegans genome] inherited from paternal irradiation, explicitly labeled as 'fog-2 Δmf_144298'. The circular karyotype displays five chromosomes—labeled [X], [I], [II], [III], [IV]—as concentric arcs with megabase (Mb) scale markers. Red arcs connect non-adjacent genomic regions across and within chromosomes, representing structural rearrangements resulting from [Paternal DNA damage inheritance], demonstrating that [Error-prone TMEJ repair] leads to heritable genomic instability manifesting as [Transgenerational embryonic lethality].",
+  "checklist": [
+    "Is the label 'fog-2 Δmf_144298' spelled correctly and associated with the diagram?",
+    "Is the label 'X' spelled correctly and associated with a chromosome arc?",
+    "Is the label 'I' spelled correctly and associated with a chromosome arc?",
+    "Is the label 'II' spelled correctly and associated with a chromosome arc?",
+    "Is the label 'III' spelled correctly and associated with a chromosome arc?",
+    "Is the label 'IV' spelled correctly and associated with a chromosome arc?",
+    "Does the diagram feature a circular layout of chromosome arcs characteristic of a Circos plot?",
+    "Do the chromosome arcs display visual indicators of megabase (Mb) scale markers?",
+    "Are there red arcs depicted connecting different points on the chromosome tracks?",
+    "Are the chromosome arcs visually distinct and separated, rather than fused into a single continuous ring or overlapping indistinguishably?",
+    "Do the red arcs connect non-adjacent genomic regions (either between different chromosomes or distant parts of the same chromosome) to represent structural rearrangements?",
+    "Are all red translocation arcs connected to the chromosome tracks at both ends, avoiding 'floating' lines that do not originate or terminate on a genomic region?"
+  ]
+}

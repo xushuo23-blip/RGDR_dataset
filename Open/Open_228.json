@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_228",
+  "category": "Open",
+  "prompt": "A tranquil hippopotamus floats serenely in water, gazing upward at a surreal scene where a bar of soap defies gravity, supporting a lush, floating island suspended among the clouds.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A hippopotamus floats in water and looks upward.",
+    "Does the image satisfy the following visual requirement? A floating bar of soap supports a lush island among clouds.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene feels tranquil and surreal."
+  ]
+}

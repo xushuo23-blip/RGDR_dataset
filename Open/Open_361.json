@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_361",
+  "category": "Open",
+  "prompt": "A vaporwave landscape featuring a chrome DeLorean driving towards a neon grid sunset. The road is a reflective black surface, and on either side are glowing pink palm trees. The sky is a deep purple with a large, cyan sun, creating a nostalgic and serene mood.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A chrome DeLorean drives toward a neon-grid sunset.",
+    "Does the image satisfy the following visual requirement? The road is reflective black.",
+    "Does the image satisfy the following visual requirement? Glowing pink palm trees line both sides.",
+    "Does the image satisfy the following visual requirement? A large cyan sun appears in a deep purple sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The landscape uses a nostalgic, serene vaporwave aesthetic."
+  ]
+}

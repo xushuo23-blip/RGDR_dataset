@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_029",
+  "category": "Human",
+  "prompt": "Serenity envelops the cowboy as he rides into the golden embrace of the setting sun, his silhouette a quiet testament to the timeless dance between freedom and solitude.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A cowboy rides toward a golden setting sun.",
+    "Does the image satisfy the following visual requirement? The cowboy appears in silhouette.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, freedom, and solitude."
+  ]
+}

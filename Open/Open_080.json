@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_080",
+  "category": "Open",
+  "prompt": "Newfield Covered Bridge entry showcases a vibrant red structure with a triangular roof, flanked by white guardrails and lush greenery, leading into a serene rural road that curves gently beyond its shadowed interior.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Newfield Covered Bridge has a red entrance and triangular roof.",
+    "Does the image satisfy the following visual requirement? White guardrails and lush greenery flank the bridge.",
+    "Does the image satisfy the following visual requirement? A rural road passes through its shadowed interior and curves beyond it."
+  ]
+}

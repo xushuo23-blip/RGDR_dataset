@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_852",
+  "category": "Scientific & Text",
+  "prompt": "A red Audi TTS Coupe is driving on a scenic mountain road, featuring a license plate reading \"IN TT 3200\" and the \"S line\" badge on the grille.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A red Audi TTS Coupe travels on a scenic mountain road.",
+    "Does the image satisfy the following visual requirement? Its license plate reads IN TT 3200, and an S line badge appears on its grille."
+  ]
+}

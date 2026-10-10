@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_039",
+  "category": "Open",
+  "prompt": "A serene winter tableau unfolds beneath a twilight sky, where the world's largest outdoor skating rink mirrors the ethereal glow of street lamps and the soft whisper of snow, inviting contemplation and the timeless dance of freedom and connection.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A large outdoor skating rink is depicted in winter beneath a twilight sky.",
+    "Does the image satisfy the following visual requirement? The rink reflects the light from street lamps.",
+    "Does the image satisfy the following visual requirement? Snow appears in the scene.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, freedom, and connection."
+  ]
+}

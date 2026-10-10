@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_349",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental design for generating offspring with differential levels of maternal microchimeric cells (MMc). The layout is divided into two reciprocal mating schemes, explicitly labeled as 'a'. On the left, a black silhouette of a female mouse, labeled 'WT C57BL/6', is depicted mating with a white silhouette of a male mouse, labeled 'Rag2−/−γc−/− Balb/c', producing F1 offspring with genotype 'F1: Rag2+/−γc+/−'. Below this cross, an offspring icon labeled 'MMc+ offspring' is shown filled with numerous black dots representing high MMc, accompanied by a legend of three black dots explicitly labeled 'MMc'. On the right, a black silhouette of a female mouse, labeled 'Rag2−/−γc−/− C57BL/6', mates with a white silhouette of a male mouse, labeled 'WT Balb/c', also producing F1 offspring with genotype 'F1: Rag2+/−γc+/−'. Below this cross, an offspring icon labeled 'MMclow offspring' is shown with only a few black dots, visually indicating low MMc, and includes a single black dot explicitly labeled 'MMc'. This schematic visually demonstrates that the maternal genotype, specifically the Rag2−/−γc−/− immunodeficiency, dictates the quantity of vertically transferred MMc to the offspring. The stark contrast in dot density between the 'MMc+' and 'MMclow' offspring icons implies that the absence of T, B, and NK cells in the Rag2−/−γc−/− mother limits the pool of cells available for transfer. The entire model is built upon the foundational scientific law of a two-step gating strategy for MMc identification using CD45.2 and H-2Db/b markers, which enables the quantification shown in subsequent panels.",
+  "checklist": [
+    "Is the label 'a' spelled correctly?",
+    "Is the label 'WT C57BL/6' spelled correctly and positioned near the black female mouse silhouette on the left?",
+    "Is the label 'Rag2−/−γc−/− Balb/c' spelled correctly and positioned near the white male mouse silhouette on the left?",
+    "Is the label 'F1: Rag2+/−γc+/−' spelled correctly and positioned below the left mating pair?",
+    "Is the label 'MMc+ offspring' spelled correctly and positioned near the offspring icon with numerous dots?",
+    "Is the label 'MMc' spelled correctly and positioned near the legend dots?",
+    "Is the label 'Rag2−/−γc−/− C57BL/6' spelled correctly and positioned near the black female mouse silhouette on the right?",
+    "Is the label 'WT Balb/c' spelled correctly and positioned near the white male mouse silhouette on the right?",
+    "Is the label 'F1: Rag2+/−γc+/−' spelled correctly and positioned below the right mating pair?",
+    "Is the label 'MMclow offspring' spelled correctly and positioned near the offspring icon with few dots?",
+    "Does the offspring icon on the left (associated with the WT mother) visually contain a significantly higher density of black dots compared to the offspring icon on the right?",
+    "Are the black dots representing MMc strictly contained within the offspring icons and legend, without appearing inside the parent mouse silhouettes?",
+    "Does the diagram visually depict two distinct mating pairs arranged side-by-side to represent the reciprocal mating scheme?",
+    "Are the female mice depicted as black silhouettes and the male mice as white silhouettes in both mating schemes?",
+    "Are the offspring icons positioned vertically below their respective mating pairs to clearly indicate lineage?",
+    "Is the visual flow of the mating schemes strictly vertical for each pair, ensuring no crossing lines or ambiguous connections between the left and right groups?"
+  ]
+}

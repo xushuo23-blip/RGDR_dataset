@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_073",
+  "category": "Human",
+  "prompt": "Jane Goodall, with her binoculars, patiently observing a family of grizzly bears fishing for salmon in a river within Yellowstone National Park.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Jane Goodall holds binoculars while observing grizzly bears.",
+    "Does the image satisfy the following visual requirement? A family of grizzly bears catches salmon in a river.",
+    "Does the image satisfy the following visual requirement? The scene has the requested Yellowstone National Park setting."
+  ]
+}

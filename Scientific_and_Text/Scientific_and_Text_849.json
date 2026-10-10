@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_849",
+  "category": "Scientific & Text",
+  "prompt": "Giant illuminated letters spelling \"LOVE\" stand prominently in a grassy field at dusk, with mountains silhouetted against a twilight sky.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Giant illuminated letters spell LOVE in a grassy field at dusk.",
+    "Does the image satisfy the following visual requirement? Mountains silhouette against a twilight sky behind the letters."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_756",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts a two-panel scientific visualization illustrating [Co-segregation of ecDNA species]. On the left, a scatter plot with axes labeled 'ecDNA 1 copies' (x-axis) and 'ecDNA 2 copies' (y-axis) represents the initial state of [High co-occurrence, low correlation]. A black directional arrow labeled 'Co-segregation' extends to the right panel, indicating a transformation governed by [Co-segregation]. The right panel shows data points clustered along a positive diagonal slope within an elliptical shaded region, representing [High co-occurrence, high correlation] and illustrating [Copy-number correlation] and [High co-occurrence]. Above the right plot, the text label 'High co-occurrence, high correlation' is rendered.",
+  "checklist": [
+    "Is the label 'ecDNA 1 copies' spelled correctly and positioned near the x-axis of the left scatter plot?",
+    "Is the label 'ecDNA 2 copies' spelled correctly and positioned near the y-axis of the left scatter plot?",
+    "Is the label 'Co-segregation' spelled correctly and associated with the directional arrow?",
+    "Is the text 'High co-occurrence, high correlation' spelled correctly and positioned above the right plot?",
+    "Do the data points in the right panel cluster along a positive diagonal slope?",
+    "Are the clustered data points in the right panel contained within an elliptical shaded region?",
+    "Does the data distribution in the right panel avoid forming a negative (downward) slope, maintaining the logic of positive correlation?",
+    "Does the left scatter plot depict scattered data points without a clear linear trend, representing the initial state of low correlation?",
+    "Is there a black directional arrow visually connecting the left panel to the right panel?",
+    "Is the directional flow clearly left-to-right, without any arrows pointing backwards or forming orphaned loops?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_570",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a hollow-fibre actuator with twist density, exhibiting temperature sensitivity via thermal expansion coefficient, positioned above a 96-well plate and actuated by a fluid stream; labeled 'Fluid', 'T₀ + 0.5 °C', 'T₀', and 'T₀ − 0.5 °C' to indicate flow direction and temperature-dependent angular displacement for well sorting.",
+  "checklist": [
+    "Is the label 'Fluid' spelled correctly and associated with the fluid stream or actuator?",
+    "Is the label 'T₀ + 0.5 °C' spelled correctly and associated with the angular displacement or sorting area?",
+    "Is the label 'T₀' spelled correctly and associated with the angular displacement or sorting area?",
+    "Is the label 'T₀ − 0.5 °C' spelled correctly and associated with the angular displacement or sorting area?",
+    "Does the hollow-fibre actuator exhibit a visible twisted or helical geometry to represent the twist density?",
+    "Is the temperature sensitivity visually represented by angular displacement or directional indicators corresponding to the different temperature values?",
+    "Does the diagram avoid impossible states, such as the temperature labels being present without any visual indication of corresponding mechanical displacement or sorting logic?",
+    "Is the hollow-fibre actuator depicted as a tubular structure?",
+    "Is the 96-well plate depicted as a block containing a grid of wells?",
+    "Is the hollow-fibre actuator positioned spatially above the 96-well plate?",
+    "Is the fluid stream depicted as entering or interacting with the hollow-fibre actuator?",
+    "Are the hollow-fibre actuator and the 96-well plate clearly distinguishable as separate objects, ensuring they are not fused together?"
+  ]
+}

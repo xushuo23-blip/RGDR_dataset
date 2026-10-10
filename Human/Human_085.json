@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_085",
+  "category": "Human",
+  "prompt": "Rihanna, in a bold, vibrant outfit, laughing as she helps build a school in her home country of Barbados.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Rihanna helps with construction of a school in a Barbados setting.",
+    "Does the image satisfy the following visual requirement? She wears a bold, vibrant outfit.",
+    "Does the image satisfy the following visual requirement? She appears to laugh."
+  ]
+}

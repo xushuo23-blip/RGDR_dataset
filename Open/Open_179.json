@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_179",
+  "category": "Open",
+  "prompt": "Lenticular clouds forming over the peak of Mount Rainier, resembling a stack of ethereal, flying saucers.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Stacked lenticular clouds form over Mount Rainier.",
+    "Does the image satisfy the following visual requirement? The clouds resemble flying saucers."
+  ]
+}

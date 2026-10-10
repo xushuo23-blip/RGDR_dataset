@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_719",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style visualization illustrating the working principle of a triboelectric nanogenerator (iTENG) during two mechanical states: 'Contacting' and 'Contacted'. In the 'Contacting' state, showing Contact electrification with Charge separation and Electron transfer: top blue layer (+), middle purple nanostructured layer (−), bottom green layer (+); external circuit with resistor R and electron flow e⁻ indicating active charge transfer. In the 'Contacted' state, showing Electrostatic induction and completion of Mechanical compression cycle: layers in full contact, top blue layer retains +, middle purple layer retains −, bottom green layer shows induced + at interface; circuit with R remains but no e⁻ flow. Labels 'Contacting', 'Contacted', '+', '−', 'R', and 'e⁻' rendered as black text.",
+  "checklist": [
+    "Is the label 'Contacting' spelled correctly and associated with the state showing layers approaching or partially touching?",
+    "Is the label 'Contacted' spelled correctly and associated with the state showing layers in full contact?",
+    "Is the symbol '+' clearly visible near the top blue layer and bottom green layer?",
+    "Is the symbol '−' clearly visible near the middle purple layer?",
+    "Is the label 'R' clearly visible near the resistor symbol in the external circuit?",
+    "Is the label 'e⁻' clearly visible near the electron flow arrow in the 'Contacting' state?",
+    "In the 'Contacting' state, is the top layer depicted as blue?",
+    "In the 'Contacting' state, does the top layer display positive (+) charges?",
+    "In the 'Contacting' state, is the middle layer depicted as purple and nanostructured?",
+    "In the 'Contacting' state, does the middle layer display negative (−) charges?",
+    "In the 'Contacting' state, is the bottom layer depicted as green?",
+    "In the 'Contacting' state, does the bottom layer display positive (+) charges?",
+    "In the 'Contacted' state, are induced positive (+) charges shown specifically at the interface of the bottom green layer?",
+    "In the 'Contacted' state, is the diagram free of electron flow arrows, consistent with the static induction phase?",
+    "Does the 'Contacting' state depict an external circuit containing a resistor?",
+    "In the 'Contacting' state, is there a directional arrow indicating electron flow through the circuit?",
+    "Does the 'Contacted' state visually depict the layers in full physical contact (compressed) compared to the 'Contacting' state?",
+    "Are the directional indicators (electron flow arrows) in the 'Contacting' state confined to the circuit path, without orphaned loops or arrows pointing into empty space?"
+  ]
+}

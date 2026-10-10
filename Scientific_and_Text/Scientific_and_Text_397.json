@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_397",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the conceptual free energy landscape governing peptide selection by MHC-I in the presence of TAPBPR variants. The y-axis is explicitly labeled as 'Conceptual Free Energy', representing the energy barrier for peptide binding. Three wavy curves are plotted: the bottom purple curve, labeled 'MHC-I', depicts a high-energy barrier, indicating low intrinsic affinity for peptides; the middle blue curve, labeled 'MHC-I/TAPBPR^WT', shows a significantly lowered energy barrier and deeper, wider energy wells compared to the purple curve, visualizing how wild-type TAPBPR acts as a kinetic trap that stabilizes intermediate states and reduces activation energy for loading; the top green curve, labeled 'MHC-I/TAPBPR^ΔG24-R36 loop', exhibits a higher energy barrier than the blue curve, demonstrating that deletion of the G24-R36 loop impairs stabilization and reverts the system toward stricter filtering. A horizontal dashed line, representing the 'Peptide affinity threshold', intersects all three curves; the blue curve allows more antigens to fall below this threshold (i.e., bind with lower affinity) than the green curve, which requires higher-affinity peptides to cross it. Arrows pointing from the purple to the blue curve, labeled 'selected antigens', illustrate the process of 'Peptide selection' enabled by chaperone-mediated loading, where TAPBPR broadens the repertoire of selectable antigens. The relative positions of the curves visualize 'Affinity-based filtering': MHC-I alone filters out most peptides, wild-type TAPBPR permits moderate-affinity binding, and the mutant loop restores a stringent filter.",
+  "checklist": [
+    "Is the text 'Conceptual Free Energy' spelled correctly and positioned along the y-axis?",
+    "Is the label 'MHC-I' spelled correctly and associated with the bottom purple curve?",
+    "Is the label 'MHC-I/TAPBPR^WT' spelled correctly and associated with the middle blue curve?",
+    "Is the label 'MHC-I/TAPBPR^ΔG24-R36 loop' spelled correctly and associated with the top green curve?",
+    "Is the text 'Peptide affinity threshold' spelled correctly and associated with the horizontal dashed line?",
+    "Is the label 'selected antigens' spelled correctly and positioned near the arrows pointing between curves?",
+    "Are there three distinct wavy curves colored purple, blue, and green visible in the diagram?",
+    "Is the purple curve positioned at the bottom, the blue curve in the middle, and the green curve at the top?",
+    "Does the blue curve exhibit deeper and wider energy wells compared to the purple and green curves?",
+    "Is there a horizontal dashed line that intersects all three curves?",
+    "Is the horizontal dashed line depicted as a straight geometric element, ensuring it is not wavy or distorted like the energy curves?",
+    "Are there arrows pointing specifically from the purple curve to the blue curve?",
+    "Do the directional arrows have clear start and end points connecting the curves, without forming orphaned loops or pointing into empty space?"
+  ]
+}

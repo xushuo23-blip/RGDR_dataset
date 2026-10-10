@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_679",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style. A black square labeled 'Stimulus (STIM)' projects solid arrows to circular regions labeled 'Hippocampus (HPC)' and 'Thalamus (THL)', which in turn send solid arrows to 'Cortex (CTX)'; HPC and THL also show internal recurrent connectivity, with a dashed arrow from THL to HPC. The term 'Consolidation' is labeled above the network. The layout represents the phases Training (via STIM inputs), Consolidation (spontaneous activity and modulatory dashed arrows), and Testing (output to CTX for memory recall).",
+  "checklist": [
+    "Is the label 'Stimulus (STIM)' spelled correctly and associated with the black square?",
+    "Is the label 'Hippocampus (HPC)' spelled correctly and associated with a circular region?",
+    "Is the label 'Thalamus (THL)' spelled correctly and associated with a circular region?",
+    "Is the label 'Cortex (CTX)' spelled correctly and associated with the corresponding region?",
+    "Is the label 'Consolidation' spelled correctly and positioned above the network?",
+    "Is the Stimulus visually depicted as a black square?",
+    "Are the Hippocampus and Thalamus visually depicted as circular regions?",
+    "Do the Hippocampus and Thalamus regions visually display internal recurrent connectivity?",
+    "Are the Stimulus, Hippocampus, Thalamus, and Cortex clearly separated regions without being fused together?",
+    "Are there solid arrows projecting from the Stimulus to both the Hippocampus and the Thalamus?",
+    "Are there solid arrows projecting from both the Hippocampus and the Thalamus to the Cortex?",
+    "Is there a dashed arrow pointing from the Thalamus to the Hippocampus?",
+    "Do all directional arrows have valid start and end points connecting the specific regions described, without orphaned loops?"
+  ]
+}

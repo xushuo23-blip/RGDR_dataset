@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_731",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the genetic breeding strategy for generating mice with a targeted Per2 E′-box mutation, showing piggyBac transposon excision, backcrossing to C57BL/6J, and genotype selection. The diagram includes gene diagrams labeled 'Per2' with alleles marked as 'WT allele' or 'Targeted allele', a red 'X' indicating the E′-box cis-element mutation, a green double-headed arrow labeled 'PB-Neo' representing the piggyBac transposon cassette, mouse icons labeled '+/PB-Neo', 'Rosa PBase', 'F1', '+/m', 'm/m', and '+/+', and a vertical dashed arrow labeled 'Backcrossing (C57BL6)'.",
+  "checklist": [
+    "Is the label 'Per2' spelled correctly and positioned near the gene diagrams?",
+    "Is the label 'WT allele' spelled correctly and positioned near the corresponding allele representation?",
+    "Is the label 'Targeted allele' spelled correctly and positioned near the corresponding allele representation?",
+    "Is the label 'PB-Neo' spelled correctly and positioned near the green double-headed arrow?",
+    "Is the label '+/PB-Neo' spelled correctly and positioned near a mouse icon?",
+    "Is the label 'Rosa PBase' spelled correctly and positioned near a mouse icon?",
+    "Is the label 'F1' spelled correctly and positioned near a mouse icon?",
+    "Is the label '+/m' spelled correctly and positioned near a mouse icon?",
+    "Is the label 'm/m' spelled correctly and positioned near a mouse icon?",
+    "Is the label '+/+' spelled correctly and positioned near a mouse icon?",
+    "Is the label 'Backcrossing (C57BL6)' spelled correctly and positioned near the vertical dashed arrow?",
+    "Is the E′-box cis-element mutation visually represented as a red 'X' mark on the gene diagram?",
+    "Does the diagram ensure the mutation marker (red 'X') is absent from the Wild Type (WT) allele representation to maintain logical consistency?",
+    "Is the piggyBac transposon cassette visually depicted as a green double-headed arrow?",
+    "Is the backcrossing step visually indicated by a vertical dashed arrow?",
+    "Are distinct mouse icons present to represent the specific genotypes mentioned?",
+    "Does the diagram avoid orphaned loops or disconnected arrows in the breeding flow, ensuring the backcrossing arrow connects relevant generations?"
+  ]
+}

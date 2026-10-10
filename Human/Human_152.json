@@ -1,0 +1,16 @@
+{
+  "sample_id": "Human_152",
+  "category": "Human",
+  "prompt": "During the Paris 2024 Olympic Games, a female artistic gymnast executes a flawless acrobatic flip above a balance beam. She is suspended in mid-air, upside down, with her body in a graceful arch. Her legs are extended in a dynamic split, and her arms are bent, showcasing immense strength and flexibility. The gymnast is wearing a striking, long-sleeved red leotard adorned with a pattern of white and shimmering silver embellishments across the chest and arms. Her dark hair is neatly tied in a bun, secured with a gold-colored hair accessory. Beige athletic tape is visible on her left ankle and right knee, hinting at the physical demands of her sport. The focus of her routine is the light brown, chalk-dusted balance beam in the foreground, which is clearly branded with the official \"PARIS 2024\" wordmark and logo in white. To the right, the beam's support structure is a vibrant teal color with a pattern of black polka dots. The setting is a vast, darkened arena, creating a dramatic atmosphere. Bright, square-shaped spotlights on the ceiling cast a powerful glow on the athlete, isolating her against the dark backdrop. In the background, the iconic Olympic rings are displayed on a large, out-of-focus flag. The blurred figures of a large audience fill the stands, and a television camera operator can be faintly seen, documenting this incredible display of skill and poise. The composition of the photograph, with a dark blue, out-of-focus element at the bottom, draws the viewer's eye directly to the breathtaking action on the beam. ",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A female gymnast is inverted in mid-air above a balance beam with an arched body, split extended legs, and bent arms.",
+    "Does the image satisfy the following visual requirement? She wears a long-sleeved red leotard with white and shimmering silver chest and arm decoration.",
+    "Does the image satisfy the following visual requirement? Her dark hair is in a bun with a gold-colored accessory.",
+    "Does the image satisfy the following visual requirement? Beige athletic tape is visible on her left ankle and right knee.",
+    "Does the image satisfy the following visual requirement? The light-brown chalk-dusted beam displays PARIS 2024 and its logo in white.",
+    "Does the image satisfy the following visual requirement? A teal support with black polka dots appears on the right.",
+    "Does the image satisfy the following visual requirement? Bright square ceiling spotlights illuminate the athlete in a large darkened arena.",
+    "Does the image satisfy the following visual requirement? A blurred background flag displays Olympic rings, with a crowded audience and faint camera operator nearby.",
+    "Does the image satisfy the following visual requirement? A dark-blue out-of-focus element occupies the bottom foreground."
+  ]
+}

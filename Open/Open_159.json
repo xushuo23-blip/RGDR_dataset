@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_159",
+  "category": "Open",
+  "prompt": "A vintage-style cart equipped with an SF-1 coffee roaster, featuring a wooden countertop and wheels, is parked outside a brick building at the Farmers Market.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A vintage-style cart carries an SF-1 coffee roaster.",
+    "Does the image satisfy the following visual requirement? The cart has a wooden countertop and wheels.",
+    "Does the image satisfy the following visual requirement? It is parked outside a brick building in a farmers-market setting."
+  ]
+}

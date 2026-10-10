@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_121",
+  "category": "Open",
+  "prompt": "Elegant white rose boutonniere accented with green foliage and small berries pinned to a brown suit jacket featuring a sage green tie and pocket square, perfect for a rustic fall wedding.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A white rose boutonniere with green foliage and small berries is pinned to a brown suit jacket.",
+    "Does the image satisfy the following visual requirement? The outfit has a sage green tie and pocket square.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The styling suggests a rustic autumn wedding."
+  ]
+}

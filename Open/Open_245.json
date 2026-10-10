@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_245",
+  "category": "Open",
+  "prompt": "A hummingbird delicately sips nectar from ethereal bioluminescent clouds that cascade like liquid rain, their droplets shimmering with golden light against a dark, dreamlike backdrop.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A hummingbird drinks nectar from glowing clouds.",
+    "Does the image satisfy the following visual requirement? The clouds cascade like liquid rain with golden droplets.",
+    "Does the image satisfy the following visual requirement? A dark, dreamlike backdrop surrounds the scene."
+  ]
+}

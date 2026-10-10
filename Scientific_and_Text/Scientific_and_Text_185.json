@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_185",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the fibrin-inspired nanofiber design. The top panel, explicitly labeled as 'Fibrin Inspired Nanofiber Design', shows a hierarchical assembly process: on the left, a dense red amorphous mass labeled 'Blood Clot' is connected via dashed lines to an enlarged schematic of 'Fibrin', which depicts intertwined blue and green strands forming a meshwork with irregular pores and branching points, visually representing supramolecular polymerization driven by knob-hole interactions; arrows indicate directional assembly. Below this, two molecular constructs are shown: one labeled 'knob 'A' - alpha' consists of a blue triangular module (alpha) attached to the N-terminus of a red rectangular CsgA block, with explicit labels 'H3N+' and 'COO-' at its termini; the other, labeled 'hole 'a' - gamma module', features a green crescent-shaped module (gamma) at the C-terminus of CsgA, also with terminal charge labels. A zoomed-in inset demonstrates the physical interaction: the blue knob inserts into the green hole, forming a bridge between two nanofibers, illustrating noncovalent crosslinking. On the bottom left, a magnified inset labeled 'Curli Nanofiber' displays a helical, rope-like structure composed of repeating red CsgA units, revealing its twisted filamentous morphology and periodic subunit arrangement, while adjacent to it, a single 'CsgA monomer' is depicted as a red rectangular block with labeled N-terminal H3N+ and C-terminal COO- groups, emphasizing its role as the primary building unit.",
+  "checklist": [
+    "Is the label 'Fibrin Inspired Nanofiber Design' spelled correctly and positioned near the top panel?",
+    "Is the label 'Blood Clot' spelled correctly and positioned near the dense red amorphous mass on the left?",
+    "Is the label 'Fibrin' spelled correctly and associated with the enlarged schematic of intertwined strands?",
+    "Is the label 'knob 'A' - alpha' spelled correctly and associated with the molecular construct containing the blue triangular module?",
+    "Is the label 'H3N+' spelled correctly and positioned at the N-terminus of the CsgA block?",
+    "Is the label 'COO-' spelled correctly and positioned at the C-terminus of the CsgA block?",
+    "Is the label 'hole 'a' - gamma module' spelled correctly and associated with the molecular construct containing the green crescent-shaped module?",
+    "Is the label 'Curli Nanofiber' spelled correctly and positioned near the helical structure on the bottom left?",
+    "Is the label 'CsgA monomer' spelled correctly and positioned adjacent to the Curli Nanofiber?",
+    "Is the Blood Clot depicted as a dense red amorphous mass?",
+    "Does the Fibrin schematic show intertwined blue and green strands forming a meshwork with irregular pores?",
+    "Is the alpha module depicted as a blue triangular shape attached to the CsgA block?",
+    "Is the gamma module depicted as a green crescent-shaped module attached to the CsgA block?",
+    "Is the CsgA monomer depicted as a red rectangular block?",
+    "Is the Curli Nanofiber shown as a helical, rope-like structure composed of repeating red units?",
+    "Are the distinct molecular components (alpha module, CsgA block, gamma module) clearly distinguishable within the constructs without being fused into an unrecognizable blob?",
+    "Does the zoomed-in inset visually demonstrate the blue knob inserting into the green hole to represent the binding interaction?",
+    "Are there arrows explicitly indicating directional assembly in the top panel?",
+    "Does the diagram maintain consistent logic where blue components always represent alpha/knobs and green components always represent gamma/holes without contradictory color swapping?"
+  ]
+}

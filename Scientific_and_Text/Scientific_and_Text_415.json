@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_415",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, minimalist line-art style with red shading for the beam path and black for optical elements and annotations. The scene depicts the 'Lens-axicon triplet' optical system from left to right. On the far left, a red shaded region labeled 'Gaussian beam' enters the system, with its mathematical form explicitly labeled as 'e^(-r²/W²)' directly beneath it. This beam first encounters the 'Doublet', a compound optical element composed of an axicon and a convex lens. Below the Doublet, the 'Phase Shift' it imparts is explicitly written as 'e^(-ik(r²/2F₁ - rR₀/F₁))'. A red double-headed arrow labeled 'Z₁' spans horizontally between the Doublet and the next component. Following the Doublet is a single 'Lens'. Below it, the 'Phase Shift' equation 'e^(-ik(-r²/2F₂))' is explicitly rendered. Another red double-headed arrow labeled 'Z₂' indicates the adjustable position of this second lens. The entire assembly is labeled at the top as 'Lens-axicon triplet'.",
+  "checklist": [
+    "Is the label 'Gaussian beam' spelled correctly and positioned near the red shaded region on the far left?",
+    "Is the mathematical form 'e^(-r²/W²)' spelled correctly and positioned directly beneath the Gaussian beam label?",
+    "Is the phase shift equation 'e^(-ik(r²/2F₁ - rR₀/F₁))' spelled correctly and positioned below the Doublet?",
+    "Is the label 'Z₁' spelled correctly and positioned near the red double-headed arrow between the Doublet and the next component?",
+    "Is the phase shift equation 'e^(-ik(-r²/2F₂))' spelled correctly and positioned below the single Lens?",
+    "Is the label 'Z₂' spelled correctly and positioned near the red double-headed arrow indicating the second lens position?",
+    "Is the title 'Lens-axicon triplet' spelled correctly and positioned at the top of the assembly?",
+    "Is the Gaussian beam visually represented as a red shaded region?",
+    "Does the diagram avoid depicting the beam path as discontinuous or broken as it passes through the optical elements?",
+    "Is the Doublet depicted as a compound optical element consisting of an axicon and a lens?",
+    "Are the optical elements and annotations rendered in black, contrasting with the red shading of the beam?",
+    "Are the Doublet and the single Lens clearly separated along the optical axis, ensuring they are not fused into a single undefined shape?",
+    "Does the arrangement of components follow a strict left-to-right sequence: Gaussian beam, then Doublet, then Lens?",
+    "Are red double-headed arrows visually present between the components to indicate the spacing Z₁ and Z₂?",
+    "Does the diagram avoid ambiguous flow directions, ensuring the beam path clearly propagates from the input to the output without looping back?"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "Open_065",
+  "category": "Open",
+  "prompt": "A colorful assortment of toy food items, including two hamburgers, three hot dogs with various toppings, a container of yellow French fries, a red cup with white ice cream, and a clear glass of cola with a red straw, are neatly arranged on a plain white surface.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two toy hamburgers are shown.",
+    "Does the image satisfy the following visual requirement? Three toy hot dogs have varied toppings.",
+    "Does the image satisfy the following visual requirement? Toy yellow French fries are in a container.",
+    "Does the image satisfy the following visual requirement? Toy white ice cream is in a red cup.",
+    "Does the image satisfy the following visual requirement? Toy cola is in a clear glass with a red straw.",
+    "Does the image satisfy the following visual requirement? The colorful toy foods are neatly arranged on a plain white surface."
+  ]
+}

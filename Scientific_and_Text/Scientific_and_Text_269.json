@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_269",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the barbed end interference model. At the top, a horizontal lipid bilayer membrane is depicted as a row of repeating gray circular units with inward-pointing hydrophobic tails, spanning the width of the image. Below it, an actin filament extends leftward, composed of alternating light green and off-white subunits; its terminal subunit on the right is capped by a magenta irregular shape explicitly labeled as 'capped end (unmasked)' in red text. A small gray rectangular block labeled 'WH2' is positioned near the center, serving as the focal point for three competitive binding events. Arrow (1), originating from a free, amorphous green actin monomer, points to the WH2 domain, indicating formation of the nucleation-competent NPF state. Arrow (2), originating from a free barbed end within the actin filament chain, also points to WH2, visualizing inactive NPF sequestration. Arrow (3), originating from the magenta 'capped end (unmasked)', points to WH2, illustrating NPF tethering to the unmasked capped end — a process that strengthens membrane-actin network linkage and suppresses nucleation. All three arrows are numbered with black circles containing white numerals 1, 2, and 3, respectively, and are drawn as solid black lines to emphasize direct molecular interactions.",
+  "checklist": [
+    "Is the text 'capped end (unmasked)' spelled correctly, colored red, and associated with the magenta irregular shape?",
+    "Is the text 'WH2' spelled correctly and associated with the small gray rectangular block?",
+    "Is the numeral '1' visible inside a black circle?",
+    "Is the numeral '2' visible inside a black circle?",
+    "Is the numeral '3' visible inside a black circle?",
+    "Is a horizontal lipid bilayer membrane depicted at the top, composed of repeating gray circular units with inward-pointing hydrophobic tails?",
+    "Is the actin filament composed of alternating light green and off-white subunits?",
+    "Is the actin filament depicted extending leftward below the membrane?",
+    "Is there a magenta irregular shape capping the terminal subunit on the right side of the actin filament?",
+    "Is the WH2 domain depicted as a small gray rectangular block near the center?",
+    "Is there a free, amorphous green actin monomer depicted?",
+    "Are the distinct entities (membrane, filament, WH2, monomer) clearly separated without being fused into a single undefined mass?",
+    "Does Arrow (1) originate from the free green actin monomer and point to the WH2 domain?",
+    "Does Arrow (2) originate from a free barbed end within the actin filament and point to the WH2 domain?",
+    "Does Arrow (3) originate from the magenta capped end and point to the WH2 domain?",
+    "Are the arrows depicted as solid black lines?",
+    "Do all directional arrows have clear start and end points corresponding to the described molecular entities, without pointing to empty space or forming orphaned loops?"
+  ]
+}

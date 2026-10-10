@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_729",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [Temporal-to-spatial conversion of luminescence], [Rotational speed dependence on emission color], and [Temporal-to-spatial transformation of photochromic evolution], showing a static laser beam labeled 'Laser' irradiating a rotating disk marked with angular velocity 'ω'. Emitted light projects onto a screen divided into regions 'I' and 'II', displaying sequential green, yellow, and red emissions along a curved arrow representing [Speed-dependent emission color switching]. The schematic is labeled 'd'.",
+  "checklist": [
+    "Is the label 'Laser' spelled correctly and positioned near the static laser beam?",
+    "Is the symbol 'ω' spelled correctly and positioned near the rotating disk?",
+    "Is the label 'I' spelled correctly and positioned within the first region of the screen?",
+    "Is the label 'II' spelled correctly and positioned within the second region of the screen?",
+    "Is the figure label 'd' spelled correctly?",
+    "Does the diagram visually depict a laser beam directing light onto a disk?",
+    "Are the emission colors on the screen distinctly rendered as green, yellow, and red?",
+    "Is the laser beam depicted as a straight linear path to the disk, avoiding physically impossible bending or curvature in free space?",
+    "Is the projection screen visually divided into two distinct regions?",
+    "Is there a curved arrow visually connecting the sequence of colored emissions?",
+    "Does the directional arrow representing the emission sequence have valid start and end points relative to the colors, avoiding illogical closed loops or orphaned endpoints?"
+  ]
+}

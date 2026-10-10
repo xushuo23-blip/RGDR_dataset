@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_047",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the engineered strain (E), depicted as an orange oval cell, is positioned above the competitor strain (C), shown as a simple blue oval. Inside the engineered cell, a genetic circuit is visualized: an external inducer (A, blue arrow) enters from outside and activates the production of a quorum molecule (Q, green arrow). The Q molecule, also acting as a repressor (green block), binds to the promoter region of the toxin gene, forming a negative feedback loop that represses expression of the intercellular toxin (B, orange arrow). The toxin B is secreted outward from the engineered cell and directed toward the competitor cell, illustrating its lethal effect. Within the same engineered cell, an immunity protein (I, pink block) is positioned downstream of the toxin gene, indicating self-protection against autotoxicity. The entire system forms an autonomous control cycle: high population density leads to accumulation of Q, which shuts off B production, allowing the competitor to grow and preventing competitive exclusion. All components are explicitly labeled as 'engineered strain (E)', 'competitor strain (C)', 'B - intercellular toxin', 'I - immunity to B', 'Q - repressor of B', and 'A - inducer of Q'.",
+  "checklist": [
+    "Is the label 'engineered strain (E)' spelled correctly and associated with the orange oval cell?",
+    "Is the label 'competitor strain (C)' spelled correctly and associated with the blue oval cell?",
+    "Is the label 'B - intercellular toxin' spelled correctly and associated with the orange arrow?",
+    "Is the label 'I - immunity to B' spelled correctly and associated with the pink block?",
+    "Is the label 'Q - repressor of B' spelled correctly and associated with the green element?",
+    "Is the label 'A - inducer of Q' spelled correctly and associated with the blue arrow?",
+    "Is the engineered strain depicted as an orange oval cell?",
+    "Is the competitor strain depicted as a simple blue oval?",
+    "Is the engineered strain positioned vertically above the competitor strain?",
+    "Is the inducer depicted as a blue arrow?",
+    "Is the quorum molecule depicted as a green arrow or green block?",
+    "Is the immunity protein depicted as a pink block?",
+    "Is the immunity protein positioned inside the engineered cell?",
+    "Are the engineered strain and competitor strain clearly separated without being fused?",
+    "Does the blue arrow (inducer) enter the engineered cell from the outside?",
+    "Does the orange arrow (toxin) originate from the engineered cell and point towards the competitor cell?",
+    "Does the diagram illustrate a feedback loop where the green element (Q) interacts with the genetic circuit components?",
+    "Do all flow arrows (A, B, Q) have valid start and end points relative to the cells, avoiding orphaned loops?",
+    "Does the visual logic show the toxin (B) being secreted by the engineered strain (E) rather than the competitor strain (C)?",
+    "Is the diagram free of logical contradictions, such as the simple competitor strain containing the complex internal genetic circuit?"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "Open_383",
+  "category": "Open",
+  "prompt": "A planetary astrophotography shot of Jupiter and its four Galilean moons. The image is highly detailed, achieved through stacking thousands of video frames. The planet's characteristic bands and zones are clearly visible, with the Great Red Spot appearing as a prominent, swirling storm. The moons—Io, Europa, Ganymede, and Callisto—are captured as sharp, distinct points of light flanking the gas giant. The background is a deep, velvety black, emphasizing the brilliance and scale of Jupiter in our solar system.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Jupiter is shown with four distinct Galilean moons, representing Io, Europa, Ganymede, and Callisto.",
+    "Does the image satisfy the following visual requirement? The moons appear as sharp points flanking Jupiter.",
+    "Does the image satisfy the following visual requirement? Jupiter's bands and zones are visible.",
+    "Does the image satisfy the following visual requirement? The Great Red Spot is prominent.",
+    "Does the image satisfy the following visual requirement? The background is deep black.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses highly detailed planetary astrophotography."
+  ]
+}

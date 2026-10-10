@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_241",
+  "category": "Open",
+  "prompt": "A miniature cathedral crafted from luminous sugar crystals stands majestically amidst a bustling colony of ants, whose industrious movements transform the scene into a surreal blend of microscopic wonder and grand architectural ambition.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A miniature cathedral is constructed from luminous sugar crystals.",
+    "Does the image satisfy the following visual requirement? A busy ant colony surrounds the cathedral.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene contrasts microscopic scale with grand architecture."
+  ]
+}

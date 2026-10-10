@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_016",
+  "category": "Open",
+  "prompt": "Amidst the gentle lull of ocean waves and the soft caress of sea breeze, two whimsical creatures find solace and joy on the sandy shore, embodying the timeless dance between playfulness and introspection.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two whimsical creatures appear on a sandy seashore.",
+    "Does the image satisfy the following visual requirement? Ocean waves appear beside the creatures.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes solace, joy, playfulness, and introspection."
+  ]
+}

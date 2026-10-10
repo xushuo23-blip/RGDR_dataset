@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_655",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a minimalist black-and-orange line art style with gray fills for mass elements. The central focus is a 'central mass' at the intersection of rigid frames, connected via 'Hookean spring' (labeled 'Ti') to upper and lower frames, and via 'torsional spring' (labeled 'Ti') to rods at angles 'φi' and 'φi−1'. A 'connecting rod' forms a T-shaped structure labeled with 'φi' and associated with height 'hi' via a dashed reference line. Dashed lines indicate undeformed positions. The layout encodes 'unidirectional feedback control', where angular change from 'φi−1' to 'φi' actuates 'Ti' without reverse influence, illustrating 'bending-induced shearing' through geometric coupling of 'φi' and 'hi'.",
+  "checklist": [
+    "Is the label 'Ti' spelled correctly and positioned near the Hookean spring?",
+    "Is the label 'Ti' spelled correctly and positioned near the torsional spring?",
+    "Is the label 'φi' spelled correctly and positioned near the connecting rod?",
+    "Is the label 'φi−1' spelled correctly and positioned near the rod at an angle?",
+    "Is the label 'hi' spelled correctly and associated with the connecting rod via a dashed reference line?",
+    "Is the central mass rendered with a gray fill?",
+    "Is the central mass positioned at the intersection of rigid frames?",
+    "Are the Hookean springs connected to the upper and lower frames?",
+    "Are the torsional springs connected to rods?",
+    "Is the connecting rod depicted as a T-shaped structure?",
+    "Is the diagram rendered in a minimalist black-and-orange line art style?",
+    "Are the distinct mechanical components (springs, rods, mass) clearly separated without being fused into structurally impossible shapes?",
+    "Are dashed lines present to indicate undeformed positions?",
+    "Does the layout visually link the angle 'φi' and height 'hi' to suggest geometric coupling?",
+    "Is the diagram free of disconnected or 'floating' mechanical parts that serve no function in the described linkage?"
+  ]
+}

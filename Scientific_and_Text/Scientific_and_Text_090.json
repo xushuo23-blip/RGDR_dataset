@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_090",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the electrochemical charging mechanism for preparing a hydroxide-charged sorbent for CO₂ capture. The scene depicts a three-electrode electrochemical cell housed in a transparent beaker filled with light blue electrolyte solution, explicitly labeled as containing K⁺ and -OH ions. On the left, the Counter Electrode (CE) is rendered as a coiled wire-like structure submerged in the electrolyte, connected via a spring-like conductor to an external circuit. Centrally positioned is the Reference Electrode (RE), shown as a vertical glass tube with a bulbous lower end containing dark material, partially immersed in the solution. On the right, the Working Electrode (WE) is represented as a black rectangular porous block — symbolizing activated carbon — also submerged, with internal white text labels '-OH' and curved blue arrows indicating the directional migration of hydroxide ions into its nanoporous structure. A blue upward-pointing arrow labeled 'e⁻' originates from the WE, signifying electron flow during oxidation. Potassium ions (K⁺) are scattered throughout the electrolyte, with some near the CE and others dispersed, visually representing their role as charge-balancing cations. Curved blue arrows trace the path of -OH anions moving from the bulk electrolyte toward and into the WE’s pores, illustrating ion accumulation and insertion during electrochemical charging. An orange curved arrow extends from the WE to the right edge of the frame, implying subsequent CO₂ capture by the now-hydroxide-loaded sorbent, consistent with the chemisorption mechanism referenced in the figure caption.",
+  "checklist": [
+    "Is the label 'K⁺' spelled correctly and positioned scattered throughout the electrolyte solution?",
+    "Is the label '-OH' spelled correctly and positioned inside the Working Electrode or within the electrolyte solution?",
+    "Is the label 'e⁻' spelled correctly and positioned near the blue upward-pointing arrow originating from the Working Electrode?",
+    "Does the diagram visually represent ion accumulation by showing curved blue arrows directing anions into the porous structure of the Working Electrode?",
+    "Does the diagram maintain scientific plausibility by ensuring electrons are not depicted floating freely in the electrolyte solution, adhering to the rule that electrons flow through the external circuit?",
+    "Is the Working Electrode depicted as a black rectangular block with a porous texture?",
+    "Is the Counter Electrode rendered as a coiled wire-like structure submerged in the electrolyte?",
+    "Is the Reference Electrode shown as a central vertical glass tube with a bulbous lower end containing dark material?",
+    "Are the three electrodes (CE, RE, WE) depicted as distinct, separate objects within the beaker without being structurally fused together?",
+    "Is there a blue upward-pointing arrow originating from the Working Electrode to indicate the direction of electron flow?",
+    "Is there an orange curved arrow extending from the Working Electrode toward the right edge of the frame to imply subsequent capture?",
+    "Do all directional arrows (blue and orange) have valid start and end points, avoiding orphaned loops or paths that lead nowhere?"
+  ]
+}

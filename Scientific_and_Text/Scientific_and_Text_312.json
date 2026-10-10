@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_312",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of I-SceI-induced double-strand break (DSB) repair via homologous recombination (HR) in a pDR-GFP reporter system. The top panel depicts a linear DNA strand represented by a thick purple line, harboring a non-functional Sc-GFP gene shown as a light blue rectangular box labeled 'Sc-GFP', which contains a red 'X' symbol explicitly labeled as 'stop' to indicate an internal stop codon that prevents functional GFP expression. Adjacent to the Sc-GFP gene is a black triangle pointing downward, explicitly labeled 'I-SceI', marking the site of endonuclease cleavage. To the right of Sc-GFP lies a yellow rectangular box labeled 'iGFP', representing the homologous donor template with terminal deletions, flanked by BcgI restriction sites explicitly labeled 'BcgI' below both the iGFP and the repaired EGFP gene. A large black downward arrow connects the top and bottom panels, explicitly labeled 'I-SceI cleavage and HR between Sc-GFP and iGFP', indicating the temporal sequence of DSB induction followed by homologous recombination. The bottom panel shows the same DNA strand after repair: the original Sc-GFP gene has been replaced by a green rectangular box labeled 'EGFP', signifying successful gene conversion and restoration of functional GFP expression, with a green arrowhead indicating transcriptional direction. The iGFP gene remains unchanged in position and structure, serving as the intact repair template. This visual transformation from a non-functional Sc-GFP to a functional EGFP directly illustrates the outcome of HR-mediated gene conversion, while the presence of two distinct genetic elements (Sc-GFP and iGFP) implies a pathway choice mechanism governing DSB repair.",
+  "checklist": [
+    "Is the label 'Sc-GFP' spelled correctly and associated with the light blue rectangular box?",
+    "Is the label 'stop' spelled correctly and associated with the red 'X' symbol?",
+    "Is the label 'I-SceI' spelled correctly and positioned near the black triangle?",
+    "Is the label 'iGFP' spelled correctly and associated with the yellow rectangular box?",
+    "Is the label 'BcgI' spelled correctly and positioned below the iGFP or EGFP genes?",
+    "Is the text 'I-SceI cleavage and HR between Sc-GFP and iGFP' spelled correctly and associated with the large black downward arrow?",
+    "Is the label 'EGFP' spelled correctly and associated with the green rectangular box?",
+    "Is the Sc-GFP gene depicted as a light blue rectangular box containing a red 'X' symbol?",
+    "Is the endonuclease cleavage site visually represented by a black triangle pointing downward adjacent to the Sc-GFP gene?",
+    "Is the homologous donor template (iGFP) shown as a yellow rectangular box positioned to the right of the Sc-GFP gene?",
+    "Does the diagram maintain consistent DNA strand representation without impossible physical states like floating, disconnected gene segments or chemically impossible branching?",
+    "Is there a large black downward arrow connecting the top panel to the bottom panel to indicate the temporal sequence?",
+    "Does the bottom panel show the replacement of the blue Sc-GFP box with a green EGFP box?",
+    "Does the EGFP gene in the bottom panel feature a green arrowhead indicating transcriptional direction?",
+    "Does the diagram depict a clear two-stage vertical flow without hallucinated intermediate steps, ghost panels, or circular loops not described in the prompt?"
+  ]
+}

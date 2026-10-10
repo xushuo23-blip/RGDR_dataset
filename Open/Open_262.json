@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_262",
+  "category": "Open",
+  "prompt": "A luminous metropolis floats serenely beneath the translucent domes of colossal jellyfish, their bioluminescent bellies glowing with the warmth of an inverted urban skyline, drifting through the tranquil depths of an otherworldly ocean.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A glowing city floats beneath the translucent domes of colossal jellyfish.",
+    "Does the image satisfy the following visual requirement? The jellyfish's glowing bellies frame an inverted skyline.",
+    "Does the image satisfy the following visual requirement? The scene takes place in a tranquil, otherworldly ocean."
+  ]
+}

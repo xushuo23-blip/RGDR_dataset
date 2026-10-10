@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_367",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the engineered Hydra-derived synthetic synapse (HySyn) system. On the left, a magenta-colored presynaptic cell is explicitly labeled as 'Hydra RFamide' and contains an 'Optogenetics' channel, depicted as a purple transmembrane protein. A beam of light, explicitly labeled 'Optogenetic Stimulation', targets this cell, causing Na+ ions to flow inward through the optogenetic channel, indicated by arrows labeled 'Na+'. This activation triggers the release of small blue dots, explicitly labeled 'Hydra RFamide', from vesicles within the presynaptic cell into the extracellular space. These blue dots diffuse freely across the extracellular medium, visualizing volume transmission, and bind to a yellow receptor on a distant green cell, explicitly labeled 'HyCal Receptor Expressing Cell'. The binding event activates the HyCal receptor, shown with arrows labeled 'Ca2+' pointing inward, indicating calcium influx into the postsynaptic cell. Adjacent to it, a grayscale cell labeled 'Control Cell' is shown with no response, emphasizing orthogonality. All three cells are embedded in a gray culture dish-like environment, with patch-clamp pipettes shown approaching each cell, consistent with the experimental paradigm for electrophysiological recording.",
+  "checklist": [
+    "Is the label 'Hydra RFamide' spelled correctly and associated with the magenta presynaptic cell?",
+    "Is the label 'Optogenetics' spelled correctly and associated with the transmembrane protein channel?",
+    "Is the label 'Optogenetic Stimulation' spelled correctly and associated with the beam of light?",
+    "Is the label 'Na+' spelled correctly and associated with the inward-pointing arrows on the presynaptic cell?",
+    "Is the label 'Hydra RFamide' spelled correctly and associated with the small blue dots?",
+    "Is the label 'HyCal Receptor Expressing Cell' spelled correctly and associated with the green cell?",
+    "Is the label 'Ca2+' spelled correctly and associated with the inward-pointing arrows on the postsynaptic cell?",
+    "Is the label 'Control Cell' spelled correctly and associated with the grayscale cell?",
+    "Is a purple light beam depicted targeting the magenta presynaptic cell?",
+    "Are there arrows indicating an inward flow of ions into the magenta presynaptic cell?",
+    "Are small blue dots depicted being released from the presynaptic cell into the extracellular space?",
+    "Is a yellow receptor depicted on the green postsynaptic cell?",
+    "Are there arrows indicating an inward flow of ions into the green cell triggered by the receptor?",
+    "Do all directional indicators (light beam, ion arrows) have valid start and end points without forming orphaned loops?",
+    "Is the 'Control Cell' depicted in grayscale to distinguish it from the active cells?",
+    "Is the 'Control Cell' depicted without any response indicators (such as ion inflow arrows or activation) to demonstrate orthogonality?",
+    "Are the blue dots distributed in the extracellular space between the presynaptic and postsynaptic cells to visualize volume transmission?",
+    "Are patch-clamp pipettes depicted approaching each of the three cells?",
+    "Is the diagram free of impossible states, such as the Control Cell showing activation or the presynaptic cell lacking the optogenetic channel?"
+  ]
+}

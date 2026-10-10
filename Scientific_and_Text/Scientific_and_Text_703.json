@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_703",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean black-and-white line-art style with standardized chemical engineering unit symbols, showing a two-stage flash and PSA process that enforces mass balance, implements electrochemical product separation via phase separation and gas-liquid equilibrium, and performs gas purification through sequential CO2 separation and dual PSA units. The Flash unit splits input into Vapor (to CO2 separator) and Electrolyte streams; the CO2 separator outputs pure CO2 and feeds remaining gas to the first PSA unit producing H2; a second PSA unit produces CO, C2H4, CH4. All units and key streams are labeled.",
+  "checklist": [
+    "Is the label 'Flash' spelled correctly and associated with the initial separation unit?",
+    "Is the label 'Vapor' spelled correctly and associated with the stream connecting the Flash unit to the CO2 separator?",
+    "Is the label 'Electrolyte' spelled correctly and associated with the stream exiting the Flash unit?",
+    "Is the label 'CO2' spelled correctly and associated with the separator unit or its output stream?",
+    "Is the label 'PSA' spelled correctly and associated with the gas purification units?",
+    "Is the label 'H2' spelled correctly and associated with the output of the first PSA unit?",
+    "Is the label 'CO' spelled correctly and associated with the output of the second PSA unit?",
+    "Is the label 'C2H4' spelled correctly and associated with the output of the second PSA unit?",
+    "Is the label 'CH4' spelled correctly and associated with the output of the second PSA unit?",
+    "Does the Flash unit visually depict a single input stream splitting into exactly two distinct output streams (Vapor and Electrolyte) to represent mass balance?",
+    "Is the Flash unit positioned visually upstream of the CO2 separator and PSA units to enforce the prerequisite of phase separation?",
+    "Are all connecting flow lines continuous between units, ensuring no streams terminate in empty space in violation of mass conservation?",
+    "Is there a directional flow indicator connecting the Flash unit's vapor output to the CO2 separator?",
+    "Does the CO2 separator visually connect a gas output stream to the input of the first PSA unit?",
+    "Is the first PSA unit connected in series to the second PSA unit to illustrate the sequential purification process?",
+    "Do the directional arrows consistently point downstream from Flash to PSA units without forming any backward loops to the initial input?"
+  ]
+}

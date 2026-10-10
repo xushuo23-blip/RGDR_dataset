@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_199",
+  "category": "Open",
+  "prompt": "A mesmerizing forest of pristine white origami trees stands in perfect symmetry, their geometric folds defying the organic nature of woodland, as if sculpted by an invisible hand from sheets of light.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A forest consists of pristine white origami trees.",
+    "Does the image satisfy the following visual requirement? The trees have geometric paper folds and are arranged in perfect symmetry.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The forest has a luminous, sculptural appearance."
+  ]
+}

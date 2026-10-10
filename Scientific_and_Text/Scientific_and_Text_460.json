@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_460",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the adaptive bending stiffness mechanism of a hydrogel hybrid probe during implantation into brain tissue. Left panel: 'Dried probe' labeled 'Stiff enough to penetrate' with 'High bending stiffness' indicated by large red double-headed arrows. Central transition: blue arrow labeled '< 10 min', with text 'Water diffusion' and 'Swelling'. Right panel: same probe after hydration, labeled 'Low bending stiffness' with smaller red double-headed arrows, showing mechanical state transition due to hydration-induced swelling and three orders of magnitude difference in elastic moduli.",
+  "checklist": [
+    "Is the label 'Dried probe' spelled correctly and positioned near the probe in the left panel?",
+    "Is the label 'Stiff enough to penetrate' spelled correctly and associated with the left panel?",
+    "Is the label 'High bending stiffness' spelled correctly and positioned near the large red arrows in the left panel?",
+    "Is the label '< 10 min' spelled correctly and positioned on or near the central blue arrow?",
+    "Is the label 'Water diffusion' spelled correctly and positioned in the central transition area?",
+    "Is the label 'Swelling' spelled correctly and positioned in the central transition area?",
+    "Is the label 'Low bending stiffness' spelled correctly and positioned near the probe in the right panel?",
+    "Do the red double-headed arrows in the left panel appear visually larger than the red double-headed arrows in the right panel to represent the difference in stiffness?",
+    "Does the diagram avoid visual contradictions, such as the 'Low bending stiffness' side having larger force arrows than the 'High bending stiffness' side?",
+    "Is the probe depicted as a distinct structural entity (e.g., a rod or cylinder) visible in both the left and right panels?",
+    "Are the probe and the surrounding background clearly distinguishable, ensuring the probe is not fused with the tissue or structurally fragmented?",
+    "Is there a central blue arrow visually connecting the left panel to the right panel to indicate the transition?",
+    "Does the diagram flow logically from the left panel to the right panel without any backward-pointing arrows or orphaned loops disrupting the timeline?"
+  ]
+}

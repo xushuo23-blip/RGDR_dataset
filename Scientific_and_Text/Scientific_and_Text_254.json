@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_254",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style: A simplified sagittal brain outline serves as the background, with the lateral habenula (LHb) depicted as a central gray region receiving multiple colored arrows from surrounding source nuclei, explicitly labeled as LPO (red), VTA (purple), EPN (green), LH (blue), VP (orange), and ACC (gray). The LPO is shown as a red circular node in the basal forebrain, projecting a red arrow to the LHb, signifying its direct glutamatergic input. The VTA is represented as a purple circular node with a purple arrow pointing to the LHb. The EPN is shown as a green circular node with a green arrow projecting to the LHb. The LH is depicted as a blue circular node with a blue arrow connecting to the LHb. The VP is shown as an orange circular node with an orange arrow projecting to the LHb. The ACC is illustrated as a gray circular node with a gray arrow pointing to the LHb; however, the caption notes no functional synaptic input was detected despite anatomical tracing. A syringe labeled 'AAV2-hSyn-ChR2' is shown injecting into the ACC, symbolizing viral vector delivery for optogenetic expression. All labels are rendered in black sans-serif font, positioned adjacent to their respective nodes or arrows. The overall layout emphasizes the convergence of multiple inputs onto the LHb, with color-coded projections visually mapping the connectivity pattern described in the figure caption.",
+  "checklist": [
+    "Is the label 'LPO' spelled correctly and positioned near the red node or arrow?",
+    "Is the label 'VTA' spelled correctly and positioned near the purple node or arrow?",
+    "Is the label 'EPN' spelled correctly and positioned near the green node or arrow?",
+    "Is the label 'LH' spelled correctly and positioned near the blue node or arrow?",
+    "Is the label 'VP' spelled correctly and positioned near the orange node or arrow?",
+    "Is the label 'ACC' spelled correctly and positioned near the gray node or arrow?",
+    "Is the label 'AAV2-hSyn-ChR2' spelled correctly and positioned near the syringe?",
+    "Is the background depicted as a simplified sagittal brain outline?",
+    "Is the LHb depicted as a central gray region?",
+    "Is the LPO depicted as a red circular node?",
+    "Is the VTA depicted as a purple circular node?",
+    "Is the EPN depicted as a green circular node?",
+    "Is the LH depicted as a blue circular node?",
+    "Is the VP depicted as an orange circular node?",
+    "Is the ACC depicted as a gray circular node?",
+    "Is a syringe visualized physically injecting into the ACC node?",
+    "Are the distinct source nodes (LPO, VTA, EPN, LH, VP, ACC) clearly separated without being fused into a single amorphous shape?",
+    "Does a red arrow project from the LPO node to the LHb?",
+    "Does a purple arrow project from the VTA node to the LHb?",
+    "Does a green arrow project from the EPN node to the LHb?",
+    "Does a blue arrow project from the LH node to the LHb?",
+    "Does an orange arrow project from the VP node to the LHb?",
+    "Does a gray arrow project from the ACC node to the LHb?",
+    "Do all projection arrows connect valid source nodes to the LHb without pointing to empty space or forming orphaned loops?"
+  ]
+}

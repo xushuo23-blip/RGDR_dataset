@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_160",
+  "category": "Human",
+  "prompt": "A serene oil painting titled \"Midnight Moon\" by David Forks captures a solitary figure standing on rocky shores under a luminous full moon, rendered with dramatic lighting and a deep blue color palette, evoking a contemplative and atmospheric mood.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary figure stands on a rocky shore beneath a luminous full moon.",
+    "Does the image satisfy the following visual requirement? Dramatic lighting and deep blue colors dominate the scene.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image is a serene, contemplative oil painting recalling David Forks's \"Midnight Moon\"."
+  ]
+}

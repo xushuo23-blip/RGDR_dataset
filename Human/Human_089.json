@@ -1,0 +1,12 @@
+{
+  "sample_id": "Human_089",
+  "category": "Human",
+  "prompt": "An action shot of The Mandalorian, Din Djarin, in his gleaming beskar armor, standing back-to-back with Grogu, who is using the Force, set against the backdrop of a war-torn alien city.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Din Djarin wears gleaming beskar armor.",
+    "Does the image satisfy the following visual requirement? He stands back to back with Grogu.",
+    "Does the image satisfy the following visual requirement? Grogu is depicted using the Force.",
+    "Does the image satisfy the following visual requirement? A war-damaged alien city forms the backdrop.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image conveys action."
+  ]
+}

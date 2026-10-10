@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_846",
+  "category": "Scientific & Text",
+  "prompt": "Cover of 'JACOB VAN RUISDAEL: A COMPLETE CATALOGGW OF HIS PAINTINGS, DRAWINGS AND ETCHINGS' by SEYMOUR SLIVE, featuring a serene landscape painting with figures resting under trees.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A book cover displays JACOB VAN RUISDAEL: A COMPLETE CATALOGGW OF HIS PAINTINGS, DRAWINGS AND ETCHINGS.",
+    "Does the image satisfy the following visual requirement? The author name SEYMOUR SLIVE is visible.",
+    "Does the image satisfy the following visual requirement? The cover artwork shows a serene landscape with figures resting beneath trees."
+  ]
+}

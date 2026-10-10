@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_243",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for profiling chromatin accessibility changes in hair follicle stem cells (HFSCs) across the hair cycle. The scene begins with a cartoon-style depiction of a 'Wild type' mouse, with a dashed rectangular box highlighting the skin region of interest. A dotted arrow extends from this box to a vertical schematic of a hair follicle at AnaVI (late anagen), explicitly labeled as 'AnaVI', where HFSCs are represented as a column of circular cells forming the outer root sheath (ORS); these cells are colored red/pink at AnaVI and transition to blue at CatVII, explicitly labeled as 'CatVII', indicating a state change during the destructive phase. A solid black horizontal line spans above both follicle schematics, demarcating the temporal progression from AnaVI to CatVII. From the CatVII follicle, a downward arrow points to the text 'FACS', which is followed by another downward arrow pointing to 'ATAC-seq', visually representing the linear experimental workflow: isolation of HFSCs via FACS followed by chromatin accessibility analysis using ATAC-seq. All key labels — 'Wild type', 'AnaVI', 'CatVII', 'FACS', and 'ATAC-seq' — are rendered in bold, sans-serif font for clarity.",
+  "checklist": [
+    "Is the label 'Wild type' spelled correctly and positioned near the cartoon mouse?",
+    "Is the label 'AnaVI' spelled correctly and positioned near the first hair follicle schematic?",
+    "Is the label 'CatVII' spelled correctly and positioned near the second hair follicle schematic?",
+    "Is the label 'FACS' spelled correctly and positioned at the end of the downward arrow from the CatVII follicle?",
+    "Is the label 'ATAC-seq' spelled correctly and positioned below the 'FACS' label?",
+    "Are the Hair follicle stem cells (HFSCs) depicted as a column of circular cells forming the outer root sheath?",
+    "Are the HFSCs in the AnaVI follicle colored red/pink?",
+    "Are the HFSCs in the CatVII follicle colored blue?",
+    "Are the distinct follicle stages (AnaVI and CatVII) clearly separated without being fused into a single amorphous structure?",
+    "Is there a dashed rectangular box highlighting a skin region on the mouse depiction?",
+    "Is there a dotted arrow extending from the mouse region to the AnaVI follicle?",
+    "Is there a solid black horizontal line spanning above both follicle schematics?",
+    "Is there a downward arrow pointing from the CatVII follicle to the FACS step?",
+    "Is there a downward arrow pointing from the FACS step to the ATAC-seq step?",
+    "Does the diagram depict the linear workflow (Mouse -> Follicles -> FACS -> ATAC-seq) without any extra, hallucinated steps or branching paths not described in the prompt?"
+  ]
+}

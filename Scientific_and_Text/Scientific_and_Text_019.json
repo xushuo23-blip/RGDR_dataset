@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_019",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the stepwise integration mechanism of Cas1–Cas2-DEDDh into a pCRISPR plasmid. The process begins with a green and yellow Cas1–Cas2/DEDDh complex binding an orange prespacer strand, which is shown undergoing PAM processing — visualized as the disappearance of the orange segment between the 'half-site int. PAM-processed' stage and the subsequent 'full-site integration (post-synaptic complex)' stage — thereby ensuring only non-self DNA is integrated. At full-site integration, both ends of the prespacer are joined to the CRISPR array, forming a post-synaptic complex where a new purple spacer is fully embedded between two blue repeats, visually enforcing self vs non-self discrimination by excluding the PAM from the final array. The spacer maintains a uniform length relative to the repeat units, implying a ruler-guided trimming mechanism. Following integration, gap-filling and ligation occur at the junctions, preparing the site for insertion of a yellow ChlR selection cassette into the new spacer region. The final product is a circular pCRISPR plasmid containing a brown AmpR gene for ampicillin resistance and the expanded CRISPR array with the integrated ChlR cassette, which enables selection on a petri dish explicitly labeled 'Amp + Chl', confirming successful integration through bacterial colony growth under dual antibiotic pressure.",
+  "checklist": [
+    "Is the label 'Amp + Chl' spelled correctly?",
+    "Is the label 'Amp + Chl' positioned on or associated with the petri dish?",
+    "Is the text 'half-site int. PAM-processed' spelled correctly?",
+    "Is the text 'full-site integration (post-synaptic complex)' spelled correctly?",
+    "Is the PAM processing visualized by the disappearance of the orange segment between the half-site and full-site integration stages?",
+    "Does the purple spacer maintain a uniform length relative to the blue repeat units?",
+    "Does the diagram avoid showing the orange PAM segment within the final integrated CRISPR array, ensuring logical consistency with self vs non-self discrimination?",
+    "Is the Cas1–Cas2/DEDDh complex depicted with green and yellow colors?",
+    "Is the prespacer strand depicted as orange?",
+    "Is the spacer in the CRISPR array depicted as purple?",
+    "Are the repeats in the CRISPR array depicted as blue?",
+    "Is the AmpR gene depicted as a brown box?",
+    "Is the ChlR selection cassette depicted as a yellow segment?",
+    "Is the pCRISPR plasmid depicted as a circular molecule?",
+    "Are the plasmid, complex, and cassette depicted as distinct objects without structural fusion or overlap?",
+    "Does the full-site integration stage show both ends of the prespacer joined to the CRISPR array?",
+    "Is the selection assay visualized as a petri dish showing bacterial colony growth?",
+    "Does the diagram depict the flow from integration to selection without hallucinated intermediate steps or disconnected arrows?"
+  ]
+}

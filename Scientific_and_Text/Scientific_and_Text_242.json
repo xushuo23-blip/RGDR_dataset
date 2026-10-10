@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_242",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a Kagome lattice, explicitly labeled as 'Kagome lattice', depicted as a two-dimensional network of corner-sharing triangles forming a star-like hexagonal pattern. Grey spheres are positioned at each vertex, connected by black rods representing the lattice bonds. The unit cell is defined by two green arrows, explicitly labeled as 'r1' and 'r2': r1 points horizontally to the right, and r2 points diagonally upwards to the left, both originating from the same bottom-left vertex. A black curved arrow, explicitly labeled as 't', indicates boson hopping between nearest-neighbor sites along the triangle edges. Within the central hexagon, red crisscrossing lines represent the repulsive interaction term, explicitly labeled as 'V'. Additionally, a blue dashed curved arrow, explicitly labeled as 'V'' , connects next-nearest-neighbor sites across the hexagon, symbolizing an additional repulsive interaction term. All labels — 't', 'V', 'V'', 'r1', 'r2' — are rendered in their respective positions with clear font and color matching the visual elements they describe.",
+  "checklist": [
+    "Is the label 'Kagome lattice' spelled correctly?",
+    "Is the label 'r1' spelled correctly and positioned near the green arrow pointing horizontally to the right?",
+    "Is the label 'r2' spelled correctly and positioned near the green arrow pointing diagonally upwards to the left?",
+    "Is the label 't' spelled correctly and positioned near the black curved arrow?",
+    "Is the label 'V' spelled correctly and positioned near the red crisscrossing lines?",
+    "Is the label 'V'' spelled correctly and positioned near the blue dashed curved arrow?",
+    "Is the Kagome lattice depicted as a two-dimensional network of corner-sharing triangles forming a star-like hexagonal pattern?",
+    "Are there grey spheres positioned at the vertices of the lattice?",
+    "Are the lattice bonds represented by black rods connecting the spheres?",
+    "Are there two green arrows originating from the same bottom-left vertex?",
+    "Does the green arrow corresponding to 'r1' point horizontally to the right?",
+    "Does the green arrow corresponding to 'r2' point diagonally upwards to the left?",
+    "Is there a black curved arrow indicating movement between nearest-neighbor sites along a triangle edge?",
+    "Are there red lines crisscrossing within a central hexagon of the lattice?",
+    "Is there a blue dashed curved arrow connecting next-nearest-neighbor sites across a hexagon?",
+    "Are the grey spheres and black rods clearly distinct objects without being fused into undefined shapes?",
+    "Do all directional indicators (green, black, and blue arrows) have valid start and end points relative to the lattice sites, without forming orphaned loops in empty space?"
+  ]
+}

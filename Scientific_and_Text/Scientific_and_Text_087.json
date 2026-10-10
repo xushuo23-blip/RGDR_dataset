@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_087",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the life cycle of SARS-CoV-2, explicitly labeled as 'In virion' for the extracellular viral particle and 'In cell' for the host cellular environment. The virion is depicted as a spherical structure with a red-spiked outer envelope and a compact, blue folded RNA genome inside, labeled 'In virion'. Entry into the host cell is shown via a curved gray arrow labeled 'Entry', directing the virion toward an orange triangular ACE2 receptor embedded in the host cell membrane, with binding visually indicated by direct contact. Following entry, uncoating is represented by a gray arrow labeled 'Uncoating', leading to the release of a green linear RNA strand into the cytoplasm, transitioning from the compact virion state to an extended conformation within the light-blue irregularly shaped host cell labeled 'In cell'. Inside the cell, multiple green RNA strands and small red ribosome-like structures are present, implying genome replication and translation. Assembly is indicated by a gray arrow labeled 'Assembly', pointing from the cytoplasmic RNA/ribosome region toward the formation of new virions near a dark-blue oval nucleus labeled 'Nucleus'. Finally, release is shown by a curved gray arrow labeled 'Release', directing a newly assembled virion back to the extracellular space, completing the cycle. The diagram visually implies functional consequences of RNA structure: the compact virion RNA must be uncoated to become accessible for cleavage, which relates to siRNA design efficacy; the transition from dense 'In virion' to extended 'In cell' states suggests structural constraints under evolutionary pressure; and while not directly visualized, the schematic supports the concept that long-range RNA interactions are structurally and evolutionarily significant.",
+  "checklist": [
+    "Is the label 'In virion' spelled correctly and associated with the extracellular viral particle?",
+    "Is the label 'In cell' spelled correctly and associated with the host cellular environment?",
+    "Is the label 'Entry' spelled correctly and associated with the curved gray arrow?",
+    "Is the label 'Uncoating' spelled correctly and associated with the gray arrow?",
+    "Is the label 'Assembly' spelled correctly and associated with the gray arrow?",
+    "Is the label 'Nucleus' spelled correctly and associated with the dark-blue oval structure?",
+    "Is the label 'Release' spelled correctly and associated with the curved gray arrow?",
+    "Is the SARS-CoV-2 virion depicted as a spherical structure with a red-spiked outer envelope?",
+    "Is the RNA genome inside the virion depicted as a compact, blue folded structure?",
+    "Is the ACE2 receptor depicted as an orange triangular structure embedded in the host cell membrane?",
+    "Is the host cell depicted as a light-blue, irregularly shaped region?",
+    "Is the nucleus depicted as a dark-blue oval structure?",
+    "Is the viral RNA genome in the cytoplasm depicted as a green linear strand?",
+    "Are the distinct cellular structures (virion, nucleus, ribosomes) clearly separated without being fused together?",
+    "Is the 'Entry' process depicted by a curved gray arrow directing the virion toward the ACE2 receptor?",
+    "Is the 'Uncoating' process depicted by a gray arrow leading to the release of a green linear RNA strand?",
+    "Is the 'Assembly' process depicted by a gray arrow pointing from the cytoplasmic region toward the formation of new virions?",
+    "Is the 'Release' process depicted by a curved gray arrow directing a newly assembled virion to the extracellular space?",
+    "Are all directional arrows (Entry, Uncoating, Assembly, Release) connected to valid start and end points without forming orphaned loops?",
+    "Does the diagram visually represent the structural transition of the RNA from a compact blue state inside the virion to an extended green state inside the cell?",
+    "Is the diagram free of impossible states, such as the compact blue RNA appearing freely in the cytoplasm without the virion envelope?"
+  ]
+}

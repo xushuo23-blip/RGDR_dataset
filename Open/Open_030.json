@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_030",
+  "category": "Open",
+  "prompt": "Serenity whispers through the misty valleys as the wooden arch of Teufelsbrücke stands as a timeless sentinel, bridging the past with the present, while the rushing river below echoes the eternal dance of life and change.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A wooden arch of Teufelsbrücke spans a rushing river.",
+    "Does the image satisfy the following visual requirement? Misty valleys surround the bridge.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity and the passage of time."
+  ]
+}

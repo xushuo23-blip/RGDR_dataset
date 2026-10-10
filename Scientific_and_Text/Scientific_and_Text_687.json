@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_687",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts a bilayer structure with [EntityStructure: FM] at the bottom and [EntityStructure: NM] on top. Within the FM layer, magnetization direction (m) is shown. [EntityStructure: je] flows horizontally across the FM layer. At the FM/NM interface, [EntityStructure: Spin-orbit field] acts on the spins, causing them to precess as part of the [ScientificProcess: Spin-orbit precession effect], which generates an out-of-plane [EntityStructure: spin current]. The process is labeled 'σSOP'.",
+  "checklist": [
+    "Is the label 'σSOP' spelled correctly and associated with the process?",
+    "Is the FM layer depicted at the bottom of the bilayer structure?",
+    "Is the NM layer depicted on top of the FM layer?",
+    "Is the magnetization direction visually represented within the FM layer?",
+    "Is the flow 'je' depicted horizontally across the FM layer?",
+    "Is the Spin-orbit field visually located at the FM/NM interface?",
+    "Is the spin current depicted as an out-of-plane flow or vector?",
+    "Does the diagram visually depict the precession of spins as part of the Spin-orbit precession effect?",
+    "Are the FM and NM layers clearly distinguishable as separate structures without being fused?",
+    "Does the diagram ensure that the spin current originates logically from the interaction interface without appearing as a disconnected or hallucinated flow?"
+  ]
+}

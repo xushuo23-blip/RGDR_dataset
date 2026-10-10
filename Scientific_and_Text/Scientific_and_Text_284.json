@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_284",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the transposition dynamics of the mPing transposon within a genomic DNA context. The visualization comprises two horizontal panels: the top panel depicts the insertion state, and the bottom panel depicts the excision state. A long, solid blue horizontal bar represents the genomic DNA strand, explicitly labeled with 'U' (upstream) on the left and 'D' (downstream) on the right. In the top panel, the mPing element is shown as a light pink rectangular region inserted into the DNA strand, disrupting the continuity of the ADH1 gene locus, which is explicitly labeled at the far right end of the upper DNA strand. Flanking the mPing element on both ends are red, arrow-shaped TIRs pointing outward, indicating their orientation relative to the transposon. Within the mPing region, directional arrows labeled 'L' (yellow, pointing left) and 'R' (red, pointing right) indicate its internal structure or transcriptional direction. In the bottom panel, the mPing element has been excised from the DNA strand, leaving behind only the flanking TIRs. The internal L and R arrows are inverted compared to the top panel — now 'L' points right and 'R' points left — suggesting a change in orientation or state after excision. The label 'mPing' appears reversed in this panel, further emphasizing the excised state. This schematic visually contrasts the insertion and excision processes, highlighting the structural rearrangement of the transposon and its impact on the genomic locus.",
+  "checklist": [
+    "Is the label 'U' spelled correctly and positioned near the left end of the DNA strand?",
+    "Is the label 'D' spelled correctly and positioned near the right end of the DNA strand?",
+    "Is the label 'ADH1' spelled correctly and positioned near the far right end of the upper DNA strand?",
+    "Is the label 'L' visible and associated with the internal structure of the mPing element?",
+    "Is the label 'R' visible and associated with the internal structure of the mPing element?",
+    "Is the label 'mPing' visible in the bottom panel?",
+    "Is the genomic DNA strand visualized as a long, solid blue horizontal bar?",
+    "Is the mPing element in the top panel depicted as a light pink rectangular region?",
+    "Are the TIRs visualized as red, arrow-shaped elements flanking the mPing element?",
+    "Do the TIR arrows point outward relative to the transposon?",
+    "In the top panel, is there a yellow arrow pointing left inside the mPing region?",
+    "In the top panel, is there a red arrow pointing right inside the mPing region?",
+    "Are the distinct objects (DNA strand, mPing, TIRs) clearly separated without being fused or structurally impossible?",
+    "Does the visualization comprise two horizontal panels representing insertion (top) and excision (bottom)?",
+    "In the top panel, is the mPing element shown integrated into the DNA strand, disrupting its continuity?",
+    "In the bottom panel, is the mPing element depicted as excised from the DNA strand?",
+    "In the bottom panel, does the internal arrow associated with 'L' point to the right?",
+    "In the bottom panel, does the internal arrow associated with 'R' point to the left?",
+    "Does the diagram depict only the requested insertion and excision stages without hallucinated intermediate steps or orphaned loops?"
+  ]
+}

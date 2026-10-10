@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_461",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the glycerolipid biosynthesis pathway illustrates PA/DAG equilibrium and lipid flux channeling. A central LIPIN enzyme catalyzes the conversion of phosphatidic acid (PA) to 1,2-diacylglycerol (DAG), partitioning flux between membrane biogenesis and lipid storage formation. PA is shown feeding into Phospholipids for Membrane biogenesis, while DAG combines with fatty acid to form triacylglycerol (TAG), which is directed to Lipid Storage. All key entities—LIPIN, phosphatidic acid PA, 1,2-diacylglycerol DAG, triacylglycerol TAG, fatty acid, Phospholipids, Membrane biogenesis, and Lipid Storage—are labeled.",
+  "checklist": [
+    "Is the label 'LIPIN' spelled correctly and positioned near the conversion from PA to DAG?",
+    "Is the label 'phosphatidic acid PA' spelled correctly?",
+    "Is the label '1,2-diacylglycerol DAG' spelled correctly?",
+    "Is the label 'triacylglycerol TAG' spelled correctly?",
+    "Is the label 'fatty acid' spelled correctly and associated with the formation of TAG?",
+    "Is the label 'Phospholipids' spelled correctly?",
+    "Is the label 'Membrane biogenesis' spelled correctly and associated with the PA branch?",
+    "Is the label 'Lipid Storage' spelled correctly and associated with the TAG branch?",
+    "Does the diagram visually depict the partitioning logic where PA serves as a precursor for both DAG and Membrane biogenesis?",
+    "Are the metabolic pathways free of impossible states, such as arrows pointing in reverse from Lipid Storage to PA?",
+    "Is the LIPIN enzyme visually represented as a distinct entity (e.g., oval or node) catalyzing the PA to DAG reaction?",
+    "Is Lipid Storage visually depicted as a cluster of droplets or spheres?",
+    "Are the distinct entities (PA, DAG, TAG) clearly separated without being structurally fused?",
+    "Is there a directional arrow explicitly indicating the conversion from PA to DAG?",
+    "Is there a directional flow showing DAG combining with fatty acid to form TAG?",
+    "Do all directional indicators (arrows) in the pathway have valid start and end points, avoiding orphaned loops?"
+  ]
+}

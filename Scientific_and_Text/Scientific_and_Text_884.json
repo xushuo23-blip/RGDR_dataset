@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_884",
+  "category": "Scientific & Text",
+  "prompt": "Vinyl record featuring Moby's 'Come On Baby,' with the label prominently displaying 'MOBY' and track details including 'TMB (ETVQ BUT T A KEY ON OF R)' and 'HAS & GEE.'",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A vinyl record label prominently displays MOBY and identifies Come On Baby.",
+    "Does the image satisfy the following visual requirement? Track details include TMB (ETVQ BUT T A KEY ON OF R) and HAS & GEE."
+  ]
+}

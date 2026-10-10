@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_092",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the two-metal-ion catalytic mechanism of SPO11-mediated DNA cleavage. The visualization centers on a short segment of DNA duplex, explicitly labeled with (-1) Base and (+1) Base flanking the scissile phosphate, which is targeted by the catalytic tyrosine residue Y138 from one SPO11 monomer. The active site is depicted as a hybrid interface: Y138, shown as a phenol ring, forms a covalent bond (solid red line) to the 5' phosphate of the broken DNA strand, indicating transesterification and covalent attachment of SPO11 to the 5' end. Metal ion A²⁺, rendered as a black circle near the scissile phosphate, is coordinated via dashed lines to carboxylate oxygens of E224 and D277, facilitating direct catalysis. Metal ion B²⁺, also a black circle, is positioned slightly away and coordinated to D277 and D279 via dashed lines, providing structural stabilization. The metal-coordinating residues E224, D277, and D279 are shown as side chains with negatively charged carboxylate groups (O⁻), forming coordination bonds with both metal ions. The reaction process is visualized with arrows indicating proton transfer ('Acid-H') and hydrogen bonding to the base, showing how metal ion A²⁺ activates the phosphate for nucleophilic attack by Y138, while metal ion B²⁺ stabilizes the transition state and the leaving group (the 3' oxygen). The arginine residue R134 is shown nearby with its NH₂ group interacting with the DNA backbone, contributing to substrate positioning. All key residues and ions are explicitly labeled as 'E224', 'D277', 'D279', 'Y138', 'R134', 'A²⁺', 'B²⁺', '(-1) Base', '(+1) Base', and 'Acid-H'.",
+  "checklist": [
+    "Is the label '(-1) Base' spelled correctly and positioned flanking the scissile phosphate?",
+    "Is the label '(+1) Base' spelled correctly and positioned flanking the scissile phosphate?",
+    "Is the label 'E224' spelled correctly?",
+    "Is the label 'D277' spelled correctly?",
+    "Is the label 'D279' spelled correctly?",
+    "Is the label 'Y138' spelled correctly?",
+    "Is the label 'R134' spelled correctly?",
+    "Is the label 'A²⁺' spelled correctly and positioned near the scissile phosphate?",
+    "Is the label 'B²⁺' spelled correctly and positioned slightly away from the scissile phosphate?",
+    "Is the label 'Acid-H' spelled correctly?",
+    "Is the covalent bond connecting the Y138 phenol ring to the 5' phosphate depicted as a solid red line?",
+    "Are the carboxylate groups of residues E224, D277, and D279 visually depicted with a negative charge notation (O⁻)?",
+    "Is the diagram free of chemical impossibilities, such as the metal ions lacking coordination lines to the surrounding residues?",
+    "Is the DNA duplex shown as a short segment with a visible phosphodiester backbone?",
+    "Are the metal ions A²⁺ and B²⁺ visually rendered as black circles?",
+    "Is the Y138 residue depicted specifically as a phenol ring structure?",
+    "Is the R134 residue shown with a visible NH₂ group?",
+    "Are the metal ions A²⁺ and B²⁺ clearly distinct objects, not fused with the DNA backbone or each other?",
+    "Are there dashed lines connecting Metal ion A²⁺ to the carboxylate oxygens of E224 and D277?",
+    "Are there dashed lines connecting Metal ion B²⁺ to the carboxylate oxygens of D277 and D279?",
+    "Are there arrows visually indicating the direction of proton transfer associated with the Acid-H element?",
+    "Are the directional indicators (arrows and lines) logical, connecting specific atoms or residues as described without pointing to empty space or unrelated structures?"
+  ]
+}

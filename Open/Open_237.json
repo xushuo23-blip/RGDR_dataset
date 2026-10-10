@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_237",
+  "category": "Open",
+  "prompt": "A surreal orchard defies gravity, its roots reaching skyward and branches laden with luminous fruit that cascades upwards into the gaping maws of floating, stone-like beings, creating a mesmerizing dance of light and life against a twilight sky.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An orchard has roots reaching upward.",
+    "Does the image satisfy the following visual requirement? Its branches carry luminous fruit.",
+    "Does the image satisfy the following visual requirement? The fruit rises into the open mouths of floating stone-like beings.",
+    "Does the image satisfy the following visual requirement? A twilight sky forms the backdrop."
+  ]
+}

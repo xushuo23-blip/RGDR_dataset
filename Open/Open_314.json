@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_314",
+  "category": "Open",
+  "prompt": "A detailed line drawing of a compass rose, intricately designed with geometric patterns and ornate borders, reminiscent of vintage cartography, rendered in black-and-white with potential for vibrant coloring using Faber-Castell Polychromo pencils as seen in Johanna Basford's \"Enchanted Forest\" coloring book.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A compass rose has geometric patterns and ornate borders.",
+    "Does the image satisfy the following visual requirement? The drawing is black and white.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses intricate vintage-cartographic linework reminiscent of Johanna Basford's \"Enchanted Forest\" coloring-book style."
+  ]
+}

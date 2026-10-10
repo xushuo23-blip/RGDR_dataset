@@ -1,0 +1,30 @@
+{
+  "sample_id": "Scientific_and_Text_136",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the antiferromagnetic excitonic insulator phase diagram, rendered in a clean, layered 3D schematic style with explicit labels and color-coded entities. The horizontal axis is explicitly labeled as 'U', representing Coulomb interaction strength, increasing from left to right. A vertical dashed line labeled 'QCP' separates the 'Nonmagnetic insulator' phase on the left from the 'Antiferromagnetic excitonic insulator' phase on the right. In the upper-left corner, an inset graph labeled 'Particle-hole continuum' shows two overlapping curves with an arrow indicating energy transfer across the gap; this region is shaded brown and extends upward from the charge band, with wavy lines and arrows depicting unbound electron-hole excitations crossing the insulating gap. Electrons are visualized as filled purple spheres located in the conduction band layer, while holes are shown as empty orange rings in the valence band layer. Spin-triplet excitons are represented as bound pairs: red spheres (electrons with spin) paired with purple spheres (holes), connected by shared orbital rings, positioned between the charge and magnetic layers. At the QCP, the Sz = 0 exciton condenses into the ground state, forming the lowest layer labeled 'Antiferromagnetic ground state', which displays alternating up/down purple spheres arranged in a checkerboard pattern on a yellow lattice. Above this, the 'Transverse mode' layer consists of red spheres with circular arrows, arranged uniformly to represent in-plane spin rotation. The topmost layer, labeled 'Longitudinal mode', features blue spheres with vertical arrows in a staggered pattern, indicating out-of-plane spin fluctuations perpendicular to the magnetic order. All key phases and modes are explicitly labeled with text annotations directly adjacent to their respective structures.",
+  "checklist": [
+    "Is the label 'U' spelled correctly and positioned near the horizontal axis?",
+    "Is the label 'QCP' spelled correctly and positioned near the vertical dashed line?",
+    "Is the label 'Nonmagnetic insulator' spelled correctly and positioned in the region to the left of the QCP line?",
+    "Is the label 'Antiferromagnetic excitonic insulator' spelled correctly and positioned in the region to the right of the QCP line?",
+    "Is the label 'Particle-hole continuum' spelled correctly and positioned near the inset graph in the upper-left corner?",
+    "Is the label 'Antiferromagnetic ground state' spelled correctly and positioned near the lowest layer of the structure?",
+    "Is the label 'Transverse mode' spelled correctly and positioned near the layer of red spheres?",
+    "Is the label 'Longitudinal mode' spelled correctly and positioned near the topmost layer?",
+    "Is there a vertical dashed line visually separating the diagram into two distinct phases?",
+    "Does the inset graph in the upper-left corner depict two overlapping curves?",
+    "Is the region of the inset graph shaded brown?",
+    "Are there wavy lines and arrows depicted within the brown shaded region of the inset?",
+    "Is the diagram free of logical contradictions, such as the 'Nonmagnetic insulator' phase appearing on the right side (high U) of the QCP line?",
+    "Are the electrons in the conduction band layer visualized as filled purple spheres?",
+    "Are the holes in the valence band layer visualized as empty orange rings?",
+    "Are the spin-triplet excitons depicted as bound pairs consisting of a red sphere and a purple sphere?",
+    "Are the bound pairs in the exciton layer connected by shared orbital rings?",
+    "Does the 'Antiferromagnetic ground state' layer display alternating up/down purple spheres?",
+    "Are the spheres in the 'Antiferromagnetic ground state' arranged in a checkerboard pattern on a yellow lattice?",
+    "Does the 'Transverse mode' layer consist of red spheres with circular arrows?",
+    "Does the 'Longitudinal mode' layer feature blue spheres with vertical arrows?",
+    "Are the blue spheres in the 'Longitudinal mode' layer arranged in a staggered pattern?",
+    "Are the distinct layers (Ground state, Transverse, Longitudinal) clearly separated vertically without fusing into a single amorphous structure?"
+  ]
+}

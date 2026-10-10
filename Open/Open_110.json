@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_110",
+  "category": "Open",
+  "prompt": "A serene campsite nestled in a vibrant mountain landscape, featuring a classic two-tone tent with a dark blue and cream canvas design, surrounded by lush green grass dotted with wildflowers, tall evergreen trees, and majestic snow-capped peaks rising majestically in the background under a clear blue sky.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A classic two-tone tent has dark blue and cream canvas.",
+    "Does the image satisfy the following visual requirement? Green grass and wildflowers surround the campsite.",
+    "Does the image satisfy the following visual requirement? Tall evergreen trees and snow-capped peaks appear behind it.",
+    "Does the image satisfy the following visual requirement? The sky is clear blue.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The mountain campsite feels serene."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_716",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts two interconnected biological processes: (1) the CCL4-CCL5 signaling axis, where T cells stimulate microglia to produce CCL5 via CCL4-mediated microglia CCL5 expression dependent on the NFκB signaling pathway; and (2) T cell migration from the optic glioma to the cervical lymph node. Key elements are labeled 'T cells', 'CCL4', 'microglia', 'CCL5', 'optic glioma', and 'cervical lymph node'.",
+  "checklist": [
+    "Is the label 'T cells' spelled correctly and associated with the corresponding biological entity?",
+    "Is the label 'CCL4' spelled correctly and associated with the signaling molecule or pathway?",
+    "Is the label 'microglia' spelled correctly and associated with the corresponding biological entity?",
+    "Is the label 'CCL5' spelled correctly and associated with the signaling molecule or pathway?",
+    "Is the label 'optic glioma' spelled correctly and associated with the origin structure?",
+    "Is the label 'cervical lymph node' spelled correctly and associated with the destination structure?",
+    "Does the diagram visually depict the causal relationship where T cells stimulate microglia (e.g., via an arrow or proximity indicating interaction)?",
+    "Is the production of CCL5 visually shown as dependent on the microglia (e.g., originating from the microglia)?",
+    "Is the NFκB signaling pathway visually represented as a mechanism involved in the process (e.g., depicted within the microglia or along the signaling path)?",
+    "Does the diagram avoid logical contradictions, such as arrows pointing in the reverse direction of the described CCL4-CCL5 axis (e.g., CCL5 stimulating T cells)?",
+    "Is the T cell migration visually depicted as a directional flow starting from the optic glioma?",
+    "Does the migration flow clearly terminate at or point towards the cervical lymph node?",
+    "Is the CCL4-CCL5 signaling axis depicted as a sequential process (T cell -> Microglia -> CCL5)?",
+    "Is the migration flow free of hallucinated 'ghost' steps or disconnected loops that are not part of the described optic glioma to lymph node path?"
+  ]
+}

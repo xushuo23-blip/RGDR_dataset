@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_543",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a Bloch sphere representation for a [Hole spin-qubit] under the influence of an external [Magnetic field vector]. The [Bloch sphere] is labeled with [Quantum states]: |↑⟩ at the north pole, |↓⟩ at the south pole, |↑⟩+|↓⟩ on the positive x-axis of the equator, |↑⟩−|↓⟩ on the negative x-axis, |↑⟩+i|↓⟩ on the positive y-axis, and |↑⟩−i|↓⟩ on the negative y-axis — each marked by a dot. A red arrow labeled 'B' represents the [Magnetic field vector] oriented perpendicular to the equatorial plane. A purple circular trajectory illustrates [Larmor precession] around the B-field axis. Purple curved arrows labeled 'θ' and 'φ' indicate [Rabi rotation] (θ) from the north pole toward the equator and azimuthal rotation (φ), respectively, within the [Bloch sphere representation].",
+  "checklist": [
+    "Is the label '|↑⟩' spelled correctly and positioned near the north pole?",
+    "Is the label '|↓⟩' spelled correctly and positioned near the south pole?",
+    "Is the label '|↑⟩+|↓⟩' spelled correctly and positioned near the positive x-axis of the equator?",
+    "Is the label '|↑⟩−|↓⟩' spelled correctly and positioned near the negative x-axis?",
+    "Is the label '|↑⟩+i|↓⟩' spelled correctly and positioned near the positive y-axis?",
+    "Is the label '|↑⟩−i|↓⟩' spelled correctly and positioned near the negative y-axis?",
+    "Is the label 'B' spelled correctly and associated with the red arrow?",
+    "Is the label 'θ' spelled correctly and associated with a purple curved arrow?",
+    "Is the label 'φ' spelled correctly and associated with a purple curved arrow?",
+    "Is there a purple circular trajectory illustrating precession around the B-field axis?",
+    "Is there a purple curved arrow indicating rotation from the north pole toward the equator?",
+    "Is there a purple curved arrow indicating azimuthal rotation?",
+    "Does the diagram avoid depicting the magnetic field vector in a geometric relationship that contradicts the axis of the Larmor precession (e.g., lying flat on the precession plane)?",
+    "Is the central structure depicted as a sphere?",
+    "Is the magnetic field vector visually represented as a red arrow?",
+    "Is the red arrow oriented perpendicular to the equatorial plane?",
+    "Are the specific quantum state locations on the sphere marked by dots?",
+    "Are the Bloch sphere and the magnetic field vector depicted as distinct, non-fused objects?"
+  ]
+}

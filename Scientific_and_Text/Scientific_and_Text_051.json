@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_051",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the dynamic reaction mechanism of HUBLA polymer under ambient and thermal conditions. The central structure depicts the full HUBLA molecule as a linear polymer chain with alternating aromatic rings and aliphatic segments, terminated by chloride ions (Cl⁻) on both ends. Two distinct dynamic bonds are highlighted: first, a blue-highlighted box labeled 'Dynamic hindered urea bond' isolates a –N(H)C(O)N– linkage flanked by bulky tert-butyl groups (–C(CH₃)₃), shown as branched alkyl chains to emphasize steric hindrance; this bond undergoes reversible dissociation at room temperature, indicated by an equilibrium arrow labeled 'r.t.' above it, yielding –NCO and –NH– fragments. Second, a red-highlighted box labeled 'Dynamic thiocarbamate bond' isolates a –S(C=O)N– linkage connected to an ethylene backbone; this bond requires thermal activation for dissociation, indicated by a triangle symbol (Δ) above its equilibrium arrow, producing –SH and –OCN fragments. Arrows connect these dissociated fragments back to the main chain, visually confirming reversibility. The NCO-terminated ammonium salt fragment is depicted with a terminal –N=C=O group attached to a benzene ring bearing two tert-butyl substituents, linked to a positively charged ammonium ion (Cl⁻H₃N⁺). tBEDA is shown as a compact symmetric diamine with two –NH– groups bridged by ethylene, each nitrogen carrying a tert-butyl group. Cysteamine hydrochloride appears as a linear two-carbon chain with explicit –SH and –NH₃⁺Cl⁻ termini. The water-triggered hydrolysis process is implied by the transformation of –NCO to –NH₂ in product structures, while heat-triggered dissociation is visualized by cleavage of the S–N bond. Redox shuttle formation is suggested by the coexistence of –SH and –S–S– groups with bidirectional arrows indicating interconversion between reduced and oxidized states. All key chemical species and reaction conditions are explicitly labeled as described.",
+  "checklist": [
+    "Is the label 'Dynamic hindered urea bond' spelled correctly and positioned inside a blue-highlighted box?",
+    "Is the label 'r.t.' spelled correctly and positioned above an equilibrium arrow?",
+    "Is the label 'Dynamic thiocarbamate bond' spelled correctly and positioned inside a red-highlighted box?",
+    "Is the symbol 'Δ' (or delta) present and positioned above an equilibrium arrow?",
+    "Is the hindered urea bond region visually highlighted with a blue box?",
+    "Is the thiocarbamate bond region visually highlighted with a red box?",
+    "Are equilibrium arrows (bidirectional or double half-headed) used to connect the dissociated fragments to the main chain?",
+    "Does the diagram avoid assigning the thermal activation symbol (Δ) to the room-temperature hindered urea bond?",
+    "Is the HUBLA molecule depicted as a linear polymer chain with alternating aromatic rings and aliphatic segments?",
+    "Are the ends of the HUBLA polymer chain visually terminated by chloride ions (Cl⁻)?",
+    "Is the hindered urea linkage (–N(H)C(O)N–) depicted with flanking branched tert-butyl groups?",
+    "Is the thiocarbamate linkage (–S(C=O)N–) shown connected to an ethylene backbone?",
+    "Is the NCO-terminated ammonium salt depicted with a terminal –N=C=O group attached to a benzene ring?",
+    "Is tBEDA shown as a symmetric diamine with two –NH– groups bridged by ethylene?",
+    "Is Cysteamine hydrochloride shown with explicit –SH and –NH₃⁺Cl⁻ termini?",
+    "Are the distinct molecules (HUBLA, tBEDA, Cysteamine) clearly spatially separated, avoiding structural fusion?",
+    "Do arrows visually depict the dissociation of the hindered urea bond into –NCO and –NH– fragments?",
+    "Do arrows visually depict the dissociation of the thiocarbamate bond into –SH and –OCN fragments?",
+    "Is the transformation of –NCO to –NH₂ visually represented in the product structures?",
+    "Are bidirectional arrows present to indicate the interconversion between –SH and –S–S– groups?",
+    "Are all directional arrows connected to valid start and end points, avoiding orphaned loops?"
+  ]
+}

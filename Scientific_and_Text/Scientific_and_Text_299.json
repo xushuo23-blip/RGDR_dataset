@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_299",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style. The image presents a two-panel illustration of ischemic stroke pathology and cellular response. On the left, a simplified anatomical cross-section shows a red crescent-shaped region labeled 'Ischemic core' within a gray brain tissue outline, with a small black vessel branch visible; above it, a schematic artery labeled 'dMCAO' depicts a red occluded segment with an arrow indicating blood flow cessation, explicitly labeled as 'Permanent occlusion'. On the right, a magnified view focuses on a pink vascular tree embedded in a dark brown 'Ischemic core' region. Green, leaf-like cells representing Type A pericytes are shown: some remain attached to the pink vascular wall (light green), while others have detached and migrated into the surrounding ischemic core (dark green). The vascular wall is rendered as a tubular structure with internal red coloration indicating blood flow. The spatial transition from 'ON vessel' (attached) to 'OFF vessel' (detached and migrating) states is visually emphasized by the distribution of light vs. dark green cells. Although not directly depicted, the caption implies that these detached dark green cells drive fibrotic scar formation through deposition of ECM components like fibronectin and collagen I within the ischemic core. The entire scene is rendered with clean lines and flat colors, consistent with scientific schematic conventions.",
+  "checklist": [
+    "Is the label 'Ischemic core' spelled correctly and positioned near the red crescent-shaped region on the left panel?",
+    "Is the label 'dMCAO' spelled correctly and positioned near the schematic artery on the left panel?",
+    "Is the label 'Permanent occlusion' spelled correctly and positioned near the red occluded segment on the left panel?",
+    "Are the Type A pericytes visually rendered as green, leaf-like cells?",
+    "Are the pericytes attached to the vascular wall colored light green, while the detached pericytes in the core are colored dark green?",
+    "Is the vascular wall depicted as a pink tubular structure with internal red coloration?",
+    "On the left panel, is the ischemic core shown as a red crescent-shaped region within a gray brain tissue outline?",
+    "On the right panel, is the ischemic core shown as a dark brown region surrounding the pink vascular tree?",
+    "Are the detached dark green pericytes depicted as distinct individual units rather than being fused into a single amorphous mass?",
+    "Does the diagram illustrate the process of pericyte detachment by showing a spatial transition from cells on the vessel to cells in the surrounding core?",
+    "Is there a visual indicator (arrow) depicting the cessation of blood flow at the red occluded segment?",
+    "Does the diagram strictly depict migration away from the vessel, avoiding any visual cues suggesting reverse migration of dark green cells back onto the vascular wall?"
+  ]
+}

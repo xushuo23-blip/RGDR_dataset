@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_162",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a thermoelectric device utilizing the anomalous Nernst effect, explicitly labeled as 'Figure a' in the context of TbMn6Sn6 properties. The device consists of a linear chain of alternating rectangular thermoelectric modules: red modules and blue modules, each representing a magnetic topological material layer of TbMn6Sn6 with distinct magnetization orientations. Inside each module, a horizontal arrow indicates the magnetization direction — right-pointing arrows (z direction) within red modules and left-pointing arrows (−z direction) within blue modules, visualizing antiparallel alignment required to suppress stray fields and enable exchange-bias behavior. Above each module, gray horizontal electric connection strips link adjacent modules in series, forming a continuous circuit path. At the top center, a circular voltmeter symbol labeled 'V' is connected via vertical wires to both ends of the thermopile chain, measuring the total transverse voltage output generated under a temperature gradient. A three-dimensional coordinate system is positioned at the lower-left corner, with black orthogonal arrows labeled x (left-right), y (up-down, indicating the direction of the temperature gradient), and z (into/out of plane, aligned with magnetization direction). The y-axis arrow points upward from the bottom of the modules, explicitly showing the direction of thermal flow perpendicular to the electric connections.",
+  "checklist": [
+    "Is the text 'Figure a' spelled correctly and present in the image?",
+    "Is the label 'V' spelled correctly and positioned near the circular symbol at the top center?",
+    "Is the label 'x' spelled correctly and positioned near the corresponding coordinate arrow?",
+    "Is the label 'y' spelled correctly and positioned near the corresponding coordinate arrow?",
+    "Is the label 'z' spelled correctly and positioned near the corresponding coordinate arrow?",
+    "Do the red modules contain right-pointing arrows and the blue modules contain left-pointing arrows to represent antiparallel magnetization?",
+    "Does the y-axis arrow point upward relative to the modules to indicate the direction of the temperature gradient?",
+    "Is the diagram free of logical contradictions, such as red modules containing left-pointing arrows or blue modules containing right-pointing arrows?",
+    "Is there a linear chain consisting of alternating red and blue rectangular modules?",
+    "Are there gray horizontal connection strips positioned above the modules linking them in series?",
+    "Is the circular voltmeter symbol connected via vertical wires to both ends of the thermopile chain?",
+    "Is there a coordinate system with orthogonal arrows positioned at the lower-left corner?",
+    "Are the individual thermoelectric modules clearly defined as separate rectangular blocks, rather than being fused into a single continuous shape?"
+  ]
+}

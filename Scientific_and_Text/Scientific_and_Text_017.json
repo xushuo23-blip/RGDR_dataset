@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_017",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism by which R255 methylation of METTL14 enhances m6A deposition on RNA. The visual narrative begins with PRMT1, depicted as a red oval labeled 'PRMT1', catalyzing the methylation of arginine 255 on METTL14; this is shown via a curved black arrow pointing from PRMT1 to an unmodified purple METTL14 shape bearing a black dot explicitly labeled 'R255'. Following this reaction, the modified METTL14 is rendered with a yellow star at the same position, explicitly labeled 'R255(me)', indicating post-translational modification. In parallel panels, the left side shows the unmodified METTL14 (purple) forming a heterodimer with blue METTL3, with orange WTAP loosely associated above them; the right side depicts the methylated METTL14-R255(me) complex with WTAP bound more tightly and closely docked onto the dimer interface. Below each complex, a linear RNA substrate is drawn as a black wavy strand with x-marks indicating sequence context; in the left panel, one red star labeled 'm6A' appears on the RNA, while in the right panel, two such stars are present, visually signifying increased m6A deposition. Downward arrows connect each stage: from PRMT1-mediated methylation → complex stabilization → enhanced RNA binding → higher m6A marks, forming a causal chain. All protein components are explicitly labeled as 'METTL14', 'METTL3', 'WTAP', and 'PRMT1'; all modification sites are explicitly labeled as 'R255' or 'R255(me)'; and all RNA modifications are explicitly labeled as 'm6A'.",
+  "checklist": [
+    "Is the label 'PRMT1' spelled correctly and associated with the red oval?",
+    "Is the label 'R255' spelled correctly and associated with the black dot on the purple shape?",
+    "Is the label 'R255(me)' spelled correctly and associated with the yellow star on the purple shape?",
+    "Is the label 'm6A' spelled correctly and associated with the red star(s) on the RNA strand?",
+    "Is the label 'METTL14' spelled correctly and associated with the purple shape?",
+    "Is the label 'METTL3' spelled correctly and associated with the blue shape?",
+    "Is the label 'WTAP' spelled correctly and associated with the orange shape?",
+    "Does the diagram depict a curved arrow pointing from the red oval to the purple shape to represent catalysis?",
+    "Is the orange shape (WTAP) positioned closer to the purple/blue dimer in the right panel (methylated state) compared to the left panel?",
+    "Does the right panel display a greater number of red stars on the wavy line compared to the left panel?",
+    "Is the diagram free of logical contradictions, such as the unmethylated state showing more red stars than the methylated state?",
+    "Is PRMT1 visually rendered as a red oval?",
+    "Is METTL14 visually rendered as a purple shape?",
+    "Is METTL3 visually rendered as a blue shape adjacent to the purple shape?",
+    "Is WTAP visually rendered as an orange shape?",
+    "Is the unmodified R255 site depicted as a black dot on the purple shape?",
+    "Is the modified R255 site depicted as a yellow star on the purple shape?",
+    "Is the RNA substrate depicted as a black wavy strand?",
+    "Are the m6A markers depicted as red stars?",
+    "Are the distinct protein shapes (purple, blue, orange) clearly separated and not fused into a single amorphous mass?",
+    "Are there downward arrows connecting the protein complex stages to the RNA substrate levels?",
+    "Are all directional arrows clearly connected to valid start and end points without pointing to empty space?"
+  ]
+}

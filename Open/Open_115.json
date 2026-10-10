@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_115",
+  "category": "Open",
+  "prompt": "Vibrant glass bottles display three distinctively colored juices--two golden-yellow and one deep crimson--arranged in a row, surrounded by fresh strawberries, blueberries, and lemon slices, emphasizing a natural and healthy beverage selection.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Three glass bottles of juice are arranged in a row.",
+    "Does the image satisfy the following visual requirement? Two bottles contain golden-yellow juice and one contains deep crimson juice.",
+    "Does the image satisfy the following visual requirement? Strawberries, blueberries, and lemon slices surround the bottles."
+  ]
+}

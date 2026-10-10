@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_200",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram depicting the Mott-Hubbard (MH) state for compound 1, rendered in a minimalist scientific illustration style with clean lines and labeled atomic symbols. The vertical axis is explicitly labeled as 'E' to denote energy, with two horizontal dashed lines representing the upper Hubbard band (UHB) and lower Hubbard band (LHB), respectively. Above the UHB line, the text 'MH state for 1' is centered. Below the energy bands, a linear 1D chain extends horizontally, composed of alternating white circles labeled 'NiIII' and brown circles labeled 'Br', connected by solid lines to indicate chemical bonds. Each Ni(III) ion is shown with an upward or downward arrow above it, indicating spin direction, consistent with antiferromagnetic coupling. A double-headed arrow beneath the chain spans two Ni(III)-Br-Ni(III) units and is explicitly labeled '~5 Å', indicating the repeat distance along the b-axis. The entire structure visually conveys that strong on-site Coulomb repulsion (U > S) opens an energy gap between UHB and LHB, localizing electrons and forming a Mott insulator state.",
+  "checklist": [
+    "Is the label 'E' spelled correctly and positioned near the vertical axis?",
+    "Is the text 'MH state for 1' spelled correctly and positioned above the upper horizontal dashed line?",
+    "Is the label 'NiIII' spelled correctly and associated with the white circles?",
+    "Is the label 'Br' spelled correctly and associated with the brown circles?",
+    "Is the text '~5 Å' spelled correctly and positioned near the double-headed arrow beneath the chain?",
+    "Is a vertical axis line visible in the diagram?",
+    "Are there two horizontal dashed lines representing the energy bands?",
+    "Is there a distinct vertical gap separating the upper and lower horizontal dashed lines?",
+    "Are upward or downward arrows positioned above the Ni(III) ions?",
+    "Do the horizontal energy band lines remain parallel without intersecting or overlapping?",
+    "Are the Ni(III) ions depicted as white circles?",
+    "Are the Br atoms depicted as brown circles?",
+    "Are the white and brown circles arranged in an alternating linear chain?",
+    "Are the circles in the chain connected by solid lines?",
+    "Is there a double-headed arrow positioned beneath the atomic chain?",
+    "Is the atomic structure depicted as a single linear chain rather than a 2D grid or disordered cluster?"
+  ]
+}

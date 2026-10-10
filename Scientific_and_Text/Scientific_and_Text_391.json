@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_391",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the physiological basis of T5 direction-selective receptive fields. The visualization depicts three spatial zones (labeled 1, 2, 3) along a horizontal axis, each receiving inputs from distinct presynaptic neurons: Tm9 in zone 1, Tm1/Tm2/Tm4 in zone 2, and CT1 in zone 3. For each zone, opposing red (OFF bars) and blue (ON bars) curves are explicitly labeled as 'OFF bars' and 'ON bars' in the legend, showing that ON and OFF stimuli evoke responses of opposite polarity — the visual signature of a contrast-opponent receptive field. The red curves (OFF) rise above the baseline indicating excitation, while the blue curves (ON) dip below, indicating inhibition; this is further annotated with the labels 'Excitation' over the upper lobes and 'Inhibition' over the lower lobes. The overlapping and additive nature of these colored curves across the three zones implies linear summation of synaptic inputs. A rightward-pointing arrow labeled 'T5 PD' aligns with the spatial sequence of inputs (Tm9 → Tm1/Tm2/Tm4 → CT1), visually encoding the preferred direction of motion for the T5 neuron, which underlies direction selectivity. Below the curves, the contributing neuron types are explicitly labeled as 'Tm9', 'Tm1', 'Tm2', 'Tm4', and 'CT1', with their respective colors matching the curves above. Although not directly depicted, the caption context implies that behavioral state modulation via CDM application sharpens these receptive fields, altering curve width and amplitude to optimize motion detection during active states.",
+  "checklist": [
+    "Is the label '1' spelled correctly and positioned near the first spatial zone?",
+    "Is the label '2' spelled correctly and positioned near the second spatial zone?",
+    "Is the label '3' spelled correctly and positioned near the third spatial zone?",
+    "Is the text 'OFF bars' spelled correctly and associated with the legend or red curves?",
+    "Is the text 'ON bars' spelled correctly and associated with the legend or blue curves?",
+    "Is the label 'Excitation' spelled correctly and positioned over the upper lobes of the curves?",
+    "Is the label 'Inhibition' spelled correctly and positioned over the lower lobes of the curves?",
+    "Is the label 'T5 PD' spelled correctly and positioned near the rightward-pointing arrow?",
+    "Is the label 'Tm9' spelled correctly and positioned below the curves in zone 1?",
+    "Is the label 'Tm1' spelled correctly and positioned below the curves in zone 2?",
+    "Is the label 'Tm2' spelled correctly and positioned below the curves in zone 2?",
+    "Is the label 'Tm4' spelled correctly and positioned below the curves in zone 2?",
+    "Is the label 'CT1' spelled correctly and positioned below the curves in zone 3?",
+    "Do the red curves rise above the baseline (indicating excitation) while the blue curves dip below the baseline (indicating inhibition)?",
+    "Is there a rightward-pointing arrow visually aligning with the spatial sequence of the zones?",
+    "Are the colored curves depicted as overlapping across the three spatial zones to imply summation?",
+    "Does the diagram avoid contradicting the defined polarity (e.g., ensuring red does not represent inhibition/dip and blue does not represent excitation/rise)?",
+    "Are the distinct curves positioned along a horizontal axis corresponding to the three spatial zones?",
+    "Are the neuron representations visually ordered in the sequence corresponding to Tm9 first, then the Tm1/Tm2/Tm4 group, and finally CT1?",
+    "Does the diagram avoid showing the directional arrow pointing leftward or disconnected from the spatial axis sequence?"
+  ]
+}

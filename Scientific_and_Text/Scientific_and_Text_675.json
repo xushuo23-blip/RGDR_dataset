@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_675",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a triple-axis model of intra-tumoral heterogeneity. On the left, a 3D coordinate system with three colored axes (red arrows) originates from a central point: the X-axis, labeled 'KRAS', points left and terminates in a KRAS-axis cell; the Y-axis, labeled 'CMYC', points right and terminates in a MYC-axis cell; the Z-axis, labeled 'Hypoxia', points upward and terminates in a Hypoxia-axis cell. On the right, a schematic tumor mass is depicted: its upper portion is a PAN Region containing multiple Hypoxia-axis cells; below it lies a Cellular tumor region filled with a heterogeneous mixture of MYC-axis and KRAS-axis cells.",
+  "checklist": [
+    "Is the label 'KRAS' spelled correctly and positioned near the X-axis on the left?",
+    "Is the label 'CMYC' spelled correctly and positioned near the Y-axis on the right?",
+    "Is the label 'Hypoxia' spelled correctly and positioned near the Z-axis pointing upward?",
+    "Is the 3D coordinate system positioned on the left side of the image while the schematic tumor mass is positioned on the right?",
+    "Are the three axes of the coordinate system depicted as red arrows originating from a central point?",
+    "Does the X-axis point to the left and terminate visually in a cell (KRAS-axis cell)?",
+    "Does the Y-axis point to the right and terminate visually in a cell (MYC-axis cell)?",
+    "Does the Z-axis point upward and terminate visually in a cell (Hypoxia-axis cell)?",
+    "Are the directional axes arrows free of invalid orientations (e.g., pointing downwards or diagonally) that contradict the specified X-left, Y-right, Z-up configuration?",
+    "Does the upper portion of the tumor mass (PAN Region) visually contain multiple cells corresponding to the Hypoxia-axis type?",
+    "Is the Cellular tumor region positioned visually below the PAN Region within the tumor mass?",
+    "Does the Cellular tumor region visually contain a heterogeneous mixture of two distinct cell types (corresponding to MYC-axis and KRAS-axis cells)?",
+    "Are the cells within the tumor mass depicted as distinct, individual entities rather than fused, amorphous blobs?"
+  ]
+}

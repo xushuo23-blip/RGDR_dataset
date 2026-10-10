@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_562",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating Moiré Brillouin zone formation, Twist angle dependence, and K-point displacement. Two Monolayer Brillouin zones are shown as large overlapping hexagons labeled 'K' and '−K'. The twist angle θ is indicated by a dashed double-headed arrow between the K and −K points. A smaller inset Moiré Brillouin zone appears at their intersection, with vertices labeled 'κ+', 'κ−', 'γ', and 'm' as High-symmetry points (κ+, κ−, γ, m).",
+  "checklist": [
+    "Is the label 'K' spelled correctly and associated with one of the large overlapping hexagons?",
+    "Is the label '−K' spelled correctly and associated with one of the large overlapping hexagons?",
+    "Is the label 'θ' spelled correctly and associated with the dashed double-headed arrow?",
+    "Is the label 'κ+' spelled correctly and associated with a vertex of the smaller inset zone?",
+    "Is the label 'κ−' spelled correctly and associated with a vertex of the smaller inset zone?",
+    "Is the label 'γ' spelled correctly and associated with a vertex of the smaller inset zone?",
+    "Is the label 'm' spelled correctly and associated with a vertex of the smaller inset zone?",
+    "Is the twist angle visually represented by a dashed double-headed arrow connecting the regions of the K and −K points?",
+    "Is the smaller Moiré Brillouin zone positioned specifically at the intersection of the two larger hexagons?",
+    "Are the two large hexagons rotated relative to each other, avoiding a perfectly aligned 'impossible state' for a twist angle diagram?",
+    "Are two large overlapping hexagons visually distinguishable as the Monolayer Brillouin zones?",
+    "Is the Moiré Brillouin zone depicted as a hexagon that is visibly smaller than the two large overlapping hexagons?",
+    "Are the overlapping hexagons and the inset hexagon clearly defined as distinct geometric shapes without being fused into a single amorphous outline?"
+  ]
+}

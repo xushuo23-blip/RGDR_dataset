@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_300",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the workflow begins with a 'Baseline' breast tissue sample depicted as a reddish-pink cross-section of the mammary gland containing lobular structures and ducts, explicitly labeled as 'Baseline' with 'n = 6' beneath it. An arrow labeled '12 weeks, 5 mg daily UA' points rightward to a 'Post-treatment' state, shown as a bluish-tinted tissue cross-section with identical anatomical features, also explicitly labeled as 'Post-treatment' with 'n = 6'. From each tissue state, a downward arrow labeled 'Dissociation' leads to a petri dish icon containing a single-cell suspension represented by multicolored circles (blue, green, orange, purple) derived from a solid tissue fragment (red for baseline, blue for post-treatment). These colored circles represent the heterogeneous mixture of epithelial and stromal cells, including luminal mature cells, fibroblast cells, and basal cells, which are visually indistinct but implied by context. Below this, an arrow points to the '10X scRNA-seq' platform, illustrated as a yellow branching microfluidic chip where individual blue circles (cells) and green dots (gel beads) are co-encapsulated in droplets for sequencing, with the text '10X scRNA-seq' positioned to the left of the device. The entire process visually implies that the sequencing output enables cell communication network analysis to model ligand-receptor interactions between cell populations.",
+  "checklist": [
+    "Is the label 'Baseline' spelled correctly and associated with the first breast tissue sample?",
+    "Is the text 'n = 6' spelled correctly and positioned beneath the 'Baseline' label?",
+    "Is the text '12 weeks, 5 mg daily UA' spelled correctly and associated with the rightward arrow?",
+    "Is the label 'Post-treatment' spelled correctly and associated with the second tissue sample?",
+    "Is the text 'n = 6' spelled correctly and positioned beneath the 'Post-treatment' label?",
+    "Is the label 'Dissociation' spelled correctly and associated with the downward arrow?",
+    "Is the text '10X scRNA-seq' spelled correctly and positioned to the left of the microfluidic device?",
+    "Is the 'Baseline' breast tissue depicted as a reddish-pink cross-section containing lobular structures and ducts?",
+    "Is the 'Post-treatment' tissue depicted as a bluish-tinted cross-section containing lobular structures and ducts?",
+    "Does the petri dish icon contain a single-cell suspension represented by multicolored circles (blue, green, orange, purple)?",
+    "Is the 10X scRNA-seq platform illustrated as a yellow branching microfluidic chip?",
+    "Does the microfluidic chip visualization show individual blue circles (cells) and green dots (gel beads) co-encapsulated in droplets?",
+    "Are the individual cells (multicolored circles) in the suspension clearly distinct and not fused into a single amorphous mass?",
+    "Is there a rightward arrow connecting the 'Baseline' tissue state to the 'Post-treatment' tissue state?",
+    "Is there a downward arrow leading from the tissue states to the petri dish icon?",
+    "Is there an arrow pointing from the single-cell suspension area to the 10X scRNA-seq platform?",
+    "Do all directional arrows in the diagram have valid start and end points without pointing to empty space or forming orphaned loops?"
+  ]
+}

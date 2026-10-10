@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_174",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the experimental setup for SHG imaging is depicted with a red cylindrical incident light beam traveling horizontally from left to right. The beam first passes through a gray rectangular polarizer labeled 'Polarizer', which contains horizontal lines indicating its transmission axis aligned along the x-direction. Following the polarizer, a blue circular lens labeled 'Lens' focuses the beam onto a red cuboid sample labeled 'Sample', positioned at the end of the optical path with its face normal to the z-axis. Adjacent to the sample, a black 3D Cartesian coordinate system is explicitly drawn and labeled with arrows: x pointing rightward, y upward, and z outward from the plane, visually anchoring the crystallographic axes (x ∥ a, y ∥ b, z ∥ c) as defined in the text. The diagram implicitly enforces the noncentrosymmetric symmetry requirement for SHG by showing that only when the incident polarization is along x can a detectable second harmonic signal emerge along y — consistent with the electric-dipole SHG being forbidden in centrosymmetric materials like the bulk AF1 phase, which is not depicted here. The y-axis orientation also visually aligns with the ferroelectric polarization direction, as specified in the figure caption.",
+  "checklist": [
+    "Is the label 'Polarizer' spelled correctly and associated with the gray rectangular plate?",
+    "Is the label 'Lens' spelled correctly and associated with the blue circular object?",
+    "Is the label 'Sample' spelled correctly and associated with the red cuboid?",
+    "Are the labels 'x', 'y', and 'z' spelled correctly and positioned near the corresponding arrows of the coordinate system?",
+    "Is the incident light beam depicted as a red cylinder traveling horizontally from left to right?",
+    "Is the polarizer depicted as a gray rectangular plate?",
+    "Does the polarizer contain horizontal lines indicating its transmission axis?",
+    "Is the lens depicted as a blue circular object positioned between the polarizer and the sample?",
+    "Is the sample depicted as a red cuboid positioned at the end of the optical path?",
+    "Is a black 3D Cartesian coordinate system explicitly drawn near the sample?",
+    "Are the polarizer, lens, and sample clearly depicted as distinct objects without being fused together?",
+    "Do the arrows of the Cartesian coordinate system visually indicate x pointing rightward, y pointing upward, and z pointing outward from the plane?",
+    "Are the horizontal lines on the polarizer visually aligned with the x-direction as defined by the coordinate system?",
+    "Does the diagram avoid impossible geometric states, such as the coordinate axes pointing in identical directions or the light beam deviating without an optical component?"
+  ]
+}

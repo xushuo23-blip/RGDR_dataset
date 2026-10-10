@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_551",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the CCR5 protein, labeled 'CCR5 Q280P', showing CCR5Δ32 mutation as truncation removing Transmembrane domains TM5 to TM7, and Q280P mutation as a red-highlighted Proline residue at position 280 within TM7. Transmembrane domains depicted as seven helices (with TM5–TM7 absent in Δ32), Extracellular loops (ECL1, ECL2, ECL3) and Intracellular loops (ICL1, ICL2, ICL3) labeled and annotated with amino acid sequences in circular nodes, N-term and C-term marked.",
+  "checklist": [
+    "Is the label 'CCR5 Q280P' spelled correctly?",
+    "Is the label 'ECL1' spelled correctly and associated with an extracellular loop?",
+    "Is the label 'ECL2' spelled correctly and associated with an extracellular loop?",
+    "Is the label 'ECL3' spelled correctly and associated with an extracellular loop?",
+    "Is the label 'ICL1' spelled correctly and associated with an intracellular loop?",
+    "Is the label 'ICL2' spelled correctly and associated with an intracellular loop?",
+    "Is the label 'ICL3' spelled correctly and associated with an intracellular loop?",
+    "Is the label 'N-term' spelled correctly and associated with the N-terminal region?",
+    "Is the label 'C-term' spelled correctly and associated with the C-terminal region?",
+    "Is the Q280P mutation visually distinguished by a red highlight within the seventh transmembrane domain (TM7)?",
+    "Is the CCR5Δ32 mutation visually represented by the absence or truncation of transmembrane domains TM5 through TM7?",
+    "Does the diagram avoid placing the Q280P mutation highlight in the extracellular or intracellular loops, ensuring it remains within the transmembrane region?",
+    "Are the transmembrane domains visually depicted as helical structures?",
+    "Are the extracellular and intracellular loops visually composed of circular nodes representing amino acid sequences?",
+    "Are the transmembrane helices depicted as distinct structures, avoiding fusion into a single amorphous shape?"
+  ]
+}

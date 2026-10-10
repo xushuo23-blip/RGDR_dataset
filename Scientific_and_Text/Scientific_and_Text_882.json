@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_882",
+  "category": "Scientific & Text",
+  "prompt": "A woman in a gold dress poses confidently on the red carpet at the BET Awards 2019, with logos for BET Awards, MS RUBIE AWE, and SIUN visible in the background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A woman in a gold dress poses confidently on a red carpet.",
+    "Does the image satisfy the following visual requirement? The backdrop displays BET Awards, MS RUBIE AWE, and SIUN logos."
+  ]
+}

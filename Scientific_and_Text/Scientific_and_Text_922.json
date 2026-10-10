@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_922",
+  "category": "Scientific & Text",
+  "prompt": "Three women are smiling together at an event, each wearing name tags with \"CCCW\" visible on them.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Three smiling women stand together at an event.",
+    "Does the image satisfy the following visual requirement? Each wears a name tag with CCCW visible."
+  ]
+}

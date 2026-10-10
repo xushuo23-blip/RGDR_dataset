@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_211",
+  "category": "Open",
+  "prompt": "A flock of golden origami birds gracefully forms a shimmering sky-bridge between two towering, mirror-polished skyscrapers, defying gravity as they create a mesmerizing rainbow arch only visible from below.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Golden origami birds form a bridge between two tall mirror-polished skyscrapers.",
+    "Does the image satisfy the following visual requirement? The birds form a rainbow-like arch shown from below.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The bridge appears shimmering and gravity-defying."
+  ]
+}

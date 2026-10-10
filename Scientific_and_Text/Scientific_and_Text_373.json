@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_373",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the pulse sequence for echoed shuttle fidelity characterization. The visualization is structured as a two-panel timeline: the top panel plots the detuning voltage ε (mV) on the y-axis against time on the x-axis, while the bottom panel plots microwave pulse amplitude against the same time axis. The ε axis ranges from -10 mV to +10 mV, with a dashed horizontal line at 0 mV indicating the baseline. The sequence begins with a 'Preparation' stage, explicitly labeled as such, where a smooth, downward-curving voltage ramp moves the spin from site B (ε = -10 mV) to site A (ε = +10 mV), accompanied by a π/2 microwave pulse in the lower panel. This is followed by the first block of 'Repeated spin transfer (n/2 times)', explicitly labeled, consisting of n/2 rectangular voltage pulses that shuttle the spin between sites A and B. Next, a 'Decoupling' stage, explicitly labeled, features a central π microwave pulse applied while the spin remains stationary at site A (ε = +10 mV), visually represented by a flat ε level during this pulse. After the decoupling, a second identical block of 'Repeated spin transfer (n/2 times)' occurs. The sequence concludes with a 'Projection' stage, explicitly labeled, involving an upward-curving voltage ramp returning the spin to site B (ε = -10 mV) and a final (π/2)_ϕ microwave pulse. All microwave pulses are rendered as pink sinusoidal waveforms, with their respective phase labels (π/2, π, (π/2)_ϕ) explicitly shown beneath each pulse. The entire sequence is designed to characterize coherence loss per transfer by measuring fringe amplitudes after varying numbers of shuttles (n), with the exponential decay of these amplitudes visualized in Figure 4c, and the role of phase evolution time (Tevol) demonstrated through comparisons of fixed versus varied Tevol conditions.",
+  "checklist": [
+    "Is the label 'Preparation' spelled correctly and associated with the beginning of the sequence?",
+    "Is the label 'Repeated spin transfer (n/2 times)' spelled correctly and associated with the rectangular pulse blocks?",
+    "Is the label 'Decoupling' spelled correctly and associated with the central stage of the timeline?",
+    "Is the label 'Projection' spelled correctly and associated with the end of the sequence?",
+    "Is the label 'π/2' spelled correctly and positioned beneath the first microwave pulse?",
+    "Is the label 'π' spelled correctly and positioned beneath the central microwave pulse?",
+    "Is the label '(π/2)_ϕ' spelled correctly and positioned beneath the final microwave pulse?",
+    "Is the y-axis label 'ε (mV)' spelled correctly?",
+    "Is the visualization structured as a two-panel timeline with voltage plotted on the top panel and microwave amplitude on the bottom panel?",
+    "Is a dashed horizontal line visible in the top panel to indicate the 0 mV baseline?",
+    "Are the microwave pulses visually rendered as pink sinusoidal waveforms?",
+    "Does the voltage curve in the 'Preparation' stage visually ramp from a lower level (-10 mV) to a higher level (+10 mV)?",
+    "Does the voltage curve in the 'Projection' stage visually ramp from a higher level (+10 mV) to a lower level (-10 mV)?",
+    "Are the voltage plots free of impossible states, such as vertical discontinuities or values visually exceeding the defined high/low bounds?",
+    "Are rectangular voltage pulses visible in the top panel corresponding to the 'Repeated spin transfer' blocks?",
+    "Is the 'Decoupling' stage depicted with a flat voltage level in the top panel aligned with the central microwave pulse in the bottom panel?",
+    "Does the timeline strictly follow the sequence: Preparation, Transfer, Decoupling, Transfer, Projection, without hallucinated intermediate steps?"
+  ]
+}

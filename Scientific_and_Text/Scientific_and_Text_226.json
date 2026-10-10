@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_226",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the hierarchical decomposition and accumulation of disorder within a crystal structure. The visualization is organized into three horizontal rows (labeled a, b, c) and three vertical columns (labeled 'Crystal Disorder', 'Average', and 'Combination'). In row a, labeled 'Lattice Disorder', the left column displays a 2x3 grid of gray parallelograms representing unit cells, each slightly misaligned with its neighbors to depict global lattice imperfections; the middle column shows a single averaged unit cell derived from these states; the right column presents this averaged cell as the base layer for combination. In row b, labeled 'Molecular Disorder', the left column contains a 2x3 grid where each unit cell holds a circular molecule symbol (a circle with a wedge cut out), each rotated differently to indicate systematic displacement of whole molecules or domains; the middle column collapses these into a single averaged molecule symbol with rotational blur; the right column overlays this averaged molecule onto the combined state from row a. In row c, labeled 'Local Disorder', the left column shows the same 2x3 grid of molecules, but each now includes a small stick-like protrusion extending downward from the bottom, varying in orientation across cells to represent local atomic displacements; the middle column averages these into a single molecule with multiple blurred stick orientations; the right column superimposes this local disorder onto the accumulated state from row b, resulting in the final composite box (c, right) that visually integrates all three levels of disorder — lattice, molecular, and local — demonstrating their additive contribution when uncorrelated. All arrows explicitly indicate directional flow: horizontal arrows connect 'Crystal Disorder' to 'Average' to 'Combination' within each row, and vertical arrows link the 'Combination' output of row a to row b, and row b to row c, forming a cascading hierarchy of disorder accumulation.",
+  "checklist": [
+    "Is the label 'a' spelled correctly and positioned near the first row?",
+    "Is the label 'b' spelled correctly and positioned near the second row?",
+    "Is the label 'c' spelled correctly and positioned near the third row?",
+    "Is the label 'Crystal Disorder' spelled correctly and positioned near the left column?",
+    "Is the label 'Average' spelled correctly and positioned near the middle column?",
+    "Is the label 'Combination' spelled correctly and positioned near the right column?",
+    "Is the label 'Lattice Disorder' spelled correctly and associated with row a?",
+    "Is the label 'Molecular Disorder' spelled correctly and associated with row b?",
+    "Is the label 'Local Disorder' spelled correctly and associated with row c?",
+    "Does the left column of row a display a grid of gray parallelograms representing unit cells?",
+    "Do the parallelograms in the left column of row a exhibit slight misalignments relative to their neighbors?",
+    "Does the left column of row b contain circular molecule symbols defined as circles with a wedge cut out?",
+    "Are the circular molecule symbols in the left column of row b rotated differently in each cell?",
+    "Do the molecules in the left column of row c include small stick-like protrusions extending from them?",
+    "Do the stick-like protrusions in the left column of row c vary in orientation across the cells?",
+    "Are the unit cells and molecules in the grids clearly distinct without being fused into an amorphous mass?",
+    "Are there horizontal arrows connecting the 'Crystal Disorder' column to the 'Average' column, and 'Average' to 'Combination' within each row?",
+    "Are there vertical arrows linking the 'Combination' output of row a to row b, and row b to row c?",
+    "Does the middle column visually depict an averaging process (e.g., via rotational blur or superimposed orientations) rather than a single static state?",
+    "Does the final composite box (row c, right column) visually integrate features from all three levels (lattice, molecular, and local disorder)?",
+    "Do all directional arrows follow the described flow (horizontal left-to-right, vertical top-down) without pointing backwards or forming isolated loops?"
+  ]
+}

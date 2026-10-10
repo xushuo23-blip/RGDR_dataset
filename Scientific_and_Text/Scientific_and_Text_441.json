@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_441",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, visualize a genetic circuit showing Temperature-dependent repression, Promoter specificity, and Gene expression threshold. The circuit includes entities cI857, phlF, ftsZ, mreB, P_R, and P_PhlF, illustrating Thermal induction, Morphology switching, and Gene cascade regulation. Label promoters as 'P_RM', 'P_R', and 'P_PhlF', and include transcription termination sites labeled 'T'.",
+  "checklist": [
+    "Is the label 'P_RM' spelled correctly and positioned near a promoter?",
+    "Is the label 'P_R' spelled correctly and positioned near a promoter?",
+    "Is the label 'P_PhlF' spelled correctly and positioned near a promoter?",
+    "Is the label 'T' spelled correctly and positioned near a transcription termination site?",
+    "Is the repression relationship visually indicated between the cI857 entity and the P_R promoter (e.g., by position or lack of activation arrow)?",
+    "Is there a visual indication of specific targeting (e.g., a connecting line) from the phlF gene product to the P_PhlF promoter?",
+    "Does the diagram visually distinguish the conditional expression states for ftsZ and mreB (e.g., via distinct branches)?",
+    "Does the diagram avoid showing simultaneous full activation of mutually exclusive pathways or undefined symbolic gibberish?",
+    "Is the cI857 entity visualized as a yellow left-pointing arrow?",
+    "Is the phlF entity visualized as a blue right-pointing arrow?",
+    "Is the ftsZ entity visualized as a black right-pointing arrow?",
+    "Is the mreB entity visualized as an orange right-pointing arrow?",
+    "Is the P_R promoter depicted as a black horizontal line with an arc?",
+    "Is the P_PhlF promoter depicted as a blue horizontal line with an arc?",
+    "Are the distinct gene entities (cI857, phlF, ftsZ, mreB) clearly separated without being fused into a single amorphous shape?",
+    "Does the diagram illustrate a directional flow or connection starting from the cI857 regulator to the phlF gene?",
+    "Are the morphology switching pathways for mreB and ftsZ shown as distinct outcomes?",
+    "Is the sequential regulation cascade (cI857 -> phlF -> downstream effectors) visually apparent?",
+    "Does the diagram avoid 'orphaned' loops or arrows that do not connect valid start and end points within the gene cascade?"
+  ]
+}

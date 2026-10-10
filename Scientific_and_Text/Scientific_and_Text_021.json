@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_021",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the beamsteering mechanism of a nonreciprocal reflective metasurface. The scene depicts a linear chain of N repeating supercells arranged horizontally along a yellow conductor strip, each supercell comprising a blue rectangular radiating patch element of length L, followed by a black triangular unilateral transistor-based amplifier labeled φU, and then a gray nonreciprocal phase shifter labeled φ1, φ2, ..., φN in sequence. Incident electromagnetic waves, represented by cyan arrows with electric field vectors Ei,1, Ei,2, Ei,3 striking each patch sequentially at angle θi, are shown entering the reception beam — a magenta shaded conical region explicitly labeled as 'Reception beam' — which constrains directional wave reception governed by the spatial phase gradient across the supercells. Dashed geometric lines labeled 'Nd sin θi' and 'd sin θi' indicate the path difference between adjacent elements, enforcing constructive interference for phased array beamsteering. After each patch, the black φU symbol visualizes one-way signal amplification occurring only from left to right. The cumulative phase delays introduced by the phase shifters φ1 through φN alter the wavefront, resulting in a reflected wave (cyan arrows exiting upward) that deviates from the specular reflection angle -θi, thereby demonstrating steerable wave reflection controlled by the engineered phase profile. The entire structure is mounted on a conductor layer (yellow strip), with an implied dielectric layer separating it from a bottom conductor, forming a sandwich architecture. The iterative process of wave incidence, amplification, and phase shifting across N units culminates in a coherent, directionally steered reflected beam.",
+  "checklist": [
+    "Is the label 'φU' spelled correctly and positioned near the black triangular amplifier?",
+    "Is the label sequence 'φ1, φ2, ..., φN' (or individual labels like 'φ1') spelled correctly and positioned near the gray phase shifters?",
+    "Is the label sequence 'Ei,1, Ei,2, Ei,3' (or individual labels like 'Ei,1') spelled correctly and positioned near the incident cyan arrows or patches?",
+    "Is the label 'Reception beam' spelled correctly and positioned near the magenta shaded conical region?",
+    "Is the label 'Nd sin θi' spelled correctly and positioned near the dashed geometric lines?",
+    "Is the label 'd sin θi' spelled correctly and positioned near the dashed geometric lines?",
+    "Is the label 'L' spelled correctly and positioned near the blue rectangular patch?",
+    "Is the reception beam visually depicted as a magenta shaded conical region?",
+    "Are dashed geometric lines present to visually indicate the path difference between adjacent elements?",
+    "Are the incident electromagnetic waves represented by cyan arrows?",
+    "Does the diagram avoid depicting the reflected wave angle as a perfect specular reflection (mirror image) of the incident angle, consistent with the beamsteering description?",
+    "Are the radiating patch elements depicted as blue rectangular shapes?",
+    "Are the unilateral transistor-based amplifiers depicted as black triangular symbols?",
+    "Are the nonreciprocal phase shifters depicted as gray blocks?",
+    "Is the conductor layer visually represented as a yellow strip?",
+    "Are the supercells arranged in a linear horizontal chain?",
+    "Are the blue patches, black amplifiers, and gray shifters visually distinct objects, ensuring they are not fused into a single unidentifiable shape?",
+    "Do the cyan arrows representing incident waves visually strike the patches sequentially?",
+    "Do the cyan arrows representing reflected waves visually exit upward from the structure?",
+    "Is the visual sequence of components within a supercell ordered as patch, followed by amplifier, followed by phase shifter?",
+    "Do the directional indicators (arrows) avoid forming closed loops or pointing backwards (right to left) through the unilateral amplifiers?"
+  ]
+}

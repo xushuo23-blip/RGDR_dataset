@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_135",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the FDM microscope system for high-throughput, blur-free, bright-field image acquisition of circulating platelets. The central element is a vertically oriented rectangular microfluidic channel, explicitly labeled as 'Microfluidic channel', with internal flow path shown by a downward-pointing black arrow labeled 'Flow', indicating unidirectional fluid movement at 1 m/s to enforce blur-free imaging. Inside the channel, small red/brown particle representations depict platelets and aggregates moving downward. Two sets of parallel cylindrical light paths — one blue and one green — enter the channel from left and right, explicitly labeled as 'Spatially distributed, dual optical frequency comb beam', visualizing simultaneous spatial profiling without mechanical scanning. A thin purple rectangular element, labeled 'Polarizer', is positioned between the optical beams and the channel, separating illumination from detection paths. Angled gray plates labeled 'Dichroic filters' are placed before two black cylindrical sensors labeled 'APD for fluorescence detection' (bottom-left and bottom-right), reflecting specific wavelengths to isolate fluorescence signals from anti-CD61-PE-labeled platelets, enforcing event-triggered imaging. A third black cylindrical sensor on the right side is labeled 'APD for imaging', collecting transmitted light. All three APDs are connected via wires to a computer system on the far right, labeled 'Computer for image construction', which displays a monitor graphic showing waveform-to-image reconstruction, visualizing the Fourier transform process required to achieve 0.8 μm spatial resolution.",
+  "checklist": [
+    "Is the label 'Microfluidic channel' spelled correctly and associated with the central vertical element?",
+    "Is the label 'Flow' spelled correctly and positioned near the downward-pointing arrow?",
+    "Is the label 'Spatially distributed, dual optical frequency comb beam' spelled correctly and associated with the parallel light paths?",
+    "Is the label 'Polarizer' spelled correctly and positioned between the optical beams and the channel?",
+    "Is the label 'Dichroic filters' spelled correctly and positioned near the angled gray plates?",
+    "Is the label 'APD for fluorescence detection' spelled correctly and associated with the bottom sensors?",
+    "Is the label 'APD for imaging' spelled correctly and associated with the sensor on the right?",
+    "Is the label 'Computer for image construction' spelled correctly and positioned near the computer system on the far right?",
+    "Is the microfluidic channel depicted as a vertically oriented rectangular block?",
+    "Are small red or brown particles (representing platelets) visible inside the microfluidic channel?",
+    "Are the optical beams rendered as two sets of parallel cylindrical light paths colored blue and green?",
+    "Is the polarizer depicted as a thin purple rectangular element?",
+    "Are the dichroic filters shown as angled gray plates?",
+    "Are there two black cylindrical sensors positioned at the bottom-left and bottom-right areas?",
+    "Is the computer monitor displaying a waveform-to-image reconstruction graphic?",
+    "Are the distinct components (APDs, filters, channel) clearly separated without being fused into a single amorphous mass?",
+    "Is there a downward-pointing black arrow indicating the direction of fluid movement?",
+    "Are the APDs connected via wires to the computer system to visualize the data transmission path?",
+    "Is the polarizer positioned specifically between the optical beams and the channel to enforce the separation of illumination?",
+    "Do the light beams follow straight paths (rectilinear propagation) except where explicitly interacting with optical elements like filters or the channel?"
+  ]
+}

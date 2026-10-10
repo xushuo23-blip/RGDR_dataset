@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_684",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the tendon-gel integrated bioprinting (TIP) process for cell fiber fabrication and post-printing culture. The PDMS well contains CNFs gelation anchoring a vertically aligned cell fiber; an arrow transitions to a second stage labeled 'Culture', where the construct is submerged in Culture media, with the cell fiber maintaining alignment. Labels 'CNFs gelation' and 'Culture media' are rendered as indicated.",
+  "checklist": [
+    "Is the label 'Culture' spelled correctly and associated with the second stage of the process?",
+    "Is the label 'CNFs gelation' spelled correctly and associated with the gelation structure?",
+    "Is the label 'Culture media' spelled correctly and associated with the liquid media?",
+    "Is the cell fiber visually depicted as vertically aligned within the PDMS well?",
+    "Is the PDMS well shown as a container enclosing the CNFs gelation and cell fiber?",
+    "Is the culture media depicted as a substance submerging the construct in the second stage?",
+    "Are the cell fibers clearly distinguishable from the PDMS well walls without being fused into the container material?",
+    "Is there a visual arrow indicating a transition from the initial fabrication stage to the culture stage?",
+    "Does the cell fiber maintain its vertical alignment in the second stage after the addition of culture media?",
+    "Does the diagram strictly show a two-stage process without hallucinated extra steps or unconnected arrows?"
+  ]
+}

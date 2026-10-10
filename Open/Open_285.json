@@ -1,0 +1,20 @@
+{
+  "sample_id": "Open_285",
+  "category": "Open",
+  "prompt": "High-angle, top-down aerial view of a city street intersection, with a strong sense of symmetry and graphic composition. The image is centered on a large, bright yellow \"box junction\" or \"keep clear\" zone painted on the dark grey asphalt. This box is defined by a square border with a large 'X' crossing through its center, creating a powerful geometric focal point. Positioned almost perfectly in the middle of this 'X' is a solitary white truck with a reddish-pink cab, making it the primary subject of the scene. Surrounding the central box are four pedestrian crosswalks, also painted in thick, vibrant yellow stripes, leading into the intersection from all four directions. White painted lines delineate the multiple lanes of traffic, including stop lines and directional arrows indicating straight and turning movements. Various vehicles populate the scene, suggesting a moment in daily urban life. On the left, a white car, a yellow taxi, and several darker vehicles are queued or moving. On the right, another yellow taxi and other cars occupy the lanes. A few motorcycles can also be spotted maneuvering through the traffic. The surrounding architecture adds context and character to the location. In the upper right corner, there is a building with a distinctive blue-tiled roof and an ornate white facade, reminiscent of colonial-era design. In the upper left, a paved public plaza or wide sidewalk features geometric patterns, a flagpole base, and a sign for \"PUBLIC BANK,\" a major Malaysian bank. The lower left shows the corner of a building with a warm, reddish-brown and yellow exterior. Finally, in the lower right, a green sign for the electronics brand \"Oppo\" is partially visible. The lighting suggests early morning, as indicated by the soft light and long shadows. The overall color palette is a moody combination of dark asphalt, bright yellow markings, and pops of color from the vehicles and buildings, creating a visually compelling and atmospheric urban landscape.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A symmetrical top-down aerial view shows a city intersection on dark gray asphalt.",
+    "Does the image satisfy the following visual requirement? A bright yellow square box junction with an X occupies the center.",
+    "Does the image satisfy the following visual requirement? A white truck with a reddish-pink cab is positioned near the center of the X.",
+    "Does the image satisfy the following visual requirement? Four thick yellow-striped pedestrian crosswalks approach from the four directions.",
+    "Does the image satisfy the following visual requirement? White lane markings, stop lines, and straight and turning arrows are visible.",
+    "Does the image satisfy the following visual requirement? A white car, a yellow taxi, and darker vehicles occupy the left lanes.",
+    "Does the image satisfy the following visual requirement? Another yellow taxi and other cars occupy the right lanes.",
+    "Does the image satisfy the following visual requirement? Motorcycles appear among the traffic.",
+    "Does the image satisfy the following visual requirement? An upper-right building has a blue-tiled roof and an ornate white facade.",
+    "Does the image satisfy the following visual requirement? An upper-left plaza or sidewalk has geometric paving, a flagpole base, and a PUBLIC BANK sign.",
+    "Does the image satisfy the following visual requirement? The lower-left building corner has a reddish-brown and yellow exterior.",
+    "Does the image satisfy the following visual requirement? A green Oppo sign is partially visible at the lower right.",
+    "Does the image satisfy the following visual requirement? Soft light and long shadows suggest early morning."
+  ]
+}

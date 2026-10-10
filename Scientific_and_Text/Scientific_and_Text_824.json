@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_824",
+  "category": "Scientific & Text",
+  "prompt": "Collage-style display featuring four wooden open shelving units arranged against a neutral beige backdrop, each unit showcasing a harmonious blend of decorative and functional kitchen items. The top-left shelf holds neatly stacked white plates and a tall white canister, complemented by a white mug with red text reading \"Today is the Day.\" Below, another shelf displays more plates alongside two mugs--one white with red text saying \"Today is the Day\" and another purple with black cursive text stating \"drinks TODAY!\"--and glass jars filled with colorful candies. The top-right shelf features a dark blue plate with white polka dots, a small jar of orange beans, and a white bowl, while the bottom shelf below it includes another polka-dotted plate, a small jar of blueberries, and a white mug. The bottom-left shelf mirrors the top-left setup with additional jars of grains and candies. Finally, the bottom-right shelf presents a framed sign with the phrase \"Face your fears me hot sylfice oom SVC day,\" a green-framed picture of a potted plant, glass jars containing grains, and a small blue pitcher, all contributing to a cozy, organized, and eclectic aesthetic. The overall composition emphasizes a mix of practicality and charm, with a focus on clean lines, natural wood tones, and vibrant accents.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A collage shows four wooden open-shelving units against beige.",
+    "Does the image satisfy the following visual requirement? The top-left unit has stacked white plates, a tall white canister, and a white mug with red Today is the Day text.",
+    "Does the image satisfy the following visual requirement? A shelf below holds more plates, another white Today is the Day mug, a purple mug with black cursive drinks TODAY!, and colorful-candy jars.",
+    "Does the image satisfy the following visual requirement? The top-right unit has a dark-blue white-polka-dot plate, a jar of orange beans, and a white bowl.",
+    "Does the image satisfy the following visual requirement? Its lower shelf has another dotted plate, a jar of blueberries, and a white mug.",
+    "Does the image satisfy the following visual requirement? The bottom-left unit resembles the top-left arrangement with additional grain and candy jars.",
+    "Does the image satisfy the following visual requirement? The bottom-right unit has a framed sign reading Face your fears me hot sylfice oom SVC day.",
+    "Does the image satisfy the following visual requirement? That unit also contains a green-framed potted-plant picture, grain jars, and a small blue pitcher."
+  ]
+}

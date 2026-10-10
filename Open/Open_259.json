@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_259",
+  "category": "Open",
+  "prompt": "Suspended above a sprawling metropolis, colossal hourglasses defy gravity as they hang motionless in the sky, their sands frozen mid-flow, while enigmatic figures perch atop them, controlling the timeless rhythm of this surreal urban landscape.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Colossal hourglasses hover over a large city.",
+    "Does the image satisfy the following visual requirement? Their sand is frozen in mid-flow.",
+    "Does the image satisfy the following visual requirement? Enigmatic figures perch atop the hourglasses.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene suggests control over suspended time."
+  ]
+}

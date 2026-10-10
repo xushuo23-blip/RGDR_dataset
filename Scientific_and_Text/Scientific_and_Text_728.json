@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_728",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the CreERT2/LoxP recombination system for tamoxifen-inducible, cell-type-specific oncogene induction. The construct shows Tppp3 or Sox10 promoters driving CreERT2 expression, with a LoxP-flanked Stop cassette upstream of EWS/ATF1 in the Rosa26 locus. A timeline from 3–4 wks of age to 4 mos. of age includes a Tamoxifen i.p. trigger at 3–4 wks of age, indicating that genetic recombination leads to oncogene induction and subsequent tumor development only in promoter-specified cell types.",
+  "checklist": [
+    "Is the label 'CreERT2' spelled correctly?",
+    "Is the label 'LoxP' spelled correctly?",
+    "Is the label 'Tppp3' or 'Sox10' spelled correctly?",
+    "Is the label 'Stop' spelled correctly?",
+    "Is the label 'EWS/ATF1' spelled correctly?",
+    "Is the label 'Rosa26' spelled correctly?",
+    "Is the text '3–4 wks of age' spelled correctly and associated with the start of the timeline?",
+    "Is the text '4 mos. of age' spelled correctly and associated with the end of the timeline?",
+    "Is the text 'Tamoxifen i.p.' spelled correctly and positioned near the 3–4 wks timepoint?",
+    "Are the Tppp3 or Sox10 promoters visually positioned upstream of the CreERT2 component to indicate driving expression?",
+    "Is the Stop cassette visually depicted as being flanked by LoxP sites (one on each side)?",
+    "Is the LoxP-Stop-LoxP complex positioned upstream of the EWS/ATF1 gene component?",
+    "Does the diagram avoid placing the Stop cassette downstream of EWS/ATF1, ensuring the blocking logic is visually valid?",
+    "Is the timeline visually arranged to show a linear progression from the 3–4 weeks mark to the 4 months mark?",
+    "Is the Tamoxifen i.p. intervention visually indicated (e.g., by an arrow or marker) specifically at the 3–4 weeks timepoint?",
+    "Does the timeline maintain a strictly linear flow without circular loops or reverse chronological ordering (e.g., 4 months appearing before 3 weeks)?"
+  ]
+}

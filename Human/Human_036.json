@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_036",
+  "category": "Human",
+  "prompt": "Serenity and introspection merge as a solitary figure stands on a grassy dune, gazing out at the boundless horizon, where the ocean whispers promises of freedom and the sky holds the weight of infinite possibility.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary figure stands on a grassy dune and looks toward the horizon.",
+    "Does the image satisfy the following visual requirement? The ocean and sky appear beyond the dune.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, introspection, freedom, and possibility."
+  ]
+}

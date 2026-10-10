@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_010",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the consequences of chromosome mis-segregation during mitosis, leading to micronucleus (MN) formation and transcriptional defects in G2 phase. The visualization begins with a dividing cell labeled 'Mitosis', undergoing '1:3 segregation' as explicitly labeled on the left. From this event, two daughter cells emerge: the 'MN sister' cell, which receives one chromatid, and the 'MN cell', which receives three chromatids — visually represented by chromosome counts within their respective nuclei. In G1, the MN sister cell contains a single pink chromatid within its primary nucleus (PN), while the MN cell contains one pink chromatid within its micronucleus (MN) and two within its PN. By G2, when cells are isolated as labeled on the timeline, chromosomes in the PN are shown as replicated (double parallel pink lines with orange centromeres), whereas the MN chromatid remains poorly replicated (single dashed pink line). Transcription is symbolized by lollipop structures: open circles represent transcripts from the normal homologue, filled circles from the MN homologue, and dashed lines from the MN chromatid. In the MN cell at G2, lollipops emanating from the MN chromatid are absent or minimal, indicating near-complete transcriptional silencing. The micronucleus is depicted as a small, separate magenta-colored nuclear compartment outside the main cell body, while the primary nucleus is a larger blue structure. Chromatids are linear pink structures with orange centromeres; replication status is distinguished by solid double lines (PN) versus single dashed lines (MN). Arrows trace cell cycle progression from Mitosis through G1 to G2, highlighting the temporal sequence of events and the state of chromosomes at each phase.",
+  "checklist": [
+    "Is the label 'Mitosis' spelled correctly and associated with the dividing cell?",
+    "Is the label '1:3 segregation' spelled correctly and positioned on the left?",
+    "Is the label 'MN sister' spelled correctly and associated with the cell receiving one chromatid?",
+    "Is the label 'MN cell' spelled correctly and associated with the cell receiving three chromatids?",
+    "Is the label 'G1' spelled correctly and associated with the early phase on the timeline?",
+    "Is the label 'G2' spelled correctly and associated with the late phase on the timeline?",
+    "Does the dividing cell visually depict an uneven distribution of chromatids, corresponding to a 1:3 ratio logic?",
+    "Do the chromosomes within the primary nucleus (PN) at the G2 phase appear as double parallel pink lines to represent replication?",
+    "Does the chromatid within the micronucleus (MN) at the G2 phase appear as a single dashed pink line to represent poor replication?",
+    "Are lollipop symbols emanating from the MN chromatid in the MN cell at G2 absent or minimal, indicating silencing?",
+    "Is the diagram free of logical contradictions, such as the MN chromatid appearing as a solid double line (replicated) during the G2 phase?",
+    "Is the micronucleus depicted as a small, separate magenta-colored compartment outside the main cell body?",
+    "Is the primary nucleus depicted as a larger blue structure?",
+    "Are the chromatids rendered as linear pink structures with orange centromeres?",
+    "Are transcripts represented by lollipop structures featuring open or filled circles?",
+    "Is the micronucleus visually distinct and separate from the primary nucleus, ensuring they are not fused?",
+    "Are there arrows explicitly tracing the progression from Mitosis to G1 and then to G2?",
+    "Does the visual sequence show the emergence of two distinct daughter cells from the dividing mitotic cell?",
+    "Is the timeline flow linear, ensuring arrows do not point backwards from G2 to G1 or Mitosis?"
+  ]
+}

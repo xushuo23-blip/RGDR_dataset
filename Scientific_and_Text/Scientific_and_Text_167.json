@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_167",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the chiral molecule (R,R)-3ao, rendered in a clean 2D chemical structure style with explicit stereochemistry and color-coded functional groups. The oxindole core is drawn as a fused bicyclic system: a benzene ring fused to a five-membered lactam ring featuring a carbonyl group (C=O) and a nitrogen atom bearing a methyl substituent (N-Me). At one chiral center, a propargyl group (-C≡CH) extends outward, with the carbon atom directly bonded to the stereocenter highlighted in orange to emphasize its alkyne functionality. At the second chiral center, a styryl substituent — a red-colored phenyl ring connected via a trans-alkene linkage — projects away from the plane, visually distinguishing its conjugated aryl nature. A methyl ester group (-CO2Me) is attached to the oxindole core, with its alpha-carbon colored cyan to denote proximity to the chiral center; the carbonyl oxygen is double-bonded and the methoxy group single-bonded. Stereochemistry at both centers is explicitly indicated using solid wedges for bonds projecting toward the viewer and dashed wedges for those receding. Below the structure, the compound is explicitly labeled as '(R,R)-3ao,^a 44% yield', followed by the selectivity metrics '>95:5 d.r., 99% e.e.', quantifying diastereomeric ratio and enantiomeric excess respectively. The reaction conditions are not depicted in the figure but are described in an external caption text block specifying catalyst loadings, solvent, temperature, and time.",
+  "checklist": [
+    "Is the text '(R,R)-3ao,^a 44% yield' spelled correctly and positioned below the molecular structure?",
+    "Is the text '>95:5 d.r., 99% e.e.' spelled correctly and associated with the yield label?",
+    "Is the oxindole core depicted as a fused bicyclic system consisting of a benzene ring fused to a five-membered lactam ring?",
+    "Does the lactam ring visually feature a carbonyl group (C=O) and a nitrogen atom with a methyl substituent (N-Me)?",
+    "Is a propargyl group (-C≡CH) depicted extending from one of the chiral centers?",
+    "Is the carbon atom of the propargyl group that is directly bonded to the stereocenter colored orange?",
+    "Is a styryl substituent depicted as a phenyl ring connected via a trans-alkene linkage?",
+    "Is the phenyl ring of the styryl substituent colored red?",
+    "Is a methyl ester group (-CO2Me) attached to the oxindole core?",
+    "Is the alpha-carbon of the methyl ester group colored cyan?",
+    "Are solid and dashed wedges used to explicitly indicate stereochemistry at the chiral centers?",
+    "Are the distinct functional groups (propargyl, styryl, ester) clearly separated without structural fusion or overlapping atoms?",
+    "Are the reaction conditions (catalyst loadings, solvent, temperature, time) completely absent from the visual diagram?",
+    "Is the chemical structure free of chemically impossible states, such as pentavalent carbons or disconnected bonds?"
+  ]
+}

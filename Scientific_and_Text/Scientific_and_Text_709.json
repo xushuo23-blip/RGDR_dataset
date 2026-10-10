@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_709",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the scene depicts a two-pathway chemical transformation starting from two reactant spheres connected by a plus sign. A downward-pointing arrow originates from these reactants with 'C–X activation' labeled below it. A horizontal arrow connects the reactants to a bonded product sphere, with 'Electrochemistry or enzyme catalysis' written above the arrow. Below the reaction arrow is a gray rectangular box labeled 'Stabilizing substituents needed to avoid side reactions'. Beneath the final product is the label 'C–C formation', and an upward arrow from this point leads to a gray rounded rectangle labeled 'Limited scope'.",
+  "checklist": [
+    "Is the label 'C–X activation' spelled correctly and positioned below the downward-pointing arrow?",
+    "Is the label 'Electrochemistry or enzyme catalysis' spelled correctly and positioned above the horizontal arrow?",
+    "Is the label 'Stabilizing substituents needed to avoid side reactions' spelled correctly and associated with the gray rectangular box below the reaction arrow?",
+    "Is the label 'C–C formation' spelled correctly and positioned beneath the final product?",
+    "Is the label 'Limited scope' spelled correctly and associated with the gray rounded rectangle connected to the upward arrow?",
+    "Are two reactant spheres connected by a plus sign depicted at the start of the transformation?",
+    "Is there a downward-pointing arrow originating specifically from the reactant spheres?",
+    "Is there a horizontal arrow connecting the reactant spheres to a bonded product sphere?",
+    "Is the final product depicted as a bonded sphere?",
+    "Are all directional arrows (downward and horizontal) connected to valid start and end points (reactants/products) without being orphaned or floating in empty space?",
+    "Is a gray rectangular box visually present below the reaction arrow?",
+    "Is a gray rounded rectangle visually present and connected by an upward arrow originating from the final product?",
+    "Is the diagram free of logical contradictions, such as the upward arrow originating from the reactants or empty space instead of the final product?"
+  ]
+}

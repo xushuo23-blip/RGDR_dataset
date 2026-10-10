@@ -1,0 +1,14 @@
+{
+  "sample_id": "Scientific_and_Text_809",
+  "category": "Scientific & Text",
+  "prompt": "Neatly arranged within a woven wicker basket against a clean white backdrop, a collection of sweet snacks and a spread forms an appealing assortment ideal for gift hampers. The basket contains four distinct snack packages: Beasine Hamd Fiecy cookies, featuring a bold red packaging with a black circular design; Carbat Chispualy cookies, showcased in vibrant red with a golden logo and cookie imagery; Alananis Durmerinch & Looly And Pfeest Pally cookies, presented in a green and yellow package with a scenic forest illustration and a close-up of the cookies; and Izagaria Garlic Up seasoning, highlighted in a red bag adorned with colorful fruits and vegetables. At the center of the arrangement sits a jar of Ho Pale Racks, labeled \"Checket in Beste HamDaily,\" suggesting a savory spread complementing the sweet treats. The composition is balanced and inviting, emphasizing the variety and quality of the products, making it a perfect choice for gifting or indulgence. The overall presentation is crisp and professional, highlighting the textures and colors of each item while maintaining a cohesive and stylish aesthetic.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A woven wicker basket displays the products against a clean white backdrop.",
+    "Does the image satisfy the following visual requirement? A bold red Beasine Hamd Fiecy cookie package has a black circular design.",
+    "Does the image satisfy the following visual requirement? A vibrant red Carbat Chispualy cookie package has a golden logo and cookie imagery.",
+    "Does the image satisfy the following visual requirement? An Alananis Durmerinch & Looly And Pfeest Pally cookie package is green and yellow with a forest scene and cookie close-up.",
+    "Does the image satisfy the following visual requirement? A red Izagaria Garlic Up seasoning bag has colorful fruit and vegetable imagery.",
+    "Does the image satisfy the following visual requirement? A central Ho Pale Racks jar carries the text \"Checket in Beste HamDaily\".",
+    "Does the image satisfy the following visual requirement? The product arrangement is balanced, crisply lit, and professionally photographed."
+  ]
+}

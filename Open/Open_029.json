@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_029",
+  "category": "Open",
+  "prompt": "Serenity washes over the Maple River as the fiery embrace of sunset mirrors its infinite reflection, inviting contemplation amidst the quiet symphony of rustling pines and the cool whisper of twilight.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Maple River reflects a fiery sunset.",
+    "Does the image satisfy the following visual requirement? Pine trees appear beside the river.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity and twilight contemplation."
+  ]
+}

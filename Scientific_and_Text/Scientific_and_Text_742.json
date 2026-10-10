@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_742",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the in vitro co-culture assay with labeled stages: drug treatment of hepatocytes (labeled 'DMSO', 'LEF', 'ACF', 'LEF and ACF'), conditioned medium transfer, and osteoclast differentiation assay. The workflow encodes the scientific law that HIF1α inhibition, AHR-ARNT interaction, and CRP suppression are interdependent, with functional signaling occurring only under combined LEF and ACF treatment.",
+  "checklist": [
+    "Is the label 'DMSO' spelled correctly and associated with the drug treatment stage?",
+    "Is the label 'LEF' spelled correctly and associated with the drug treatment stage?",
+    "Is the label 'ACF' spelled correctly and associated with the drug treatment stage?",
+    "Is the label 'LEF and ACF' spelled correctly and associated with the drug treatment stage?",
+    "Does the diagram visually depict hepatocytes as the subject of the initial drug treatment stage?",
+    "Is there a visual indication (such as an arrow or tube) representing the transfer of conditioned medium from the hepatocytes?",
+    "Does the diagram visually depict the osteoclast differentiation assay as the downstream stage receiving the conditioned medium?",
+    "Are the directional flow indicators (arrows) logically connected from the hepatocyte treatment to the osteoclast assay without orphaned loops or disconnected steps?",
+    "Does the diagram visually distinguish the 'LEF and ACF' combined treatment as the specific condition enabling functional signaling (AHR-ARNT interaction or CRP suppression)?",
+    "Does the diagram avoid depicting functional signaling outcomes in the control or single-drug groups (DMSO, LEF only, ACF only), adhering to the constraint that it occurs only under combined treatment?"
+  ]
+}

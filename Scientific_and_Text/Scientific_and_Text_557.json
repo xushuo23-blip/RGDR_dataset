@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_557",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating two distinct types of 1D Graphene nanoribbons, explicitly labeled as 'armchair' and 'zigzag', under the overarching label 'Graphene nanoribbons'. The left structure represents Armchair edge with smooth boundary, and the right represents Zigzag edge with sawtooth boundary, both based on Honeycomb lattice. A red '1D' label with vertical double-headed arrows indicates one-dimensional Quantum confinement. The geometric contrast between edge types illustrates how Boundary conditions govern electronic properties such as bandgap opening.",
+  "checklist": [
+    "Is the label 'armchair' spelled correctly and positioned near the left structure?",
+    "Is the label 'zigzag' spelled correctly and positioned near the right structure?",
+    "Is the overarching label 'Graphene nanoribbons' spelled correctly?",
+    "Is the label '1D' spelled correctly and associated with vertical double-headed arrows?",
+    "Is the internal structure of the nanoribbons depicted as a honeycomb lattice composed of hexagons?",
+    "Does the left nanoribbon exhibit a smooth boundary characteristic of an Armchair edge?",
+    "Does the right nanoribbon exhibit a sawtooth boundary characteristic of a Zigzag edge?",
+    "Are the left and right nanoribbons clearly separated as distinct entities without being fused together?",
+    "Are vertical double-headed arrows present to indicate the dimension of confinement?",
+    "Is the '1D' indicator colored red?",
+    "Is the lattice structure free of geometric impossibilities, such as pentagons or heptagons, maintaining a consistent hexagonal pattern?"
+  ]
+}

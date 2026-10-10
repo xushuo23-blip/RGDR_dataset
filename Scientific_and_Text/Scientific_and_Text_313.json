@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_313",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the write excitation process in an atomic ensemble, explicitly labeled as panel (a). The visualization depicts a Raman scattering process initiated by π-polarized far-detuned excitation light: a solid green upward arrow labeled 'Write Excitation' originates from the ground state |4,4> and terminates at the excited state |4',4>. A blue dotted downward arrow labeled 'Heralding Photon' represents spontaneous emission from |4',3> to |4,3>, signifying the detection event that heralds successful storage of a single collective excitation. The magic detuning Δ_4' = 924 MHz is indicated by a double-headed black arrow labeled Δ_4' positioned vertically between the excited states |4',4> and |4',3>, denoting the frequency offset used to suppress four-wave-mixing noise. The ground state manifold 6S_{1/2} contains two levels: |4,4> populated by multiple orange dots symbolizing the atomic ensemble, and |4,3> with a single orange dot indicating the target state after photon emission. The excited state manifold 6P_{1/2} includes |4',4>, |4',3>, and |3',3>, all explicitly labeled. The vertical axis is implicitly energy-ordered, with transitions shown as horizontal lines connecting discrete quantum states. Antibunching is visually implied by the single-photon generation mechanism: detection of one heralding photon projects the system into a single-excitation state, preventing multi-photon emission. Non-classical correlations are represented by the causal link between the green 'Write Excitation' arrow and the blue 'Heralding Photon' arrow, where the latter’s detection signals deterministic storage enabling later retrieval after delay τD.",
+  "checklist": [
+    "Is the panel label '(a)' spelled correctly and present in the diagram?",
+    "Is the label 'Write Excitation' spelled correctly and associated with the green upward arrow?",
+    "Is the label 'Heralding Photon' spelled correctly and associated with the blue dotted downward arrow?",
+    "Is the label 'Δ_4'' spelled correctly and positioned vertically between the excited states?",
+    "Is the label '|4,4>' spelled correctly and associated with the ground state level?",
+    "Is the label '|4',4>' spelled correctly and associated with the excited state level?",
+    "Is the label '|4',3>' spelled correctly and associated with the excited state level?",
+    "Is the label '|4,3>' spelled correctly and associated with the ground state level?",
+    "Is the label '6S_{1/2}' spelled correctly and associated with the ground state manifold?",
+    "Is the label '6P_{1/2}' spelled correctly and associated with the excited state manifold?",
+    "Is the label '|3',3>' spelled correctly and associated with the excited state level?",
+    "Is the excitation process visualized as a solid green upward arrow?",
+    "Is the spontaneous emission visualized as a blue dotted downward arrow?",
+    "Is the magic detuning indicated by a double-headed black arrow positioned vertically between two excited state levels?",
+    "Does the target ground state level contain exactly one orange dot to imply antibunching?",
+    "Are the ground state levels visually positioned below the excited state levels to respect implicit energy ordering?",
+    "Does the green excitation arrow originate from the ground state level populated with multiple orange dots?",
+    "Does the blue emission arrow terminate at the ground state level containing the single orange dot?",
+    "Are there multiple orange dots visible on the initial ground state level to symbolize the atomic ensemble?",
+    "Is the diagram free of any additional transition arrows other than the specified green excitation and blue emission arrows?"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_098",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts two parallel experimental pathways for assessing StcE protease activity on engineered mucin tandem repeat (TR) reporters. The top pathway begins with a purified blue linear mucin TR reporter protein, explicitly labeled with 'HIS' tags at both termini (white ovals), an N-terminal 'GFP' tag (green rectangle), and a C-terminal 'FLAG' tag (blue oval). Along its backbone are multiple yellow squares representing O-glycan structures. A red crescent-shaped enzyme labeled 'StcE' is shown cleaving this reporter, followed by an arrow pointing to 'SDS-PAGE', indicating analysis via gel electrophoresis. The bottom pathway originates from a pink, irregularly shaped cell labeled 'HEK293' with a dark nucleus, representing the host cell line. This cell expresses a membrane-anchored version of the same blue mucin TR reporter, decorated with yellow O-glycan squares, and bearing the same 'HIS', 'GFP', and 'FLAG' tags. The red 'StcE' enzyme is depicted cleaving the membrane-bound reporter, after which a Y-shaped dark blue antibody labeled 'anti-FLAG' binds to the exposed FLAG tag. An arrow then points from this complex to 'FACS', indicating detection via flow cytometry. The diagram visually integrates the scientific logic: the HEK293 cell's glycosylation capacity dictates the O-glycan pattern presented on the reporter; StcE only cleaves when specific O-glycan motifs (yellow squares) are present, implying structural constraints; and cleavage enables anti-FLAG binding in the cell-based assay, suggesting core2 O-glycans are required for efficient activity as per experimental results. The entire setup illustrates a glycoengineered cell platform for probing enzyme-substrate interactions using two analytical workflows: SDS-PAGE for molecular weight shifts and FACS for surface tag loss.",
+  "checklist": [
+    "Is the label 'HIS' spelled correctly and associated with the white ovals at the termini of the reporter?",
+    "Is the label 'GFP' spelled correctly and associated with the green rectangle at the N-terminus?",
+    "Is the label 'FLAG' spelled correctly and associated with the blue oval at the C-terminus?",
+    "Is the label 'StcE' spelled correctly and associated with the red crescent-shaped enzyme?",
+    "Is the label 'SDS-PAGE' spelled correctly and positioned near the arrow indicating the analysis method?",
+    "Is the label 'HEK293' spelled correctly and associated with the pink cell?",
+    "Is the label 'anti-FLAG' spelled correctly and associated with the Y-shaped antibody?",
+    "Is the label 'FACS' spelled correctly and positioned near the arrow indicating the detection method?",
+    "Is the HEK293 cell depicted as a pink, irregularly shaped entity containing a dark nucleus?",
+    "Is the mucin TR reporter shown as a blue linear structure decorated with multiple yellow squares representing O-glycans?",
+    "Is the GFP tag depicted as a green rectangle located at the N-terminus of the reporter?",
+    "Is the FLAG tag depicted as a blue oval located at the C-terminus of the reporter?",
+    "Are the HIS tags depicted as white ovals located at both termini of the reporter?",
+    "Is the StcE enzyme depicted as a red, crescent-shaped object?",
+    "Is the anti-FLAG antibody depicted as a dark blue, Y-shaped structure?",
+    "Are the distinct entities (cells, proteins, tags) clearly separated and free from structural fusion or amorphous merging not described in the prompt?",
+    "Does the diagram depict the red StcE enzyme interacting with the blue mucin TR reporter specifically at locations decorated with yellow O-glycan squares?",
+    "Is the diagram free of logical contradictions, such as the StcE enzyme cleaving a reporter section explicitly devoid of the required yellow O-glycan motifs?",
+    "Does the top pathway show a progression from the purified reporter and StcE enzyme leading to an arrow pointing towards the SDS-PAGE analysis?",
+    "Does the bottom pathway originate from the HEK293 cell and progress through StcE cleavage and anti-FLAG binding, leading to an arrow pointing towards the FACS analysis?",
+    "Is the diagram free of hallucinated steps or 'ghost' pathways that deviate from the described top (SDS-PAGE) and bottom (FACS) workflows?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_011",
+  "category": "Human",
+  "prompt": "Riding the crest of a turquoise wave, a surfer embodies the exhilarating dance between freedom and focus, as the sun-kissed spray whispers tales of endless summer and the boundless spirit of adventure.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A surfer rides the crest of a turquoise wave.",
+    "Does the image satisfy the following visual requirement? Sunlight illuminates the water spray.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes exhilaration, freedom, focus, and summer adventure."
+  ]
+}

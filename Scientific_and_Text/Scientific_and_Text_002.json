@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_002",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a multi-generational human pedigree chart illustrating autosomal recessive inheritance of a TNF loss-of-function variant. The chart uses standard symbols: squares for males, circles for females, black-filled symbols for affected individuals (P1 and P2), and diagonal slashes for deceased members. Each individual is explicitly labeled with their genotype status beneath their symbol: 'WT/WT' for wild-type homozygotes, 'WT/M' for heterozygous carriers, and 'M/M' for homozygous mutant individuals. Affected patients P1 and P2 are both labeled 'M/M', indicating they inherited two mutant alleles. Their parents are labeled 'WT/M', confirming carrier status without disease manifestation. Unaffected siblings and relatives are labeled either 'WT/WT' or 'WT/M'. Several individuals are marked 'E?' to indicate unknown or untested genotype. Red text highlights the genotypes of key individuals including P1, P2, and their parents. The topological structure clearly shows that affected individuals arise only from unions between carrier parents, consistent with autosomal recessive transmission. No other phenotypic annotations or experimental data are included; the visualization focuses solely on familial relationships and genotype segregation.",
+  "checklist": [
+    "Is the label 'WT/WT' spelled correctly and positioned beneath the symbol?",
+    "Is the label 'WT/M' spelled correctly and positioned beneath the symbol?",
+    "Is the label 'M/M' spelled correctly and positioned beneath the symbol?",
+    "Is the label 'E?' spelled correctly and associated with the relevant individual?",
+    "Is the label 'P1' spelled correctly and associated with the affected individual?",
+    "Is the label 'P2' spelled correctly and associated with the affected individual?",
+    "Does the pedigree chart visually demonstrate autosomal recessive inheritance by showing affected individuals (black-filled) arising from unions between carrier parents?",
+    "Does the chart avoid impossible inheritance states, such as affected individuals (black symbols) descending from two parents labeled as wild-type (WT/WT)?",
+    "Are males visually represented by squares and females by circles?",
+    "Are affected individuals (P1 and P2) depicted with black-filled symbols?",
+    "Are deceased members visually distinguished by diagonal slashes?",
+    "Is the genotype text for key individuals (P1, P2, parents) colored red?",
+    "Are the symbols for individuals distinct and clearly separated, avoiding any structural fusion?",
+    "Are generational relationships visually established by lines connecting parents to offspring?",
+    "Does the lineage flow avoid orphaned loops or individuals without valid parental connections?"
+  ]
+}

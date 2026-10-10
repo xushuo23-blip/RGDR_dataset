@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_702",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the dipolar Josephson effect via a phase imprinting and quench protocol. The top row shows three sequential stages: Panel 1 depicts two subsystems labeled '<D₁⁺>eⁱᶿ¹' and '<D₂⁺>eⁱᶿ²', each containing a dipole; Panel 2 shows a supercurrent arrow labeled 'J_D' flowing between them; Panel 3 shows the dipole transferred to the right subsystem. The bottom row illustrates the protocol: Step 1 shows single-particle tunneling terms 't₁eⁱᶿ¹' and 't₁eⁱᶿ²'; Step 2 shows quenching to activate correlated hopping 't₂' enabling dipole tunneling; Step 3 shows completed dipole transfer. This enforces Dipole conservation law, Josephson relation for dipoles, Total dipole moment conservation, and depicts Dipolar Josephson effect and Phase imprinting and quench protocol.",
+  "checklist": [
+    "Is the label '<D₁⁺>eⁱᶿ¹' spelled correctly and associated with the first subsystem in Panel 1?",
+    "Is the label '<D₂⁺>eⁱᶿ²' spelled correctly and associated with the second subsystem in Panel 1?",
+    "Is the label 'J_D' spelled correctly and positioned near the supercurrent arrow in Panel 2?",
+    "Is the label 't₁eⁱᶿ¹' spelled correctly and associated with the single-particle tunneling terms in Step 1?",
+    "Is the label 't₁eⁱᶿ²' spelled correctly and associated with the single-particle tunneling terms in Step 1?",
+    "Is the label 't₂' spelled correctly and associated with the correlated hopping mechanism in Step 2?",
+    "Does Panel 1 visually depict two distinct subsystems that each contain a dipole entity (e.g., a pair of particles)?",
+    "Does Panel 2 visually feature a directional indicator (such as an arrow) connecting the two subsystems to represent the supercurrent flow?",
+    "Are the dipoles depicted as stable, cohesive units without visually dissociating into independent, unconnected particles during the transfer process?",
+    "Does the top row sequence visually demonstrate the transfer of a dipole from the left subsystem in the initial stage to the right subsystem in the final stage?",
+    "Does the bottom row visually distinguish the activation of the correlated hopping mechanism in Step 2 compared to the single-particle terms in Step 1?",
+    "Is the diagram free of illogical flow indicators, such as arrows pointing backwards against the described sequence of stages?"
+  ]
+}

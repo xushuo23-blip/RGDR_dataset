@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_298",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for studying clonal expansion in mouse skin following in utero cancer gene perturbations and postnatal immune cell depletion. The visualization begins with a full-body illustration of an adult female mouse, from which a magnified view of the uterus is shown, containing multiple pink embryos. A single embryo is highlighted within a grey amniotic sac; colored dots (red, green, blue) are explicitly labeled as injection sites on its surface ectoderm, indicating targeted delivery of lentiviral vectors. Three stylized hexagonal molecular structures, each containing a uniquely colored wavy line (green, blue, red), are depicted adjacent to the embryo and explicitly labeled as '150 cancer gene perturbations', connected by arrows to the embryo to signify genetic modification at embryonic stage E9.5. Following birth, a timeline bar spans from P4 to P60, during which three parallel treatment arms are administered via syringe injections: one labeled 'IgG2a control', another labeled 'T cell depletion' using 'Anti-CD4/CD8' antibodies (every 2 weeks), and the third labeled 'Macrophage depletion' using 'Anti-CD115' antibodies (twice weekly). These treatments are visually linked to a final output box explicitly labeled 'Clonal expansion', with converging arrows from all three branches, indicating that clonal expansion is the measured phenotypic outcome compared across immune depletion conditions. The epidermis is implicitly represented as the target tissue of the embryonic surface ectoderm injections, which later gives rise to the skin.",
+  "checklist": [
+    "Is the text '150 cancer gene perturbations' spelled correctly and positioned near the hexagonal molecular structures?",
+    "Is the text 'IgG2a control' spelled correctly and associated with one of the treatment arms?",
+    "Is the text 'T cell depletion' spelled correctly and associated with a treatment arm?",
+    "Is the text 'Anti-CD4/CD8' spelled correctly and associated with the T cell depletion arm?",
+    "Is the text 'Macrophage depletion' spelled correctly and associated with a treatment arm?",
+    "Is the text 'Anti-CD115' spelled correctly and associated with the Macrophage depletion arm?",
+    "Is the text 'Clonal expansion' spelled correctly and positioned inside or near the final output box?",
+    "Is the single highlighted embryo depicted as pink and enclosed within a grey amniotic sac?",
+    "Are there red, green, and blue dots visible on the surface of the embryo?",
+    "Are there three hexagonal molecular structures depicted, each containing a wavy line?",
+    "Do the wavy lines inside the hexagonal structures correspond to the colors green, blue, and red?",
+    "Are the hexagonal molecular structures clearly distinct from the embryo, without being fused to its body or the amniotic sac?",
+    "Are there arrows connecting the hexagonal molecular structures to the embryo to signify genetic modification?",
+    "Is there a timeline representation visually spanning the treatment period (P4 to P60)?",
+    "Are there three distinct parallel branches or pathways representing the different treatment arms?",
+    "Are syringes visually depicted associated with the treatment arms to represent injection?",
+    "Do arrows from the three treatment branches converge onto the final 'Clonal expansion' output box?",
+    "Do the directional indicators (arrows) flow logically from the treatment arms to the outcome without forming orphaned loops or pointing backwards towards the embryo?"
+  ]
+}

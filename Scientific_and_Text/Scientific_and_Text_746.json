@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_746",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating TGFβ signaling and Conditional knockout via Inducible gene deletion, alongside an Experimental timeline. The 'Control' panel shows TGFβ ligand bound to receptor complexes with an arrow to the nucleus; the 'Col1a2creER; Tgfbr2flox' panel shows absence of receptors and an excised DNA segment. Below, a timeline under a mouse illustration shows Tam at -14 dpi, Stroke (0 dpi), and Collect. Labels: 'TGFβ', 'Control', 'Col1a2creER; Tgfbr2flox', 'Tam', 'Stroke (0 dpi)', 'Collect', '-14 dpi'.",
+  "checklist": [
+    "Is the label 'TGFβ' spelled correctly and associated with the signaling molecule?",
+    "Is the label 'Control' spelled correctly and associated with the panel showing ligand binding?",
+    "Is the label 'Col1a2creER; Tgfbr2flox' spelled correctly and associated with the knockout panel?",
+    "Is the label 'Tam' spelled correctly and positioned near the -14 dpi mark on the timeline?",
+    "Is the label 'Stroke (0 dpi)' spelled correctly and positioned on the timeline?",
+    "Is the label 'Collect' spelled correctly and positioned at the end of the timeline?",
+    "Is the label '-14 dpi' spelled correctly and positioned near the start of the timeline?",
+    "Does the 'Control' panel visually depict the TGFβ ligand bound to receptor complexes?",
+    "Is there an arrow pointing towards the nucleus in the 'Control' panel to indicate downstream signaling?",
+    "Does the 'Col1a2creER; Tgfbr2flox' panel visually demonstrate the absence of receptor complexes?",
+    "Is an excised DNA segment visually represented in the 'Col1a2creER; Tgfbr2flox' panel?",
+    "Does the diagram avoid showing receptor complexes in the 'Col1a2creER; Tgfbr2flox' panel, ensuring the knockout logic is not contradicted?",
+    "Is there a mouse illustration positioned above the experimental timeline?",
+    "Does the timeline visually indicate the 'Tam' administration point corresponding to -14 dpi?",
+    "Does the timeline visually indicate the 'Stroke' event corresponding to 0 dpi?",
+    "Does the timeline maintain a linear chronological order without disordered time points (e.g., ensuring -14 dpi appears before 0 dpi)?"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_168",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the subduction initiation rule through a cross-sectional view of oceanic lithosphere. The image depicts two adjacent crustal blocks, labeled 'young' on the left and 'old' on the right, separated by a vertical dashed line explicitly labeled as 'Transform fault/ fracture zone'. Above this boundary, a continuous green layer is explicitly labeled 'Oceanic (MORB) crust', extending across both blocks to indicate uniform composition but differing ages. Beneath the crust, a purple layer labeled 'LM' (Lithospheric mantle) spans the entire width, underlain by a lighter purple layer labeled 'AM' (Asthenosphere), visually representing the rigid lithosphere overlying the ductile asthenosphere. A vertical depth axis on the left is explicitly labeled with values 0, 2.5, and 4.0, indicating stratigraphic depth in kilometers. The spatial separation between the 'young' and 'old' blocks implies conservative plate velocity and horizontal transport distance over time, consistent with Mariana-type subduction initiation settings where MORB crust overlies LM and AM.",
+  "checklist": [
+    "Is the label 'young' spelled correctly and positioned near the left crustal block?",
+    "Is the label 'old' spelled correctly and positioned near the right crustal block?",
+    "Is the text 'Transform fault/ fracture zone' spelled correctly and associated with the vertical dashed line?",
+    "Is the label 'Oceanic (MORB) crust' spelled correctly and associated with the green layer?",
+    "Is the label 'LM' spelled correctly and associated with the purple layer?",
+    "Is the label 'AM' spelled correctly and associated with the lighter purple layer?",
+    "Are the values '0', '2.5', and '4.0' spelled correctly and positioned on the vertical depth axis on the left?",
+    "Is the Oceanic (MORB) crust depicted as a continuous green layer extending across both the left and right blocks?",
+    "Is the Lithospheric mantle (LM) depicted as a purple layer located directly beneath the crust?",
+    "Is the Asthenosphere (AM) depicted as a lighter purple layer located beneath the Lithospheric mantle?",
+    "Is the Transform fault/fracture zone visualized as a vertical dashed line separating the two crustal blocks?",
+    "Are the crust, lithospheric mantle, and asthenosphere layers clearly distinct without being fused into a single undefined block?",
+    "Does the diagram visually distinguish between a 'young' block on the left and an 'old' block on the right as required by the subduction initiation rule?",
+    "Does the diagram maintain the correct vertical stratification order (Crust on top, Mantle below) without physically impossible inversions like the Asthenosphere floating above the Crust?"
+  ]
+}

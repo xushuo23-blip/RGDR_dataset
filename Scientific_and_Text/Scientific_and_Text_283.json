@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_283",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the fluorescence-activated cell sorting (FACS) process to isolate NOS1-GFP NO neurons from enteric ganglioids under control and PP121-treated conditions. In the top panel, labeled 'Control', an irregularly shaped 3D enteric ganglioid is depicted with a sparse network of green-fluorescent dendrites (NOS1-GFP) and blue nuclei embedded in grey extracellular matrix; this cluster is explicitly labeled as 'NOS1-GFP NO neurons' below it. An arrow labeled 'Sort' branches from this ganglioid to two collection tubes: the upper tube, labeled 'CD24+GFP-', contains mostly non-fluorescent or dimly fluorescent cells with sparse green signal; the lower tube, labeled 'CD24+GFP+', contains a higher density of green-fluorescent neurons. In the bottom panel, labeled 'PP121-treated', a visually denser 3D enteric ganglioid is shown with a significantly more abundant network of green-fluorescent neurons and blue nuclei; this cluster is explicitly labeled as 'NOS1-GFP enriched NO' below it. A second 'Sort' arrow branches from this treated ganglioid to two analogous tubes: the 'CD24+GFP-' tube contains fewer green cells than its control counterpart, while the 'CD24+GFP+' tube contains a markedly higher proportion of green-fluorescent neurons, visually demonstrating the enrichment of NO neurons following PP121 treatment prior to FACS.",
+  "checklist": [
+    "Is the label 'Control' spelled correctly and positioned near the top panel?",
+    "Is the label 'NOS1-GFP NO neurons' spelled correctly and positioned below the control ganglioid?",
+    "Is the label 'Sort' spelled correctly and positioned near the branching arrow?",
+    "Is the label 'CD24+GFP-' spelled correctly and positioned near the upper collection tube?",
+    "Is the label 'CD24+GFP+' spelled correctly and positioned near the lower collection tube?",
+    "Is the label 'PP121-treated' spelled correctly and positioned near the bottom panel?",
+    "Is the label 'NOS1-GFP enriched NO' spelled correctly and positioned below the treated ganglioid?",
+    "Is the control enteric ganglioid depicted as an irregularly shaped 3D object containing sparse green dendrites and blue nuclei within a grey matrix?",
+    "Is the PP121-treated ganglioid depicted as visually denser with a significantly more abundant network of green neurons compared to the control ganglioid?",
+    "Do the tubes associated with the 'CD24+GFP-' fraction contain mostly non-fluorescent or dimly fluorescent cells?",
+    "Do the tubes associated with the 'CD24+GFP+' fraction contain a high density of green-fluorescent neurons?",
+    "Are the ganglioids and collection tubes depicted as distinct objects without being fused or structurally overlapping in an impossible manner?",
+    "Are there directional arrows branching from the ganglioids to the two separate collection tubes to represent the sorting process?",
+    "Does the PP121-treated 'CD24+GFP+' tube visually contain a markedly higher proportion of green-fluorescent neurons than the corresponding Control 'CD24+GFP+' tube?",
+    "Do all directional arrows have valid start points at the ganglioids and end points at the tubes without forming orphaned loops or pointing to empty space?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_169",
+  "category": "Human",
+  "prompt": "A dynamic anime action scene of a young male warrior with spiky silver hair, mid-air, delivering a powerful glowing blue energy kick, shattering a rocky landscape. The style is reminiscent of 90s shonen manga, with speed lines and dramatic impact effects.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A young male warrior with spiky silver hair delivers an airborne blue glowing energy kick.",
+    "Does the image satisfy the following visual requirement? The kick shatters rocky terrain.",
+    "Does the image satisfy the following visual requirement? Speed lines and impact effects emphasize the action.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene uses dynamic 1990s shonen manga/anime styling."
+  ]
+}

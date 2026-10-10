@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_759",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, explicitly labeled as 'b', illustrating the principle of operation for a random colloidal quantum dot infrared photodetector (CQDIP), showing [Photon absorption] via a red wavy arrow labeled 'hv' striking a [HgSe NC], followed by [Charge excitation] depicted as a vertical red arrow from '1Se' to '1Pe' within a black rectangular well labeled 'HgSe', and [Charge transport] shown by curved red arrows from '1Pe' arcing over [Tunnel barrier] labeled 'Ligands: tunnel barrier' into the [HgTe matrix]; the energy level alignment shows the conduction band of [HgTe matrix] aligned with or slightly above '1Pe', enabling charge extraction after [Intraband transition].",
+  "checklist": [
+    "Is the label 'b' spelled correctly and clearly visible?",
+    "Is the label 'hv' spelled correctly and associated with the red wavy arrow?",
+    "Is the label '1Se' spelled correctly and positioned near the start of the vertical red arrow?",
+    "Is the label '1Pe' spelled correctly and positioned near the end of the vertical red arrow?",
+    "Is the label 'HgSe' spelled correctly and associated with the black rectangular well?",
+    "Is the label 'Ligands: tunnel barrier' spelled correctly and associated with the tunnel barrier structure?",
+    "Is the HgSe component visually depicted as a black rectangular well?",
+    "Is the conduction band of the HgTe matrix visually aligned with or slightly above the '1Pe' level?",
+    "Does the diagram avoid depicting the '1Se' energy level physically higher than the '1Pe' level (violating energy quantization logic)?",
+    "Is photon absorption visualized by a red wavy arrow striking the HgSe component?",
+    "Is charge excitation depicted by a vertical red arrow pointing from the lower level to the upper level?",
+    "Is charge transport shown by curved red arrows arcing over the tunnel barrier into the HgTe matrix?",
+    "Are all directional arrows (wavy, vertical, curved) clearly connected to their respective start or end points without floating in isolation?"
+  ]
+}

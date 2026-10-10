@@ -1,0 +1,32 @@
+{
+  "sample_id": "Scientific_and_Text_045",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the electro-optical mechanism of a CsPbBr3 QD-based LEC under negative poling voltage. The top gray rectangular electrode is explicitly labeled as 'Ag (Cathode)' and hosts black circles representing electrons on its surface; the bottom blue rectangular electrode is explicitly labeled as 'ITO (Anode)' and hosts white circles representing holes. Between them lies the active layer, labeled 'CsPbBr3 dipole', containing a mixture of green spheres with plus signs (explicitly labeled 'VBr+'), red spheres with minus signs (explicitly labeled 'Br− ion'), black circles (labeled 'electron'), and white circles (labeled 'hole'). Under the applied electric field (direction from ITO to Ag, bottom to top), green VBr+ ions migrate upward toward the Ag cathode, while red Br− ions migrate downward toward the ITO anode. Dashed ovals outline three distinct regions: 'p' at the bottom near ITO, 'i' in the center, and 'n' at the top near Ag, visually depicting p-i-n diode formation due to ion accumulation. In the central 'i' region, a black electron and a white hole are shown combining, emitting a green starburst graphic that symbolizes radiative recombination and light emission. The legend at the top explicitly labels black circle as 'electron' and white circle as 'hole'; the legend at the bottom explicitly labels green sphere as 'VBr+' and red sphere as 'Br− ion'.",
+  "checklist": [
+    "Is the text 'Ag (Cathode)' spelled correctly and positioned near the top gray electrode?",
+    "Is the text 'ITO (Anode)' spelled correctly and positioned near the bottom blue electrode?",
+    "Is the text 'CsPbBr3 dipole' spelled correctly and positioned near the active layer between the electrodes?",
+    "Is the text 'VBr+' spelled correctly and associated with the green spheres or the legend?",
+    "Is the text 'Br− ion' spelled correctly and associated with the red spheres or the legend?",
+    "Is the text 'electron' spelled correctly and associated with the black circles or the legend?",
+    "Is the text 'hole' spelled correctly and associated with the white circles or the legend?",
+    "Is the text 'p' spelled correctly and positioned in the bottom region near the ITO?",
+    "Is the text 'i' spelled correctly and positioned in the center region?",
+    "Is the text 'n' spelled correctly and positioned in the top region near the Ag?",
+    "Do the green VBr+ ions visually accumulate or migrate towards the top Ag cathode?",
+    "Do the red Br− ions visually accumulate or migrate towards the bottom ITO anode?",
+    "Are the 'p', 'i', and 'n' regions visually distinguished by dashed ovals in the bottom, center, and top positions respectively?",
+    "Is the diagram free of physical contradictions, such as positive ions accumulating at the positive anode or negative ions at the negative cathode?",
+    "Is the top electrode depicted as a gray rectangular block?",
+    "Are black circles representing electrons visible on the surface of the top electrode?",
+    "Is the bottom electrode depicted as a blue rectangular block?",
+    "Are white circles representing holes visible on the surface of the bottom electrode?",
+    "Are the VBr+ ions depicted as green spheres with plus signs?",
+    "Are the Br− ions depicted as red spheres with minus signs?",
+    "Are the electrons depicted as black circles and holes as white circles within the active layer?",
+    "Are the distinct particles (spheres and circles) clearly separated and not fused into undefined blobs?",
+    "Is there a visual depiction of a black electron and a white hole combining in the central 'i' region?",
+    "Is there a green starburst graphic emanating from the electron-hole combination to symbolize light emission?",
+    "Is the diagram free of hallucinated process steps or arrows that do not correspond to the described ion migration or recombination events?"
+  ]
+}

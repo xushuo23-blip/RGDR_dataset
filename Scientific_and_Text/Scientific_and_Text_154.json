@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_154",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the left panel displays an acoustic micropolar metamaterial unit cell: a cylindrical resonator with eight internal wedge-shaped blades radiating from its center, colored alternately in red and blue to denote structural asymmetry. Four vertical tubes extend symmetrically from the base of the cylinder, while the top surface is visibly twisted relative to the bottom, indicating chiral geometry. A blue circular arrow labeled 'L' above the unit cell explicitly denotes left-handed chirality, a prerequisite for spin-orbit interaction. To the right, a circular inset diagram visualizes the pressure eigenfield of the chiral dipole mode: four charges are arranged at cardinal points — red circles with '+' symbols for positive pressure and blue circles with '-' symbols for negative pressure — connected by curved arrows showing rotational motion, representing circular polarization of the velocity field on the transverse plane. Below this diagram, the text 'p_x - i p_y' is explicitly rendered, identifying the left-handed circularly polarized dipole mode responsible for chirality-induced negative refraction. The twisted internal blades enforce transverse motion, visually manifesting micropolar elasticity that enables non-zero shear modulus and supports transverse waves with spin.",
+  "checklist": [
+    "Is the label 'L' spelled correctly and positioned near the blue circular arrow above the unit cell?",
+    "Is the symbol '+' spelled correctly and positioned associated with the red circles?",
+    "Is the symbol '-' spelled correctly and positioned associated with the blue circles?",
+    "Is the text 'p_x - i p_y' spelled correctly and positioned below the circular diagram?",
+    "Does the left panel display a cylindrical resonator with four vertical tubes extending from its base?",
+    "Are there eight internal wedge-shaped blades radiating from the center of the cylindrical resonator?",
+    "Are the internal wedge-shaped blades colored alternately in red and blue?",
+    "Is the top surface of the cylinder visually twisted relative to the bottom surface?",
+    "Does the circular inset diagram contain four circular charges arranged at the cardinal points?",
+    "Are the charges in the inset diagram distinguished by color, with red circles and blue circles?",
+    "Are the internal blades and the outer cylindrical shell depicted as distinct structural components without fusing into a single amorphous mass?",
+    "Is there a blue circular arrow located above the unit cell?",
+    "Does the circular inset diagram include curved arrows connecting the charges to represent rotational motion?",
+    "Does the diagram avoid impossible geometric states, such as the vertical tubes being disconnected from the base or the twisted blades intersecting in a physically impossible manner?"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "sample_id": "Open_278",
+  "category": "Open",
+  "prompt": "Transformed into a cozy retreat, the open trunk of a vehicle reveals a meticulously arranged picnic setup, where the mundane becomes an intimate escape into serenity. Two neatly made beds, each draped in crisp white bedding and bolstered by fluffy pillows, occupy the spacious interior, creating a comfortable resting area. Atop these makeshift beds rest colorful plates brimming with an array of vibrant foods: savory dishes like breaded morsels and hearty patties sit alongside fresh fruits such as apples, oranges, and tomatoes, all artfully presented on lush green garnishes. Beside them, delicate pastries and scones with a hint of red jam add a touch of sweetness to the spread. The composition is balanced and inviting, with the food items carefully placed to enhance both visual appeal and accessibility. Outside the vehicle, a tranquil outdoor setting unfolds, featuring a grassy field and distant trees under a clear sky, suggesting a peaceful rural or suburban location. The overall scene exudes a blend of rustic charm and creative ingenuity, capturing the essence of a spontaneous yet thoughtfully planned adventure where the open road meets the comforts of home.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The open trunk of a vehicle contains a picnic setup.",
+    "Does the image satisfy the following visual requirement? Two makeshift beds occupy the vehicle interior.",
+    "Does the image satisfy the following visual requirement? Both beds have white bedding and fluffy pillows.",
+    "Does the image satisfy the following visual requirement? Colorful plates of food rest on the beds.",
+    "Does the image satisfy the following visual requirement? The food includes breaded morsels and hearty patties.",
+    "Does the image satisfy the following visual requirement? Apples, oranges, and tomatoes are included in the spread.",
+    "Does the image satisfy the following visual requirement? Green garnishes accompany the food.",
+    "Does the image satisfy the following visual requirement? Pastries and scones with red jam sit beside the other food.",
+    "Does the image satisfy the following visual requirement? A grassy field and distant trees are visible outside the vehicle.",
+    "Does the image satisfy the following visual requirement? A clear sky appears above the outdoor setting."
+  ]
+}

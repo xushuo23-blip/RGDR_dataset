@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_182",
+  "category": "Open",
+  "prompt": "A life-sized, detailed model of Leonardo da Vinci's ornithopter, crafted from aged wood and stretched canvas, hanging as if in flight from the ceiling of a grand, sunlit Florentine museum hall.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A detailed, life-size model of Leonardo da Vinci's ornithopter is made from aged wood and stretched canvas.",
+    "Does the image satisfy the following visual requirement? It hangs as if flying from a grand museum hall's ceiling.",
+    "Does the image satisfy the following visual requirement? Sunlight illuminates the Florentine-style hall."
+  ]
+}

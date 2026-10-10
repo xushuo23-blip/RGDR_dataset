@@ -1,0 +1,14 @@
+{
+  "sample_id": "Scientific_and_Text_816",
+  "category": "Scientific & Text",
+  "prompt": "Resource Pools diagram illustrates a structured allocation system within a DRS cluster, categorizing resources into distinct groups: Developers, Testers, and Other. The composition features a series of interconnected nodes and cascading arrows, representing the flow of resource assignments across different CPL (Cluster Profile Level) versions and RAM allocations. Each category is visually represented by icons and labels, such as laptops labeled \"Sales\" and \"Androart Octors,\" symbolizing specific roles or functions. The Developers category includes two nodes, one labeled \"CPL 1.7.5 RAM\" and another \"CPL 1.3.0 RAM,\" while the Testers category shows \"CPL 1.9.0 RAM.\" The Other category highlights \"CPL 1.2.0 RAM.\" Below these primary nodes, additional layers of resource allocation are depicted, with further CPL versions like \"CPL 1.0.0 RAM,\" \"CPL 1.0.8 RAM,\" \"CPL 1.0.5 RAM,\" and \"CPL 1.2.0 6TM,\" each connected through arrows and icons, suggesting a hierarchical distribution of resources. The diagram employs a clean, minimalist design with blue and green tones, emphasizing clarity and organization, and uses dashed lines to differentiate between primary and secondary resource pools. This visual representation underscores the systematic approach to managing and distributing computational resources within a cluster, highlighting the interplay between efficiency and functionality.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A clean blue-and-green Resource Pools diagram shows a DRS cluster divided into Developers, Testers, and Other.",
+    "Does the image satisfy the following visual requirement? Interconnected nodes and cascading arrows form a resource-allocation hierarchy.",
+    "Does the image satisfy the following visual requirement? Laptop icons include the labels Sales and Androart Octors.",
+    "Does the image satisfy the following visual requirement? Developers has two nodes labeled CPL 1.7.5 RAM and CPL 1.3.0 RAM.",
+    "Does the image satisfy the following visual requirement? Testers includes CPL 1.9.0 RAM, and Other includes CPL 1.2.0 RAM.",
+    "Does the image satisfy the following visual requirement? Lower layers include CPL 1.0.0 RAM, CPL 1.0.8 RAM, CPL 1.0.5 RAM, and CPL 1.2.0 6TM.",
+    "Does the image satisfy the following visual requirement? Dashed lines distinguish primary and secondary resource pools."
+  ]
+}

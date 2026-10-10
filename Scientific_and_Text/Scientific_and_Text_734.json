@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_734",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram showing [Cell cycle regulation] with phases labeled 'G1', 'S', 'G2', 'M', and 'G0', and [Antioxidant response] depicting 'Nrf2' binding to 'ARE' on DNA to activate 'AKR1C1 ROS clearance'.",
+  "checklist": [
+    "Is the label 'G1' spelled correctly and associated with a cell cycle phase?",
+    "Is the label 'S' spelled correctly and associated with a cell cycle phase?",
+    "Is the label 'G2' spelled correctly and associated with a cell cycle phase?",
+    "Is the label 'M' spelled correctly and associated with a cell cycle phase?",
+    "Is the label 'G0' spelled correctly and associated with a cell cycle phase?",
+    "Is the label 'Nrf2' spelled correctly and associated with the binding entity?",
+    "Is the label 'ARE' spelled correctly and positioned near or on the DNA structure?",
+    "Is the label 'AKR1C1 ROS clearance' spelled correctly and associated with the activated component?",
+    "Does the cell cycle regulation visualization feature a circular or cyclic layout representing the continuity of phases?",
+    "Is the DNA structure depicted as a double helix or recognizable genetic material strand where the binding occurs?",
+    "Are the visual representations of the cell cycle and DNA free from impossible states, such as the cycle being a linear dead-end or DNA having chemically impossible branching?",
+    "Does the diagram depict the specific interaction of the Nrf2 entity physically contacting or binding to the DNA structure?",
+    "Is there a directional indicator (like an arrow) or spatial arrangement showing the activation flow from the Nrf2-DNA complex to the AKR1C1 component?",
+    "Is the antioxidant response pathway free from hallucinated 'ghost' steps or orphaned arrows that do not connect the binding event to the activation target?"
+  ]
+}

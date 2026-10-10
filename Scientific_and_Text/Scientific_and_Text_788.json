@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_788",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram depicting pulmonary ionocyte anion transport within a multicellular airway epithelium, three adjacent cells are shown: two orange supporting epithelial cells flanking a central yellow ionocyte. The central ionocyte contains a magenta channel labeled 'Cl-' indicating CFTR-dependent ion transport. Each orange cell displays a red pump (Na+/K+ ATPase) showing 3Na+ efflux and 2K+ influx, and a green pump (NKCC1) showing co-transport of 2Cl-, Na+, and K+, establishing electrochemical gradient-driven ion movement. Dotted lines connect the ionocyte to its neighbors, illustrating multicellular coordination of ion transport. A large vertical arrow labeled 'H2O' indicates osmotic water flow following ion secretion.",
+  "checklist": [
+    "Is the label 'Cl-' spelled correctly and associated with the magenta channel?",
+    "Is the label 'H2O' spelled correctly and associated with the large vertical arrow?",
+    "Is the central ionocyte colored yellow?",
+    "Does the central ionocyte contain a magenta channel?",
+    "Are the two flanking supporting cells colored orange?",
+    "Do the orange cells display a red pump?",
+    "Do the orange cells display a green pump?",
+    "Is there a large vertical arrow depicted in the diagram?",
+    "Are the pumps and channels attached to cell boundaries/membranes rather than floating freely in empty space or deep cytoplasm?",
+    "Are the cells arranged with one central yellow cell flanked by two orange cells?",
+    "Are there dotted lines connecting the central ionocyte to its neighbors?",
+    "Does the red pump visually depict bidirectional flow (efflux and influx) using arrows?",
+    "Does the green pump visually depict co-transport (movement in the same direction) using arrows?",
+    "Do all directional arrows have valid start and end points, ensuring no arrows are pointing into empty space without a target?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_322",
+  "category": "Open",
+  "prompt": "A vibrant oil painting reminiscent of Thomas Cole's style, depicting a grand sailing ship named \"Voyage of Life\" navigating turbulent seas under golden-hour lighting, with dramatic clouds and distant vessels enhancing the romantic and adventurous atmosphere.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A grand sailing ship representing \"Voyage of Life\" navigates turbulent seas.",
+    "Does the image satisfy the following visual requirement? Dramatic clouds and distant vessels appear in golden-hour light.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The oil painting recalls Thomas Cole's style and conveys romantic adventure."
+  ]
+}

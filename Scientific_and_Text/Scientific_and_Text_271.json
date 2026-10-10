@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_271",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the progressive extension of chromatin loops during meiotic prophase I, explicitly labeled as 'Leptotene/Zygotene' for the top panel and 'Pachytene/Diplotene' for the bottom panel. The linear chromosome axis is rendered as a continuous blue line, with CTCF motifs marked as short red segments along its length. CTCF is depicted as dark blue hexagons positioned at specific sites on the axis, while Rec8 appears as pink circles, often co-localizing with CTCF or appearing independently. Cohesin is shown as yellow rings encircling the chromatin fiber, forming the base of light blue arc-shaped chromatin loops that extend outward from the axis. In the Leptotene/Zygotene stage, small chromatin loops are anchored by cohesin rings, some associated with CTCF hexagons. In the Pachytene/Diplotene stage, visibly larger loops are formed, with a red arrow pointing to one loop actively being extended by a cohesin ring, indicating ongoing extrusion. Notably, CTCF hexagons remain bound to the axis but are no longer consistently anchoring the bases of large loops, implying dissociation of CTCF-anchored loops. The legend on the right side is explicitly labeled with icons and text: 'CTCF' next to a dark blue hexagon, 'Rec8' next to a pink circle, 'Cohesin' next to a yellow ring, and 'CTCF motif' next to a red segment. The visual progression from smaller to larger loops across stages demonstrates the cohesin-driven loop extrusion process and the progressive increase in loop size during meiosis.",
+  "checklist": [
+    "Is the label 'Leptotene/Zygotene' spelled correctly and positioned near the top panel?",
+    "Is the label 'Pachytene/Diplotene' spelled correctly and positioned near the bottom panel?",
+    "Is the label 'CTCF' spelled correctly and positioned next to a dark blue hexagon in the legend?",
+    "Is the label 'Rec8' spelled correctly and positioned next to a pink circle in the legend?",
+    "Is the label 'Cohesin' spelled correctly and positioned next to a yellow ring in the legend?",
+    "Is the label 'CTCF motif' spelled correctly and positioned next to a red segment in the legend?",
+    "Is the linear chromosome axis rendered as a continuous blue line?",
+    "Are CTCF motifs depicted as short red segments along the chromosome axis?",
+    "Is CTCF visualized as dark blue hexagons positioned on the axis?",
+    "Is Rec8 depicted as pink circles located on the chromosome axis?",
+    "Is Cohesin shown as yellow rings encircling the chromatin fiber at the base of loops?",
+    "Are chromatin loops rendered as light blue arc-shaped structures extending from the axis?",
+    "Are the distinct protein structures (CTCF hexagons, Rec8 circles, Cohesin rings) clearly separated and not fused into amorphous blobs on the axis?",
+    "Are the chromatin loops in the bottom panel visibly larger than the loops in the top panel?",
+    "Is there a red arrow in the bottom panel pointing to a loop being extended by a cohesin ring?",
+    "Does the bottom panel depict large loops anchored by cohesin rings without consistently being anchored by CTCF hexagons?",
+    "Does the diagram depict the specific two-stage progression without hallucinating extra undefined stages or 'ghost' panels?"
+  ]
+}

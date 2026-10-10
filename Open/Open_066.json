@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_066",
+  "category": "Open",
+  "prompt": "Two whimsical eraser designs resembling colorful cupcakes, one topped with a strawberry and pink frosting, the other featuring a strawberry, whipped cream, and a straw, both crafted with vibrant details and playful textures.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two colorful erasers resemble cupcakes.",
+    "Does the image satisfy the following visual requirement? One cupcake eraser has a strawberry and pink frosting.",
+    "Does the image satisfy the following visual requirement? The other has a strawberry, whipped cream, and a straw.",
+    "Does the image satisfy the following visual requirement? The erasers have vibrant details and playful textures."
+  ]
+}

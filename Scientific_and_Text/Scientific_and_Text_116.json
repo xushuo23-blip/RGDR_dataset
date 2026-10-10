@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_116",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental setup for photon Bose–Einstein condensation in an open Mach–Zehnder interferometer. The structure features a planar mirror, explicitly labeled as 'planar mirror', depicted as a flat, layered block with alternating blue and gray horizontal stripes at the top of the stack. Below it lies the dye pNIPAM layer, explicitly labeled as 'dye pNIPAM', rendered as a uniform orange-brown slab sandwiched between the mirrors. At the bottom is the nanostructured mirror, explicitly labeled as 'nanostructured mirror', shown with a wavy, textured gray surface profile featuring black striations, with an arrow pointing to 'Si' indicating its silicon-based nanostructuring. An optical pump, explicitly labeled as 'optical pump', is visualized as a focused blue conical beam entering from the left and intersecting the dye layer at a central black circle, signifying localized excitation. A heating laser, explicitly labeled as 'heating laser', is shown as a green conical beam entering from below and targeting the same region of the dye layer; a dashed line connects it to the nanostructured mirror, indicating its role in inducing refractive index changes. Transmitted cavity light, explicitly labeled as 'transmitted cavity light', emerges upward as an orange conical beam through the planar mirror, representing the measurable output used to determine photon density. The Kennard–Stepanov law is visually implied by the interaction between the labeled 'optical pump' and 'dye pNIPAM' layer, showing energy exchange via absorption/emission. Bose-Einstein condensation is represented by the spatial confinement of photons within the 2D cavity formed by the two mirrors under optical pumping. Non-equilibrium conditions are visualized through the dual external inputs — the optical pump for particle injection and the heating laser for dynamic tuning — creating time-dependent states. Thermalization is depicted by the repeated interaction path suggested via dashed lines connecting the pump, dye layer, and mirrors, implying multiple absorption-emission cycles before photons escape as transmitted light.",
+  "checklist": [
+    "Is the label 'planar mirror' spelled correctly and associated with the flat, layered block at the top?",
+    "Is the label 'dye pNIPAM' spelled correctly and associated with the orange-brown slab between the mirrors?",
+    "Is the label 'nanostructured mirror' spelled correctly and associated with the wavy, textured surface at the bottom?",
+    "Is the label 'Si' spelled correctly and positioned near the nanostructured mirror?",
+    "Is the label 'optical pump' spelled correctly and associated with the blue conical beam entering from the left?",
+    "Is the label 'heating laser' spelled correctly and associated with the green conical beam entering from below?",
+    "Is the label 'transmitted cavity light' spelled correctly and associated with the orange conical beam emerging upward?",
+    "Is the planar mirror depicted as a flat, layered block with alternating blue and gray horizontal stripes at the top of the stack?",
+    "Is the nanostructured mirror shown at the bottom with a wavy, textured gray surface profile featuring black striations?",
+    "Is the dye pNIPAM layer rendered as a uniform orange-brown slab sandwiched between the planar and nanostructured mirrors?",
+    "Is the optical pump visualized as a focused blue conical beam entering from the left?",
+    "Does the optical pump beam intersect the dye layer at a central black circle?",
+    "Is the heating laser shown as a green conical beam entering from below?",
+    "Is there a dashed line connecting the heating laser or its path to the nanostructured mirror?",
+    "Is the transmitted cavity light represented as an orange conical beam emerging upward through the planar mirror?",
+    "Are the planar mirror, dye layer, and nanostructured mirror distinct and separate layers, ensuring they are not fused into a single amorphous block?",
+    "Is the spatial confinement of photons visually represented by the specific arrangement of the planar and nanostructured mirrors forming a cavity?",
+    "Are non-equilibrium conditions visualized by the simultaneous presence of the optical pump and the heating laser as external inputs?",
+    "Is the thermalization process depicted by dashed lines connecting the pump, dye layer, and mirrors?",
+    "Does the diagram strictly adhere to the optical logic where the transmitted light emerges upward from the cavity, avoiding impossible states like light emerging from the opaque sides or bottom?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_176",
+  "category": "Human",
+  "prompt": "A vibrant Pop Art portrait of a modern pop star, created in the style of Andy Warhol. The image is a silkscreen print with four panels, each featuring the star's face in a different bold color combination like hot pink, electric blue, and sunshine yellow.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A modern pop star's face appears in four panels.",
+    "Does the image satisfy the following visual requirement? Each panel uses a different bold color combination, such as hot pink, electric blue, and yellow.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image resembles an Andy Warhol-style Pop Art silkscreen."
+  ]
+}

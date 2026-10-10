@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_528",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the coordinated action of RPA, Dna2, and Sgs1 during DNA end resection on a 5′-overhanged DNA substrate. The diagram shows directional binding of RPA to ssDNA with labels '5'' and '3'', polarity enforcement for DNA end resection via Dna2's cleavage directed toward the 5'-strand, and functional separation of RPA domains in recruiting and stimulating Dna2. Text labels 'RPA', 'Dna2', and 'Sgs1' are rendered adjacent to their respective entities.",
+  "checklist": [
+    "Is the label '5'' spelled correctly and positioned near the end of the single-stranded DNA?",
+    "Is the label '3'' spelled correctly and positioned near the appropriate DNA end?",
+    "Is the label 'RPA' spelled correctly and positioned adjacent to the RPA entity?",
+    "Is the label 'Dna2' spelled correctly and positioned adjacent to the Dna2 entity?",
+    "Is the label 'Sgs1' spelled correctly and positioned adjacent to the Sgs1 entity?",
+    "Is the DNA substrate depicted as a double helix with a distinct single-stranded 5'-overhang?",
+    "Is the RPA entity depicted as bound along the single-stranded DNA region?",
+    "Is the RPA entity visualized with multiple domains or segments to represent its functional separation?",
+    "Are the RPA, Dna2, and Sgs1 entities depicted as distinct, separate objects rather than being fused into a single mass?",
+    "Is Dna2 visually oriented or positioned to indicate action directed toward the 5'-strand?",
+    "Does the spatial arrangement of RPA on the ssDNA align with the directionality indicated by the 5' and 3' labels?",
+    "Does the diagram avoid depicting Dna2 acting on the 3'-strand, ensuring the polarity enforcement rule is not violated?"
+  ]
+}

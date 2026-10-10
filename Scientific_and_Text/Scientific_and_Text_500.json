@@ -1,0 +1,30 @@
+{
+  "sample_id": "Scientific_and_Text_500",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the photochromic cycle, with energy levels as horizontal blue bars and transitions shown by directional arrows. Key entities 'Enol', 'Enol*', 'cis-Keto', 'cis-Keto*', 'trans-Keto', and 'trans-Keto*' are labeled. Processes 'ESIPT' and 'cis-trans isomerization' are indicated on arrows connecting 'Enol*' to 'cis-Keto*' and 'cis-Keto*' to 'trans-Keto*', respectively. Vertical double-headed arrows labeled 'hν' connect ground and excited states. Downward arrows from 'cis-Keto*' and 'trans-Keto*' are labeled 'ESIPT FL' and unlabeled relaxation, respectively. A curved arrow returns from 'trans-Keto' to 'Enol' to close the cycle.",
+  "checklist": [
+    "Is the label 'Enol' spelled correctly?",
+    "Is the label 'Enol*' spelled correctly?",
+    "Is the label 'cis-Keto' spelled correctly?",
+    "Is the label 'cis-Keto*' spelled correctly?",
+    "Is the label 'trans-Keto' spelled correctly?",
+    "Is the label 'trans-Keto*' spelled correctly?",
+    "Is the label 'ESIPT' spelled correctly and positioned near the arrow connecting 'Enol*' to 'cis-Keto*'?",
+    "Is the label 'cis-trans isomerization' spelled correctly and positioned near the arrow connecting 'cis-Keto*' to 'trans-Keto*'?",
+    "Is the label 'hν' spelled correctly and associated with the vertical double-headed arrows?",
+    "Is the label 'ESIPT FL' spelled correctly and positioned near the downward arrow from 'cis-Keto*'?",
+    "Are the energy levels visually represented as horizontal blue bars?",
+    "Is the 'Enol*' entity positioned directly above the 'Enol' entity?",
+    "Is the 'cis-Keto*' entity positioned directly above the 'cis-Keto' entity?",
+    "Is the 'trans-Keto*' entity positioned directly above the 'trans-Keto' entity?",
+    "Are the distinct energy level bars clearly separated without being fused together?",
+    "Is there a directional arrow connecting 'Enol*' to 'cis-Keto*'?",
+    "Is there a directional arrow connecting 'cis-Keto*' to 'trans-Keto*'?",
+    "Are there vertical double-headed arrows connecting the ground and excited states?",
+    "Is there a downward arrow originating from 'cis-Keto*'?",
+    "Is there a downward arrow originating from 'trans-Keto*'?",
+    "Is there a curved arrow connecting 'trans-Keto' back to 'Enol' to close the cycle?",
+    "Do all directional arrows have clear start and end points without forming orphaned loops or pointing to empty space?",
+    "Does the diagram avoid impossible states, such as energy level bars intersecting or overlapping in a way that defies the distinct state representation?"
+  ]
+}

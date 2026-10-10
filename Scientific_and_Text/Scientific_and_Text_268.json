@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_268",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the high-throughput flow cytometry screen to identify compounds inducing cFOS in enteric ganglioid NO neurons. The visualization begins with a heterogeneous network of interconnected NO neurons, depicted as cells with dendritic and axonal processes colored in green, blue, and red, explicitly labeled as 'NO neurons'. A downward arrow indicates treatment with the 'Neuronal signalling library (582 compounds)'. This leads to a magnified view of a single neuron, where a red rectangular box labeled 'cFOS' appears inside the blue oval nucleus, signifying cFOS induction upon compound exposure. The process continues with a flow cytometry gating strategy: first, a gate selects cFOS1+ cells (red box), then a subsequent gate identifies NOS1-GFP+ cells (green peak in histogram), with the final panel showing the co-localized population explicitly labeled as 'cFOS1+' and 'NOS1-GFP+'.",
+  "checklist": [
+    "Is the label 'NO neurons' spelled correctly and associated with the network of interconnected cells?",
+    "Is the text 'Neuronal signalling library (582 compounds)' spelled correctly and associated with the downward arrow indicating treatment?",
+    "Is the label 'cFOS' spelled correctly and positioned inside or near the red rectangular box within the blue oval nucleus?",
+    "Is the label 'cFOS1+' spelled correctly and associated with the flow cytometry gating section?",
+    "Is the label 'NOS1-GFP+' spelled correctly and associated with the final co-localized population panel?",
+    "Are the NO neurons depicted visually as a network of interconnected cells featuring dendritic and axonal processes?",
+    "Are the NO neurons in the network colored in green, blue, and red as described?",
+    "Is the cFOS induction visualized as a red rectangular box located specifically inside a blue oval nucleus?",
+    "Is the NOS1-GFP signal visually represented by a green peak in a histogram or green signal within the flow cytometry panels?",
+    "Are the cellular structures (nucleus, cell body, processes) distinct and coherent, ensuring the nucleus is contained within the cell and objects are not fused impossibly?",
+    "Is there a downward arrow visually indicating the transition/treatment from the heterogeneous neuronal network to the magnified single neuron view?",
+    "Does the diagram depict a sequential flow cytometry gating strategy that moves from cFOS selection to NOS1-GFP selection?",
+    "Do all directional indicators (arrows) connecting the network, single neuron, and flow cytometry panels have valid start and end points without orphaned loops or hallucinated steps?"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_384",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, a blue, C-shaped POR enzyme is embedded within a gray lipid bilayer membrane, with its active site facing the cytosolic side. A black curved arrow originates from the label 'NADPH' positioned to the left of POR and points toward the enzyme, visually depicting the process of electron donation from the cofactor to POR. Another black curved arrow extends from POR to two distinct brown ovoid structures labeled 'Cytochrome C (Fe2+)' and 'Cytochrome C (Fe3+)', illustrating the redox partner activation through directional electron transfer. The label 'NADP+' appears above and to the left of POR, connected by a short upward arrow from POR, confirming the cofactor dependency of the reaction. The spatial arrangement of NADPH → POR → Cytochrome C implies a metabolic cascade initiation, where electron flow drives the reduction of oxidized Cytochrome C (Fe3+) to its reduced form (Fe2+), thereby activating downstream redox reactions. All molecular entities are explicitly labeled as: 'NADPH', 'NADP+', 'POR', 'Cytochrome C (Fe2+)', and 'Cytochrome C (Fe3+)' to ensure clarity of the electron transfer pathway.",
+  "checklist": [
+    "Is the label 'NADPH' spelled correctly and positioned near the left of the POR enzyme?",
+    "Is the label 'NADP+' spelled correctly and positioned above and to the left of the POR enzyme?",
+    "Is the label 'POR' spelled correctly and associated with the blue enzyme structure?",
+    "Is the label 'Cytochrome C (Fe2+)' spelled correctly and associated with a brown ovoid structure?",
+    "Is the label 'Cytochrome C (Fe3+)' spelled correctly and associated with a brown ovoid structure?",
+    "Does the diagram visually represent the electron transfer logic with arrows connecting NADPH to POR, and POR to the Cytochrome C structures?",
+    "Does the diagram avoid logical contradictions, such as arrows pointing into the void of the membrane rather than between the specific molecular entities?",
+    "Is the POR enzyme depicted as a blue, C-shaped structure embedded within a gray lipid bilayer?",
+    "Are the Cytochrome C entities depicted as two distinct brown ovoid structures?",
+    "Is there a black curved arrow originating from the NADPH region and pointing toward the POR enzyme?",
+    "Is there a black curved arrow extending from the POR enzyme to the Cytochrome C structures?",
+    "Is there a short upward arrow connecting the POR enzyme to the NADP+ region?",
+    "Does the diagram depict only the requested flow components without hallucinated 'ghost' steps or extra undefined objects in the pathway?"
+  ]
+}

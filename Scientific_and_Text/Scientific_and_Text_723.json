@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_723",
+  "category": "Scientific & Text",
+  "prompt": "A schematic diagram illustrating mechanoreceptor specialization, mechanotransduction, and signal encoding through step functions of Merkel cells, Meissner corpuscles, and Pacinian corpuscles across pressure thresholds. The x-axis is labeled 'Low', 'Medium', and 'High pressure'; the y-axis is labeled 'Channel activity'. Each receptor type is paired with its anatomical illustration and labeled accordingly, showing discrete activation dependent on exceeding a specific pressure threshold.",
+  "checklist": [
+    "Is the label 'Low' spelled correctly and positioned on the x-axis?",
+    "Is the label 'Medium' spelled correctly and positioned on the x-axis?",
+    "Is the label 'High pressure' spelled correctly and positioned on the x-axis?",
+    "Is the label 'Channel activity' spelled correctly and positioned on the y-axis?",
+    "Is the label 'Merkel cells' spelled correctly and positioned near its corresponding anatomical illustration?",
+    "Is the label 'Meissner corpuscles' spelled correctly and positioned near its corresponding anatomical illustration?",
+    "Is the label 'Pacinian corpuscles' spelled correctly and positioned near its corresponding anatomical illustration?",
+    "Do the plotted lines on the graph visually represent step functions (sudden vertical rise followed by a plateau) rather than gradual curves?",
+    "Are there three distinct activation curves that initiate at different positions along the x-axis, corresponding to the different pressure thresholds?",
+    "Are three distinct anatomical illustrations of receptors depicted in the diagram?",
+    "Does the graph avoid depicting continuous, linear, or exponential slopes that would contradict the principle of discrete threshold activation?",
+    "Is there a visual association (such as color coding, connecting lines, or proximity) linking each anatomical illustration to a specific step function on the graph?",
+    "Does the diagram avoid including undefined receptor types or extra activation curves beyond the three specified (Merkel, Meissner, Pacinian)?"
+  ]
+}

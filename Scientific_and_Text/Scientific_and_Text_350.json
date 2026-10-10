@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_350",
+  "category": "Scientific & Text",
+  "prompt": "A schematic diagram illustrating the proposed molecular pathway for SMAD4's role in lung cancer metastasis. The visual begins with a red oval labeled 'SMAD4' positioned above a green double-helix DNA structure, which is explicitly labeled as 'miRNA promoter(495/543)'. A green arrow originates from the SMAD4 oval and points to the miRNA promoter, indicating transcriptional activation. From the promoter, another green arrow leads to a green hexagon labeled 'miR-495 miR-543', representing the transcribed miRNAs. A black T-shaped line extends downward from this hexagon to an orange rectangle labeled 'PAK3 3'UTR', visually signifying direct binding and repression of PAK3 translation. Below this, a green arrow connects the 'PAK3 3'UTR' rectangle to a blue oval labeled 'PAK3', indicating that when repression is relieved, PAK3 protein is synthesized. This is followed by a linear signal transduction cascade: a green arrow from 'PAK3' to a yellow oval labeled 'JNK', then to a light green oval labeled 'Jun', and finally to a red oval labeled 'Cell Metastasis', depicting the sequential propagation of the pro-metastatic signal. The overall layout implies an inverse correlation between SMAD4 and downstream components, as the loss of SMAD4 (and thus reduced miRNA) removes repression on PAK3, leading to activation of the entire cascade.",
+  "checklist": [
+    "Is the label 'SMAD4' spelled correctly and positioned near the red oval?",
+    "Is the label 'miRNA promoter(495/543)' spelled correctly and positioned near the green double-helix DNA structure?",
+    "Is the label 'miR-495 miR-543' spelled correctly and positioned near the green hexagon?",
+    "Is the label 'PAK3 3'UTR' spelled correctly and positioned near the orange rectangle?",
+    "Is the label 'PAK3' spelled correctly and positioned near the blue oval?",
+    "Is the label 'JNK' spelled correctly and positioned near the yellow oval?",
+    "Is the label 'Jun' spelled correctly and positioned near the light green oval?",
+    "Is the label 'Cell Metastasis' spelled correctly and positioned near the red oval at the end of the cascade?",
+    "Is there a green arrow originating from the red oval and pointing to the green double-helix structure?",
+    "Is there a black T-shaped line extending from the green hexagon to the orange rectangle?",
+    "Are the activation signals (arrows) and repression signals (T-shaped lines) visually distinct, ensuring no confusion between promotion and inhibition symbols?",
+    "Is there a green arrow leading from the green double-helix structure to the green hexagon?",
+    "Is there a green arrow connecting the orange rectangle to the blue oval?",
+    "Is there a green arrow pointing from the blue oval to the yellow oval?",
+    "Is there a green arrow pointing from the yellow oval to the light green oval?",
+    "Is there a green arrow pointing from the light green oval to the final red oval?",
+    "Does the signal transduction cascade follow a strictly linear path from the blue oval to the final red oval without any branching or additional unlabelled nodes?"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_015",
+  "category": "Open",
+  "prompt": "An enchanting forest whispers secrets of wonder and magic, where vibrant mushrooms stand as guardians of a timeless realm, inviting the soul to explore the boundless depths of imagination.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Vibrant mushrooms appear in an enchanting forest.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes wonder, magic, and imagination."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_624",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the functional structure and working mechanism of the i-Cool textile for personal perspiration management. The visualization depicts a layered cross-section with 'Skin surface' at the bottom generating water droplets drawn upward through 'Sweat transport channels', interspersed within a 'Heat conductive matrix' containing red wavy arrows indicating heat conduction toward the top 'Evaporation interface', where droplets transform into vapor, showing concurrent 'Sweat wicking', 'Heat conduction', and 'Evaporative cooling'.",
+  "checklist": [
+    "Is the text 'Skin surface' spelled correctly and positioned near the bottom of the diagram?",
+    "Is the text 'Sweat transport channels' spelled correctly and associated with the channel structures?",
+    "Is the text 'Heat conductive matrix' spelled correctly and associated with the matrix area?",
+    "Is the text 'Evaporation interface' spelled correctly and positioned near the top of the diagram?",
+    "Is the text 'Sweat wicking' spelled correctly and visible in the diagram?",
+    "Is the text 'Heat conduction' spelled correctly and visible in the diagram?",
+    "Is the text 'Evaporative cooling' spelled correctly and visible in the diagram?",
+    "Is the 'Skin surface' visually depicted as a distinct layer at the bottom of the cross-section?",
+    "Are the 'Sweat transport channels' depicted as structures interspersed within the matrix?",
+    "Does the 'Heat conductive matrix' visually contain red wavy arrows?",
+    "Is the 'Evaporation interface' depicted as the top layer of the cross-section?",
+    "Are the 'Sweat transport channels' and 'Heat conductive matrix' shown as distinct, separate components rather than a fused or overlapping mass?",
+    "Does the visualization show water droplets being drawn upward from the bottom layer?",
+    "Do the red wavy arrows indicate a directional flow of heat moving toward the top?",
+    "Is the process of 'Evaporative cooling' visualized by droplets transforming into vapor at the top interface?",
+    "Do all directional indicators (arrows) for sweat and heat flow logically upward without any orphaned loops or downward-pointing contradictions?"
+  ]
+}

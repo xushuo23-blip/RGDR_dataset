@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_239",
+  "category": "Open",
+  "prompt": "In a surreal desert landscape, a cactus sprouts heart-shaped mirrors that reflect alternate realities, each capturing visitors walking along divergent paths in their lives.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A cactus in a desert sprouts heart-shaped mirrors.",
+    "Does the image satisfy the following visual requirement? The mirrors show visitors taking different paths.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The reflections suggest alternate realities and divergent lives."
+  ]
+}

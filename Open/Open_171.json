@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_171",
+  "category": "Open",
+  "prompt": "The iconic sails of the Sydney Opera House completely overgrown with lush green moss and flowing vines, as if reclaimed by a vibrant forest.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The distinctive sails of the Sydney Opera House are completely covered in lush green moss and trailing vines.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene suggests the building has been reclaimed by a vibrant forest."
+  ]
+}

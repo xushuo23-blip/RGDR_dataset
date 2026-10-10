@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_024",
+  "category": "Human",
+  "prompt": "In a woodland embrace, two cider apple fairies share a moment of innocent joy, their golden wings glowing like the warmth of autumn sun, while the earthy scents of moss and fallen leaves whisper tales of transience and renewal.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two cider apple fairies appear in a woodland setting.",
+    "Does the image satisfy the following visual requirement? Their wings are golden and glowing.",
+    "Does the image satisfy the following visual requirement? Moss and fallen leaves appear in the scene.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes innocent joy, autumnal warmth, and renewal."
+  ]
+}

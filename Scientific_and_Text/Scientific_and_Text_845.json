@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_845",
+  "category": "Scientific & Text",
+  "prompt": "Time magazine cover featuring Barack Obama smiling behind the wheel of a convertible, with the headline 'The New NEW DEAL' and subtext discussing lessons from F.D.R., alongside articles on Somalia, 'Videam now,' and hedge funds.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Time-style magazine cover shows Barack Obama smiling behind the wheel of a convertible.",
+    "Does the image satisfy the following visual requirement? The headline reads The New NEW DEAL.",
+    "Does the image satisfy the following visual requirement? Supporting cover text discusses lessons from F.D.R., Somalia, and hedge funds and includes Videam now."
+  ]
+}

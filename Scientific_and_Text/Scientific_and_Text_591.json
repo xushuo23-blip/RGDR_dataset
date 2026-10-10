@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_591",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the scene depicts an intrinsic quantum quench in a T2-type sensing protocol. A Bloch sphere shows the sensor qubit initialized in |↓⟩, linked via a red double-headed arrow to a Bath labeled with the effective bath Hamiltonian Ĥ_b,↓. The configuration illustrates initial qubit state dependence and the effective bath Hamiltonian sudden change, highlighting that the quench is intrinsic to the protocol.",
+  "checklist": [
+    "Is the label '|↓⟩' spelled correctly and associated with the sensor qubit on the Bloch sphere?",
+    "Is the label 'Ĥ_b,↓' spelled correctly and associated with the Bath entity?",
+    "Is the sensor qubit visually depicted using a Bloch sphere representation?",
+    "Is the sensor qubit visually indicated in the |↓⟩ state (e.g., positioned at the south pole)?",
+    "Is the 'Bath' depicted as a distinct visual entity separate from the Bloch sphere?",
+    "Is there an arrow connecting the Bloch sphere to the Bath?",
+    "Is the connecting arrow red?",
+    "Is the connecting arrow double-headed?",
+    "Are the Bloch sphere and the Bath clearly separated objects, ensuring they are not fused into a single geometry?",
+    "Does the diagram avoid logical contradictions, such as the interaction arrow having no clear start or end point (orphaned arrow)?"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_297",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Live+QIBC image analysis pipeline. On the left, under the 'live' phase labeled with a horizontal arrow marked 'time (h)', a single grey, star-shaped cell with a central green nucleus divides over time to form a lineage tree of two daughter cells and then four granddaughter cells, visualizing multigenerational cell tracking. The persistent green nuclear signal throughout this phase represents continuous live-cell imaging of an endogenous fluorescent protein tag (e.g., mEmerald-PCNA or mScarlet-53BP1) to monitor replication and DNA damage dynamics across generations. A vertical line marks the transition to the 'fixation & sequential staining' phase on the right. This phase is depicted as five vertically stacked panels: 'Fix', 'E1', 'S1', 'E2', and 'S2'. In the 'Fix' panel, all nuclei are rendered grey, indicating fixation and serving as the baseline DAPI-stained morphology reference. In 'E1', the nuclei remain grey, visualizing the first antibody elution step where prior antibody complexes are removed. In 'S1', the nuclei turn red, representing the binding of the first set of antibodies (e.g., for pRb/p21). In 'E2', the nuclei revert to grey, visualizing the second elution step. Finally, in 'S2', the nuclei turn blue, indicating the binding of the second set of antibodies (e.g., for p53/γH2AX). This color-coded sequence explicitly illustrates the iterative nature of the protocol, enabling multiplexed marker analysis on the same fixed cells.",
+  "checklist": [
+    "Is the text 'live' spelled correctly and positioned near the left side of the diagram?",
+    "Is the text 'time (h)' spelled correctly and positioned near the horizontal arrow?",
+    "Is the label 'Fix' spelled correctly and associated with the first panel in the vertical stack?",
+    "Is the label 'E1' spelled correctly and associated with the second panel in the vertical stack?",
+    "Is the label 'S1' spelled correctly and associated with the third panel in the vertical stack?",
+    "Is the label 'E2' spelled correctly and associated with the fourth panel in the vertical stack?",
+    "Is the label 'S2' spelled correctly and associated with the fifth panel in the vertical stack?",
+    "Are the cells in the 'live' phase depicted as grey and star-shaped?",
+    "Do the cells in the 'live' phase contain a central green nucleus?",
+    "Do the nuclei in the panel corresponding to the 'S1' stage appear red?",
+    "Do the nuclei in the panel corresponding to the 'S2' stage appear blue?",
+    "Do the nuclei in the panels corresponding to 'Fix', 'E1', and 'E2' appear grey?",
+    "Are all nuclei depicted as distinct structures contained within their respective cells, without any nuclei floating outside or fusing inappropriately?",
+    "Does the 'live' phase display a lineage tree structure showing a single cell dividing into two daughter cells and then four granddaughter cells?",
+    "Is there a horizontal arrow indicating the progression of time in the 'live' phase?",
+    "Is there a vertical line visually separating the 'live' phase from the 'fixation & sequential staining' phase?",
+    "Are the 'Fix', 'E1', 'S1', 'E2', and 'S2' stages arranged as five vertically stacked panels?",
+    "Does the diagram strictly follow the requested sequence (Fix -> E1 -> S1 -> E2 -> S2) without any extra, missing, or out-of-order steps?"
+  ]
+}

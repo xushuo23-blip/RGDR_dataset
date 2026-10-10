@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_494",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the scDCC network architecture, rendered in a clean, block-based style with color-coded layers and explicit textual labels. On the far left, the Input layer is depicted as a tall blue rectangular block explicitly labeled 'Input'. An orange lightning bolt icon labeled 'noise' points toward this input layer, indicating noise injection. The Encoder consists of layers labeled '256', '64', and the Bottleneck layer labeled '32'. A gray arrow points from the '32' Bottleneck layer to a 2D scatter plot, symbolizing Latent space clustering. The Decoder mirrors the encoder with layers '64' and '256', feeding into the ZINB loss module labeled 'ZINB loss', which branches into three outputs labeled 'dropout', 'dispersion', and 'mean'. Overarching labels 'Encoder' and 'Decoder' frame their respective halves.",
+  "checklist": [
+    "Is the label 'Input' spelled correctly and associated with the tall blue rectangular block?",
+    "Is the label 'noise' spelled correctly and associated with the orange lightning bolt icon?",
+    "Is the label '256' spelled correctly and associated with the first layer of the Encoder?",
+    "Is the label '64' spelled correctly and associated with the second layer of the Encoder?",
+    "Is the label '32' spelled correctly and associated with the central Bottleneck layer?",
+    "Is the label '64' spelled correctly and associated with the first layer of the Decoder?",
+    "Is the label '256' spelled correctly and associated with the second layer of the Decoder?",
+    "Is the label 'ZINB loss' spelled correctly and associated with the ZINB loss module?",
+    "Is the label 'dropout' spelled correctly and associated with one of the output branches?",
+    "Is the label 'dispersion' spelled correctly and associated with one of the output branches?",
+    "Is the label 'mean' spelled correctly and associated with one of the output branches?",
+    "Is the label 'Encoder' spelled correctly and positioned as an overarching label for the left half of the network?",
+    "Is the label 'Decoder' spelled correctly and positioned as an overarching label for the right half of the network?",
+    "Is the noise injection visually depicted as an orange lightning bolt icon pointing toward the input layer?",
+    "Does the ZINB loss module visually branch into three distinct output paths?",
+    "Is there a visual connection (arrow) pointing from the bottleneck layer to a 2D scatter plot?",
+    "Are the visual connections free of impossible loops, such as the ZINB loss module feeding back into the Input layer?",
+    "Is the Input layer depicted as a tall blue rectangular block?",
+    "Does the Encoder visually consist of distinct layers decreasing in size towards the center?",
+    "Does the Decoder visually mirror the Encoder's structure with layers increasing in size away from the center?",
+    "Are the distinct layers (Input, Encoder, Bottleneck, Decoder) clearly separated without being fused into a single amorphous shape?",
+    "Does the visual flow proceed sequentially from the Input layer through the Encoder and Bottleneck to the Decoder?",
+    "Is the latent space clustering represented by a 2D scatter plot visually linked to the central bottleneck?",
+    "Are all directional indicators (arrows) logically oriented from input to output without orphaned loops or reversed flow?"
+  ]
+}

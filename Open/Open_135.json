@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_135",
+  "category": "Open",
+  "prompt": "Lush tropical palm trees surround a vibrant turquoise infinity pool, seamlessly blending with the azure ocean beyond, while modern multi-story balconies of the Ritz-Carlton Cancun overlook the serene seascape under a bright blue sky dotted with fluffy clouds.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Palm trees surround a turquoise infinity pool that visually meets the ocean beyond.",
+    "Does the image satisfy the following visual requirement? Modern, multistory balconies of the Ritz-Carlton Cancun overlook the pool and sea.",
+    "Does the image satisfy the following visual requirement? Fluffy clouds dot a blue sky."
+  ]
+}

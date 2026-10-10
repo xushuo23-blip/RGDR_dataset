@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_477",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the generation of recombinant inbred lines (RILs) between the parental strains labeled 'Bristol (N2)' and 'Hawaii (CB4856)'. The process begins at P0 with a cross between the two parents, producing an F1 hybrid displaying heterozygous Chromosome III and Chromosome IV. A black dot on Chromosome IV in the CB4856 parent is labeled 'egl-18(ga97) mutation on chromosome IV'. From F1, a dashed arrow leads to F2, followed by text '10–14 generations of selfing'. By F16, 116 homozygous RILs are shown, each with solid green or orange blocks representing fixed recombinant genotypes, visually conveying Genetic recombination, Homozygosity, and Quantitative trait inheritance. Parental strains are shown with identical colored chromosome pairs, emphasizing their inbred structure. Labels include 'P0', 'F1', 'F2', '12 – F16', and '116 homozygous RILs'.",
+  "checklist": [
+    "Is the label 'Bristol (N2)' spelled correctly and positioned near the corresponding parental strain?",
+    "Is the label 'Hawaii (CB4856)' spelled correctly and positioned near the corresponding parental strain?",
+    "Is the label 'egl-18(ga97) mutation on chromosome IV' spelled correctly and positioned near the black dot on Chromosome IV?",
+    "Is the text '10–14 generations of selfing' spelled correctly and positioned near the dashed arrow or F2 stage?",
+    "Is the label 'P0' spelled correctly?",
+    "Is the label 'F1' spelled correctly?",
+    "Is the label 'F2' spelled correctly?",
+    "Is the label '12 – F16' spelled correctly?",
+    "Is the label '116 homozygous RILs' spelled correctly?",
+    "Do the chromosomes in the F16 generation display mosaic patterns of green and orange segments to represent genetic recombination?",
+    "Are the chromosomal segments in the F16 generation depicted as solid blocks of color (green or orange) rather than undefined blends, representing fixed homozygous states?",
+    "Does the diagram avoid depicting the F1 hybrid chromosomes as identical to a single parent (ensuring they visually represent a heterozygous mix)?",
+    "Are the parental strains depicted with distinct, uniform colors (e.g., one set green, one set orange) for their chromosome pairs?",
+    "Is there a distinct black dot visually located on the chromosome structure associated with the CB4856 parent?",
+    "Are the individual chromosomes and RILs depicted as distinct, separated structures without being fused into amorphous blobs?",
+    "Is there a visual indication of a cross (such as an 'X' or converging lines) between the P0 parents?",
+    "Is there a dashed arrow visually connecting the F1 stage towards the F2 stage?",
+    "Does the diagram maintain a logical forward flow from P0 to F16 without any arrows pointing backwards in time or forming orphaned loops?"
+  ]
+}

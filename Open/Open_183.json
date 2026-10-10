@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_183",
+  "category": "Open",
+  "prompt": "A Japanese Shinkansen bullet train, a blur of white and blue motion, speeding past a serene landscape of cherry blossom trees in full bloom with Mount Fuji visible in the background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A white-and-blue Shinkansen train is depicted speeding with motion blur.",
+    "Does the image satisfy the following visual requirement? Blooming cherry trees line the route.",
+    "Does the image satisfy the following visual requirement? Mount Fuji appears in the background."
+  ]
+}

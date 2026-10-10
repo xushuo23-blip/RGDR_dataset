@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_230",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the in vitro DNA cleavage assay for Cas9 activity. The scene begins with three separate entities arranged vertically: a yellow, irregularly shaped blob labeled 'Cas9' positioned above a blue, hairpin-like structure labeled 'sgRNA', and beneath them, a horizontal gray double-stranded helix labeled 'Target DNA' with a ladder-like pattern extending across the image. A small purple rectangle labeled 'PAM' is explicitly marked on the Target DNA strand to indicate its specific recognition site. Plus signs connect these components, indicating their combination. A downward arrow leads to the next stage where the Cas9-sgRNA complex is shown docked onto the Target DNA at the PAM site; red arrows point from the complex to the PAM region, visually denoting interaction points. Below this, the text 'In vitro reaction at 37 °C' is explicitly labeled, followed by another downward arrow pointing to two fragmented gray DNA strands labeled 'cleaved products', representing the outcome of the cleavage reaction.",
+  "checklist": [
+    "Is the label 'Cas9' spelled correctly and associated with the yellow blob?",
+    "Is the label 'sgRNA' spelled correctly and associated with the blue hairpin structure?",
+    "Is the label 'Target DNA' spelled correctly and associated with the gray helix?",
+    "Is the label 'PAM' spelled correctly and associated with the small purple rectangle?",
+    "Is the text 'In vitro reaction at 37 °C' spelled correctly and positioned below the docked complex stage?",
+    "Is the label 'cleaved products' spelled correctly and associated with the fragmented DNA strands?",
+    "Is Cas9 depicted as a yellow, irregularly shaped blob?",
+    "Is the sgRNA depicted as a blue, hairpin-like structure?",
+    "Is the Target DNA depicted as a horizontal gray double-stranded helix with a ladder-like pattern?",
+    "Is the PAM site visually marked as a small purple rectangle located on the Target DNA strand?",
+    "Are the initial entities (Cas9, sgRNA, Target DNA) clearly separated distinct objects without being fused together in the first stage?",
+    "Are the initial components (Cas9, sgRNA, Target DNA) arranged vertically with plus signs indicating combination?",
+    "Is there a downward arrow leading to a stage showing the Cas9-sgRNA complex docked onto the Target DNA?",
+    "Are there red arrows pointing from the complex to the PAM region to denote interaction points?",
+    "Is the final stage depicted as two fragmented gray DNA strands representing the cleavage outcome?",
+    "Does the diagram follow a logical vertical flow without hallucinated 'ghost' steps or orphaned arrows pointing to nowhere?"
+  ]
+}

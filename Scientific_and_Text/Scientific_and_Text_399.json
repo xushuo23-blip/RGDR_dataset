@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_399",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the regulatory mechanism of GFAT-1 enzyme activity. Two gray spheres represent the glutaminase and isomerase domains, fixed in spatial orientation to enable substrate channeling; their proximity implies a structural constraint essential for catalysis. Black curved arrows indicate substrate entry and product exit: Frc6P enters the left sphere and converts to GlcN6P, while Gln enters the right sphere and converts to Glu, depicting the sequential catalytic process within the dimeric structure. A red dashed line labeled 'UDP-GlcNAc' points to the interface between the two spheres, with red 'X' symbols superimposed on all reaction arrows (Frc6P→GlcN6P, Gln→Glu, and Glu exit), explicitly visualizing feedback inhibition where the end-product blocks its own production. Although Ser205 phosphorylation is not depicted here, its regulatory role—abolishing UDP-GlcNAc inhibition—is contextually implied by the figure caption and must be understood as an inferred post-translational modification process altering enzyme response.",
+  "checklist": [
+    "Is the label \"UDP-GlcNAc\" spelled correctly and positioned associated with the red dashed line near the interface?",
+    "Are the \"X\" symbols visible and positioned superimposed on the reaction arrows?",
+    "Are two gray spheres depicted in close proximity to represent the structural constraint of the domains?",
+    "Are red \"X\" symbols superimposed on the reaction arrows to visually represent the feedback inhibition constraint?",
+    "Does the image avoid depicting Ser205 phosphorylation (e.g., no \"P\" symbols or \"Ser205\" labels), adhering to the prompt's exclusion?",
+    "Are there black curved arrows indicating substrate entry into both the left and right spheres?",
+    "Is there a red dashed line pointing to the interface between the two spheres?",
+    "Do the directional arrows have valid start and end points, avoiding orphaned loops or disconnected flow paths?"
+  ]
+}

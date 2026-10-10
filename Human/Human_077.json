@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_077",
+  "category": "Human",
+  "prompt": "The Mona Lisa hanging on a graffiti-covered wall in a gritty, urban skatepark, with skaters captured in mid-air on either side of the painting.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Mona Lisa hangs on a graffiti-covered wall in an urban skatepark.",
+    "Does the image satisfy the following visual requirement? Skaters are airborne on both sides of the painting.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The skatepark has a gritty atmosphere."
+  ]
+}

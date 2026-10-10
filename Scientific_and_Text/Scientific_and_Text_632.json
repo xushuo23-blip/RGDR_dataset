@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_632",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating Kif2A-mediated microtubule depolymerization at spindle poles, showing Microtubules with labeled '+' and '-' ends, Kif2A bound to minus ends at Spindle poles actively depolymerizing microtubules, NuMA droplets associated with microtubules near spindle poles, and convergence of microtubules demonstrating Spindle pole focusing driven by NuMA phase separation. Captioned with 'Kif2A-mediated microtubule depolymerization on spindle poles'.",
+  "checklist": [
+    "Is the label '+' visible, spelled correctly, and associated with the microtubule ends?",
+    "Is the label '-' visible, spelled correctly, and associated with the microtubule ends?",
+    "Is the caption 'Kif2A-mediated microtubule depolymerization on spindle poles' visible and spelled correctly?",
+    "Are the microtubules depicted as distinct tubular structures?",
+    "Are Kif2A molecules visually located specifically at the minus ends of the microtubules at the spindle poles?",
+    "Are NuMA droplets depicted as distinct entities located near the spindle poles?",
+    "Are the NuMA droplets and microtubules structurally distinct objects, avoiding any impossible fusion or amorphous blending?",
+    "Does the diagram visually depict the active depolymerization (disassembly or shortening) of microtubules at the ends where Kif2A is bound?",
+    "Do the microtubules visually converge towards the spindle poles to demonstrate the focusing process?",
+    "Does the diagram strictly adhere to the flow logic by ensuring Kif2A is NOT depicted at the plus ends of the microtubules?"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_671",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the differential sorting assay for testing SynCAM orthogonality. On the left, three distinct cell populations are explicitly labeled as 'αAg1', 'Ag2', and 'WT', representing SynCAM-expressing cells and Parental L929 cells. An arrow points to a central box labeled 'No SynCAM Binding', showing an Antigen-Antibody pair that fails to interact. A second arrow leads to the final outcome: a spherical cluster of all three cell types randomly interspersed, with the text 'WT Cells Interspersed' below, indicating failed Cell assembly formation due to lack of selective adhesion in Orthogonality testing.",
+  "checklist": [
+    "Is the label 'αAg1' spelled correctly and associated with a cell population on the left?",
+    "Is the label 'Ag2' spelled correctly and associated with a cell population on the left?",
+    "Is the label 'WT' spelled correctly and associated with a cell population on the left?",
+    "Is the label 'No SynCAM Binding' spelled correctly and positioned on or near a central box?",
+    "Is the label 'WT Cells Interspersed' spelled correctly and positioned below the final spherical cluster?",
+    "Are three distinct cell populations visually represented on the left side of the diagram?",
+    "Is an Antigen-Antibody pair visually depicted within the central box?",
+    "Is the final outcome visually represented as a spherical cluster composed of cells?",
+    "Are the individual cells within the populations and the final cluster distinct objects, avoiding structural fusion or amorphous merging?",
+    "Is there a directional arrow pointing from the left cell populations to the central box?",
+    "Is there a directional arrow leading from the central box to the final spherical cluster?",
+    "Does the Antigen-Antibody pair in the central box visually demonstrate a failure to interact (e.g., components separated)?",
+    "Does the final spherical cluster visually depict the cell types as randomly interspersed/mixed rather than segregated?",
+    "Does the diagram strictly follow the requested flow without adding undefined steps or 'ghost' stages between the central box and the final outcome?"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_482",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating Frontier molecular orbital alignment and Charge transfer between donor mCP and acceptors pDPBITPO/DpPBITPO, showing Energy gap of 0.6 eV between LUMO levels (-2.5 eV and -3.1 eV) and HOMO levels (-5.9 eV and -6.5 eV), with Donor-acceptor electronic coupling (ΔG) indicated by vertical double-headed arrows labeled 'DG = ~0.6 eV', and Electronic coupling driving force visualized via a diagonal blue arrow from '+' near mCP to '-' near acceptor LUMO; solid black bar labeled 'LUMO' and hollow white bar labeled 'HOMO' in legend.",
+  "checklist": [
+    "Is the label 'DG = ~0.6 eV' spelled correctly and positioned near the vertical double-headed arrows?",
+    "Is the label 'LUMO' spelled correctly and positioned near a solid black bar in the legend?",
+    "Is the label 'HOMO' spelled correctly and positioned near a hollow white bar in the legend?",
+    "Is the symbol '+' visible and positioned near the mCP (donor) region?",
+    "Is the symbol '-' visible and positioned near the acceptor LUMO region?",
+    "Are vertical double-headed arrows depicted between the donor and acceptor energy levels?",
+    "Is the donor (mCP) LUMO bar positioned visually higher than the acceptor LUMO bar to reflect the energy difference (-2.5 eV vs -3.1 eV)?",
+    "Does the diagram avoid logical contradictions in energy scaling, such as placing lower energy values (e.g., -6.5 eV) visually higher than higher energy values (e.g., -2.5 eV)?",
+    "Are the LUMO energy levels visually represented as solid black bars?",
+    "Are the HOMO energy levels visually represented as hollow white bars?",
+    "Are the solid black bars and hollow white bars distinct objects without being fused or structurally ambiguous?",
+    "Is there a diagonal blue arrow visualized in the diagram?",
+    "Does the diagonal blue arrow point from the region associated with the '+' sign towards the region associated with the '-' sign?",
+    "Does the diagram avoid hallucinated flow indicators, such as arrows pointing in the reverse direction (from acceptor to donor) or forming unconnected loops?"
+  ]
+}

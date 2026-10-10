@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_033",
+  "category": "Human",
+  "prompt": "Two souls sit side by side, their silhouettes bathed in the golden embrace of a setting sun, embodying the quiet serenity of shared dreams fulfilled and the timeless rhythm of life’s enduring connections.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two figures sit side by side.",
+    "Does the image satisfy the following visual requirement? Their silhouettes are illuminated by a golden setting sun.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, fulfilled shared dreams, and enduring connection."
+  ]
+}

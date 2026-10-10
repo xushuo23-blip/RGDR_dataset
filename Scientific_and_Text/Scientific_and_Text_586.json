@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_586",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts a sagittal brain section microcircuit model illustrating how the mPFC regulates goal-directed motivation and dopamine activity via multiple projection pathways. The mPFC is subdivided into six cortical layers labeled 1 through 6. Layer 6 projects to the AM, forming a positive-feedback loop through reciprocal excitatory connectivity. The AM connects bidirectionally with the mPFC. The VStr receives projections from layers 2, 3, and 5 of the mPFC. The VTA receives projections from layer 5 of the mPFC.",
+  "checklist": [
+    "Are the numerical labels '1', '2', '3', '4', '5', and '6' present and positioned sequentially in association with the mPFC layers?",
+    "Is the mPFC visually subdivided into six distinct sections or layers?",
+    "Are the AM, VStr, and VTA depicted as distinct visual entities separate from the mPFC?",
+    "Are the mPFC, AM, VStr, and VTA clearly separated without being structurally fused or overlapping in an impossible manner?",
+    "Is there a bidirectional visual connection (e.g., double-headed arrows or reciprocal loops) between the mPFC (specifically the section corresponding to Layer 6) and the AM?",
+    "Are there directional indicators (arrows) showing projections from the mPFC sections corresponding to layers 2, 3, and 5 towards the VStr?",
+    "Is there a directional indicator (arrow) showing a projection from the mPFC section corresponding to layer 5 towards the VTA?",
+    "Does the diagram avoid impossible flow states, such as directional arrows contradicting the described projections (e.g., VStr projecting back to mPFC) or orphaned connection lines?"
+  ]
+}

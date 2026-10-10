@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_504",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating Landau level spreading (LLS) of an isolated flat band (IFB) under a magnetic field, showing dispersive bands E_{1,B}(k), E_{2,B}(k), E_{3,B}(k), and E_{4,B}(k) versus momentum k, with E_{2,B}(k) highlighted as the IFB, discrete Landau levels within each band implying Onsager’s semiclassical quantization rule, a green double-headed arrow labeled 'Landau level spreading' indicating cross-gap energy dispersion due to cross-gap Berry connection, and axis label 'k'.",
+  "checklist": [
+    "Is the label 'E_{1,B}(k)' spelled correctly and associated with a specific energy band?",
+    "Is the label 'E_{2,B}(k)' spelled correctly and associated with the highlighted central band?",
+    "Is the label 'E_{3,B}(k)' spelled correctly and associated with a specific energy band?",
+    "Is the label 'E_{4,B}(k)' spelled correctly and associated with a specific energy band?",
+    "Is the label 'Landau level spreading' spelled correctly and positioned near a green double-headed arrow?",
+    "Is the axis label 'k' spelled correctly and positioned along the horizontal axis?",
+    "Are discrete Landau levels visually represented as distinct lines within the energy bands?",
+    "Is there a green double-headed arrow present in the diagram?",
+    "Does the diagram avoid placing discrete Landau levels in the forbidden energy gaps between the bands?",
+    "Is the band corresponding to E_{2,B}(k) visually highlighted (e.g., via background color or distinct line style) to distinguish it as the Isolated Flat Band?",
+    "Do the bands E_{1,B}(k), E_{3,B}(k), and E_{4,B}(k) exhibit curvature to visually represent their dispersive nature?",
+    "Are the four energy bands clearly separated from one another without being fused into a single shape?"
+  ]
+}

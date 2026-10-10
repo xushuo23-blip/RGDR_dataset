@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_109",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the autoinhibition and displacement activation of TCPTP via intrinsically disordered region (IDR) interactions. In the lower central region, the TCPTP catalytic domain is rendered as a gray globular structure with a yellow active site pocket and a blue surface patch labeled 'N-surface', where the magenta/purple flexible IDR tail of TCPTP wraps around itself in an autoinhibitory conformation, sterically occluding but not directly blocking the active site. Above the lipid bilayer, the Integrin α1β1 heterodimer is depicted with its transmembrane helices — blue for α1 and pink for β1 — embedded in the membrane, each extending a wavy cytoplasmic tail into the cytosol; these tails are shown approaching the TCPTP N-surface to competitively displace the autoinhibitory IDR tail. To the right, the EGFR dimer is illustrated as two cyan transmembrane proteins, each bearing two orange phosphotyrosine residues labeled 'P' on their intracellular tails near the membrane. The entire scene emphasizes the dynamic competition between the TCPTP’s own IDR tail and the integrin cytoplasmic tail for binding to the N-surface, which controls access to the catalytic site for dephosphorylation of EGFR. All key components are explicitly labeled: 'Integrin', 'α1', 'β1', 'EGFR', 'Inactive TCPTP', and 'P' for phosphotyrosine residues.",
+  "checklist": [
+    "Is the label 'N-surface' spelled correctly and associated with the blue surface patch on the TCPTP domain?",
+    "Is the label 'P' spelled correctly and associated with the orange phosphotyrosine residues?",
+    "Is the label 'Integrin' spelled correctly and associated with the Integrin heterodimer?",
+    "Is the label 'α1' spelled correctly and associated with the blue Integrin helix?",
+    "Is the label 'β1' spelled correctly and associated with the pink Integrin helix?",
+    "Is the label 'EGFR' spelled correctly and associated with the cyan EGFR dimer?",
+    "Is the label 'Inactive TCPTP' spelled correctly and associated with the TCPTP structure?",
+    "Is the TCPTP catalytic domain rendered as a gray globular structure?",
+    "Does the TCPTP catalytic domain feature a yellow active site pocket?",
+    "Does the TCPTP catalytic domain feature a blue surface patch?",
+    "Is the TCPTP IDR tail depicted as a magenta or purple flexible structure?",
+    "Is the Integrin α1 helix colored blue?",
+    "Is the Integrin β1 helix colored pink?",
+    "Is the EGFR dimer depicted as two cyan transmembrane proteins?",
+    "Are the phosphotyrosine residues depicted as orange elements on the EGFR intracellular tails?",
+    "Are the Integrin and EGFR structures clearly distinct and separated from each other without being fused?",
+    "Does the magenta/purple IDR tail wrap around the TCPTP domain to visually occlude the active site?",
+    "Are the Integrin cytoplasmic tails depicted extending towards the TCPTP N-surface?",
+    "Does the diagram maintain logical consistency by ensuring the transmembrane proteins (Integrin and EGFR) are anchored in the membrane rather than floating freely in the cytosol?"
+  ]
+}

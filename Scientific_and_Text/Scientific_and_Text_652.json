@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_652",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for probing SARS-CoV-2 RNA structure in infected cells. A purple spherical virus labeled 'SARS-CoV-2' contains its RNA genome; a black arrow indicates viral infection into a host cell. Inside the cytoplasm, 'Intracellular DMS-modified viral RNA' is shown with red 'Me' modifications on nucleotide bases, depicted via a magnified inset. Two downward arrows from the modified RNA point to 'Monkey Vero cells' and 'Human Huh7 cells', representing cross-species cellular probing using DMS-MaPseq.",
+  "checklist": [
+    "Is the label 'SARS-CoV-2' spelled correctly and associated with the purple spherical virus?",
+    "Is the label 'Intracellular DMS-modified viral RNA' spelled correctly and positioned inside the cytoplasm?",
+    "Is the label 'Me' spelled correctly and associated with the red modifications in the magnified inset?",
+    "Is the label 'Monkey Vero cells' spelled correctly and positioned near the end of a downward arrow?",
+    "Is the label 'Human Huh7 cells' spelled correctly and positioned near the end of a downward arrow?",
+    "Is the virus depicted as a purple spherical object?",
+    "Does the purple spherical virus visually contain a representation of its RNA genome?",
+    "Are the RNA modifications visually depicted as red elements on the nucleotide bases?",
+    "Is there a magnified inset displaying the details of the modified RNA?",
+    "Are the virus, the host cell, and the specific cell types (Vero/Huh7) depicted as distinct entities without fusing into an amorphous mass?",
+    "Is there a black arrow indicating the path of viral infection from the virus into the host cell?",
+    "Are there two downward arrows originating from the modified RNA and pointing towards the specific cell types?",
+    "Do the directional arrows clearly connect the source (virus/RNA) to their respective destinations without forming orphaned loops or pointing to unrelated empty space?"
+  ]
+}

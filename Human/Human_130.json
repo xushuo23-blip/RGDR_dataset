@@ -1,0 +1,14 @@
+{
+  "sample_id": "Human_130",
+  "category": "Human",
+  "prompt": "Mary Poppins, clad in her iconic ensemble of a flowing pink dress, white blouse, red belt, and matching hat adorned with a rose, gracefully dances under the enchanting glow of a full moon at Disneyland. Her elegant pose, with one arm extended and the other gently curved, exudes a sense of whimsical charm as she performs in the center of a grand courtyard. The scene is bathed in a magical ambiance created by warm street lamps lining the cobblestone path, casting soft, inviting light across the area. In the background, the silhouette of Disneyland’s fairytale architecture, featuring towering spires and turrets, adds a touch of wonder to the setting. A captivated audience, dressed in formal attire, surrounds her, their attention fixed on her every move, creating a lively yet reverent atmosphere. The interplay of natural and artificial lighting, combined with the timeless elegance of Mary Poppins’ costume and the fantastical backdrop, evokes a sense of enchantment and nostalgia, capturing the essence of a classic Disney moment. The overall composition, with its balanced arrangement of light, shadow, and movement, transforms the scene into a cinematic tableau that seamlessly blends reality with imagination.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Mary Poppins wears a flowing pink dress over a white blouse, a red belt, and a matching hat decorated with a rose.",
+    "Does the image satisfy the following visual requirement? She dances with one arm extended and the other curved.",
+    "Does the image satisfy the following visual requirement? The scene is set in a grand Disneyland-style courtyard beneath a full moon.",
+    "Does the image satisfy the following visual requirement? Warm street lamps line a cobblestone path.",
+    "Does the image satisfy the following visual requirement? Fairy-tale spires and turrets appear in the background.",
+    "Does the image satisfy the following visual requirement? Formally dressed spectators surround and watch the performer.",
+    "Does the image satisfy the following visual requirement? Warm lamplight and moonlight create a cinematic nighttime atmosphere."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_104",
+  "category": "Open",
+  "prompt": "Black swallowtail butterfly perched gracefully on a vibrant yellow flower, its wings displaying intricate patterns of black, white, and blue against a blurred backdrop of green foliage and additional blooms.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A black swallowtail butterfly perches on a yellow flower.",
+    "Does the image satisfy the following visual requirement? Its wings show intricate black, white, and blue patterns.",
+    "Does the image satisfy the following visual requirement? Green foliage and additional flowers form a blurred backdrop."
+  ]
+}

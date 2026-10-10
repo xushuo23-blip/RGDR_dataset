@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_785",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Auger recombination pathways for X−, X+, and XX in quantum dots, with three side-by-side panels labeled 'X−', 'X+', and 'XX'. Each panel shows two horizontal energy bands with red circles (electrons) and blue circles (holes). The X− panel depicts an electron-hole recombination (black arrow) and electron promotion (red upward arrow), labeled 'X− pathway' in red text. The X+ panel shows electron-hole recombination (black arrow) and hole promotion (blue downward arrow), labeled 'X+ pathway' in blue text. The XX panel combines both pathways with corresponding arrows and labels. At the bottom, the equation 'k_Auger,XX = 2(k_Auger,X− + k_Auger,X+)' is rendered in black text.",
+  "checklist": [
+    "Is the label 'X−' spelled correctly and positioned near the first panel?",
+    "Is the label 'X+' spelled correctly and positioned near the second panel?",
+    "Is the label 'XX' spelled correctly and positioned near the third panel?",
+    "Is the text 'X− pathway' spelled correctly and positioned associated with the X− panel?",
+    "Is the text 'X+ pathway' spelled correctly and positioned associated with the X+ panel?",
+    "Is the equation 'k_Auger,XX = 2(k_Auger,X− + k_Auger,X+)' spelled correctly and positioned at the bottom of the diagram?",
+    "Are there three side-by-side panels, each containing two horizontal energy bands?",
+    "Are electrons depicted as red circles and holes depicted as blue circles within the energy bands?",
+    "Does the X− panel visually depict a black arrow for electron-hole recombination and a red upward arrow for electron promotion?",
+    "Does the X+ panel visually depict a black arrow for electron-hole recombination and a blue downward arrow for hole promotion?",
+    "Does the XX panel visually combine the mechanisms by showing both the red upward and blue downward promotion arrows?",
+    "Do the directional arrows (black, red, blue) clearly originate from and terminate at specific particles or bands, avoiding floating start or end points?",
+    "Are the energy bands depicted as stable, parallel horizontal structures without impossible crossings or chaotic merging?"
+  ]
+}

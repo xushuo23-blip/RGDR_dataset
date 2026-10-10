@@ -1,0 +1,13 @@
+{
+  "sample_id": "Open_297",
+  "category": "Open",
+  "prompt": "Sleek skyscrapers soar into the clear blue sky, their mirrored facades gleaming with reflections of sunlight and the surrounding cityscape. Each building is adorned with lush, cascading green canopies that spill over balconies and terraces, creating a striking blend of urban architecture and natural beauty. These vertical forests stand as living embodiments of sustainable design, where mirrored glass panels and dense foliage intertwine in a seamless, fractal-like pattern. The buildings rise majestically against a backdrop of a sprawling city, hinting at a future where nature and technology coexist harmoniously. Below, a dense expanse of trees and winding pathways connect the structures, while the distant skyline reveals a mix of traditional and modern architecture, suggesting a vibrant metropolis in transition. The overall composition conveys a sense of hope and serenity, showcasing the infinite possibilities of integrating greenery into urban environments and reimagining the relationship between humanity and the natural world.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Sleek skyscrapers rise beneath a clear blue sky with mirrored facades reflecting sunlight and city surroundings.",
+    "Does the image satisfy the following visual requirement? Dense green foliage cascades over the buildings' balconies and terraces.",
+    "Does the image satisfy the following visual requirement? Glass panels and greenery form an interwoven, fractal-like architectural pattern.",
+    "Does the image satisfy the following visual requirement? Dense trees and winding paths connect the buildings at ground level.",
+    "Does the image satisfy the following visual requirement? A sprawling distant skyline mixes traditional and modern architecture.",
+    "Does the image satisfy the following visual requirement? The overall green-city composition conveys a serene, hopeful atmosphere."
+  ]
+}

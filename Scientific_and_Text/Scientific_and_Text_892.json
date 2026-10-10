@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_892",
+  "category": "Scientific & Text",
+  "prompt": "PlayStation 2 game cover featuring Castlevania: Lament of Innocence, showcasing a character in a dark outfit with a red cape against a haunting backdrop, with the Konami logo at the bottom.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A PlayStation 2 game cover displays Castlevania: Lament of Innocence.",
+    "Does the image satisfy the following visual requirement? Artwork shows a character in dark clothing with a red cape against a haunting background.",
+    "Does the image satisfy the following visual requirement? A Konami logo appears at the bottom."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_050",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, two side-by-side panels illustrate the force dynamics of a fruit fly model standing on an inclined surface. The top panel, explicitly labeled as 'Without adhesion', depicts a semi-transparent 3D anatomical model of a fruit fly with segmented body and visible legs contacting the incline. From one leg-foot contact point, a blue downward vector labeled 'f_weight' represents gravity. This force is decomposed into a black normal component 'f_contact^⊥' and a grey tangential component 'f_contact^∥'. A red triangular region labeled 'friction cone' is centered at the contact origin, and the black contact force vector 'f_contact' terminates precisely at its boundary, indicating the system is at the limit of static friction. The bottom panel, explicitly labeled as 'With adhesion', shows the identical fly model and incline. Here, a green vector labeled 'f_adhesion' points normal to the surface away from the fly, originating from the same contact point. The resulting 'f_contact' vector is visibly longer and shifted; its new 'f_contact^⊥' component is larger than in the top panel, while the 'f_contact^∥' remains unchanged. The tip of the 'f_contact' vector now lies deeper inside the identically sized and oriented red 'friction cone', visually demonstrating an increased margin for slip resistance. The consistent use of color-coded vectors (blue for weight, green for adhesion, black/grey for contact components) and the fixed friction cone across both panels clearly visualize the causal process: adhesion actuation increases the normal force, altering the force balance to prevent slip under gravity, as governed by the Coulomb friction model.",
+  "checklist": [
+    "Is the label 'Without adhesion' spelled correctly and positioned near the top panel?",
+    "Is the label 'f_weight' spelled correctly and associated with the blue downward vector?",
+    "Is the label 'f_contact^⊥' spelled correctly and associated with the black normal component vector?",
+    "Is the label 'f_contact^∥' spelled correctly and associated with the grey tangential component vector?",
+    "Is the label 'friction cone' spelled correctly and associated with the red triangular region?",
+    "Is the label 'f_contact' spelled correctly and associated with the black contact force vector?",
+    "Is the label 'With adhesion' spelled correctly and positioned near the bottom panel?",
+    "Is the label 'f_adhesion' spelled correctly and associated with the green vector in the bottom panel?",
+    "In the top panel, does the black contact force vector terminate precisely at the boundary of the red friction cone?",
+    "In the bottom panel, does the green adhesion vector point normal to the surface and away from the fly?",
+    "Are the force vectors free of physically impossible orientations (e.g., gravity pointing upwards or normal force pointing into the surface)?",
+    "Are there two side-by-side panels illustrating the diagram?",
+    "Is the fruit fly depicted as a semi-transparent 3D anatomical model with a segmented body?",
+    "Is the fruit fly model positioned standing on an inclined surface?",
+    "Are the vectors color-coded consistently (blue for weight, green for adhesion, black/grey for contact components)?",
+    "Is the fruit fly model structurally coherent, with legs clearly attached and not fused into the surface or body?",
+    "Is the normal component of the contact force visibly larger in the bottom panel compared to the top panel?",
+    "Is the tip of the contact force vector positioned deeper inside the friction cone in the bottom panel compared to the top panel?",
+    "Is the 'Without adhesion' panel strictly free of the green adhesion vector, ensuring the process flow is respected?"
+  ]
+}

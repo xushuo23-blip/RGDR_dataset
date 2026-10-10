@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_360",
+  "category": "Open",
+  "prompt": "A top-down, minimalist photo of a clear glass of water on a solid white table. A single, perfect ripple expands from the center. The focus is on the purity of the elements—water, glass, and light—and the simple, elegant geometry of the circle. The image is clean, bright, and conveys a sense of calm and clarity.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A top-down view shows a clear glass of water on a white table.",
+    "Does the image satisfy the following visual requirement? A single circular ripple expands from the water's center.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The photograph is minimalist, clean, bright, calm, and clear."
+  ]
+}

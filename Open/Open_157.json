@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_157",
+  "category": "Open",
+  "prompt": "A serene view of the West Fork of Oak Creek Canyon, showcasing a tranquil river flowing through a picturesque landscape with vibrant autumn foliage and towering red rock formations.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The West Fork of Oak Creek Canyon is depicted.",
+    "Does the image satisfy the following visual requirement? A tranquil river flows amid autumn foliage.",
+    "Does the image satisfy the following visual requirement? Tall red rock formations surround the river."
+  ]
+}

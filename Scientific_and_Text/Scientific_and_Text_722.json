@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_722",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a minimalist, flat-color style with clean black lines and distinct circular nodes against a pale mint-green background. At the top center, a purple circle labeled 'Somitic Progenitor' bifurcates via two directional arrows: the left arrow labeled 'Retinoic Acid Inverse Agonist' leads to a red circle labeled 'Fibrocartilage', and the right arrow labeled 'Retinoic Acid Agonist' leads to a blue circle labeled 'Tendon'. This illustrates the Retinoic Acid Signaling Pathway as a Fate Switch Regulation mechanism within Directed Differentiation, where Cell Fate Specification is achieved through Signaling Pathway Manipulation.",
+  "checklist": [
+    "Is the label 'Somitic Progenitor' spelled correctly and positioned near the top center purple circle?",
+    "Is the label 'Retinoic Acid Inverse Agonist' spelled correctly and positioned near the left arrow?",
+    "Is the label 'Fibrocartilage' spelled correctly and positioned near the red circle?",
+    "Is the label 'Retinoic Acid Agonist' spelled correctly and positioned near the right arrow?",
+    "Is the label 'Tendon' spelled correctly and positioned near the blue circle?",
+    "Does the diagram visually depict the 'Retinoic Acid Agonist' path connecting specifically to the blue circle (Tendon)?",
+    "Does the diagram visually depict the 'Retinoic Acid Inverse Agonist' path connecting specifically to the red circle (Fibrocartilage)?",
+    "Is the diagram free of logical contradictions, ensuring the agonist and inverse agonist paths do not cross or lead to the incorrect outcome nodes?",
+    "Is the starting node (Somitic Progenitor) visually represented as a purple circle at the top center?",
+    "Does the process flow bifurcate via exactly two directional arrows originating from the central progenitor node?",
+    "Is the 'Fibrocartilage' outcome node visually represented as a red circle?",
+    "Is the 'Tendon' outcome node visually represented as a blue circle?",
+    "Is the background of the diagram rendered in a pale mint-green color?",
+    "Is the flow strictly unidirectional from the progenitor to the outcomes without any circular loops or arrows pointing back to the start?"
+  ]
+}

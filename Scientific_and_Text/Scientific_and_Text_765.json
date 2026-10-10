@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_765",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the symbiotic cardiac pacemaker system, showing [Symbiotic system boundary] enclosing the [Power management unit (PMU)] with internal blocks labeled 'Bridge rectifier', 'Capacitor', and 'Reed switch', connected to [iTENG] and [Pacemaker unit]; [Energy harvesting cycle] visualized as a circular flow: [Heart] → [Mechanical motion] → [iTENG] → [Capacitor] → [Pacemaker unit] → [Electrical pulse] → [Heart]; [Wireless activation sequence] indicated by the [Reed switch] gating power delivery; [Cardiac pacing feedback loop] completed by the return of mechanical motion from the heart; [Energy harvesting threshold] implied by unidirectional energy flow into the PMU; [Pacing energy requirement] represented by the minimum energy needed to trigger the [Electrical pulse].",
+  "checklist": [
+    "Is the label 'Power management unit (PMU)' spelled correctly and associated with the enclosing boundary?",
+    "Is the label 'Bridge rectifier' spelled correctly and positioned inside the Power management unit (PMU) boundary?",
+    "Is the label 'Capacitor' spelled correctly and positioned inside the Power management unit (PMU) boundary?",
+    "Is the label 'Reed switch' spelled correctly and positioned inside the Power management unit (PMU) boundary?",
+    "Is the label 'iTENG' spelled correctly and associated with the input component?",
+    "Is the label 'Pacemaker unit' spelled correctly and associated with the output component?",
+    "Is the label 'Heart' spelled correctly?",
+    "Is the label 'Mechanical motion' spelled correctly?",
+    "Is the label 'Electrical pulse' spelled correctly?",
+    "Is there a visual boundary (such as a box or dashed line) that encloses the internal components (rectifier, capacitor, switch)?",
+    "Is the energy flow depicted as unidirectional from the iTENG into the Power Management Unit components?",
+    "Is the Pacemaker unit depicted as receiving a direct connection from the Capacitor?",
+    "Are the electronic components connected in a logical circuit sequence without any components floating in isolation or defying basic circuit topology?",
+    "Is the overall system visualized as a closed-loop cycle starting and ending with the Heart?",
+    "Is there a directional indicator (arrow) showing flow from the Heart to the iTENG?",
+    "Is the Reed switch positioned visually between the energy storage (Capacitor) and the Pacemaker unit to represent a gating function?",
+    "Is there a directional indicator (arrow) showing flow from the Pacemaker unit back to the Heart?",
+    "Do all directional flow arrows have valid start and end points within the cycle, avoiding any orphaned arrows pointing to empty space?"
+  ]
+}

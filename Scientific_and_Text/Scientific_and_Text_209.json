@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_209",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Solid Phase Molecular Self-Assembly (SPMSA) of PLL-OL. On the left, disordered blue polymer chains of PLL aggregate into spherical vesicles in aqueous suspension, depicted as multi-layered blue spheres with hollow centers; these are explicitly labeled as 'No CPL' with a red cross, indicating non-chiral emission. The vesicle structure is shown with embedded grey OL molecules forming bilayers, arranged radially within the sphere. A curved red arrow points from random PLL coils to the vesicle, signifying vesicle formation. At center, a process box labeled 'Solid Phase Molecular Self-Assembly' connects the initial state to the final product via an orange downward arrow representing mechanical compression — visualized as two grey plates pressing a granular precipitate into a layered solid. To the right, the resulting lamellar mesophase consists of stacked, parallel blue layers of aligned PLL chains intercalated with grey OL bilayers; the PLL chains are shown folded into extended, straight conformations along the OL interfaces. This ordered supramolecular film emits circularly polarized luminescence, marked with a green check and labeled 'CTE-CPL', accompanied by wavy light emission symbols. Below, molecular structures of PLL and OL are explicitly rendered: PLL as a repeating unit with amine and carbonyl groups, and OL as a grey amphiphile with carboxylate head and hydrocarbon tail. All key structural transitions and functional outcomes are visually annotated with directional arrows, labels, and symbolic indicators for emission state.",
+  "checklist": [
+    "Is the label 'No CPL' spelled correctly and associated with the spherical vesicles on the left?",
+    "Is the text 'Solid Phase Molecular Self-Assembly' spelled correctly and located in the central process box?",
+    "Is the label 'CTE-CPL' spelled correctly and associated with the ordered supramolecular film on the right?",
+    "Are the PLL chains depicted as blue polymer structures?",
+    "Does the molecular structure rendering of PLL below explicitly show amine and carbonyl groups?",
+    "Are the OL molecules depicted as grey structures forming bilayers?",
+    "Does the molecular structure rendering of OL below show a carboxylate head and hydrocarbon tail?",
+    "Are the vesicles depicted as multi-layered blue spheres with hollow centers?",
+    "Is a red cross visually depicted near the vesicles to indicate non-chiral emission?",
+    "Is the lamellar mesophase visualized as stacked, parallel blue layers?",
+    "Are the disordered PLL coils on the left clearly distinct from the ordered lamellar layers on the right, without being fused into a single undefined mass?",
+    "Is there a curved red arrow pointing from the random PLL coils to the vesicle structure?",
+    "Is there an orange downward arrow visually representing the mechanical compression step?",
+    "Are two grey plates depicted pressing a granular precipitate in the center?",
+    "Are the PLL chains in the final stage shown folded into extended, straight conformations along the OL interfaces?",
+    "Are wavy light emission symbols and a green check mark visually associated with the final product on the right?",
+    "Does the diagram maintain a logical left-to-right flow from disordered coils to ordered film without hallucinated reverse arrows or unconnected loops?"
+  ]
+}

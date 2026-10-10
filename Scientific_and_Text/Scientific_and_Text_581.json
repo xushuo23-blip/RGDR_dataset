@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_581",
+  "category": "Scientific & Text",
+  "prompt": "Schematic energy diagram of the in-gap defect levels within the h-BN/WS2/h-BN heterojunction, showing Spin-up electrons occupying two In-gap defect levels in a Triplet ground state, with 0.045 eV level splitting labeled between them. Vertical axis labeled 'Energy relative to the vacuum (eV)' with tick marks at -3.5, -4.0, -4.5, -5.0, -5.5, and -6.0 eV; orange valence band from -3.5 to -4.0 eV and blue conduction band from -6.0 to -5.5 eV.",
+  "checklist": [
+    "Is the text '0.045 eV' spelled correctly and positioned near the level splitting?",
+    "Is the text 'Energy relative to the vacuum (eV)' spelled correctly and positioned along the vertical axis?",
+    "Are the numerical labels '-3.5', '-4.0', '-4.5', '-5.0', '-5.5', and '-6.0' spelled correctly and positioned near the corresponding tick marks on the vertical axis?",
+    "Are the spin-up electrons visually represented as upward-pointing arrows?",
+    "Is the level splitting visually indicated by a spatial gap or bracket between the two occupied energy levels?",
+    "Does the diagram maintain logical consistency by ensuring the defect levels are strictly located within the gap, not overlapping with the valence or conduction bands?",
+    "Are there exactly two discrete horizontal lines representing the in-gap defect levels?",
+    "Is the valence band depicted as an orange region positioned roughly between -3.5 and -4.0 eV?",
+    "Is the conduction band depicted as a blue region positioned roughly between -6.0 and -5.5 eV?",
+    "Are the valence band, conduction band, and defect levels clearly distinct and separated, without fusing into a single continuous block?"
+  ]
+}

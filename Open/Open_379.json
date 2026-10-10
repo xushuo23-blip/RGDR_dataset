@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_379",
+  "category": "Open",
+  "prompt": "A detailed macro image focusing on the crystalline structure of sugar granules sprinkled on a ripe, red strawberry. The facets of each sugar crystal should catch the light, creating a sparkling effect. The texture of the strawberry's skin and the tiny seeds are in sharp focus, with a very shallow depth of field blurring the rest of the fruit.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Sugar crystals are sprinkled on a ripe red strawberry.",
+    "Does the image satisfy the following visual requirement? Their facets catch the light and sparkle.",
+    "Does the image satisfy the following visual requirement? Strawberry skin texture and tiny seeds are sharply focused.",
+    "Does the image satisfy the following visual requirement? A very shallow depth of field blurs the remaining fruit.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses detailed macro photography."
+  ]
+}

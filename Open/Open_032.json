@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_032",
+  "category": "Open",
+  "prompt": "Radiant stars pierce the darkness, casting a celestial glow that whispers of divine serenity and eternal hope, inviting contemplation within the sacred embrace of stained glass.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Stained glass depicts radiant stars glowing against darkness.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image evokes sacred serenity, hope, and contemplation."
+  ]
+}

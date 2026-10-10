@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_120",
+  "category": "Human",
+  "prompt": "Children stand in awe as they launch a kite made of blazing, frozen lightning, its tail crackling with forks of electricity and scattering sparks like stardust against a sky awash in iridescent auroras and oil-slick gradients.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Children launch a kite made of blazing, frozen lightning.",
+    "Does the image satisfy the following visual requirement? Its tail forks with electricity and scatters sparks.",
+    "Does the image satisfy the following visual requirement? Iridescent auroras and oil-slick color gradients fill the sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The children appear awestruck."
+  ]
+}

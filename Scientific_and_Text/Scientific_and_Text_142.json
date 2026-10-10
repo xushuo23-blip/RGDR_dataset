@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_142",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the complex frequency plane, explicitly labeled with horizontal axis ω_r (real frequency) and vertical axis ω_i (imaginary frequency), intersecting at origin to define stability boundary. A purple circle (o) representing a transfer function zero is positioned in the lower half-plane at coordinates (ω_r,z, ω_i,z), connected via dashed purple lines to a point on the real frequency axis to form angle ∠z. A red cross (x) representing a transfer function pole is located in the upper half-plane at (ω_r,p, ω_i,p), connected via dashed red lines to the same real-axis point to form angle ∠p — this placement visually violates the stability constraint by placing the pole above ω_i = 0, indicating upper half-plane instability. The geometric construction of angles ∠z and ∠p from the real-frequency point implies causality requirement for physical realizability. The paired arrangement of one zero and one pole illustrates the pole-zero pair condition defining system response. All key elements are explicitly labeled: 'ω_r', 'ω_i', '(ω_r,z, ω_i,z)', '(ω_r,p, ω_i,p)', '∠z', '∠p', and the subplot identifier '(a)'.",
+  "checklist": [
+    "Is the label 'ω_r' spelled correctly and positioned near the horizontal axis?",
+    "Is the label 'ω_i' spelled correctly and positioned near the vertical axis?",
+    "Is the label '(ω_r,z, ω_i,z)' spelled correctly and positioned near the purple circle?",
+    "Is the label '(ω_r,p, ω_i,p)' spelled correctly and positioned near the red cross?",
+    "Is the label '∠z' spelled correctly and positioned near the angle formed by the zero's connection?",
+    "Is the label '∠p' spelled correctly and positioned near the angle formed by the pole's connection?",
+    "Is the label '(a)' spelled correctly?",
+    "Is the complex frequency plane depicted with a horizontal axis and a vertical axis intersecting at an origin?",
+    "Is the transfer function zero visually represented as a purple circle (o)?",
+    "Is the purple circle positioned in the lower half-plane (below the horizontal axis)?",
+    "Are there dashed purple lines connecting the purple circle to a point on the real frequency axis?",
+    "Is the transfer function pole visually represented as a red cross (x)?",
+    "Is the red cross positioned in the upper half-plane (above the horizontal axis)?",
+    "Are there dashed red lines connecting the red cross to the real frequency axis?",
+    "Are the purple circle and red cross depicted as distinct, separate objects without being fused or overlapping?",
+    "Do the dashed lines from both the zero and the pole converge to the same point on the real frequency axis to satisfy the geometric construction of the angles?",
+    "Does the diagram avoid logical contradictions such as the real and imaginary axes being parallel instead of perpendicular?"
+  ]
+}

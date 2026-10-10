@@ -1,0 +1,22 @@
+{
+  "sample_id": "Human_147",
+  "category": "Human",
+  "prompt": "Football players exuberantly celebrate their triumph at the Camellia Bowl, proudly displaying their championship status by holding a white sign emblazoned with \"CAMELLIA BOWL CHAMPS\" in bold maroon letters, accented by a green stitched design. Dressed in matching navy blue uniforms adorned with gold numbering and detailing, including visible jersey numbers such as 42, 3, 11, and 16, the team stands in a tightly-knit group formation on a grassy football field, their camaraderie and joy palpable through broad smiles and confident poses. The backdrop reveals a cloudy sky and distant stadium structures, situating the celebration within the context of a post-game event. The composition emphasizes unity and achievement, with each player contributing to the collective display of pride and accomplishment, capturing the essence of teamwork and victory in a vivid, photorealistic style.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Football players are celebrating together.",
+    "Does the image satisfy the following visual requirement? The players hold a white sign in front of the group.",
+    "Does the image satisfy the following visual requirement? The sign displays the legible text \"CAMELLIA BOWL CHAMPS\".",
+    "Does the image satisfy the following visual requirement? The lettering on the sign is bold maroon.",
+    "Does the image satisfy the following visual requirement? A green stitched design accents the sign.",
+    "Does the image satisfy the following visual requirement? The players wear matching navy blue uniforms with gold numbering and detailing.",
+    "Does the image satisfy the following visual requirement? The visible jersey numbers include 42.",
+    "Does the image satisfy the following visual requirement? The visible jersey numbers include 3.",
+    "Does the image satisfy the following visual requirement? The visible jersey numbers include 11.",
+    "Does the image satisfy the following visual requirement? The visible jersey numbers include 16.",
+    "Does the image satisfy the following visual requirement? The players stand in a tightly grouped formation on a grassy football field.",
+    "Does the image satisfy the following visual requirement? The players display broad smiles and confident celebratory poses.",
+    "Does the image satisfy the following visual requirement? A cloudy sky is visible in the background.",
+    "Does the image satisfy the following visual requirement? Distant stadium structures are visible behind the team.",
+    "Does the image satisfy the following visual requirement? The image has a vivid, photorealistic appearance."
+  ]
+}

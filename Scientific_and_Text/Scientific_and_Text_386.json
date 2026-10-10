@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_386",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for separating Salmonella-infected and bystander HeLa cells at 20 hours post-infection. At the top, a red oval explicitly labeled as 'Salmonella infection 20hpi' initiates the process, with a downward-pointing red arrow directing flow to a funnel labeled 'FACS sorting'. Inside the funnel, a mixture of white circles (representing GFP- cells) and green circles (representing GFP+ cells) are shown being actively separated. To the right of the funnel, the unsorted total cell population is labeled 'unsorted cells total'. From the base of the funnel, two diverging gray channels emerge: the left channel contains only white circles and is labeled 'GFP- cells bystander'; the right channel contains only green circles and is labeled 'GFP+ cells Salmonella positive'. The spatial top-to-bottom arrangement visually enforces a strict linear sequence: infection → collection → sorting → population separation. The binary color-coding (green for infected, white for uninfected) and explicit text labels constrain interpretation to a paracrine signaling model, where molecular changes observed in both streams must originate from a common upstream trigger — the Salmonella-infected state — rather than being cell-autonomous.",
+  "checklist": [
+    "Is the label 'Salmonella infection 20hpi' spelled correctly and associated with the red oval at the top?",
+    "Is the label 'FACS sorting' spelled correctly and associated with the funnel?",
+    "Is the label 'unsorted cells total' spelled correctly and positioned to the right of the funnel?",
+    "Is the label 'GFP- cells bystander' spelled correctly and associated with the left channel?",
+    "Is the label 'GFP+ cells Salmonella positive' spelled correctly and associated with the right channel?",
+    "Is there a red oval depicted at the top of the diagram?",
+    "Is there a downward-pointing red arrow directing flow from the top oval to the funnel?",
+    "Does the funnel visually contain a mixture of both white and green circles?",
+    "Are there two diverging gray channels emerging from the base of the funnel?",
+    "Does the diagram maintain a strict top-to-bottom flow without any arrows pointing upwards or creating circular loops?",
+    "Does the left channel contain exclusively white circles to represent the GFP- population?",
+    "Does the right channel contain exclusively green circles to represent the GFP+ population?",
+    "Is the visual logic of separation strictly maintained, ensuring no green circles appear in the white-circle channel and no white circles appear in the green-circle channel?"
+  ]
+}

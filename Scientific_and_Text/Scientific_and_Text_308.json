@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_308",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the photocatalytic selective oxidation of methane to ethanol over CTF-1 under humidified air, explicitly labeled as 'CTF-1' at the top center. The process begins with photon absorption (labeled 'hv') by CTF-1, generating spatially separated photogenerated holes (H⁺) and electrons (e⁻), shown as a curved arrow splitting from CTF-1 to H⁺ + e⁻ on the left. Water activation follows: H₂¹⁸O reacts with CTF-1 to form ¹⁸OH*/CTF-1, indicated by a downward arrow from H₂¹⁸O to ¹⁸OH*/CTF-1. Methane activation occurs next: ¹³CH₄ is converted to ¹³CH₃*/CTF-1 via reaction with ¹⁸OH*/CTF-1, visualized by a rightward green arrow connecting them. Methyl radicals couple to form ethane: ¹³CH₃*/CTF-1 transforms into ¹³C₂H₆/CTF-1, shown by a downward arrow. Ethanol formation proceeds via oxidation of ethane: ¹³C₂H₆/CTF-1 reacts with ¹⁶O₂ (explicitly labeled as '¹⁶O₂ + H⁺ + e⁻' in the lower right) to yield ¹³C₂H₅¹⁶OH, depicted by a downward arrow ending at the final product. A parallel branch shows alternative oxidation: ¹³CH₃*/CTF-1 can also react with ¹⁸OH*/CTF-1 to form ¹³CH₃¹⁸OH/CTF-1, which further oxidizes to ¹³C¹⁸O₂ via ¹⁸OH*/CTF-1 (green upward arrow). Oxygen source specificity is visually enforced: ethanol’s oxygen derives from ¹⁶O₂ (indicated by the green arrow from ¹⁶O₂ to ¹³C₂H₅¹⁶OH), while CO₂’s oxygen originates from H₂¹⁸O (via ¹⁸OH*, shown by green arrows leading to ¹³C¹⁸O₂). Isotope conservation is maintained throughout: all ¹³C atoms trace from ¹³CH₄ to ¹³C₂H₆ to ¹³C₂H₅¹⁶OH or ¹³C¹⁸O₂; ¹⁸O atoms appear only in products derived from H₂¹⁸O (¹³C¹⁸O₂, ¹³CH₃¹⁸OH/CTF-1), never in ethanol. Radical coupling preference is shown by the direct arrow from ¹³CH₃* to ¹³C₂H₆, bypassing methanol formation. Charge separation is depicted as the initiating step, with H⁺ and e⁻ shown diverging after hv absorption. All intermediates and products are explicitly labeled with isotopic notation (e.g., ¹³C₂H₅¹⁶OH, ¹³C¹⁸O₂) to validate isotopic tracing.",
+  "checklist": [
+    "Is the label 'CTF-1' spelled correctly and positioned at the top center?",
+    "Is the label 'hv' spelled correctly?",
+    "Is the label 'H⁺ + e⁻' spelled correctly and positioned on the left?",
+    "Is the label 'H₂¹⁸O' spelled correctly?",
+    "Is the label '¹⁸OH*/CTF-1' spelled correctly?",
+    "Is the label '¹³CH₄' spelled correctly?",
+    "Is the label '¹³CH₃*/CTF-1' spelled correctly?",
+    "Is the label '¹³C₂H₆/CTF-1' spelled correctly?",
+    "Is the label '¹⁶O₂ + H⁺ + e⁻' spelled correctly and positioned in the lower right?",
+    "Is the label '¹³C₂H₅¹⁶OH' spelled correctly?",
+    "Is the label '¹³CH₃¹⁸OH/CTF-1' spelled correctly?",
+    "Is the label '¹³C¹⁸O₂' spelled correctly?",
+    "Is the charge separation depicted as a curved arrow splitting from the central structure to the separated charges?",
+    "Is the radical coupling preference shown by a direct arrow connecting the methyl radical intermediate to the ethane intermediate?",
+    "Is the oxygen source for ethanol visually linked to the oxygen molecule reactant via a green arrow?",
+    "Is the oxygen source for CO₂ visually linked to the water-derived hydroxyl species via green arrows?",
+    "Are the chemical structures and connections free of impossible states, such as pentavalent carbons or disconnected floating atoms?",
+    "Is the initial step of photon absorption shown leading into the charge separation event?",
+    "Is there a downward arrow indicating the transition from water activation to the hydroxyl radical intermediate?",
+    "Is the conversion of methane to methyl radicals visualized by a rightward green arrow?",
+    "Is the transformation of the methyl radical intermediate to the ethane intermediate shown by a downward arrow?",
+    "Is the final step of ethanol formation depicted by a downward arrow originating from the ethane intermediate?",
+    "Is the parallel branch for alternative oxidation shown with a green upward arrow leading to the CO₂ product?",
+    "Does the diagram flow strictly follow the described pathways without hallucinated loops or 'ghost' steps not mentioned in the prompt?"
+  ]
+}

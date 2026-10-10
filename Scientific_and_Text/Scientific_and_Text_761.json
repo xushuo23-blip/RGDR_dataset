@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_761",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the visualization depicts SEI-like layer formation during the charging process. The left panel shows TES+ labeled 'TES+ = (CH3CH2)3S+' near the lithium electrode with a blue arrow labeled 'Charge' indicating temporal progression to the right panel. In the right panel, electron transfer from the lithium electrode to TES+ is shown via a red arrow labeled 'e', initiating reductive ethyl detaching that produces DES and C2H5 radical, both embedded in the yellow porous SEI-like layer. Ion conduction across the SEI-like layer is represented by a red arrow labeled 'Li+'. At the carbon cathode, I− reacts to form I3−, Li2O2, and O2.",
+  "checklist": [
+    "Is the label 'TES+ = (CH3CH2)3S+' spelled correctly and positioned near the lithium electrode in the left panel?",
+    "Is the label 'Charge' spelled correctly and positioned on the arrow connecting the left and right panels?",
+    "Is the label 'e' spelled correctly and positioned on the arrow in the right panel?",
+    "Is the label 'Li+' spelled correctly and positioned on the arrow crossing the layer in the right panel?",
+    "Is there a red arrow pointing from the lithium electrode to the TES+ species in the right panel?",
+    "Is there a red arrow visually representing ion conduction crossing the yellow SEI-like layer?",
+    "Does the electron transfer arrow originate correctly from the lithium electrode, avoiding impossible states like originating from the electrolyte or cathode?",
+    "Is there a blue arrow connecting the left panel to the right panel to indicate temporal progression?",
+    "Is a yellow porous layer depicted on the lithium electrode surface in the right panel?",
+    "Are DES and C2H5 species visually embedded within the yellow porous layer?",
+    "Does the diagram depict the process flow strictly from left to right without hallucinated 'ghost' steps or undefined intermediate panels?"
+  ]
+}

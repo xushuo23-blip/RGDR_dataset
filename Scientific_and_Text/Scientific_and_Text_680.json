@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_680",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, [Rac-pHpgpTs] labeled 'Rac-pHpgpTs' in pink text, [L-PMPA polymer], [Needle-like crystals], [Fan-shaped crystal aggregates], illustrating [Crystallization from racemic solution], [Additive-mediated morphological control], and [Enantiomer-specific oriented attachment]; include labels 'Rac-pHpgpTs', 'SO3-', 'H3N+', and 'COOH'.",
+  "checklist": [
+    "Is the label 'Rac-pHpgpTs' spelled correctly and associated with the Rac-pHpgpTs structure?",
+    "Is the label 'SO3-' spelled correctly and associated with the chemical structure?",
+    "Is the label 'H3N+' spelled correctly and associated with the chemical structure?",
+    "Is the label 'COOH' spelled correctly and associated with the chemical structure?",
+    "Is the Rac-pHpgpTs depicted as a chemical structure?",
+    "Is the L-PMPA polymer depicted as a chemical structure with repeating units?",
+    "Are the needle-like crystals depicted as thin, elongated rods?",
+    "Are the fan-shaped crystal aggregates depicted as broad, curved structures resembling an open fan?",
+    "Are the distinct crystal morphologies (needle-like and fan-shaped) clearly separated without being fused into a single amorphous mass?",
+    "Is there a visual indication (e.g., arrows) showing the transition from a solution phase to solid crystal forms?",
+    "Is there a visual link connecting the L-PMPA polymer to the crystallization process or solution?",
+    "Are there visual indicators (such as arrows or stacking patterns) suggesting directional growth or assembly within the fan-shaped aggregates?",
+    "Do all directional indicators (arrows) in the diagram have clear start and end points, avoiding orphaned loops?"
+  ]
+}

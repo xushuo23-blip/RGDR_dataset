@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_375",
+  "category": "Open",
+  "prompt": "An aerial photograph of vast tulip fields in the Netherlands. Perfectly straight rows of vibrant red, yellow, and purple tulips create a stunning geometric patchwork quilt across the landscape. A small, traditional windmill is visible in the distance, adding a sense of scale.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An aerial view shows extensive Dutch tulip fields.",
+    "Does the image satisfy the following visual requirement? Straight rows of red, yellow, and purple tulips form a geometric patchwork.",
+    "Does the image satisfy the following visual requirement? A small traditional windmill appears in the distance.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses vivid aerial photography."
+  ]
+}

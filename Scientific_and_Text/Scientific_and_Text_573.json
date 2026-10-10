@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_573",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the geometric metrics used to quantify lumen morphology in MDCK spheroids. On the left, a circular MDCK spheroid is depicted as a ring of gray wedge-shaped cells surrounding a central irregularly shaped lumen filled with purple. The lumen is outlined with a dashed purple line and explicitly labeled 'lumen'. A black arrow points from the center of the lumen to its boundary, labeled 'r_lumen', representing the lumen radius. Another black arrow spans radially across one cell from the apical surface (inner edge) to the basal surface (outer edge), labeled 'mean cell width' within a gray rectangular box. To the right, the formula for 'normalized lumen radius' is displayed as a fraction: the numerator is a purple box containing 'r_lumen', and the denominator is a gray box containing 'mean cell width'. Below this, solidity is defined by two shapes: on the left, an irregular purple shape labeled 'area' represents the actual lumen contour; on the right, a gray convex hull enclosing it is labeled 'convex area'. The formula 'solidity = area / convex area' is shown next to these shapes, with 'solidity' written in bold text.",
+  "checklist": [
+    "Is the label 'lumen' spelled correctly and positioned near the central irregular shape?",
+    "Is the label 'r_lumen' spelled correctly and positioned near the arrow pointing from the center of the lumen to its boundary?",
+    "Is the text 'mean cell width' spelled correctly and positioned inside or near a gray rectangular box associated with the radial arrow?",
+    "Is the text 'r_lumen' spelled correctly and positioned inside a purple box within the formula section?",
+    "Is the text 'mean cell width' spelled correctly and positioned inside a gray box within the formula section?",
+    "Is the label 'area' spelled correctly and positioned near the irregular purple shape in the solidity definition?",
+    "Is the label 'convex area' spelled correctly and positioned near the gray convex hull shape?",
+    "Is the text 'solidity' spelled correctly and positioned near the solidity formula?",
+    "Is the formula text 'solidity = area / convex area' spelled correctly and visible?",
+    "Is the central lumen depicted as an irregular shape filled with purple?",
+    "Is the central lumen outlined with a dashed purple line?",
+    "Is the MDCK spheroid depicted as a ring of wedge-shaped cells surrounding the central lumen?",
+    "Are the wedge-shaped cells filled with a gray color?",
+    "Is there a black arrow pointing from the center of the lumen to its boundary?",
+    "Is there a black arrow spanning radially across one cell from the inner edge to the outer edge?",
+    "Are the individual wedge-shaped cells visually distinct, avoiding fusion into a single continuous gray ring without radial boundaries?",
+    "Is the formula for normalized lumen radius visually arranged as a fraction?",
+    "Is the numerator of the normalized lumen radius formula enclosed in a purple box?",
+    "Is the denominator of the normalized lumen radius formula enclosed in a gray box?",
+    "Is the shape representing 'area' in the solidity definition depicted as irregular and purple?",
+    "Is the shape representing 'convex area' in the solidity definition depicted as a gray convex hull?",
+    "Does the diagram avoid logical contradictions, such as the 'convex area' hull being smaller than or contained within the irregular 'area' shape?"
+  ]
+}

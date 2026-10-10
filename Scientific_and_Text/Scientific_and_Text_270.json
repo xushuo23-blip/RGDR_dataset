@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_270",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the top panel illustrates 'CR TF Enhancer Establishment': two red ribbon-like transcription factors (CR TF) are bound to a central gray rectangular DNA element explicitly labeled as 'E-Box'. A curved black arrow originates from this complex and points to a gray wavy histone tail extending from a nucleosome core; on this tail, a small yellow circle is explicitly labeled 'Kac', indicating lysine acetylation. Below, a downward-pointing black arrow leads to the bottom panel, which depicts 'Increased BAF binding'. Here, a large multi-subunit BAF complex, rendered in blue and purple lobes with the text 'BAF' inside the blue lobe, is shown tightly associated with the nucleosome at the site of the Kac mark. The label 'Increased BAF binding' is positioned adjacent to the complex, visually anchoring the final step of the process. All key elements — CR TF, E-Box, Histone tail, Kac, and BAF complex — are spatially arranged to convey a causal sequence: TF binding initiates histone modification, which in turn recruits the BAF complex.",
+  "checklist": [
+    "Is the text 'CR TF Enhancer Establishment' spelled correctly and positioned in the top panel?",
+    "Is the label 'E-Box' spelled correctly and associated with the central gray rectangular DNA element?",
+    "Is the label 'Kac' spelled correctly and associated with the small yellow circle?",
+    "Is the text 'BAF' spelled correctly and positioned inside the blue lobe of the complex?",
+    "Is the label 'Increased BAF binding' spelled correctly and positioned adjacent to the BAF complex?",
+    "Are the CR TFs depicted as two red ribbon-like structures?",
+    "Is the E-Box visualized as a gray rectangular bar?",
+    "Is the histone tail shown as a gray wavy line extending from a nucleosome core?",
+    "Is the Kac modification rendered as a small yellow circle?",
+    "Is the BAF complex depicted as a multi-subunit structure containing blue and purple lobes?",
+    "Are the distinct entities (CR TF, E-Box, BAF complex) clearly separated without being fused into an indeterminate mass?",
+    "Is there a curved black arrow pointing from the CR TF/E-Box complex towards the histone tail?",
+    "Is there a downward-pointing black arrow indicating the transition to the bottom panel?",
+    "Is the BAF complex shown binding to the nucleosome specifically near the Kac mark?",
+    "Are the directional indicators (arrows) logically connected between steps without orphaned loops or pointing to empty space?"
+  ]
+}

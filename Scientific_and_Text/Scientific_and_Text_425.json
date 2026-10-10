@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_425",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the nuclease assay design for monitoring exonucleolytic and endonucleolytic activities of the MRX complex. The central DNA substrate is labeled '50 bp', with a '32P label' at the '3'' end of the bottom strand and a 'Streptavidin block' (labeled 'S') at the '5'' end of the top strand. The left 'Exo-nuclease' pathway shows the MRX complex (Mre11, Rad50 with 'P', Xrs2) acting without Sae2 to produce a 'Short product'. The right 'Endo-nuclease' pathway includes MRX complex plus Sae2, yielding a 'Long product'. Labels include 'Exo-nuclease', 'Endo-nuclease', 'Short product', 'Long product', '50 bp', '32P label', 'S', '5'', '3'', 'Mre11', 'Rad50', 'Xrs2', 'Sae2', and 'P'.",
+  "checklist": [
+    "Is the label '50 bp' spelled correctly and positioned near the central DNA substrate?",
+    "Is the label '32P label' spelled correctly and positioned near the 3' end of the bottom strand?",
+    "Is the label 'S' spelled correctly and positioned near the Streptavidin block at the 5' end of the top strand?",
+    "Is the label 'Exo-nuclease' spelled correctly and positioned near the left pathway?",
+    "Is the label 'Endo-nuclease' spelled correctly and positioned near the right pathway?",
+    "Is the label 'Short product' spelled correctly and positioned near the result of the left pathway?",
+    "Is the label 'Long product' spelled correctly and positioned near the result of the right pathway?",
+    "Are the labels 'Mre11', 'Rad50', and 'Xrs2' spelled correctly and associated with the MRX complex components?",
+    "Is the label 'Sae2' spelled correctly and positioned near the complex in the right pathway?",
+    "Is the label 'P' spelled correctly and positioned near the Rad50 component?",
+    "Is the central DNA substrate visually depicted as a double-stranded molecule?",
+    "Is there a distinct visual object representing the Streptavidin block located at the end of the top DNA strand?",
+    "Does the MRX complex appear as a multi-subunit assembly with distinct visual parts corresponding to Mre11, Rad50, and Xrs2?",
+    "Are the DNA strands and the Streptavidin block clearly distinguishable as separate objects rather than being fused into a single amorphous shape?",
+    "Does the diagram visually branch into two distinct pathways (left and right) originating from the central DNA substrate?",
+    "Is the product in the left pathway visually depicted as a smaller fragment compared to the product in the right pathway?",
+    "Is the product in the right pathway visually depicted as a larger fragment compared to the product in the left pathway?",
+    "Do all directional arrows in the pathways have clear start and end points without forming orphaned loops or pointing to empty space?",
+    "Does the complex in the right pathway visually include an additional component representing Sae2 compared to the complex in the left pathway?",
+    "Is the visual representation of the left pathway free of the Sae2 component, strictly adhering to the rule that it acts without Sae2?"
+  ]
+}

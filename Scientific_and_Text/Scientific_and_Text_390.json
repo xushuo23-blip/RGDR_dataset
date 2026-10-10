@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_390",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental design for genetic lineage tracing of cavity macrophages using an intersectional, tamoxifen-inducible system. The panel begins with a male mouse icon labeled 'CD45-Dre;Gata6-iCreER (G6Mø-CreER)' crossed with a female mouse icon labeled 'R26-tdTomato', connected by a multiplication symbol (×), explicitly indicating the breeding scheme to generate double-transgenic offspring. Below this, a horizontal timeline spans from 7 weeks to 10 weeks, with tick marks at 7w, 8w, 9w, and 10w, explicitly labeled as such. Three red downward-pointing arrows are positioned above the timeline at 7w, 7.5w, and 8w, explicitly labeled 'Tamoxifen (Tam)', representing the precise temporal window for tamoxifen administration to activate CreER. A final black downward arrow at 10w, labeled 'Analysis', indicates the endpoint for tissue collection and flow cytometric or immunostaining validation of tdTomato-labeled cells. This visual sequence enforces the conditional recombination logic: only after tamoxifen induction during weeks 7–8 does CreER trigger loxP-mediated recombination in R26-tdTomato reporter mice, resulting in permanent labeling of CD45+GATA6+ macrophages for analysis at week 10.",
+  "checklist": [
+    "Is the label 'CD45-Dre;Gata6-iCreER (G6Mø-CreER)' spelled correctly and associated with the male mouse icon?",
+    "Is the label 'R26-tdTomato' spelled correctly and associated with the female mouse icon?",
+    "Are the timeline labels '7w', '8w', '9w', and '10w' spelled correctly and positioned at their respective tick marks on the timeline?",
+    "Is the label 'Tamoxifen (Tam)' spelled correctly and associated with the red downward-pointing arrows?",
+    "Is the label 'Analysis' spelled correctly and associated with the black downward arrow at the 10w mark?",
+    "Are there two distinct mouse icons (representing male and female) connected by a multiplication symbol (×)?",
+    "Is there a horizontal timeline axis containing distinct tick marks spanning the described duration?",
+    "Are there exactly three red downward-pointing arrows positioned above the timeline corresponding to the early phase?",
+    "Is there a single black downward-pointing arrow positioned at the end of the timeline?",
+    "Does the spatial arrangement of the arrows visually enforce the logic that the red induction arrows occur chronologically before the black analysis arrow?",
+    "Is the diagram free of logical contradictions, such as the analysis endpoint appearing visually before or simultaneous with the induction phase?",
+    "Is the schematic free of hallucinated flow elements, such as arrows pointing upwards, orphaned loops, or extra breeding steps not described in the prompt?"
+  ]
+}

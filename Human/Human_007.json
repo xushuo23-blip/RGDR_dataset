@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_007",
+  "category": "Human",
+  "prompt": "Enveloped in the misty embrace of the forest, the figure in the crimson cloak stands as a paradox of innocence and resilience, her gaze piercing through the veil of uncertainty, embodying the timeless struggle between vulnerability and empowerment.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A female figure wearing a crimson cloak stands in a misty forest.",
+    "Does the image satisfy the following visual requirement? Her gaze is prominent and piercing.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes innocence, resilience, uncertainty, vulnerability, and empowerment."
+  ]
+}

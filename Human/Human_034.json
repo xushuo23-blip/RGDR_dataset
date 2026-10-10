@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_034",
+  "category": "Human",
+  "prompt": "Riding the waves of freedom, a solitary figure finds serenity in the rhythmic dance of horse and sea, where the endless horizon whispers of boundless possibility.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary figure rides a horse by the sea.",
+    "Does the image satisfy the following visual requirement? An expansive horizon appears in the scene.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, freedom, and boundless possibility."
+  ]
+}

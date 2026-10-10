@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_537",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating 4D orthogonal rotation via two mutually perpendicular invariant planes: rotation-invariant plane A labeled 'oux' with rotation angle α, and rotation-invariant plane B labeled 'oyz' with rotation angle β, shown orthogonal via ⊥ symbol; coordinate axes u, x, y, z and rotation labels α, β rendered for geometric clarity.",
+  "checklist": [
+    "Is the label 'oux' spelled correctly and positioned near rotation-invariant plane A?",
+    "Is the label 'α' spelled correctly and positioned near the rotation indicator on plane A?",
+    "Is the label 'oyz' spelled correctly and positioned near rotation-invariant plane B?",
+    "Is the label 'β' spelled correctly and positioned near the rotation indicator on plane B?",
+    "Is the symbol '⊥' rendered clearly and positioned to indicate the relationship between the two planes?",
+    "Is the label 'u' spelled correctly and positioned near a coordinate axis?",
+    "Is the label 'x' spelled correctly and positioned near a coordinate axis?",
+    "Is the label 'y' spelled correctly and positioned near a coordinate axis?",
+    "Is the label 'z' spelled correctly and positioned near a coordinate axis?",
+    "Are the two invariant planes visually depicted as mutually perpendicular (orthogonal) to each other?",
+    "Do the planes contain visual indicators of rotation, such as circular arrows or arcs, corresponding to the rotation angles?",
+    "Is the diagram free of geometric contradictions, ensuring the planes intended to be orthogonal do not appear parallel?",
+    "Is rotation-invariant plane A depicted as a distinct planar structure defined by two axes?",
+    "Is rotation-invariant plane B depicted as a distinct planar structure defined by two axes?",
+    "Are the two planes structurally distinct and not fused into a single amorphous shape?"
+  ]
+}

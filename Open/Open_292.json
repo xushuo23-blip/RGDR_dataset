@@ -1,0 +1,14 @@
+{
+  "sample_id": "Open_292",
+  "category": "Open",
+  "prompt": "Delicate moment of coexistence in nature, centered on a vibrant flower that is hosting two different insect visitors. The focal point is a beautiful, pale lilac Field Scabious (Knautia arvensis), also known as a pincushion flower. Its intricate, flattened flowerhead is a composite of numerous tiny, light-pink florets at its core, which radiate outwards into larger, delicate lavender petals. This type of flower is known to be a rich source of nectar, attracting a wide variety of pollinators like bees, butterflies, and other insects. Clinging gracefully to the side of the flower is a Black-veined Moth (Siona lineata). Its wings, held together and pointing downwards, are a creamy white, elegantly patterned with fine, dark, parallel veins that give them a striking linear texture. This species is often found in grassy meadows and chalk grasslands. The moth appears to be actively feeding, with its slender proboscis likely extended into the florets to sip nectar. Simultaneously, perched on top of the flower, a honeybee is diligently at work. It has a fuzzy thorax and a clearly defined abdomen featuring alternating black and amber-yellow stripes. The bee is crawling among the central florets, also engrossed in foraging for nectar or pollen. The entire scene is set against a soft, out-of-focus background of lush, verdant green, creating a beautiful bokeh effect that suggests a sunlit meadow or field. A few indistinct blades of grass frame the shot, including a thin, dark stem to the left and a thicker, patterned one to the right. The shallow depth of field masterfully isolates the flower and its insect visitors, making them the clear subject of this serene and dynamic natural interaction.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A pale-lilac Field Scabious (Knautia arvensis), or pincushion flower, supports two different insects.",
+    "Does the image satisfy the following visual requirement? The flattened flower head has tiny light-pink central florets and larger lavender outer petals.",
+    "Does the image satisfy the following visual requirement? A Black-veined Moth (Siona lineata) clings to the flower's side with creamy-white wings held together downward and patterned with fine dark parallel veins.",
+    "Does the image satisfy the following visual requirement? A honeybee is on the top among the central florets.",
+    "Does the image satisfy the following visual requirement? The bee has a fuzzy thorax and an abdomen striped black and amber-yellow.",
+    "Does the image satisfy the following visual requirement? The flower and insects are sharply isolated against a softly blurred lush-green meadow-like background.",
+    "Does the image satisfy the following visual requirement? A thin dark stem frames the left and a thicker patterned stem frames the right."
+  ]
+}

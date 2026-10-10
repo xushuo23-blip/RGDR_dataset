@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_783",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [ACM stimulation] initiating [DVL2-dependent nuclear export] of AURKB from the 'Nucleus' to the 'Protrusion', leading to [Nuclear export of AURKB], followed by [Cortical recruitment of CEP192-PLK4/AURKB module] involving phosphorylated AURKB, DVL2, and CEP192 at the cortex, resulting in [Protrusion formation]; labels include 'Nucleus', 'AURKB', 'P', 'DVL2', 'ACM stimulation', 'Protrusion', and 'CEP192'.",
+  "checklist": [
+    "Is the label 'Nucleus' spelled correctly and positioned near the nucleus compartment?",
+    "Is the label 'AURKB' spelled correctly?",
+    "Is the label 'P' spelled correctly and positioned near the AURKB representation?",
+    "Is the label 'DVL2' spelled correctly?",
+    "Is the label 'ACM stimulation' spelled correctly?",
+    "Is the label 'Protrusion' spelled correctly and positioned near the protrusion region?",
+    "Is the label 'CEP192' spelled correctly?",
+    "Is 'ACM stimulation' visually depicted as an initiating factor (e.g., an arrow pointing towards the start of the process)?",
+    "Is DVL2 visually positioned to mediate the transition between the nucleus and the protrusion?",
+    "Does the diagram avoid logical contradictions such as the effect (Protrusion) appearing visually before the cause (ACM stimulation)?",
+    "Is the movement of AURKB visually shown originating from the nucleus and directed towards the protrusion?",
+    "Are CEP192, DVL2, and AURKB visually grouped together at the cortex/protrusion area to represent the recruited module?",
+    "Is the protrusion visually depicted as a physical extension or distinct region of the cell boundary?",
+    "Does the diagram avoid showing directional arrows for AURKB transport that originate in the protrusion and point back towards the nucleus?"
+  ]
+}

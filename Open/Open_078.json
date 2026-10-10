@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_078",
+  "category": "Open",
+  "prompt": "Balboa Island's iconic Ferris wheel stands majestically against a clear blue sky, its white structure supported by robust beams and adorned with dark passenger cabins, overlooking the bustling harbor and docked boats below.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Balboa Island's Ferris wheel appears against a clear blue sky.",
+    "Does the image satisfy the following visual requirement? Its white structure has robust supporting beams.",
+    "Does the image satisfy the following visual requirement? Dark passenger cabins hang from the wheel.",
+    "Does the image satisfy the following visual requirement? The wheel overlooks a busy harbor with docked boats."
+  ]
+}

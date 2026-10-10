@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_100",
+  "category": "Open",
+  "prompt": "Arctic Spas Hot Tub nestled on a wooden deck, overlooking a serene forested valley with distant mountains and a tranquil lake beneath a partly cloudy sky.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An Arctic Spas hot tub sits on a wooden deck.",
+    "Does the image satisfy the following visual requirement? The deck overlooks a forested valley, distant mountains, and a lake.",
+    "Does the image satisfy the following visual requirement? The sky is partly cloudy.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The setting feels tranquil."
+  ]
+}

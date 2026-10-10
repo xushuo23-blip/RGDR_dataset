@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_099",
+  "category": "Open",
+  "prompt": "Shore Line Trolley Museum's vibrant red R-9 trolley car, numbered 1688, glides along its tracks under a clear blue sky, showcasing its classic design and historical charm against a backdrop of lush greenery and power lines.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A red R-9 trolley car travels on tracks.",
+    "Does the image satisfy the following visual requirement? The trolley visibly bears the number \"1688\".",
+    "Does the image satisfy the following visual requirement? It has a classic design.",
+    "Does the image satisfy the following visual requirement? Greenery and power lines appear beneath a clear blue sky."
+  ]
+}

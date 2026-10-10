@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_311",
+  "category": "Open",
+  "prompt": "A whimsical and colorful cartoon-style Christmas decoration crafted from toilet paper rolls features charming owl faces and festive green trees topped with yellow stars, showcasing a playful and creative DIY design with vibrant colors and simple shapes.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Christmas decorations made from toilet-paper rolls depict owl faces and green trees.",
+    "Does the image satisfy the following visual requirement? Yellow stars top the trees.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The design uses a whimsical, colorful cartoon style with simple DIY shapes."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_214",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the volumetric bioprinting process for generating a scaffold with vessel-like architecture. The visualization is composed of three sequential panels, each depicting a transparent cylindrical vial containing light-blue resin and a central vertical axis. In the first panel, labeled 'Parametric vessel generation', an intricate, orange-colored parametric vessel network is computationally generated around a pink, ring-shaped cell-laden torus positioned at the center of the vial. The second panel, labeled 'Printing', shows a purple light sheet projecting horizontally through the vial, intersecting the plane of the target vessel geometry depicted as a pink C-shape; a solid black arrow points from the first to this panel, indicating temporal progression. The third panel, labeled 'Scaffold with vessel-like architecture', displays the final printed construct: the blue scaffold material has been polymerized around the pink torus, forming a dense, interconnected network of channels that precisely conform to the original orange parametric model, visually demonstrating the successful outcome of the volumetric printing process.",
+  "checklist": [
+    "Is the label 'Parametric vessel generation' spelled correctly and associated with the first panel?",
+    "Is the label 'Printing' spelled correctly and associated with the second panel?",
+    "Is the label 'Scaffold with vessel-like architecture' spelled correctly and associated with the third panel?",
+    "Is the vial depicted as a transparent cylindrical container?",
+    "Does the vial contain light-blue resin?",
+    "Is a central vertical axis depicted within the vial?",
+    "Is a pink, ring-shaped torus visible at the center of the vial in the first panel?",
+    "Is an intricate, orange-colored parametric vessel network depicted in the first panel?",
+    "Is the orange vessel network positioned around the pink torus in the first panel?",
+    "Is a purple light sheet depicted projecting horizontally through the vial in the second panel?",
+    "Does the purple light sheet intersect a pink C-shape geometry in the second panel?",
+    "Is there a solid black arrow pointing from the first panel to the second panel?",
+    "Is the final scaffold in the third panel depicted as blue material?",
+    "Is the blue scaffold material polymerized around the pink torus, forming a network of channels?",
+    "Are the orange vessel network and the pink torus depicted as distinct structures without impossible physical fusion?",
+    "Does the diagram depict exactly three sequential panels without hallucinated intermediate steps or ghost panels?"
+  ]
+}

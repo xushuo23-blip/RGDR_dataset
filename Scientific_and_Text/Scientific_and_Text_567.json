@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_567",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the hippocampal circuit and experimental electrophysiological setup for dual patch-clamp recording, showing CA1 Pyramidal Neuron, Dentate Granule Neuron, Schaffer Collateral, and Entorhinal Cortex (EC), with labels 'CA1', 'CA3', 'Dentate', 'EC', 'Stimulate Schaffer Collaterals', and 'Dual Patching of CA1 Pyramidal Neurons', in the context of Cell-type-specific synaptic regulation, Perisynaptic sequestration of AMPARs, and PDZ domain-mediated protein interaction.",
+  "checklist": [
+    "Is the label 'CA1' spelled correctly and positioned near or associated with the CA1 region?",
+    "Is the label 'CA3' spelled correctly and positioned near or associated with the CA3 region?",
+    "Is the label 'Dentate' spelled correctly and positioned near or associated with the Dentate region?",
+    "Is the label 'EC' spelled correctly and positioned near or associated with the Entorhinal Cortex?",
+    "Is the label 'Stimulate Schaffer Collaterals' spelled correctly and positioned near or associated with the stimulation site?",
+    "Is the label 'Dual Patching of CA1 Pyramidal Neurons' spelled correctly and positioned near or associated with the recording setup?",
+    "Is the CA1 Pyramidal Neuron visually depicted as a distinct neuronal structure?",
+    "Is the Dentate Granule Neuron visually depicted as a distinct cluster or population?",
+    "Are the Schaffer Collaterals visually depicted as axonal projections?",
+    "Is the Entorhinal Cortex (EC) visually depicted as a distinct region or source of input?",
+    "Are the distinct neuronal populations (CA1, Dentate, EC) clearly separated without being fused into a single amorphous mass?",
+    "Are two recording pipettes visually shown interacting with the CA1 Pyramidal Neurons to represent the dual patch-clamp setup?",
+    "Is a stimulation electrode or indicator visually positioned targeting the Schaffer Collaterals?",
+    "Do the Schaffer Collaterals visually project to and synapse onto the CA1 Pyramidal Neurons?",
+    "Does the diagram avoid impossible states, such as recording pipettes floating in empty space without connecting to any neuron?"
+  ]
+}

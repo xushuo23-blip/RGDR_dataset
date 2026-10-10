@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_407",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the unified model for MICA*008 maturation within the endoplasmic reticulum (ER). The ER encloses all processes and is labeled 'ER'. Inside, Newly-synthesized MICA*008 undergoes cyclical Folding Attempts mediated by the ER quality control (ERQC) machinery, labeled 'Folding Attempts' and marked '1'. Glycosylation trimming is shown via Mannosidases removing N-Glycans. The Non-canonical GPI Anchoring Pathway, labeled with a question mark, facilitates transition to Folded MICA*008 bearing a GPI-anchor, marked '2'. ER egress is indicated by arrow '3' directing GPI-anchored MICA*008 to the Cell Surface, labeled 'Cell Surface'.",
+  "checklist": [
+    "Is the label 'ER' spelled correctly and associated with the enclosing structure?",
+    "Is the label 'Folding Attempts' spelled correctly and associated with the cyclical process?",
+    "Is the label '1' associated with the folding attempts/ERQC machinery?",
+    "Is the symbol '?' associated with the Non-canonical GPI Anchoring Pathway?",
+    "Is the label '2' associated with the transition to Folded MICA*008/GPI anchoring?",
+    "Is the label '3' associated with the arrow directing to the Cell Surface?",
+    "Is the label 'Cell Surface' spelled correctly and associated with the external boundary?",
+    "Is the ERQC machinery visually represented as a cyclical process (e.g., a loop or circular arrow) acting on the MICA*008?",
+    "Is glycosylation trimming visually depicted by the removal of N-Glycans (e.g., via scissors or detachment) from the protein?",
+    "Is the diagram free of logical contradictions, such as the ERQC cycle occurring outside the ER boundary?",
+    "Is the ER depicted as a boundary enclosing the internal processes like folding and anchoring?",
+    "Is the Folded MICA*008 visually distinguished by the presence of an attached GPI-anchor symbol?",
+    "Is the Non-canonical GPI Anchoring Pathway depicted as a distinct structure situated between the folded MICA*008 and the ER membrane?",
+    "Are the distinct entities (MICA*008 states, pathway structures) clearly separated and not fused into a single amorphous shape?",
+    "Is the transition to GPI anchoring shown as a distinct step following the folding attempts?",
+    "Is ER egress visually represented by a directional arrow pointing from the GPI-anchored MICA*008 towards the Cell Surface?",
+    "Do all directional indicators (arrows) have valid start and end points, avoiding orphaned loops or arrows pointing to nowhere?"
+  ]
+}

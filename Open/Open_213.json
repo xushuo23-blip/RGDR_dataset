@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_213",
+  "category": "Open",
+  "prompt": "An ethereal cascade of liquid light spills from an unseen source, its droplets shimmering like crystalline stars against a void, each splash igniting a fleeting galaxy of reflections and whispers.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Liquid light cascades against a void from an unseen source.",
+    "Does the image satisfy the following visual requirement? Its droplets look like crystalline stars.",
+    "Does the image satisfy the following visual requirement? Splashes produce galaxy-like reflections.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene has an ethereal appearance."
+  ]
+}

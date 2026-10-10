@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_541",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a ribbon-style 3D molecular visualization. The scene depicts the interaction between Rap80-tUIMs(79-124) and a K63-linked diUb chain composed of proximal Ub and distal Ub. The proximal Ub is labeled '72' and '79'; the distal Ub is connected via a K63-linkage, labeled 'K63-linkage' with a gray arrow pointing to the isopeptide bond between K63 of proximal Ub and the C-terminus of distal Ub. Rap80-tUIMs(79-124) is shown as a green helix above the Ub pair, labeled 'C-term', interacting with the Ile44 patch of proximal Ub.",
+  "checklist": [
+    "Is the label '72' spelled correctly and located near the proximal Ub?",
+    "Is the label '79' spelled correctly and located near the proximal Ub?",
+    "Is the label 'K63-linkage' spelled correctly and associated with the connection between the ubiquitin molecules?",
+    "Is the label 'C-term' spelled correctly and associated with the Rap80-tUIMs structure?",
+    "Is the Rap80-tUIMs structure visually depicted as a green helix?",
+    "Is the Rap80-tUIMs structure positioned spatially above the pair of ubiquitin molecules?",
+    "Are the ubiquitin molecules rendered using a ribbon-style 3D visualization?",
+    "Are the proximal and distal ubiquitin molecules clearly distinguishable as separate structural entities rather than a fused mass?",
+    "Is there a gray arrow visually pointing to the bond connecting the two ubiquitin units?",
+    "Does the visualization depict a physical connection (linkage) extending between the proximal and distal ubiquitin units?",
+    "Is the molecular visualization free of impossible physical overlaps, such as the linkage bond passing through the backbone of the ubiquitin structures?"
+  ]
+}

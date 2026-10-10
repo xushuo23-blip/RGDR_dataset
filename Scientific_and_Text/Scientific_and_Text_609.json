@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_609",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the in vivo experimental scheme for magnetothermal neuromodulation as a three-panel horizontal sequence connected by blue arrows, labeled 'Lenti-TRPV1', 'MNPs or non-MNPs', and 'AMF coil'. Panel 1 shows Lenti-TRPV1 delivery via syringes targeting bilateral STN in a mouse brain. Panel 2, after '6-8 weeks', shows MNPs or non-MNPs injected into the same STN sites. Panel 3, after '1 week', shows a mouse inside an AMF coil for remote stimulation.",
+  "checklist": [
+    "Is the label \"Lenti-TRPV1\" spelled correctly and associated with the first panel?",
+    "Is the label \"MNPs or non-MNPs\" spelled correctly and associated with the second panel?",
+    "Is the label \"AMF coil\" spelled correctly and associated with the third panel?",
+    "Is the text \"6-8 weeks\" spelled correctly and positioned between the first and second panels?",
+    "Is the text \"1 week\" spelled correctly and positioned between the second and third panels?",
+    "Does Panel 1 visually depict syringes targeting bilateral regions in a mouse brain schematic?",
+    "Does Panel 2 visually depict injections targeting the same bilateral sites as shown in Panel 1?",
+    "Does Panel 3 visually depict a mouse positioned inside a coil structure?",
+    "Are the biological entities (mouse brain/mouse) and mechanical devices (syringes/coil) clearly separated without impossible structural fusions?",
+    "Is the diagram arranged as a horizontal sequence of three panels connected by blue arrows?",
+    "Does the diagram depict exactly three stages without hallucinated extra steps or orphaned arrows that do not connect specific panels?"
+  ]
+}

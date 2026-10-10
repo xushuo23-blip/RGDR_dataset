@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_184",
+  "category": "Open",
+  "prompt": "The James Webb Space Telescope fully deployed in the darkness of space, its massive, golden, hexagonal mirror array reflecting the light of a distant, newly discovered galaxy.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The James Webb Space Telescope is fully deployed in space.",
+    "Does the image satisfy the following visual requirement? Its mirror array consists of large golden hexagonal segments.",
+    "Does the image satisfy the following visual requirement? The mirror is depicted reflecting light from a distant galaxy."
+  ]
+}

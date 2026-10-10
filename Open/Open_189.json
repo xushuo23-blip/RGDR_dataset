@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_189",
+  "category": "Open",
+  "prompt": "A dramatic black and white photo of the Statue of Liberty against a stormy, cloud-filled sky, with a lightning bolt in the distance.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Statue of Liberty stands beneath a stormy, cloud-filled sky.",
+    "Does the image satisfy the following visual requirement? A lightning bolt appears in the distance.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image is a dramatic black-and-white photograph."
+  ]
+}

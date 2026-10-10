@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_047",
+  "category": "Open",
+  "prompt": "Serenity whispers through the still waters of Lake Banyoles, where the embrace of ancient pines and the gentle hum of nature invite contemplation and a deep connection to the timeless rhythm of life.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Still waters of Lake Banyoles are surrounded by ancient pine trees.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, contemplation, and connection to nature."
+  ]
+}

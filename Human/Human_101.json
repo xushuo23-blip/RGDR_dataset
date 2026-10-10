@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_101",
+  "category": "Human",
+  "prompt": "A procession of ethereal figures in flowing gowns gracefully dances around a colossal, ornate key that pierces the heart of a mirror, casting an otherworldly glow in a grand, decaying hall.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Figures in flowing gowns dance around a colossal ornate key.",
+    "Does the image satisfy the following visual requirement? The key pierces the center of a mirror.",
+    "Does the image satisfy the following visual requirement? The scene occupies a grand decaying hall.",
+    "Does the image satisfy the following visual requirement? An otherworldly glow illuminates the scene."
+  ]
+}

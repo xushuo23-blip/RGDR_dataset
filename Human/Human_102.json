@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_102",
+  "category": "Human",
+  "prompt": "A solitary figure sits before a blackboard where mathematical symbols transform into cascading flocks of white doves, dispersing into an ethereal, star-studded expanse above.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary figure sits before a blackboard.",
+    "Does the image satisfy the following visual requirement? Mathematical symbols on the board transform into white doves.",
+    "Does the image satisfy the following visual requirement? The doves disperse into a star-filled expanse overhead."
+  ]
+}

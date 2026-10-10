@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_791",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [T7 RNAP expression], [Transcription initiation and elongation], [Gene locus relocation], [Transcriptional activity], [Ribosome binding to mRNA], and [Translation initiation inhibition], with labeled elements 'pNL004', 'T7 promoter', 'O1', 'Ribosome', 'T7 terminators', and 'TetR-eYFP'.",
+  "checklist": [
+    "Is the label 'pNL004' spelled correctly and associated with the circular plasmid?",
+    "Is the label 'T7 promoter' spelled correctly?",
+    "Is the label 'O1' spelled correctly?",
+    "Is the label 'Ribosome' spelled correctly and associated with the green structures?",
+    "Is the label 'T7 terminators' spelled correctly?",
+    "Is the label 'TetR-eYFP' spelled correctly?",
+    "Is an orange enzyme molecule (T7 RNAP) depicted originating from a circular blue plasmid?",
+    "Is there a directional arrow indicating the movement or synthesis of the T7 RNAP from the plasmid to the T7 promoter?",
+    "Are multiple orange T7 RNAP enzymes positioned sequentially along a gray DNA strand?",
+    "Is the TetR-eYFP marker depicted binding to the DNA array?",
+    "Are all directional indicators (arrows) clearly connecting a start point to an end point without forming orphaned loops or ambiguous directions?",
+    "Are green ribosome structures attached to pink mRNA strands emerging from the T7 RNAPs?",
+    "Are ribosomes depicted exclusively binding to mRNA strands, avoiding biologically impossible direct binding to the DNA double helix?"
+  ]
+}

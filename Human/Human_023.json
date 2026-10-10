@@ -1,0 +1,9 @@
+{
+  "sample_id": "Human_023",
+  "category": "Human",
+  "prompt": "Radiant innocence and boundless joy emanate from the soft glow of a child's smile, capturing the timeless purity of childhood amidst the gentle embrace of a cozy, sunlit sanctuary.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A smiling child appears in a cozy, sunlit setting.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes innocence and joy."
+  ]
+}

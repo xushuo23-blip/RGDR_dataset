@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_248",
+  "category": "Open",
+  "prompt": "An inverted mountain range defies gravity, its snow-capped peaks mirrored in a tranquil lake above while its base plunges into a luminous abyss of molten gold, where sunlight streams through a surreal, subterranean landscape.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An inverted snow-capped mountain range is reflected in a lake above it.",
+    "Does the image satisfy the following visual requirement? Its base descends into a glowing abyss of molten gold.",
+    "Does the image satisfy the following visual requirement? Sunlight enters the surreal underground landscape."
+  ]
+}

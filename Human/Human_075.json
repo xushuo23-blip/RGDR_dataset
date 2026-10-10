@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_075",
+  "category": "Human",
+  "prompt": "Vincent van Gogh, with his easel and palette, painting a swirling, impressionistic night sky over the glittering, modern skyline of Dubai.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Vincent van Gogh works with an easel and palette.",
+    "Does the image satisfy the following visual requirement? He paints a swirling, impressionistic night sky.",
+    "Does the image satisfy the following visual requirement? Dubai's glittering modern skyline appears beneath the sky."
+  ]
+}

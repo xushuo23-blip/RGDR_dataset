@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_697",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the endoplasmic reticulum showing Ca2+-dependent regulation of SREBP2 sequestration. The scene is enclosed within a rounded rectangular boundary labeled 'Endoplasmic Reticulum'. INSIG1/SCAP binds SREBP2 in both conditions. The diagram is divided into two zones labeled 'Low ER Ca2+' and 'High ER Ca2+'. In 'Low ER Ca2+', SREBP2 activation pathway is indicated by an arrow from the SREBP2-INSIG1/SCAP complex to cleaved SREBP2. In 'High ER Ca2+', Ca2+-dependent sequestration of SREBP2 is shown by numerous Ca2+ symbols surrounding the complex and a looping inhibitory arrow. Labels include 'INSIG1/SCAP', 'SREBP2', 'Low ER Ca2+', and 'High ER Ca2+'.",
+  "checklist": [
+    "Is the label 'Endoplasmic Reticulum' spelled correctly and associated with the rounded rectangular boundary?",
+    "Is the label 'Low ER Ca2+' spelled correctly and positioned near the corresponding zone?",
+    "Is the label 'High ER Ca2+' spelled correctly and positioned near the corresponding zone?",
+    "Is the label 'INSIG1/SCAP' spelled correctly and associated with the relevant complex?",
+    "Is the label 'SREBP2' spelled correctly and associated with the relevant structure?",
+    "Is the entire diagram enclosed within a rounded rectangular boundary?",
+    "Are INSIG1/SCAP and SREBP2 depicted as bound together in both the 'Low ER Ca2+' and 'High ER Ca2+' zones?",
+    "Are there numerous Ca2+ symbols visually surrounding the complex in the 'High ER Ca2+' zone?",
+    "Are the distinct entities (SREBP2, INSIG1/SCAP, Ca2+ symbols) clearly separated without being structurally fused into unrecognizable masses?",
+    "In the 'Low ER Ca2+' zone, is there a directional arrow pointing from the complex to a cleaved SREBP2 fragment?",
+    "In the 'High ER Ca2+' zone, is there a looping inhibitory arrow associated with the complex?",
+    "Do all directional arrows have valid start and end points relevant to the pathway, avoiding orphaned indicators pointing to empty space?"
+  ]
+}

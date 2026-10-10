@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_325",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the triply-resonant electro-optic conversion process. The central yellow box, explicitly labeled as 'χ(2)', represents the Pockels nonlinear medium where microwave and optical fields interact. This box is positioned at the intersection of a black LC resonator circuit (depicting the microwave domain) and a waveguide path (for optical signals). Bidirectional energy transfer is shown via dual-directional arrows: orange arrows for μ-wave in/out entering and exiting the top coil structure, and blue arrows for Optical in/out flowing through the horizontal waveguide on either side of the χ(2) element. A strong red arrow labeled 'Pump' enters from the left into the χ(2) region, initiating parametric stimulation that enables three-wave mixing — visualized by the convergence of three input channels (Pump, Optical in, μ-wave in) onto the χ(2) box, with corresponding outputs showing frequency-converted signals. The symmetric coupling structure, with equal-length arrows for μ-wave and optical paths, conceptually supports the cooperativity C, though not directly drawn. All key components are explicitly labeled as: 'μ-wave in', 'μ-wave out', 'Optical in', 'Optical out', 'Pump', and 'χ(2)'.",
+  "checklist": [
+    "Is the label 'χ(2)' spelled correctly and associated with the central yellow box at the intersection of the circuit and waveguide?",
+    "Is the label 'μ-wave in' spelled correctly and associated with the orange arrow entering the top coil structure?",
+    "Is the label 'μ-wave out' spelled correctly and associated with the orange arrow exiting the top coil structure?",
+    "Is the label 'Optical in' spelled correctly and associated with the blue arrow flowing through the horizontal waveguide?",
+    "Is the label 'Optical out' spelled correctly and associated with the blue arrow flowing through the horizontal waveguide?",
+    "Is the label 'Pump' spelled correctly and associated with the red arrow entering from the left?",
+    "Is the Pockels nonlinear medium visually represented as a central yellow box?",
+    "Is the central box positioned at the intersection of a black LC resonator circuit and a waveguide path?",
+    "Are the arrows for the microwave and optical paths depicted with equal lengths to represent symmetric coupling?",
+    "Does the diagram maintain physical consistency by ensuring the LC resonator circuit and optical waveguide are distinct structures that only intersect at the nonlinear medium, rather than merging randomly elsewhere?",
+    "Are the microwave signals represented by orange arrows and the optical signals represented by blue arrows?",
+    "Do the arrows indicate bidirectional flow (both entering and exiting) for both the microwave and optical domains?",
+    "Do the Pump, Optical in, and μ-wave in channels all visually converge onto the central interaction box?",
+    "Is the Pump input depicted as a red arrow entering the region from the left?",
+    "Do all directional arrows (Pump, Optical, μ-wave) have clear start and end points relative to the central medium, avoiding floating or circular arrows that do not connect to the components?"
+  ]
+}

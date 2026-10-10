@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_890",
+  "category": "Scientific & Text",
+  "prompt": "The book cover titled \"You are My First Love\" features a romantic illustration of a couple embracing under a bare tree adorned with hearts and snowflakes, with the tagline \"Cinta ist die ten rinhgndi vigag mnjadi anta kidua, ketiga, ckuffian sajakrin da satu-satunya\" written below, authored by Elya Elishya.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A book cover shows a couple embracing under a bare tree decorated with hearts and snowflakes.",
+    "Does the image satisfy the following visual requirement? The title reads You are My First Love, with Elya Elishya as author.",
+    "Does the image satisfy the following visual requirement? Below, the tagline reads Cinta ist die ten rinhgndi vigag mnjadi anta kidua, ketiga, ckuffian sajakrin da satu-satunya."
+  ]
+}

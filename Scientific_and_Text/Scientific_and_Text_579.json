@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_579",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean 3D block style with flat shading and distinct color coding for physical quantities. Two side-by-side panels labeled 'a' each show a green 3D block representing a Non-Magnetic Metal (NM) where Orbital Hall Effect (OHE) generates an Orbital Current (red arrows labeled '↑ Orbital') converted via Spin-Orbit Coupling (SOC) into a Spin Current (blue arrows labeled '↑ Spin'). Left panel displays 'R = ⟨L·S⟩ > 0' with parallel Orbital and Spin arrows; right panel displays 'R = ⟨L·S⟩ < 0' with antiparallel arrows, illustrating Spin-Orbit Correlation R=⟨L·S⟩.",
+  "checklist": [
+    "Is the label 'a' visible near the panels?",
+    "Is the text '↑ Orbital' spelled correctly and associated with the red arrows?",
+    "Is the text '↑ Spin' spelled correctly and associated with the blue arrows?",
+    "Is the equation 'R = ⟨L·S⟩ > 0' spelled correctly and positioned in the left panel?",
+    "Is the equation 'R = ⟨L·S⟩ < 0' spelled correctly and positioned in the right panel?",
+    "Is the Non-Magnetic Metal (NM) depicted as a green 3D block?",
+    "Are the Orbital Currents represented by red arrows?",
+    "Are the Spin Currents represented by blue arrows?",
+    "Are the red orbital arrows and blue spin arrows visually distinct objects, ensuring they are not fused into single multi-colored arrows?",
+    "In the left panel (associated with R > 0), are the red Orbital arrows and blue Spin arrows parallel to each other?",
+    "In the right panel (associated with R < 0), are the red Orbital arrows and blue Spin arrows antiparallel to each other?",
+    "Does the diagram avoid logical contradiction by ensuring the arrow alignment for R > 0 is visually different from the arrow alignment for R < 0?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_323",
+  "category": "Open",
+  "prompt": "A glowing firefly insect rendered in a sleek, neon vector art style against a stark black background, showcasing intricate line work and a striking golden-yellow hue that evokes a cyberpunk aesthetic.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A glowing firefly appears against a black background.",
+    "Does the image satisfy the following visual requirement? Golden-yellow linework defines its form.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses sleek neon vector styling with a cyberpunk aesthetic."
+  ]
+}

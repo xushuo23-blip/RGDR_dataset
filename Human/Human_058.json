@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_058",
+  "category": "Human",
+  "prompt": "John Parish stands confidently beside his 1952 Beechcraft, which he purchased for $15,000 in 1973, showcasing his passion for aviation.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The person depicted beside the aircraft is John Parish.",
+    "Does the image satisfy the following visual requirement? John Parish stands beside the aircraft.",
+    "Does the image satisfy the following visual requirement? The aircraft is depicted as a 1952 Beechcraft.",
+    "Does the image satisfy the following visual requirement? John Parish has a confident standing pose."
+  ]
+}

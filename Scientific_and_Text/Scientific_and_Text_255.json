@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_255",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of bio-adhesive NPA2 coacervate for prolonged intestinal retention and sustained drug delivery. The topmost gray region, explicitly labeled as 'Intestinal lumen', features three horizontal black arrows indicating peristaltic flow from left to right, culminating in the deposition of the 'Bio-adhesive NPA2 coacervate coating' — depicted as a light green, semi-transparent layer composed of multiple small spherical green particles adhering to the tissue surface. Beneath the lumen lies the 'Depleted mucus layer', rendered as a thin, translucent green stratum with sparse embedded green particles, visually signifying reduced density. Directly below is the 'Epithelium with gaps', shown as a row of purple rectangular cells each containing a circular nucleus, with dashed black lines between adjacent cells marking physical gaps in the barrier. The bottom pink-orange layer is labeled 'Inflamed mucosa', indicating its pathological state and serving as the target site for drug release. Arrows point downward from the lumen to the coacervate coating, visualizing the adhesion process to the depleted mucus and epithelial gaps. Dashed black lines extend vertically from the coacervate through the epithelial gaps into the inflamed mucosa, representing the diffusion pathway for sustained drug release over time. The entire process is framed by two overarching labels: 'Long intestinal retention' at the top and 'Sustained drug release' positioned just above the inflamed mucosa, emphasizing the functional outcomes.",
+  "checklist": [
+    "Is the label 'Intestinal lumen' spelled correctly and positioned near the topmost gray region?",
+    "Is the label 'Bio-adhesive NPA2 coacervate coating' spelled correctly and associated with the light green layer?",
+    "Is the label 'Depleted mucus layer' spelled correctly and associated with the thin, translucent green stratum?",
+    "Is the label 'Epithelium with gaps' spelled correctly and associated with the row of purple cells?",
+    "Is the label 'Inflamed mucosa' spelled correctly and positioned near the bottom pink-orange layer?",
+    "Is the label 'Long intestinal retention' spelled correctly and positioned at the top of the diagram?",
+    "Is the label 'Sustained drug release' spelled correctly and positioned just above the inflamed mucosa?",
+    "Is the 'Intestinal lumen' depicted as a gray region located at the top of the diagram?",
+    "Is the 'Bio-adhesive NPA2 coacervate coating' rendered as a light green, semi-transparent layer composed of small spherical green particles?",
+    "Is the 'Depleted mucus layer' shown as a thin, translucent green stratum containing sparse embedded green particles?",
+    "Is the 'Epithelium with gaps' depicted as a row of purple rectangular cells, each containing a circular nucleus?",
+    "Are there dashed black lines between adjacent epithelial cells to visually represent the physical gaps?",
+    "Is the 'Inflamed mucosa' rendered as a pink-orange layer at the bottom of the diagram?",
+    "Are the epithelial cells distinct rectangular units rather than a fused, amorphous mass or overlapping shapes?",
+    "Are there three horizontal black arrows in the lumen indicating flow from left to right?",
+    "Are there arrows pointing downward from the lumen to the coacervate coating to visualize the adhesion process?",
+    "Are there dashed black lines extending vertically from the coacervate through the epithelial gaps into the inflamed mucosa?",
+    "Do all directional arrows (horizontal and downward) have clear start and end points without forming orphaned loops or pointing into empty space unrelated to the described layers?"
+  ]
+}

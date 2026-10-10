@@ -1,0 +1,32 @@
+{
+  "sample_id": "Scientific_and_Text_074",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating three distinct stochastic models of transcription initiation, elongation, and termination, each visualized as a separate panel with consistent structural elements. In all panels, the DNA double helix is rendered as a continuous cyan/purple twisted ladder structure spanning horizontally, serving as the scaffold for transcription. Pol II polymerase is consistently depicted as a blue oval bound to the DNA; its position along the gene indicates progression during elongation. Nascent RNA is shown as a pink wavy line with green dots attached to Pol II, growing in length as Pol II moves rightward along the DNA, and detaching after a fixed time delay τ, visually represented by a curved arrow labeled 'hop off' pointing away from the DNA and accompanied by the delayed reaction notation N ⇒_τ ∅ explicitly labeled below each model. In Model I (top panel), initiation (∅ → N) is shown as a single Pol II molecule attaching to the promoter region, consistent with a Poisson process, with the chemical equation ∅ →^ρ N, N ⇒_τ ∅ explicitly labeled beneath. In Model II (middle panel), multiple Pol II molecules bind simultaneously, labeled 'Bursts', with an accompanying probability distribution graph showing a decaying red curve labeled 'Probability' on the y-axis and 'Bursts' on the x-axis; the chemical equation ∅ →^(αb^i / (1+b)^{i+1}) iN, N ⇒_τ ∅ is explicitly labeled below. In Model III (bottom panel), the gene state is explicitly visualized as two parallel configurations: 'Active' (with orange promoter segment and Pol II binding permitted) and 'Inactive' (with orange promoter and red prohibition signs blocking Pol II binding), connected by bidirectional vertical arrows labeled σ_on and σ_off; the corresponding chemical equations G →^ρ G + N, G ⇌_(σ_on)^(σ_off) G*, N ⇒_τ ∅ are explicitly labeled beneath. The promoter region is highlighted as an orange segment at the left end of the DNA in Model III, where Pol II binds only in the 'Active' state. All models share the same termination mechanism with delay, indicated by the identical 'hop off' arrow and delayed reaction notation. Although not directly depicted, the figure caption contextually implies that the FSP solution of the NN-CME derived by the ANN-aided procedure agrees with the SSA of the delay CME, suggesting a computational mapping from complex non-Markovian dynamics to simpler Markovian ones.",
+  "checklist": [
+    "Is the label 'hop off' spelled correctly and positioned near the curved arrow pointing away from the DNA?",
+    "Is the notation 'N ⇒_τ ∅' spelled correctly and positioned below each of the three models?",
+    "Is the equation '∅ →^ρ N' spelled correctly and positioned beneath Model I?",
+    "Is the label 'Bursts' spelled correctly and positioned near the multiple Pol II molecules in Model II?",
+    "Is the label 'Probability' spelled correctly and positioned on the y-axis of the distribution graph in Model II?",
+    "Is the label 'Bursts' spelled correctly and positioned on the x-axis of the distribution graph in Model II?",
+    "Is the equation '∅ →^(αb^i / (1+b)^{i+1}) iN' spelled correctly and positioned beneath Model II?",
+    "Is the label 'Active' spelled correctly and positioned near the active gene configuration in Model III?",
+    "Is the label 'Inactive' spelled correctly and positioned near the inactive gene configuration in Model III?",
+    "Is the label 'σ_on' spelled correctly and positioned near the vertical arrows in Model III?",
+    "Is the label 'σ_off' spelled correctly and positioned near the vertical arrows in Model III?",
+    "Is the equation 'G →^ρ G + N' spelled correctly and positioned beneath Model III?",
+    "Is the equation 'G ⇌_(σ_on)^(σ_off) G*' spelled correctly and positioned beneath Model III?",
+    "Does Model I visually depict initiation as a single Pol II molecule attaching to the promoter region?",
+    "Does Model II include a probability distribution graph showing a decaying red curve?",
+    "Does Model III visually distinguish between 'Active' and 'Inactive' gene states using two parallel configurations?",
+    "Are the 'Inactive' gene states in Model III visually blocked by red prohibition signs preventing Pol II binding, ensuring no impossible binding states are shown?",
+    "Is the DNA double helix rendered as a continuous cyan and purple twisted ladder structure?",
+    "Is the Pol II polymerase consistently depicted as a blue oval shape?",
+    "Is the nascent RNA shown as a pink wavy line with green dots attached to the Pol II?",
+    "Is the promoter region in Model III highlighted as an orange segment at the left end of the DNA?",
+    "Are the Pol II molecules and DNA strands depicted as distinct, separate objects without being fused together?",
+    "Is the termination mechanism visually represented by a curved arrow pointing away from the DNA?",
+    "In Model III, are the 'Active' and 'Inactive' states connected by vertical arrows indicating state transitions?",
+    "Do all directional indicators, such as the termination arrows and state transition arrows, have valid start and end points without forming orphaned loops?"
+  ]
+}

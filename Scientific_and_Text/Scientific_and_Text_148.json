@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_148",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the principle of XMCD measurement in Mn3Sn. The vertical energy axis is explicitly labeled as 'E', with the Fermi level marked by a dashed black horizontal line and labeled 'EF'. At the bottom, two dark blue horizontal lines represent the core levels, explicitly labeled '2p3/2' (upper) and '2p1/2' (lower), showing spin-orbit splitting. Above EF, the Mn 3d band is depicted as two overlapping, spin-polarized density of states regions: yellow for spin-up and blue for spin-down, indicating its dispersive nature above the Fermi level. A red diagonal arrow labeled 'x-ray' with superimposed blue and green helical arrows represents a circularly polarized x-ray photon propagating toward the core levels. Two curved gray arrows originate from the core levels: one labeled 'L3 edge' connects the 2p3/2 level to the unoccupied d states in the Mn 3d band, and another labeled 'L2 edge' connects the 2p1/2 level to higher unoccupied states, visually representing the dipole-allowed transitions governed by the XMCD selection rule. The spin-splitting of the Mn 3d band (yellow/blue regions) above EF illustrates broken time-reversal symmetry, which is necessary for generating an XMCD signal. The entire process is framed within the boundary condition that XMCD signals are measured at specific photon energies corresponding to L3 and L2 edge transitions.",
+  "checklist": [
+    "Is the label 'E' spelled correctly and positioned near the vertical energy axis?",
+    "Is the label 'EF' spelled correctly and positioned near the dashed black horizontal line?",
+    "Is the label '2p3/2' spelled correctly and positioned near the upper core level line?",
+    "Is the label '2p1/2' spelled correctly and positioned near the lower core level line?",
+    "Is the label 'x-ray' spelled correctly and positioned near the red diagonal arrow?",
+    "Is the label 'L3 edge' spelled correctly and positioned near the curved gray arrow connecting the 2p3/2 level?",
+    "Is the label 'L2 edge' spelled correctly and positioned near the curved gray arrow connecting the 2p1/2 level?",
+    "Are the Mn 3d band regions colored yellow (for spin-up) and blue (for spin-down)?",
+    "Are the core levels depicted as two horizontal dark blue lines at the bottom of the diagram?",
+    "Is the Fermi level depicted as a dashed black horizontal line?",
+    "Is the x-ray photon visualized as a red diagonal arrow with superimposed blue and green helical arrows?",
+    "Are the two core level lines clearly separated and distinct, without being fused into a single block?",
+    "Does the curved gray arrow representing the L3 edge connect the upper core level (2p3/2) to the Mn 3d band?",
+    "Does the curved gray arrow representing the L2 edge connect the lower core level (2p1/2) to the Mn 3d band?",
+    "Do the transition arrows correctly indicate upward energy transfer (core to band) without depicting impossible states like reverse flow (band to core)?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_232",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the two-cut spinal cord injury model in adult zebrafish. At the top, a microscope labeled '2-cut model' overlooks a petri dish containing a zebrafish under surgical manipulation. Below, a lateral view of an adult zebrafish body is shown with its segmented spinal column clearly visible from head to tail fin. Two distinct transection sites are explicitly labeled as 'seg.7' and 'segment 12', indicating the locations of complete spinal cord cuts. Arrows point downward from the text 'day 0' to the first injury site at segment 7, and from 'day 7' to the second injury site at segment 12, visually representing the sequential timing of the two transections. Dashed lines extend from these injury events to time points labeled '2wpi' and '4wpi' on the right, linking the surgical interventions to subsequent observation stages for regeneration analysis. The entire visual sequence conveys the temporal progression of the experimental paradigm, integrating microsurgical intervention with longitudinal assessment of neural and behavioral recovery.",
+  "checklist": [
+    "Is the label '2-cut model' spelled correctly and positioned near the microscope?",
+    "Is the label 'seg.7' spelled correctly and positioned near the first transection site?",
+    "Is the label 'segment 12' spelled correctly and positioned near the second transection site?",
+    "Is the label 'day 0' spelled correctly and associated with the arrow pointing to the first injury site?",
+    "Is the label 'day 7' spelled correctly and associated with the arrow pointing to the second injury site?",
+    "Is the label '2wpi' spelled correctly and positioned on the right side of the diagram?",
+    "Is the label '4wpi' spelled correctly and positioned on the right side of the diagram?",
+    "Is a microscope depicted overlooking a petri dish containing a zebrafish?",
+    "Is the adult zebrafish shown in a lateral view with a visible segmented spinal column?",
+    "Are the microscope and the zebrafish depicted as distinct, separate objects without being structurally fused?",
+    "Are two distinct transection sites (cuts) visually represented on the spinal column?",
+    "Is there an arrow pointing downward from the 'day 0' area to the first injury site?",
+    "Is there an arrow pointing downward from the 'day 7' area to the second injury site?",
+    "Are there dashed lines extending from the injury events to the time points on the right?",
+    "Do all directional arrows connect specific time points to injury sites without pointing to empty space or forming orphaned loops?"
+  ]
+}

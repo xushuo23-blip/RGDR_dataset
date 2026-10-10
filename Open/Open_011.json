@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_011",
+  "category": "Open",
+  "prompt": "Amidst the hushed whispers of the forest, a classic Chevrolet stands as a timeless sentinel, embodying the quiet resilience of enduring dreams and the serene embrace of nature's eternal embrace.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A classic Chevrolet appears in a forest.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes quiet resilience and serenity."
+  ]
+}

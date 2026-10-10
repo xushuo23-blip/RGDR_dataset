@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_119",
+  "category": "Human",
+  "prompt": "Under a starlit sky, fishermen stand waist-deep in water, casting their nets upward toward the heavens, where constellations shimmer and dance like living fish, defying the boundaries between earth and cosmos.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Fishermen stand waist-deep in water.",
+    "Does the image satisfy the following visual requirement? They cast nets upward toward the sky.",
+    "Does the image satisfy the following visual requirement? Constellations resemble living fish in the starry sky."
+  ]
+}

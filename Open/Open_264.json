@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_264",
+  "category": "Open",
+  "prompt": "A vintage steam locomotive emits a cascade of black smoke that transforms into a flock of birds, defying the laws of physics as they take flight in perfect unison, creating a surreal symphony of motion and metamorphosis.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A vintage steam locomotive releases black smoke.",
+    "Does the image satisfy the following visual requirement? The smoke transforms into birds flying in unison.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene emphasizes surreal motion and transformation."
+  ]
+}

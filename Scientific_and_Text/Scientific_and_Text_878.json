@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_878",
+  "category": "Scientific & Text",
+  "prompt": "A soldier stands with their back turned, holding a firearm, against a fiery backdrop, with the text \"CALL OF DUTY\" prominently displayed above \"SEARONG\" at the bottom of the image.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A soldier with their back to the viewer holds a firearm against a fiery background.",
+    "Does the image satisfy the following visual requirement? At the bottom, CALL OF DUTY is prominently displayed above SEARONG."
+  ]
+}

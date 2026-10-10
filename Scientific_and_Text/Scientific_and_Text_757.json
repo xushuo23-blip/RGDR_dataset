@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_757",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [Enhancer substitution] via [Transposon-driven evolution]. At the top, labeled 'Gene expressed in humans and marmoset (n=62)', comparing marmoset with a blue square labeled 'enhancer' upstream of a 'gene' box marked 'ON', and human with a pink square labeled 'LTR5Hs' in the same position also marked 'ON'. A dashed blue box and downward arrow labeled 'enhancer turnover?' connect the ancestral enhancer to the LTR5Hs site. Bottom text: 'e.g. BARD1, CEBPZ, PRDX1'.",
+  "checklist": [
+    "Is the text 'Gene expressed in humans and marmoset (n=62)' spelled correctly and positioned at the top?",
+    "Is the label 'enhancer' spelled correctly and associated with the blue square?",
+    "Is the label 'gene' spelled correctly and associated with the gene box?",
+    "Is the text 'ON' spelled correctly and associated with the marmoset gene box?",
+    "Is the label 'LTR5Hs' spelled correctly and associated with the pink square?",
+    "Is the text 'ON' spelled correctly and associated with the human gene box?",
+    "Is the text 'enhancer turnover?' spelled correctly and associated with the dashed blue box or downward arrow?",
+    "Is the text 'e.g. BARD1, CEBPZ, PRDX1' spelled correctly and positioned at the bottom?",
+    "Is there a pink square positioned upstream of the human gene box?",
+    "Is there a dashed blue box present in the diagram?",
+    "Do the gene boxes marked as active avoid visual symbols of repression (such as red crosses or stop signs) to maintain logical consistency with the 'ON' state?",
+    "Is there a blue square positioned upstream of the marmoset gene box?",
+    "Is there a downward arrow visually connecting the ancestral enhancer region (marmoset) to the LTR5Hs site (human)?",
+    "Does the downward arrow connecting the species sections have valid start and end points, ensuring it is not an orphaned loop?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_197",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, panel a visually depicts the electronic and atomic structure of a monolayer TaSe2 system in its robust CDW–Mott insulator phase. At the top, the term 'Mott insulator' is explicitly labeled in orange text, directly above the band dispersion plot. The Fermi level (EF) is marked by a horizontal dashed black line positioned midway between the lower Hubbard band and the implied upper Hubbard band. Below EF, a blue parabolic band labeled 'Ta 5d (LHB)' in matching blue text represents the lower Hubbard band, while beneath it lies a pink V-shaped dispersive band labeled 'Se 4p' in pink text to its right. A double-headed arrow labeled 'ΔMott' spans vertically from EF down to the peak of the Ta 5d (LHB) band, quantifying the Mott-Hubbard gap. This large energy gap, implicitly satisfying U/W > 1, signifies strong electron correlation opening a gap at half-filling. Below the band diagram, the 2D atomic lattice of the 'star-of-David cluster' is illustrated: red spheres represent Se atoms forming a hexagonal network, with larger blue spheres representing Ta atoms located at the vertices and center of the star pattern; small blue circles labeled 'e-' denote localized electrons around each Ta site. Together, these elements form the complete schematic of the monolayer TaSe2 system, integrating both its electronic band structure and real-space atomic arrangement.",
+  "checklist": [
+    "Is the text 'Mott insulator' spelled correctly and positioned at the top of the panel?",
+    "Is the text 'EF' spelled correctly and associated with the horizontal dashed line?",
+    "Is the text 'Ta 5d (LHB)' spelled correctly and associated with the blue parabolic band?",
+    "Is the text 'Se 4p' spelled correctly and positioned to the right of the pink band?",
+    "Is the text 'ΔMott' spelled correctly and associated with the double-headed arrow?",
+    "Is the text 'e-' spelled correctly and associated with the small blue circles?",
+    "Is the Fermi level visually represented as a horizontal dashed black line?",
+    "Is there a double-headed arrow spanning vertically from the Fermi level down to the peak of the blue band?",
+    "Does the diagram correctly depict an energy gap by ensuring the Fermi level does not intersect the blue or pink bands?",
+    "Is the Ta 5d band depicted as a blue parabolic shape?",
+    "Is the Se 4p band depicted as a pink V-shaped band located beneath the blue band?",
+    "Does the atomic lattice consist of red spheres forming a hexagonal network?",
+    "Are larger blue spheres positioned at the vertices and center of the star pattern in the lattice?",
+    "Are small blue circles depicted around the Ta sites in the lattice?",
+    "Are the red and blue spheres in the lattice clearly distinct objects without fusing into amorphous blobs?"
+  ]
+}

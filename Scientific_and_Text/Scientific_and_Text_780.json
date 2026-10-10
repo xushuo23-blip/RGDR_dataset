@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_780",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating Landau level mixing, electron transition under LL mixing, particle-hole symmetry breaking, and emergence of chiral asymmetry. Two horizontal lines labeled 'N_B=1' and 'N_B=0' represent Landau levels, with a double-headed arrow labeled 'ε_10' indicating their energy separation. Red circles labeled 'e' on both levels are connected by curved black arrows depicting electron transitions. The label 'With LL mixing' appears above the diagram, and the inequality 'I_+(ω) ≠ I_-(ω)' is shown below to signify particle-hole symmetry breaking.",
+  "checklist": [
+    "Is the label 'N_B=1' spelled correctly and associated with the upper horizontal line?",
+    "Is the label 'N_B=0' spelled correctly and associated with the lower horizontal line?",
+    "Is the label 'ε_10' spelled correctly and associated with the double-headed arrow?",
+    "Is the label 'e' spelled correctly and associated with the red circles?",
+    "Is the text 'With LL mixing' spelled correctly and positioned above the diagram?",
+    "Is the inequality 'I_+(ω) ≠ I_-(ω)' spelled correctly and positioned below the diagram?",
+    "Are there exactly two horizontal lines depicted to represent the Landau levels?",
+    "Is there a double-headed arrow spanning the vertical gap between the two horizontal lines?",
+    "Does the diagram maintain logical consistency by ensuring the horizontal lines representing energy levels are parallel and do not intersect?",
+    "Are the electron representations depicted specifically as red circles?",
+    "Are there curved black arrows connecting the red circles across the two different levels?",
+    "Do all transition arrows originate from and terminate at specific electron representations without floating in empty space?"
+  ]
+}

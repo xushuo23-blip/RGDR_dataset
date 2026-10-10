@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_523",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the energy level structure of a Ytterbium atom labeled 'b) Yb' shows three horizontal lines representing Energy levels: ground state (6s² ¹S₀), intermediate excited state (6s6p ¹P₁), and ionization potential (I.P.). Two Photon transitions are depicted as blue upward arrows labeled '399 nm' and '394 nm', corresponding to excitation and ionization steps. A curly brace between the intermediate state and I.P. is annotated with 'ΔE ∝ Tₑ', illustrating that Ionization energy excess (ΔE) is proportional to Electron temperature (Te), where Photon energy determines the kinetic energy of liberated electrons.",
+  "checklist": [
+    "Is the label 'b) Yb' spelled correctly and associated with the diagram?",
+    "Is the text '6s² ¹S₀' spelled correctly and positioned near the lowest horizontal line (ground state)?",
+    "Is the text '6s6p ¹P₁' spelled correctly and positioned near the middle horizontal line (intermediate state)?",
+    "Is the text 'I.P.' spelled correctly and positioned near the top horizontal line?",
+    "Is the label '399 nm' spelled correctly and positioned near the first upward arrow?",
+    "Is the label '394 nm' spelled correctly and positioned near the second upward arrow?",
+    "Is the annotation 'ΔE ∝ Tₑ' spelled correctly and positioned near the curly brace?",
+    "Are there exactly three horizontal lines representing the energy levels?",
+    "Are the photon transitions depicted as upward-pointing arrows?",
+    "Are the upward arrows colored blue?",
+    "Are the three horizontal energy lines clearly separated and parallel, without fusing or intersecting?",
+    "Is there a curly brace visually connecting the intermediate state line and the I.P. line?",
+    "Does the first arrow connect the ground state line to the intermediate state line?",
+    "Does the second arrow connect the intermediate state line to the I.P. line?",
+    "Are the transitions free of impossible states, such as arrows pointing downwards (emission) instead of upwards (excitation)?"
+  ]
+}

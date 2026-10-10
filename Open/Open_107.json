@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_107",
+  "category": "Open",
+  "prompt": "Stone-built cottage with a slate roof and large windows overlooks a neatly manicured lawn, featuring a patio area with a square table, six chairs, and a beige umbrella providing shade.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A stone cottage has a slate roof and large windows.",
+    "Does the image satisfy the following visual requirement? A neatly manicured lawn lies outside the cottage.",
+    "Does the image satisfy the following visual requirement? A patio contains a square table and six chairs.",
+    "Does the image satisfy the following visual requirement? A beige umbrella shades the patio furniture."
+  ]
+}

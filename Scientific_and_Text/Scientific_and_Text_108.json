@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_108",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental setup for transmissive back focal plane (BFP) imaging of a photonic chip. The LED beam, explicitly labeled as 'LED beam', enters from below along the optical axis as a red upward-pointing arrow, indicating normal incidence illumination into the layered photonic chip. The photonic chip is depicted with a yellow top layer, a red-dotted scattering layer in the middle, and an orange bottom layer, positioned directly beneath the objective lens. The objective lens, explicitly labeled as 'Objective 100X, NA 1.49', is drawn as a multi-element assembly collecting transmitted light; its maximum collection cone is marked by a solid red circle at NA = 1.49. Above the objective, a gray circular polarizer, labeled 'Polarizer', is placed with a solid arrow indicating its orientation to control incident polarization. Further above, the tube lens, labeled 'Tube lens', focuses the transmitted light onto the BFP detector plane, which is represented by two concentric circles — one dashed and one dotted — and labeled 'BFP' at both the intermediate and final imaging planes. Red conical rays trace the optical path from the LED through the chip, objective, polarizer, and tube lens to the BFP, visually encoding the angular transmission selection process. The color scale (not shown in this schematic but referenced in figure caption) encodes normalized transmission power, demonstrating that the photonic chip selectively transmits light within specific angular ranges (e.g., NA > 0.7), enhancing contrast via angular filtering. The red-dashed circle at NA = 0.7 and black-dashed circle at NA = 1 define critical angular boundaries for darkfield and TIR imaging, respectively, while the solid red circle at NA = 1.49 marks the oil-immersed objective’s full collection capability.",
+  "checklist": [
+    "Is the label 'LED beam' spelled correctly and positioned near the red upward-pointing arrow?",
+    "Is the label 'Objective 100X, NA 1.49' spelled correctly and positioned near the objective lens?",
+    "Is the label 'Polarizer' spelled correctly and positioned near the gray circular disk?",
+    "Is the label 'Tube lens' spelled correctly and positioned near the tube lens?",
+    "Is the label 'BFP' spelled correctly and positioned near the concentric circles?",
+    "Is the photonic chip depicted with a yellow top layer, a red-dotted middle layer, and an orange bottom layer?",
+    "Is the photonic chip positioned directly beneath the objective lens?",
+    "Is the LED beam depicted as a red upward-pointing arrow entering from below?",
+    "Is the objective lens depicted as a multi-element assembly?",
+    "Is the polarizer depicted as a gray circular object with a solid arrow indicating orientation?",
+    "Is the BFP represented by two concentric circles, one dashed and one dotted?",
+    "Are the distinct optical components (chip, objective, polarizer, tube lens) clearly separated along the vertical axis without overlapping or fusing?",
+    "Is the LED beam aligned vertically along the optical axis to represent normal incidence?",
+    "Is the maximum collection cone marked by a solid red circle?",
+    "Are there red-dashed and black-dashed circles defining the critical angular boundaries?",
+    "Do red conical rays trace the optical path from the LED through the components to the BFP?",
+    "Does the diagram maintain a consistent vertical optical axis without impossible light path deviations or disconnected rays?"
+  ]
+}

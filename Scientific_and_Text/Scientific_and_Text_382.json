@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_382",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the coupled redox metabolism of D. alkaliphilus, explicitly labeled as 'Fe(III) oxides', 'Fe(II)', 'HS⁻', 'FeS', 'S(0)', and 'SO₄²⁻'. The visualization depicts electron transfer pathways using color-coded arrows: red arrows show Fe(III) oxides being reduced to Fe(II), indicating Fe(III) acts as an electron acceptor; yellow arrows trace the oxidation of HS⁻ to S(0) and then to SO₄²⁻, representing sequential chemical transformation of sulfide; blue arrows connect HS⁻ to FeS and Fe(II), illustrating the interconversion of sulfur and iron species. The interconnected network demonstrates microbial respiration where electrons from sulfide (HS⁻ or FeS) are transferred via intermediate S(0) to reduce Fe(III) oxides, producing Fe(II) and sulfate as end products. The stoichiometric constraint is implied by the balanced flow of arrows, consistent with the 1:8 ratio observed in experimental data.",
+  "checklist": [
+    "Is the label 'Fe(III) oxides' spelled correctly and associated with the start of the red arrow pathway?",
+    "Is the label 'Fe(II)' spelled correctly and associated with the end of the red arrow pathway?",
+    "Is the label 'HS⁻' spelled correctly and associated with the start of the yellow or blue arrow pathways?",
+    "Is the label 'FeS' spelled correctly and associated with the blue arrow pathway?",
+    "Is the label 'S(0)' spelled correctly and associated with the intermediate stage of the yellow arrow pathway?",
+    "Is the label 'SO₄²⁻' spelled correctly and associated with the end of the yellow arrow pathway?",
+    "Are the arrows connecting the iron oxide species (Fe(III) to Fe(II)) colored red?",
+    "Are the arrows tracing the sulfide oxidation pathway (HS⁻ to S(0) to SO₄²⁻) colored yellow?",
+    "Are the arrows connecting HS⁻ to FeS and Fe(II) colored blue?",
+    "Is the diagram free of logical contradictions, such as arrows changing color mid-path or undefined colors appearing that violate the specific coding scheme?",
+    "Do the yellow arrows visually depict a sequential multi-step flow from HS⁻ to S(0) and then to SO₄²⁻?",
+    "Do the red arrows visually indicate a directional flow from Fe(III) oxides to Fe(II)?",
+    "Do the blue arrows visually establish a connection flow from HS⁻ to FeS and Fe(II)?",
+    "Are all directional indicators (arrows) clearly connected to start and end points, ensuring no 'orphaned' arrows point to empty space?"
+  ]
+}

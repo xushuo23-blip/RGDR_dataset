@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_168",
+  "category": "Open",
+  "prompt": "A flock of brilliantly colored macaws flying in a spiral through the arches and ruins of the Roman Colosseum at sunset.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A flock of brightly colored macaws flies in a spiral.",
+    "Does the image satisfy the following visual requirement? The birds pass through the arches and ruins of the Roman Colosseum.",
+    "Does the image satisfy the following visual requirement? The scene takes place at sunset."
+  ]
+}

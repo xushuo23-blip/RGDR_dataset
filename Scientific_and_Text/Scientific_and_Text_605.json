@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_605",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts a computational model of cognitive processing derived from empirical fMRI data, showing 'Empirical task rule representation (input)' and 'Empirical sensory representation (input)' as input regions connected via solid arrows to a central dashed-box region labeled 'Predicted conjunctive (rule + sensory) representations', which in turn connects via a solid arrow to 'Predicted behavioral representation (output)'; a dashed arrow labeled 'Predict inter-area activation using resting-state FC mappings' arcs from the input regions toward the output, illustrating activity flow mapping and representational transformation.",
+  "checklist": [
+    "Is the label 'Empirical task rule representation (input)' spelled correctly and associated with an input region?",
+    "Is the label 'Empirical sensory representation (input)' spelled correctly and associated with an input region?",
+    "Is the label 'Predicted conjunctive (rule + sensory) representations' spelled correctly and associated with the central dashed-box region?",
+    "Is the label 'Predicted behavioral representation (output)' spelled correctly and associated with the output region?",
+    "Is the label 'Predict inter-area activation using resting-state FC mappings' spelled correctly and associated with a dashed arrow?",
+    "Is the central region visually enclosed by a dashed box?",
+    "Are the input regions, central region, and output region depicted as distinct, separate entities without being fused together?",
+    "Are the input regions connected to the central region via solid arrows?",
+    "Is the central region connected to the output region via a solid arrow?",
+    "Is there a dashed arrow arcing from the input regions toward the output region?",
+    "Do all directional arrows in the diagram have valid start and end points, avoiding orphaned loops or pointing to empty space?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_126",
+  "category": "Open",
+  "prompt": "Snowy peaks rise majestically against a vibrant dawn sky, with crimson clouds casting warm hues over the rugged mountain range, while a dense forest of evergreen trees stands below, blanketed in pristine snow.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Snow-covered peaks rise beneath a dawn sky.",
+    "Does the image satisfy the following visual requirement? Crimson clouds cast warm colors over the rugged mountains.",
+    "Does the image satisfy the following visual requirement? A dense evergreen forest below the peaks is covered in snow."
+  ]
+}

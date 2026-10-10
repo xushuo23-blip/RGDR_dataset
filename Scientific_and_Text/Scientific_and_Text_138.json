@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_138",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the roles of MprF and YpfP-LtaA in bacterial surface modification and protein secretion. The cell membrane is rendered as a double-layered orange lipid bilayer, forming the foundational boundary of the cell envelope. Embedded within its lower leaflet on the left side is the purple, crescent-shaped MprF enzyme, explicitly labeled as 'MprF', which catalyzes LPG synthesis; this is visualized by small green spheres clustered near its location, representing newly synthesized LPG molecules. Adjacent to MprF on the outer membrane surface are red plus signs (+), explicitly labeled as indicators of positive surface charge conferred by LPG. On the right side of the membrane, the yellow vertical transmembrane protein LtaA and pink vertical transmembrane protein YpfP are depicted, both crossed out with red X marks to indicate their inactivation in mutant conditions; these labels 'LtaA' and 'YpfP' are explicitly rendered next to their respective structures. These proteins normally anchor blue rod-like LTA molecules that extend upward into the thick, granular-textured yellow cell wall layer above the membrane, which visually implies surface hydrophobicity. The rough texture of the cell wall is explicitly linked to YpfP-LtaA function as described in the figure caption. In this mutant state, the absence of functional YpfP-LtaA disrupts LTA anchoring, while MprF remains active, maintaining LPG synthesis and positive surface charge.",
+  "checklist": [
+    "Is the label 'MprF' spelled correctly and positioned near the MprF enzyme?",
+    "Is the label 'LtaA' spelled correctly and positioned next to the LtaA structure?",
+    "Is the label 'YpfP' spelled correctly and positioned next to the YpfP structure?",
+    "Is the cell membrane depicted as a double-layered orange lipid bilayer?",
+    "Is the MprF enzyme colored purple?",
+    "Is the MprF enzyme crescent-shaped and embedded in the lower leaflet on the left side of the membrane?",
+    "Are the LPG molecules visualized as small green spheres clustered near the MprF enzyme?",
+    "Is the LtaA protein depicted as a yellow vertical transmembrane structure on the right side of the membrane?",
+    "Is the YpfP protein depicted as a pink vertical transmembrane structure on the right side of the membrane?",
+    "Are the LTA molecules shown as blue rod-like structures extending upward into the cell wall?",
+    "Is the cell wall rendered as a thick, granular-textured yellow layer above the membrane?",
+    "Are the distinct protein structures (MprF, LtaA, YpfP) clearly separated within the membrane without being fused together?",
+    "Are red plus signs (+) visible on the outer membrane surface near the MprF enzyme to represent positive surface charge?",
+    "Are both the LtaA and YpfP proteins crossed out with red X marks to indicate their inactivation?",
+    "Does the diagram correctly show the red X marks ONLY on the LtaA and YpfP proteins, ensuring the MprF enzyme remains unmarked and active?"
+  ]
+}

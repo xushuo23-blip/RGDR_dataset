@@ -1,0 +1,13 @@
+{
+  "sample_id": "Human_129",
+  "category": "Human",
+  "prompt": "Romantic and radiant, a couple stands embraced on a pristine white balcony in Santorini, their joyous moment captured against the stunning backdrop of the Aegean Sea and distant volcanic cliffs. The woman, dressed in a flowing white gown, exudes elegance and happiness, while her partner, clad in a crisp white shirt and navy trousers, radiates warmth and affection. Their close embrace and bright smiles convey a deep sense of love and connection, perfectly complementing the idyllic setting. The azure waters below shimmer under the soft sunlight, while the rugged cliffs in the distance add a touch of natural drama to the serene landscape. The composition skillfully frames the couple, placing them centrally against the expansive seascape, emphasizing their intimate bond amidst the timeless beauty of Santorini. The overall aesthetic is photorealistic, capturing the vivid colors and textures of the scene with clarity and warmth, evoking the essence of a romantic summer wedding. The gentle breeze and the couple’s laughter seem to echo through the tranquil environment, symbolizing the promise of enduring love and endless summers.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An embracing couple stands on a white balcony overlooking the sea.",
+    "Does the image satisfy the following visual requirement? The woman wears a flowing white gown, and her partner wears a white shirt and navy trousers.",
+    "Does the image satisfy the following visual requirement? The couple is centrally framed and smiling.",
+    "Does the image satisfy the following visual requirement? The background shows azure sea and distant volcanic cliffs in a Santorini-style coastal setting.",
+    "Does the image satisfy the following visual requirement? Soft sunlight shimmers on the water and warmly lights the couple.",
+    "Does the image satisfy the following visual requirement? The scene has a photorealistic appearance."
+  ]
+}

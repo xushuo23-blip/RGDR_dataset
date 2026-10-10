@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_242",
+  "category": "Open",
+  "prompt": "A whimsical tabby cat, suspended against the vast expanse of the cosmos, yawns wide, revealing a galaxy spiraling within its open mouth, as if the universe itself is caught in its playful embrace.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A tabby cat floats against a cosmic background.",
+    "Does the image satisfy the following visual requirement? The cat yawns with its mouth wide open.",
+    "Does the image satisfy the following visual requirement? A spiraling galaxy appears inside its mouth.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene feels whimsical and playful."
+  ]
+}

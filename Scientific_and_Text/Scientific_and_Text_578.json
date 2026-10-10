@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_578",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the response of a [Linear neuron] to oriented stimuli with two polarities. The horizontal axis is labeled 's' from '0' to 'π', representing [Orientation (s)]. The vertical axis represents neural response magnitude, with origin labeled '0'. Two red curves depict the [Response curve] under fixed polarity: a solid red curve labeled 'ν = +' showing [Conditional mean tuning], and a dotted red curve labeled 'ν = −' showing sign-inverted responses due to [Polarity (ν)] inversion; they cross at the origin. A black horizontal line at y=0 represents [Marginal mean untuning]. The [Variance tuning] is implied by a described but unseen blue curve.",
+  "checklist": [
+    "Is the label 's' spelled correctly and positioned near the horizontal axis?",
+    "Is the label '0' spelled correctly and positioned at the start of the horizontal axis or the origin?",
+    "Is the label 'π' spelled correctly and positioned at the end of the horizontal axis?",
+    "Is the label 'ν = +' spelled correctly and associated with the solid red curve?",
+    "Is the label 'ν = −' spelled correctly and associated with the dotted red curve?",
+    "Are the response curves colored red?",
+    "Is one of the red response curves depicted with a solid line style?",
+    "Is the other red response curve depicted with a dotted line style?",
+    "Are the solid and dotted red curves clearly distinguishable as separate entities, not fused into a single line?",
+    "Is there a black horizontal line positioned at y=0 representing marginal mean untuning?",
+    "Do the solid and dotted red curves cross each other at the origin?",
+    "Does the dotted red curve visually depict a sign-inverted response relative to the solid curve (e.g., opposing peaks and troughs)?",
+    "Is the diagram free from impossible states, such as the curves failing to cross at the origin or having identical rather than inverted shapes?"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_622",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, visualize a single mitotic chromosome as an elongated figure-eight shape representing two sister chromatids connected at their centromeres, with Chromosome labeled implicitly by structure. The left loop contains LacO array labeled 'LacO array', and the right loop contains TetO array labeled 'TetO array'. A vertical constriction labeled 'Cell division plane' separates the loops. CICI disruption is shown by the separation of LacO array and TetO array across the Cell division plane, and Mitotic chromosome segregation is indicated by outward-pointing arrows on chromosome arms showing poleward movement.",
+  "checklist": [
+    "Is the text 'LacO array' spelled correctly and positioned near the left loop?",
+    "Is the text 'TetO array' spelled correctly and positioned near the right loop?",
+    "Is the text 'Cell division plane' spelled correctly and positioned near the vertical constriction separating the loops?",
+    "Is the chromosome visualized as an elongated figure-eight shape?",
+    "Is the LacO array depicted as a distinct element located within the left loop?",
+    "Is the TetO array depicted as a distinct element located within the right loop?",
+    "Is the cell division plane represented by a vertical constriction separating the two loops?",
+    "Are the LacO array and TetO array clearly distinct objects without being fused or overlapping?",
+    "Is CICI disruption depicted by the placement of the LacO array and TetO array on opposite sides of the cell division plane?",
+    "Are there outward-pointing arrows on the chromosome arms indicating poleward movement?",
+    "Do the directional arrows originate clearly from the chromosome arms without forming orphaned loops or pointing inwards?"
+  ]
+}

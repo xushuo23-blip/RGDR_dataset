@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_170",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style visualization of a two-electron singlet-triplet qubit on a Bloch sphere. The sphere is rendered as a white 3D surface with a black outline, featuring orthogonal X, Y, and Z axes that define the state space; the vertical Z-axis is implicitly associated with Zeeman splitting under an external magnetic field B. At the north pole, the singlet state |S̃⟩ is explicitly labeled as |↑↓⟩ - |E±⟩, while at the south pole, the triplet state |T̃₀⟩ is labeled as |↑↓⟩ + |E±⟩, both illustrating the boundary conditions of Pauli blockade under spin-valley coupling. On the equatorial plane, the hybrid state |E±⟩ is shown as a vector with its mathematical form w∓|↓↑⟩ ± w±|↓↓*⟩ written beside it, indicating its mixed spin-valley character and dependence on coupling weights w∓ and w± that reflect g-factor difference between quantum dots. A thick green horizontal arrow labeled Δ_hot_SO crosses the equator, representing the dominant rotation axis enabled by intervalley spin-orbit interaction near the hot spot condition. Above the sphere, a green star icon is explicitly labeled as 'Hot spot', anchoring the magnetic field condition where intervalley spin-orbit interaction is maximized. Below the sphere, a rectangular box is explicitly labeled as 'Near hot spot', indicating the operational regime for coherent qubit control. All text labels and mathematical expressions are rendered in black sans-serif font with clear positioning relative to their corresponding visual elements.",
+  "checklist": [
+    "Is the label '|S̃⟩' spelled correctly and positioned at the north pole?",
+    "Is the label '|↑↓⟩ - |E±⟩' spelled correctly and positioned at the north pole?",
+    "Is the label '|T̃₀⟩' spelled correctly and positioned at the south pole?",
+    "Is the label '|↑↓⟩ + |E±⟩' spelled correctly and positioned at the south pole?",
+    "Is the label '|E±⟩' spelled correctly and positioned on the equatorial plane?",
+    "Is the mathematical expression 'w∓|↓↑⟩ ± w±|↓↓*⟩' spelled correctly and positioned beside the |E±⟩ vector?",
+    "Is the label 'Δ_hot_SO' spelled correctly and positioned near the thick green horizontal arrow?",
+    "Is the label 'Hot spot' spelled correctly and positioned near the green star icon above the sphere?",
+    "Is the label 'Near hot spot' spelled correctly and positioned near the rectangular box below the sphere?",
+    "Is there a green star icon positioned above the Bloch sphere?",
+    "Is there a thick green horizontal arrow crossing the equator of the sphere?",
+    "Is the vertical Z-axis clearly depicted as part of the orthogonal axis system?",
+    "Are the X, Y, and Z axes depicted orthogonally without defying spatial logic (e.g., Z-axis not parallel to the equator)?",
+    "Is the Bloch sphere rendered as a white 3D surface with a black outline?",
+    "Is the hybrid state |E±⟩ depicted as a vector lying on the equatorial plane?",
+    "Are the distinct objects (sphere, star, box) clearly separated without being fused together?"
+  ]
+}

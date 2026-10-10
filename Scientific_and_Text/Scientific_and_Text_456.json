@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_456",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [Proximity-dependent labeling] at ER-lysosome contact sites using the Split-APEX system. The diagram shows [ER tubule] and [Lysosome] with [Protrudin] labeled 'ER-AP' embedded in the ER membrane and [Rab7] labeled 'EX-Rab7' on the lysosomal membrane. Inactive fragments AP and EX, labeled 'inactive', reconstitute into active [APEX2 enzyme], labeled 'Reconstituted APEX', only upon [Contact site formation], depicted by a black arrow pointing to the interface labeled 'ER-Lysosome contact'. [Enzyme reconstitution] enables [Proximity labeling], visualized as a red halo representing the [Biotinylation reaction] diffusing into the cytosol. The ER lumen and lysosomal interior are labeled 'ER lumen' and 'LE/Lyso', respectively.",
+  "checklist": [
+    "Is the label 'ER-AP' spelled correctly and associated with the Protrudin/ER structure?",
+    "Is the label 'EX-Rab7' spelled correctly and associated with the Rab7/lysosome structure?",
+    "Is the label 'inactive' spelled correctly and associated with the AP and EX fragments?",
+    "Is the label 'Reconstituted APEX' spelled correctly and associated with the active APEX2 enzyme?",
+    "Is the label 'ER-Lysosome contact' spelled correctly and associated with the interface between the organelles?",
+    "Is the label 'ER lumen' spelled correctly and positioned near or inside the ER structure?",
+    "Is the label 'LE/Lyso' spelled correctly and positioned near or inside the lysosome structure?",
+    "Is Protrudin visually depicted as being embedded within the ER membrane?",
+    "Is Rab7 visually depicted as being located on the lysosomal membrane?",
+    "Are the ER tubule and Lysosome depicted as distinct, separate organelles with defined boundaries (not fused), except at the contact interface?",
+    "Is the contact site formation explicitly indicated by a black arrow pointing to the interface between the ER and Lysosome?",
+    "Is the proximity labeling visualized as a red halo diffusing into the cytosol?",
+    "Does the diagram avoid depicting 'ghost' steps or orphaned arrows that do not connect the fragments to the contact site?",
+    "Is the reconstituted APEX2 enzyme visually localized specifically at the interface where the ER and Lysosome meet?",
+    "Does the image avoid depicting the active APEX2 enzyme or the red halo on isolated ER or Lysosome structures that are not in contact (preventing impossible states)?"
+  ]
+}

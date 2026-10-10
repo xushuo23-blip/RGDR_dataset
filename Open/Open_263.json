@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_263",
+  "category": "Open",
+  "prompt": "Sails unfurl against a backdrop of an inverted iceberg, its translucent blue depths suspended above the churning sea, defying gravity in a dreamlike nautical ballet.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Unfurled sails appear before an inverted iceberg.",
+    "Does the image satisfy the following visual requirement? The iceberg's translucent blue mass floats above a churning sea.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene is dreamlike and gravity-defying."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_329",
+  "category": "Open",
+  "prompt": "A pixelated, blocky Minecraft-style lake house tutorial showcases a rustic wooden structure with red doors and windows, surrounded by a serene blue water body and green grassy terrain, exemplifying the iconic voxel art medium and creative building techniques of the game.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A wooden lake house has red doors and windows.",
+    "Does the image satisfy the following visual requirement? Blue water and green grass surround the house.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene uses a pixelated, blocky Minecraft voxel style."
+  ]
+}

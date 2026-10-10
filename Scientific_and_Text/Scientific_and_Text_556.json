@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_556",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, panel a) depicts the atomic energy level structure of a Calcium atom (Ca), with three horizontal lines representing Atomic energy levels: ground state 4s² 1S0, excited state 4s4p 1P1, and ionization potential I.P., ordered by increasing energy. Two vertical blue arrows represent Photoionization transition and excitation driven by Laser wavelength: lower arrow labeled '423 nm' from 4s² 1S0 to 4s4p 1P1, upper arrow labeled '390 nm' from 4s4p 1P1 to I.P. Annotation 'ΔE ∝ Te' encodes Electron temperature determination via excess photon energy above Ionization energy, per Photon energy-wavelength relation.",
+  "checklist": [
+    "Is the text '4s² 1S0' spelled correctly and associated with the lowest horizontal line?",
+    "Is the text '4s4p 1P1' spelled correctly and associated with the middle horizontal line?",
+    "Is the text 'I.P.' spelled correctly and associated with the highest horizontal line?",
+    "Is the text '423 nm' spelled correctly and associated with the lower vertical arrow?",
+    "Is the text '390 nm' spelled correctly and associated with the upper vertical arrow?",
+    "Is the text 'ΔE ∝ Te' spelled correctly and associated with the ionization area or upper energy levels?",
+    "Are there exactly three horizontal lines depicted to represent the atomic energy levels?",
+    "Are the two vertical transition arrows colored blue?",
+    "Does the lower vertical arrow visually connect the lowest line (ground state) to the middle line (excited state)?",
+    "Does the upper vertical arrow visually connect the middle line (excited state) to the highest line (I.P.)?",
+    "Are the three horizontal energy level lines clearly separated from each other without being fused or overlapping?",
+    "Are the horizontal lines arranged vertically in a stack to represent increasing energy levels (ground state at bottom, I.P. at top)?",
+    "Do both vertical arrows point upwards to indicate excitation and ionization transitions?",
+    "Is the diagram free of impossible states, such as arrows pointing downwards (emission) or energy levels crossing each other?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_176",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, illustrating the assembly of the DSB-forming machinery integrated with higher-order chromosome structure. The scene begins with a horizontal teal bar labeled 'Axial element', textured with small segments to denote its proteinaceous nature, serving as the linear scaffold. From this axis, multiple large, arching blue lines labeled 'Chromatin loop' emanate upward, varying in curvature and overlapping slightly to convey chromatin dynamics. Positioned on the axial element beneath one chromatin loop is a distinct pink circular region explicitly labeled as 'Axis-associated RMMI condensate', visually demarcated by its color and boundary to signify its role as a specialized recruitment platform. Clustered atop this condensate are several small, stylized molecular shapes—purple and pink structures labeled 'Co-oriented SPO11-TOP6BL complexes'—all uniformly oriented with their pink portions facing outward toward a nearby DNA segment. This spatial alignment visually enforces the co-orientation constraint. Above these complexes, a short double-helix structure labeled 'Segment of loop DNA' is shown in close proximity, connected by dashed lines to the complexes, indicating capture. A dashed box highlights this interaction zone, emphasizing that dimerization (implied by clustering) is a prerequisite for cleavage. The entire assembly visually conveys accessory factor dependency: SPO11-TOP6BL complexes are not depicted acting alone but are recruited and organized by the RMMI condensate, which represents the accessory factors REC114, MEI4, IHO1, and MEI1.",
+  "checklist": [
+    "Is the label 'Axial element' spelled correctly and associated with the horizontal teal bar?",
+    "Is the label 'Chromatin loop' spelled correctly and associated with the arching blue lines?",
+    "Is the label 'Axis-associated RMMI condensate' spelled correctly and positioned on or near the pink circular region?",
+    "Is the label 'Co-oriented SPO11-TOP6BL complexes' spelled correctly and associated with the purple and pink structures?",
+    "Is the label 'Segment of loop DNA' spelled correctly and associated with the short double-helix structure?",
+    "Is the axial element depicted as a horizontal teal bar with a textured or segmented appearance?",
+    "Are the chromatin loops shown as large, arching blue lines emanating upward from the axial element?",
+    "Is the axis-associated RMMI condensate visualized as a pink circular region positioned on the axial element?",
+    "Are the SPO11-TOP6BL complexes depicted as small, stylized purple and pink molecular shapes clustered on the condensate?",
+    "Is the segment of loop DNA shown as a short double-helix structure positioned above the complexes?",
+    "Are the distinct structural components (axial element, loops, condensate, complexes) clearly separated without being fused into an amorphous mass?",
+    "Do the SPO11-TOP6BL complexes exhibit uniform orientation with their pink portions facing outward toward the DNA segment?",
+    "Are the SPO11-TOP6BL complexes strictly located on the RMMI condensate rather than acting alone, visualizing accessory factor dependency?",
+    "Is there a dashed box or dashed lines indicating the interaction zone between the complexes and the loop DNA?",
+    "Does the diagram avoid showing the SPO11-TOP6BL complexes floating freely in space detached from the RMMI condensate, which would violate the accessory factor dependency?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_032",
+  "category": "Human",
+  "prompt": "An ethereal water sprite, adorned with icy crystalline wings and a serene expression, embodies the delicate balance between serenity and the transient beauty of nature, as if whispering secrets of the deep with every droplet that glistens.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A water sprite has icy crystalline wings.",
+    "Does the image satisfy the following visual requirement? The sprite has a serene expression.",
+    "Does the image satisfy the following visual requirement? Glistening water droplets appear in the scene.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image evokes ethereal beauty and serenity."
+  ]
+}

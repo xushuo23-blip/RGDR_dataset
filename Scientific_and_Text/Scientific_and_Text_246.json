@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_246",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, minimalist scientific illustration style with color-coded genetic elements and explicit textual labels. The top portion displays a linear genetic construct: a black horizontal line with a right-pointing arrowhead, explicitly labeled as 'PtlpA' in black text, represents the PtlpA promoter located upstream of the tlpA* gene. Immediately downstream, a large purple arrow pointing right, labeled 'tlpA*' in black text above it, depicts the tlpA* gene. Following this, a green rectangular block with a light orange triangular terminator at its right end is shown, labeled 'tetR-ssrA' in black text above the block; this represents the tetR-ssrA fusion gene. A small gray semi-circle connects the tlpA* and tetR-ssrA genes, visually indicating a regulatory interaction or shared operon structure. Below this main schematic, three nucleotide sequences are displayed in a monospaced font under the headings 'Initial RBS:', 'Library:', and 'Optimal:'. Each sequence ends with the start codon 'ATG', which is colored blue. Mutated nucleotides relative to the initial sequence are highlighted in red within the 'Library' and 'Optimal' sequences. Arrows point from the 'Initial RBS' sequence to the 'Library' sequence, and then to the 'Optimal' sequence, illustrating a directed evolution workflow for TetR expression optimization through RBS library screening and SsrA tag insertion, culminating in the selection of the optimal variant for genetic circuit tuning.",
+  "checklist": [
+    "Is the label 'PtlpA' spelled correctly and positioned near the black horizontal line with an arrowhead?",
+    "Is the label 'tlpA*' spelled correctly and positioned above the large purple arrow?",
+    "Is the label 'tetR-ssrA' spelled correctly and positioned above the green rectangular block?",
+    "Is the text 'Initial RBS:' spelled correctly and positioned as a heading for a nucleotide sequence?",
+    "Is the text 'Library:' spelled correctly and positioned as a heading for a nucleotide sequence?",
+    "Is the text 'Optimal:' spelled correctly and positioned as a heading for a nucleotide sequence?",
+    "Is the text 'ATG' spelled correctly and positioned at the end of the nucleotide sequences?",
+    "Is the PtlpA promoter depicted as a black horizontal line with a right-pointing arrowhead?",
+    "Is the tlpA* gene depicted as a large purple arrow pointing right?",
+    "Is the tetR-ssrA fusion gene depicted as a green rectangular block?",
+    "Is there a light orange triangular terminator located at the right end of the green rectangular block?",
+    "Is there a small gray semi-circle connecting the tlpA* gene (purple arrow) and the tetR-ssrA gene (green block)?",
+    "Are the nucleotide sequences displayed in a monospaced font?",
+    "Is the start codon 'ATG' colored blue within the sequences?",
+    "Are mutated nucleotides within the 'Library' and 'Optimal' sequences highlighted in red?",
+    "Are the distinct genetic elements (promoter, tlpA*, tetR-ssrA) clearly separated and arranged linearly, without being fused into a single amorphous shape?",
+    "Are there arrows pointing from the 'Initial RBS' sequence to the 'Library' sequence, and from the 'Library' sequence to the 'Optimal' sequence?",
+    "Does the diagram depict the directed evolution workflow without hallucinated steps or arrows pointing in the reverse direction (e.g., from Optimal back to Initial)?"
+  ]
+}

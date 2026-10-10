@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_100",
+  "category": "Human",
+  "prompt": "A child stands on a floating island, reaching out to trace invisible bridges connecting the drifting lands, numbers and symbols materialize in the air, as if each stroke could reshape the laws of physics.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A child stands on a floating island among other drifting lands.",
+    "Does the image satisfy the following visual requirement? The child reaches outward as though tracing bridges between the islands.",
+    "Does the image satisfy the following visual requirement? Numbers and symbols appear in the air.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene suggests the child's gestures alter physical laws."
+  ]
+}

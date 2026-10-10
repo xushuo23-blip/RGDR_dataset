@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_101",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a bilayer graphene device under magnetic field B, explicitly labeled as 'B↑' with a curved arrow indicating its direction. The central gray rectangle represents the device, with four yellow rectangular contacts labeled A, B, C, D positioned at its corners. Contact C, located at the top-left corner, is connected to a current source symbol (I_C) and marked with a red flame icon indicating the hot spot where Joule heating occurs. Contact B, at the top-right corner, is connected to an amplifier symbol and marked with a blue wavy circle representing the noise spot where voltage fluctuations are measured. The downstream mode is visualized as a solid red line with right-pointing arrow labeled 'd', running along the top edge from C to B, indicating charge flow direction. The upstream mode is visualized as a black dashed line with left-pointing arrow labeled 'u', running along the bottom edge from D to A, indicating counter-propagating energy flow. The hot spot is represented by red flame icons near contact C on both top and bottom edges, indicating localized energy dissipation due to injected current. The noise spot is represented by a blue wavy circle near contact B on the top edge, indicating the region where stochastic tunneling generates measurable voltage noise. The constant noise magnitude for L=4μm and L=10μm visually supports ballistic heat transport, depicted by identical noise levels at different contact separations. The absence of voltage at contact B (VB=0) despite current injection at C indicates full charge equilibration, meaning charge propagates only downstream, which is a boundary condition for observing upstream heat transport without charge flow. The presence of two distinct mode types (downstream 'd' and upstream 'u') with different conductance contributions implies the existence of thermal equilibration length l_eq^H as a governing parameter, inferred from the lack of noise decay over length.",
+  "checklist": [
+    "Is the label 'B↑' spelled correctly and associated with the magnetic field representation?",
+    "Is the label 'A' spelled correctly and positioned near the bottom-left corner contact?",
+    "Is the label 'B' spelled correctly and positioned near the top-right corner contact?",
+    "Is the label 'C' spelled correctly and positioned near the top-left corner contact?",
+    "Is the label 'D' spelled correctly and positioned near the bottom-right corner contact?",
+    "Is the label 'I_C' spelled correctly and positioned near the current source symbol connected to Contact C?",
+    "Is the label 'd' spelled correctly and positioned near the solid red line along the top edge?",
+    "Is the label 'u' spelled correctly and positioned near the black dashed line along the bottom edge?",
+    "Is the central device visually depicted as a gray rectangle?",
+    "Are there four yellow rectangular contacts positioned at the corners of the central device?",
+    "Is Contact C (top-left) connected to a visual representation of a current source?",
+    "Is Contact B (top-right) connected to a visual representation of an amplifier?",
+    "Is the downstream mode visualized as a solid red line?",
+    "Is the upstream mode visualized as a black dashed line?",
+    "Are the yellow contacts clearly distinct objects from the gray device body, not fused or blended into the background?",
+    "Does the magnetic field representation include a curved arrow indicating direction?",
+    "Does the downstream mode (solid red line) feature a right-pointing arrow indicating flow from C to B?",
+    "Does the upstream mode (black dashed line) feature a left-pointing arrow indicating flow from D to A?",
+    "Are red flame icons (hot spots) present near Contact C on both the top and bottom edges of the device?",
+    "Is a blue wavy circle (noise spot) present near Contact B on the top edge?",
+    "Are the downstream and upstream modes depicted strictly along the edges of the device, without crossing through the central bulk region?"
+  ]
+}

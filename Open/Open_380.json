@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_380",
+  "category": "Open",
+  "prompt": "A serene long exposure photograph of a cascading waterfall in a dense, verdant forest. The water flows down a series of rock ledges, transformed into a soft, ethereal, and misty white veil. The surrounding moss-covered rocks and lush green ferns are perfectly sharp, creating a beautiful contrast with the silky water.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A waterfall descends over rock ledges in a dense green forest.",
+    "Does the image satisfy the following visual requirement? The water appears as a soft misty white veil.",
+    "Does the image satisfy the following visual requirement? Mossy rocks and green ferns remain sharply focused.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The photograph uses long exposure and conveys serenity through contrast between silky water and sharp surroundings."
+  ]
+}

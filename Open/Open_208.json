@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_208",
+  "category": "Open",
+  "prompt": "A mesmerizing staircase composed of translucent jellyfish ascends gracefully from a sandy desert floor into the depths of an underwater realm, defying gravity and merging two disparate worlds in a surreal, otherworldly dance of light and form.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A staircase made of translucent jellyfish rises from a sandy desert.",
+    "Does the image satisfy the following visual requirement? It leads into an underwater realm.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene merges desert and ocean in an otherworldly, gravity-defying composition."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_777",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the energy-level scheme for TIPS–TAP2−, labeled 'Fig. 2b', with vertical axis as energy and horizontal axis as 'Vibrational coordinate', showing three parabolic potential wells for S0, S1, and Sx. Vibrational levels |g0⟩, |g1⟩ in S0; |e0⟩, |e1⟩ in S1; |f0⟩, |f1⟩ in Sx, with equal spacing representing vibrational progression spacing. Black upward arrows depict electronic excitation (S0→S1 and S1→Sx), enforcing energy conservation. Dashed gray arrow labeled 'IC' shows internal conversion from Sx to S1. Thick red downward arrow from |e0⟩ to |g0⟩ represents fluorescence emission. Absence of direct S0→Sx arrow reflects selection rules for electronic transitions.",
+  "checklist": [
+    "Is the label 'Fig. 2b' spelled correctly and associated with the diagram?",
+    "Is the text 'Vibrational coordinate' spelled correctly and positioned on the horizontal axis?",
+    "Are the labels 'S0', 'S1', and 'Sx' spelled correctly and associated with their respective potential wells?",
+    "Are the labels '|g0⟩' and '|g1⟩' spelled correctly and positioned within the S0 well?",
+    "Are the labels '|e0⟩' and '|e1⟩' spelled correctly and positioned within the S1 well?",
+    "Are the labels '|f0⟩' and '|f1⟩' spelled correctly and positioned within the Sx well?",
+    "Is the label 'IC' spelled correctly and associated with the dashed gray arrow?",
+    "Are the vibrational levels within each potential well depicted with equal vertical spacing?",
+    "Is there an absence of a direct arrow connecting the S0 well to the Sx well?",
+    "Are the potential wells arranged vertically such that energy increases upwards (S0 lowest, Sx highest), preventing impossible energy states?",
+    "Are the electronic excitations depicted as black upward arrows?",
+    "Do the black upward arrows connect the S0 well to the S1 well and the S1 well to the Sx well?",
+    "Is the internal conversion arrow visually depicted as dashed and gray?",
+    "Does the internal conversion arrow point from the Sx well to the S1 well?",
+    "Is the fluorescence emission arrow visually depicted as thick and red?",
+    "Does the red fluorescence arrow point downwards from |e0⟩ to |g0⟩?",
+    "Do all directional arrows (black, gray, red) have clear start and end points on specific levels or wells, without floating in empty space?"
+  ]
+}

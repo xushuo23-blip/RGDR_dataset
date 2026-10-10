@@ -1,0 +1,19 @@
+{
+  "sample_id": "Open_279",
+  "category": "Open",
+  "prompt": "Dominating the scene is the majestic Cathedral of Cahors, captured in a detailed oil painting by Henri-Jean-Guillaume Martin, showcasing its grand Gothic architecture under a vibrant blue sky dotted with fluffy white clouds. The cathedral's imposing facade features multiple pointed spires and steeples, each adorned with intricate stonework and topped with red-tiled roofs, creating a striking contrast against the warm, golden-yellow walls. The central entrance is framed by large, arched doorways supported by robust columns, leading up a set of wide stone steps where a small group of people gathers, adding a sense of scale and life to the scene. The courtyard below is expansive, paved with light-colored stones, and populated by figures dressed in period attire, suggesting a historical context. Ornate detailing, including statues and decorative elements, embellishes the building's exterior, while the bright, natural lighting enhances the rich textures and colors of the structure. To the right, a portion of another building with similar architectural style is visible, hinting at the cathedral's integration within a larger complex. The overall composition emphasizes the cathedral's imposing presence and intricate design, rendered in warm, vintage tones that evoke a sense of timeless grandeur.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Cathedral of Cahors dominates a detailed oil-painted scene.",
+    "Does the image satisfy the following visual requirement? The cathedral has Gothic architectural features and pointed spires and steeples.",
+    "Does the image satisfy the following visual requirement? Intricate stonework and red-tiled roofs contrast with golden-yellow walls.",
+    "Does the image satisfy the following visual requirement? Large arched entrance doorways are supported by robust columns.",
+    "Does the image satisfy the following visual requirement? Wide stone steps lead to the entrance, where a small group of people gathers.",
+    "Does the image satisfy the following visual requirement? An expansive courtyard is paved with light-colored stones.",
+    "Does the image satisfy the following visual requirement? People wearing period attire occupy the courtyard.",
+    "Does the image satisfy the following visual requirement? Statues and ornamental details embellish the building's exterior.",
+    "Does the image satisfy the following visual requirement? Part of another building with a similar architectural style appears on the right.",
+    "Does the image satisfy the following visual requirement? A bright blue sky with fluffy white clouds appears above the cathedral.",
+    "Does the image satisfy the following visual requirement? Bright natural lighting and warm vintage colors define the painting.",
+    "Does the image satisfy this qualitative style requirement? The visual style evokes the requested Henri-Jean-Guillaume Martin reference."
+  ]
+}

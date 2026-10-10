@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_062",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating two distinct computational models of cortical activity. The top panel, labeled 'Wave model', displays a high-resolution triangular mesh representing the entire cortical surface; each vertex on this mesh corresponds to a point where continuous activity φ(r,t) is computed according to a partial differential wave equation explicitly written beside it: [1/γs² ∂²/∂t² + 2/γs ∂/∂t + 1 - rs²∇²]φ(r,t) = Q(r,t). Within this equation, the damping rate γs appears as a coefficient modulating the first-order time derivative term, while the spatial length scale rs is embedded in the spatial Laplacian term (rs²∇²), governing the spatial extent of wave propagation. Below the equation, the parameter counts are explicitly labeled as 'Mfixed = 1; Mfree = 1'. The bottom panel, labeled 'Mass model', depicts a simplified brain with five discrete white circular nodes connected by black lines, representing anatomically defined regions and their interconnections via the connectome C. The dynamics for each region i are governed by the ordinary differential equation dSi/dt = f(S, θi, C, G), with parameter counts explicitly labeled as 'Mfixed = 15; Mfree = 4'. The neural mass model implicitly uses the normalized graph Laplacian through its discrete node-and-edge structure, contrasting with the wave model’s continuous vertex-based computation. Both models generate simulated functional connectivity matrices, with the wave model operating on a dense vertex mesh and the neural mass model on discrete regional nodes, enabling comparison of their simulation fidelity against empirical data.",
+  "checklist": [
+    "Is the label 'Wave model' spelled correctly and positioned near the top panel?",
+    "Is the equation '[1/γs² ∂²/∂t² + 2/γs ∂/∂t + 1 - rs²∇²]φ(r,t) = Q(r,t)' visible and positioned beside the top panel mesh?",
+    "Is the text 'Mfixed = 1; Mfree = 1' spelled correctly and positioned below the top equation?",
+    "Is the label 'Mass model' spelled correctly and positioned near the bottom panel?",
+    "Is the equation 'dSi/dt = f(S, θi, C, G)' visible and positioned near the bottom panel?",
+    "Is the text 'Mfixed = 15; Mfree = 4' spelled correctly and positioned near the bottom panel?",
+    "Does the top panel visually display a high-resolution triangular mesh structure?",
+    "Does the bottom panel depict exactly five discrete circular nodes?",
+    "Are the circular nodes in the bottom panel white?",
+    "Are the nodes in the bottom panel connected by black lines?",
+    "Negative Check: Is the top panel free of discrete circular nodes, ensuring it is depicted strictly as a continuous mesh?",
+    "Does the equation in the top panel visually include the spatial Laplacian term (rs²∇²)?",
+    "Does the equation in the bottom panel visually indicate a function dependent on S, θi, C, and G?",
+    "Negative Check: Are the mathematical equations free from gibberish symbols or impossible formatting (e.g., overlapping text making it unreadable)?",
+    "Are the two models arranged vertically with the mesh-based model on top and the node-based model on the bottom?",
+    "Negative Check: Is the diagram free of hallucinated directional arrows connecting the top mesh directly to the bottom nodes (implying a false process flow)?"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "sample_id": "Human_087",
+  "category": "Human",
+  "prompt": "A futuristic depiction of Jensen Huang, CEO of NVIDIA, presenting a new AI technology on a holographic stage.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Jensen Huang presents AI technology on a holographic stage.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene has a futuristic style."
+  ]
+}

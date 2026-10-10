@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_339",
+  "category": "Open",
+  "prompt": "A high-definition 3D-rendered front elevation plan of a ranch-style home, showcasing a beige exterior with white trim, black shutters, and a dark roof, surrounded by lush greenery and complemented by natural lighting effects under a clear blue sky.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A ranch-style home is shown in front elevation.",
+    "Does the image satisfy the following visual requirement? Its exterior is beige with white trim, black shutters, and a dark roof.",
+    "Does the image satisfy the following visual requirement? Greenery surrounds it under a clear blue sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses detailed 3D architectural rendering with natural lighting."
+  ]
+}

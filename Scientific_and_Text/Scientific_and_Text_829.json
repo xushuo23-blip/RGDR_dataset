@@ -1,0 +1,13 @@
+{
+  "sample_id": "Scientific_and_Text_829",
+  "category": "Scientific & Text",
+  "prompt": "Blue printed circuit board (PCB) designed as an RGB-to-VGA converter for LCD monitor machines and arcade game cabinets, showcasing a compact and organized layout. The board features three prominent yellow cylindrical capacitors labeled \"RITA TB.LBC,\" \"NONCT 2T BN.2 240A2,\" and \"XITA TB.LBC,\" strategically positioned near the top. Black resistors marked \"68MΩ\" are scattered across the board, complementing the capacitors and contributing to the circuit's functionality. Blue terminal blocks, both rectangular and square, are integrated into the design, providing connection points for external wiring. The board also includes numerous smaller surface-mount components, such as resistors and diodes, neatly arranged within designated footprints. The text \"15th Year\" is prominently displayed at the bottom right corner, indicating a special edition or anniversary release. The overall composition is clean and methodical, emphasizing the technical precision required for such electronic applications. The image style is photorealistic, capturing the intricate details of the PCB with clarity and focus, highlighting its purpose as a specialized component for converting RGB signals to VGA format in gaming and display systems.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A clear photorealistic blue PCB has a compact organized layout.",
+    "Does the image satisfy the following visual requirement? Three large yellow cylindrical capacitors near the top are labeled RITA TB.LBC, NONCT 2T BN.2 240A2, and XITA TB.LBC.",
+    "Does the image satisfy the following visual requirement? Black resistor-like components on the board are marked 68MΩ.",
+    "Does the image satisfy the following visual requirement? Rectangular and square blue terminal blocks are present.",
+    "Does the image satisfy the following visual requirement? Smaller surface-mounted resistors and diodes occupy orderly footprints.",
+    "Does the image satisfy the following visual requirement? 15th Year appears at the lower right."
+  ]
+}

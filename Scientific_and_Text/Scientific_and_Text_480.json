@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_480",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [Mirtron splicing] and [Tandem mirtron expression] within an [eGFP transgene], showing [Splicing efficiency] outcomes including [Double spliced], [Double unspliced], [Single spliced], [Exon skipping], and [Mis-spliced*] products resulting from usage of [Cryptic splice sites]. The diagram includes [PCR amplicon] bands labeled with sizes in bp and splicing status, [Mirtron] structures as hairpins in the 5′-UTR, [Spliceosome] symbols at intron boundaries, and indicates [Exon-exon junction complex (EJC) deposition] implications for nonsense-mediated decay. Labels 'bp', '412', '336', '260', '166', 'Double unspliced', 'Single spliced', 'Mis-spliced*', 'Double spliced', and 'Exon skipping' are rendered.",
+  "checklist": [
+    "Is the label 'bp' spelled correctly and positioned near the size scale or axis?",
+    "Is the label '412' spelled correctly and positioned near the corresponding band or structure?",
+    "Is the label '336' spelled correctly and positioned near the corresponding band or structure?",
+    "Is the label '260' spelled correctly and positioned near the corresponding band or structure?",
+    "Is the label '166' spelled correctly and positioned near the corresponding band or structure?",
+    "Is the label 'Double unspliced' spelled correctly and associated with the 412 bp band or unspliced structure?",
+    "Is the label 'Single spliced' spelled correctly and associated with the 336 bp band or partially spliced structure?",
+    "Is the label 'Mis-spliced*' spelled correctly and associated with the specific mis-spliced product?",
+    "Is the label 'Double spliced' spelled correctly and associated with the 260 bp band or fully spliced structure?",
+    "Is the label 'Exon skipping' spelled correctly and associated with the 166 bp band or skipped product?",
+    "Do the PCR amplicon bands visually adhere to a logical size hierarchy (e.g., the 412 bp band appears larger or higher on the gel than the 166 bp band)?",
+    "Is the 'Mis-spliced*' product visually linked to a cryptic splice site (e.g., via an indicator within the intronic region)?",
+    "Are there visual indicators representing Exon-exon junction complex (EJC) deposition on the relevant structures?",
+    "Are the molecular weight bands free from impossible states, such as smaller bp bands appearing visually larger or 'heavier' than larger bp bands?",
+    "Are the Mirtron structures depicted as hairpins located specifically in the 5′-UTR region?",
+    "Are Spliceosome symbols positioned at the intron boundaries?",
+    "Are the PCR amplicons depicted as distinct horizontal bands or bars?",
+    "Are the Mirtron hairpins and the eGFP transgene segments structurally distinct, ensuring they are not fused into an unrecognizable mass?",
+    "Does the diagram visually illustrate the progression of splicing outcomes (e.g., from unspliced to spliced forms)?",
+    "Does the visualization of Tandem mirtron expression explicitly show multiple (two) mirtron units?",
+    "Is the splicing workflow depicted without hallucinated 'ghost' steps or intermediate states that are not defined in the prompt?"
+  ]
+}

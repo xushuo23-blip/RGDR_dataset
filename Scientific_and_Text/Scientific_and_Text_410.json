@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_410",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, cartoon-style scientific illustration with flat colors and bold outlines. The scene depicts the molecular mechanism of Alb-hHv1 activation in neutrophils during Neutrophil respiratory burst. At the top, the extracellular space is labeled 'interstitial' with 'Alb = 7 - 30 mg/ml'. Albumin (Alb) binds extracellularly to hHv1 channel, with a lightning bolt indicating Electrostatic gating modification at the S3-S4 loop, facilitating channel opening. Proton efflux (H+) from hHv1 is shown as a blue arrow. Adjacent NOX2 complex produces O2- (green arrow) using 2e- from 2 NADPH (black arrow), causing membrane depolarization. A curved arrow labeled 'neutralization and repolarization' links hHv1-mediated H+ efflux to NOX2, illustrating Membrane repolarization that enables ROS production sustainment. Below, a neutrophil cell surrounded by fMLP shows initiation of the cascade. The central process emphasizes that Proton efflux requirement for ROS sustainment depends on hHv1 activity to maintain pHi and membrane potential.",
+  "checklist": [
+    "Is the label 'interstitial' spelled correctly and positioned at the top of the diagram?",
+    "Is the text 'Alb = 7 - 30 mg/ml' spelled correctly and positioned at the top near the extracellular space?",
+    "Is the label 'neutralization and repolarization' spelled correctly and positioned near a curved arrow linking hHv1 to NOX2?",
+    "Is the label 'H+' spelled correctly and positioned near the blue proton efflux arrow?",
+    "Is the label 'O2-' spelled correctly and positioned near the green arrow produced by NOX2?",
+    "Is the label '2e-' spelled correctly and positioned near the electron flow associated with NOX2?",
+    "Is the label '2 NADPH' spelled correctly and positioned near the NOX2 complex?",
+    "Is the label 'fMLP' spelled correctly and positioned surrounding the neutrophil cell at the bottom?",
+    "Is there a lightning bolt symbol depicted near the hHv1 channel and Albumin binding site to represent electrostatic gating modification?",
+    "Is there a curved arrow connecting the hHv1 proton efflux region to the NOX2 complex to represent the neutralization and repolarization logic?",
+    "Does the diagram avoid depicting the proton flow (H+) as entering the cell (influx), ensuring it is shown as an efflux (outward flow) consistent with the described mechanism?",
+    "Is the Albumin (Alb) represented as an object positioned extracellularly, binding to the hHv1 channel?",
+    "Is the neutrophil cell depicted as a distinct structure located at the bottom of the diagram?",
+    "Is the NOX2 complex visually distinguished from the hHv1 channel, ensuring they are not fused into a single amorphous structure?",
+    "Is there a blue arrow originating from the hHv1 channel indicating the direction of proton efflux?",
+    "Is there a green arrow originating from the NOX2 complex indicating the production of superoxide (O2-)?",
+    "Is there a black arrow indicating the flow of electrons (2e-) from the 2 NADPH source?",
+    "Does the diagram avoid orphaned directional indicators, ensuring the curved repolarization arrow has a clear start point at the H+ efflux and end point at the NOX2 complex?"
+  ]
+}

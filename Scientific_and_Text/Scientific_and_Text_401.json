@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_401",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in black-and-white line art with explicit chemical structure notation and reaction arrows. The scene depicts a linear, left-to-right two-step hydrolysis pathway of Dimethyl-ketoglutarate (DMKG) into α-ketoglutarate (KG), explicitly labeled as 'Dimethyl-ketoglutarate (DMKG)' on the far left, '5-methyl α-ketoglutarate (5MKG)' in the center, and 'α-ketoglutarate (KG)' on the far right. A bold black arrow labeled 'rapid' points from DMKG to 5MKG, accompanied by small text labels 'H2O' and 'MeOH'; this represents regioselective hydrolysis driven by α-ketoester lability. From 5MKG, another bold black arrow labeled 'slow' points to KG, also accompanied by 'H2O' and 'MeOH', illustrating hydrophobicity-dependent kinetics in the second step. The process visualizes spontaneous hydrolysis, two-step ester cleavage, and metabolite generation.",
+  "checklist": [
+    "Is the label 'Dimethyl-ketoglutarate (DMKG)' spelled correctly and positioned on the far left?",
+    "Is the label '5-methyl α-ketoglutarate (5MKG)' spelled correctly and positioned in the center?",
+    "Is the label 'α-ketoglutarate (KG)' spelled correctly and positioned on the far right?",
+    "Is the label 'rapid' spelled correctly and positioned near the arrow connecting DMKG to 5MKG?",
+    "Is the label 'H2O' spelled correctly and positioned near the reaction arrows?",
+    "Is the label 'MeOH' spelled correctly and positioned near the reaction arrows?",
+    "Is the label 'slow' spelled correctly and positioned near the arrow connecting 5MKG to KG?",
+    "Is the connection between DMKG and 5MKG depicted as a bold black arrow?",
+    "Is the connection between 5MKG and KG depicted as a bold black arrow?",
+    "Does the diagram avoid chemically impossible bond representations (e.g., pentavalent carbons) within the structures?",
+    "Is the DMKG structure rendered as a black-and-white line art chemical diagram?",
+    "Is the 5MKG structure rendered as a black-and-white line art chemical diagram?",
+    "Is the KG structure rendered as a black-and-white line art chemical diagram?",
+    "Are the chemical structures of DMKG, 5MKG, and KG clearly separated without overlapping?",
+    "Is the overall reaction pathway arranged linearly from left to right?",
+    "Does the diagram depict a sequential two-step pathway connecting DMKG to 5MKG and then 5MKG to KG?",
+    "Does the diagram depict only the two requested reaction steps without extra hallucinated steps or branches?"
+  ]
+}

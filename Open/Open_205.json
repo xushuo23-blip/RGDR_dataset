@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_205",
+  "category": "Open",
+  "prompt": "Rolling green hills seamlessly transform into a vast, living musical score, where winding paths trace the contours of staff lines and scattered figures traverse the landscape, unknowingly conducting a symphony beneath their feet.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Rolling green hills merge into a vast musical score.",
+    "Does the image satisfy the following visual requirement? Winding paths form staff lines.",
+    "Does the image satisfy the following visual requirement? Figures traverse the musical landscape.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene suggests a living symphony beneath their feet."
+  ]
+}

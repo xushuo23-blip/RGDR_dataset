@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_071",
+  "category": "Open",
+  "prompt": "Sleek blue and black snowmobile with FlexEdge HA technology showcased indoors, featuring prominent branding and detailed components against a backdrop of trees and vehicles outside large windows.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A blue-and-black FlexEdge HA snowmobile is displayed indoors.",
+    "Does the image satisfy the following visual requirement? Prominent branding and detailed components are visible on the snowmobile.",
+    "Does the image satisfy the following visual requirement? Trees and vehicles are visible through large windows behind it."
+  ]
+}

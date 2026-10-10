@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_592",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a three-terminal planar Schottky tunneling measurement setup, showing [FeSn (001) layer] labeled 'FeSn (001)' and [Nb:SrTiO3 (111) substrate] labeled 'Nb:SrTiO3 (111)' and '(x wt. %)'. The [Schottky interface] is marked by a red line with overlay text 'Schottky', and [Schottky barrier] is indicated by a red-shaded region with an 'e⁻' arrow showing electron tunneling. [Tunneling conductance] is represented by a circuit with ammeter 'I' and voltmeter 'VJ' connected via [Ti/Au electrodes] labeled 'Ti/Au'. Applied voltage sources 'VDC' and 'VAC' combine into 'VAC+VDC' directed at the FeSn layer. The [depletion layer] is implied by the gap between layers, modulated by 'x wt. %'.",
+  "checklist": [
+    "Is the label 'FeSn (001)' spelled correctly and associated with the FeSn layer?",
+    "Is the label 'Nb:SrTiO3 (111)' spelled correctly and associated with the substrate?",
+    "Is the label '(x wt. %)' spelled correctly and associated with the substrate?",
+    "Is the label 'Schottky' spelled correctly and positioned near the red line interface?",
+    "Is the label 'e⁻' spelled correctly and associated with the tunneling arrow?",
+    "Is the label 'I' spelled correctly and associated with the ammeter symbol?",
+    "Is the label 'VJ' spelled correctly and associated with the voltmeter symbol?",
+    "Is the label 'Ti/Au' spelled correctly and associated with the electrodes?",
+    "Is the label 'VDC' spelled correctly?",
+    "Is the label 'VAC' spelled correctly?",
+    "Is the label 'VAC+VDC' spelled correctly?",
+    "Is the FeSn (001) layer depicted as a distinct layer positioned above the substrate?",
+    "Is the Nb:SrTiO3 (111) substrate depicted as a distinct block beneath the FeSn layer?",
+    "Are the Ti/Au electrodes depicted as distinct structures connected to the measurement setup?",
+    "Is the Schottky interface visually distinguished by a red line?",
+    "Are the distinct layers (FeSn, Substrate) and electrodes clearly separated without being fused into a single undefined mass?",
+    "Is the Schottky barrier indicated by a red-shaded region?",
+    "Is there a visual indication of electron tunneling (e.g., an arrow) crossing the barrier region?",
+    "Is the tunneling conductance measurement represented by a circuit containing an ammeter and a voltmeter connected to the electrodes?",
+    "Are the voltage sources visually depicted as combining to direct a signal at the FeSn layer?",
+    "Is the depletion layer implied by a visible gap or interface boundary between the layers?",
+    "Is the circuit diagram free of logical violations such as floating wires or components not connected to the main setup?"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_532",
+  "category": "Scientific & Text",
+  "prompt": "Photorealistic render of two side-by-side contact angle measurements for a SACP Ink Droplet on distinct substrates. On the left, the droplet rests on a Polyimide (PI) Substrate labeled 'PI', with contact angle labeled 'CA=65.9°'. On the right, the same droplet sits on a Polytetrafluoroethylene (PTFE) Substrate labeled 'PTFE', with contact angle labeled 'CA=99.8°'. The contrast illustrates Wettability and Surface Energy differences governed by Contact Angle, supporting Young’s equation.",
+  "checklist": [
+    "Is the label 'PI' spelled correctly and associated with the substrate on the left?",
+    "Is the text 'CA=65.9°' spelled correctly and associated with the droplet on the left?",
+    "Is the label 'PTFE' spelled correctly and associated with the substrate on the right?",
+    "Is the text 'CA=99.8°' spelled correctly and associated with the droplet on the right?",
+    "Does the droplet on the left visually exhibit a flatter shape (acute contact angle) compared to the droplet on the right?",
+    "Does the droplet on the right visually exhibit a more rounded, beaded shape (obtuse contact angle) compared to the droplet on the left?",
+    "Is the visualization free of physical impossibilities, such as droplets floating above the surface or penetrating the substrate without a meniscus?",
+    "Are two distinct side-by-side substrates visible in the image?",
+    "Do the droplets appear as opaque liquid beads resting on the surfaces?",
+    "Are the two substrate-droplet systems clearly separated, ensuring the objects are not fused or overlapping illogically?"
+  ]
+}

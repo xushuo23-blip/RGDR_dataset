@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_331",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow and phenotypic outcomes of EGR2 knock-down on monocyte (MO) differentiation. At the top, a red monocyte cell labeled 'MO' is shown as the starting point. Two divergent pathways branch downward: the left path is labeled 'CTRL kd' and leads to a blue, dendritic-shaped cell labeled 'moDC', representing successful differentiation; the right path is labeled 'EGR2 kd' and terminates in a purple, irregularly shaped cell with a white cross symbol superimposed over its nucleus, indicating cell death or aberrant morphology. Between the two branches, the cytokines 'FCS', 'IL-4', and 'GM-CSF' are explicitly labeled along the central axis, positioned between the MO and the two outcome cells, signifying their role as environmental triggers applied after knock-down intervention. The directional arrows from MO to each outcome cell visually encode the causal sequence: gene perturbation → cytokine stimulation → phenotypic outcome. The contrast between the healthy moDC under CTRL kd and the non-viable cell under EGR2 kd implies that EGR2 is necessary for initiating DNA demethylation and normal differentiation, which fails when EGR2 is knocked down.",
+  "checklist": [
+    "Is the label 'MO' spelled correctly and positioned near the starting cell at the top?",
+    "Is the label 'CTRL kd' spelled correctly and positioned near the left pathway?",
+    "Is the label 'moDC' spelled correctly and positioned near the outcome cell on the left?",
+    "Is the label 'EGR2 kd' spelled correctly and positioned near the right pathway?",
+    "Is the label 'FCS' spelled correctly and positioned along the central axis?",
+    "Is the label 'IL-4' spelled correctly and positioned along the central axis?",
+    "Is the label 'GM-CSF' spelled correctly and positioned along the central axis?",
+    "Is the starting point visually depicted as a red monocyte cell?",
+    "Does the workflow visually branch into two divergent pathways moving downward from the starting cell?",
+    "Are directional arrows present connecting the starting cell to the outcome cells to indicate the causal sequence?",
+    "Does the diagram avoid unconnected or circular flow indicators, ensuring arrows clearly lead from the source to the outcomes without looping back?",
+    "Does the cell on the 'CTRL kd' path appear blue and dendritic-shaped?",
+    "Does the cell on the 'EGR2 kd' path appear purple and irregularly shaped?",
+    "Is a white cross symbol superimposed over the nucleus of the cell on the 'EGR2 kd' path?",
+    "Does the diagram avoid depicting the 'EGR2 kd' cell with a healthy dendritic shape, ensuring a clear visual contrast with the 'CTRL kd' outcome?"
+  ]
+}

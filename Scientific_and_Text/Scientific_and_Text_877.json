@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_877",
+  "category": "Scientific & Text",
+  "prompt": "A cartoon boy holding a red book stands above a yellow sign that reads \"Sustainable Development Goals Book Club.\"",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A cartoon boy holds a red book above a yellow sign.",
+    "Does the image satisfy the following visual requirement? The sign reads Sustainable Development Goals Book Club."
+  ]
+}

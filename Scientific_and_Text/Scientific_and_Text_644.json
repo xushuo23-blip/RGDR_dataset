@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_644",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram depicting ER Retention of the SEAP-RELEASE fusion protein, showing the Endoplasmic Reticulum (ER) containing the fusion protein with a Dilysine ER retention domain and SEAP, labeled 'Retained' above the ER and 'SEAP RELEASE' below; an inactive Protease (TEVP) is shown in the cytosol with an 'X', indicating no Protease-mediated Cleavage has occurred, prior to entry into the Constitutive Secretory Pathway.",
+  "checklist": [
+    "Is the label 'Retained' spelled correctly and positioned above the Endoplasmic Reticulum (ER)?",
+    "Is the label 'SEAP RELEASE' spelled correctly and positioned below the Endoplasmic Reticulum (ER) or fusion protein?",
+    "Is the text 'X' visible and positioned on or near the Protease (TEVP)?",
+    "Is the Endoplasmic Reticulum (ER) depicted as a distinct compartment containing the fusion protein?",
+    "Is the Dilysine ER retention domain visually identifiable as a specific component attached to the fusion protein?",
+    "Is the Protease (TEVP) visually located in the cytosol, spatially distinct from the ER interior?",
+    "Are the Endoplasmic Reticulum and the Protease (TEVP) clearly separated without structural fusion or overlap?",
+    "Does the diagram visually depict the state of 'ER Retention' by confining the fusion protein inside the ER?",
+    "Does the visual depiction of the Protease (TEVP) indicate a lack of interaction with the fusion protein (indicating no cleavage)?",
+    "Is the diagram free of visual elements suggesting the protein has already been released or cleaved (e.g., no free SEAP in the cytosol)?"
+  ]
+}

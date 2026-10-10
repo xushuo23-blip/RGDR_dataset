@@ -1,0 +1,16 @@
+{
+  "sample_id": "Human_133",
+  "category": "Human",
+  "prompt": "In a hushed corner of the room, a figure is hunched over a worn wooden desk, lost in the intimate act of creation. A pool of warm, honeyed light from a brass banker's lamp spills across the scene, illuminating the rich grain of the oak and the deep shadows that gather beyond its glow. The person wears an oversized, oatmeal-colored sweater, its soft, woolen texture visible in the gentle folds that cascade around their focused posture. Their face is partially obscured, with just a hint of a furrowed brow and a cheek softened by the light, suggesting deep contemplation. One hand rests gently on a page of thick, cream-colored journal paper, while the other deftly guides a vintage fountain pen, its dark wood body gleaming. The nib, a sliver of silver, leaves a trail of rich sepia ink, the words flowing in a silent, steady stream. Beside them, a ceramic mug of tea releases a lazy curl of steam that catches the light, briefly joining the dust motes dancing in the lamp's amber radiance. The air is thick with the scent of old paper and warm ink, a tangible silence broken only by the faintest scratch of the pen against the textured page.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A person hunches over a worn oak desk in a room corner.",
+    "Does the image satisfy the following visual requirement? A brass banker's lamp casts warm honey-colored light across the wood, leaving deeper shadows beyond.",
+    "Does the image satisfy the following visual requirement? The person wears an oversized oatmeal-colored woolen sweater with visible soft folds.",
+    "Does the image satisfy the following visual requirement? Their partially obscured face shows a furrowed brow and a softly lit cheek.",
+    "Does the image satisfy the following visual requirement? One hand rests on thick cream-colored journal paper while the other writes with a vintage fountain pen.",
+    "Does the image satisfy the following visual requirement? The fountain pen has a dark wooden body and a silver nib.",
+    "Does the image satisfy the following visual requirement? Sepia-colored writing appears on the journal page.",
+    "Does the image satisfy the following visual requirement? A ceramic mug of tea beside the writer emits a visible curl of steam.",
+    "Does the image satisfy the following visual requirement? Fine dust motes appear in the lamp's amber light."
+  ]
+}

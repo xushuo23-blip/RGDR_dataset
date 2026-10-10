@@ -1,0 +1,12 @@
+{
+  "sample_id": "Human_171",
+  "category": "Human",
+  "prompt": "A magical girl in the middle of her transformation sequence. She is surrounded by swirling ribbons of pink and gold light, her intricate frilly dress materializing around her. Her eyes are wide and sparkling with cosmic energy. The art style is classic shojo, vibrant and full of glitter, sparkles, and lens flare effects, reminiscent of Sailor Moon.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A magical girl is shown mid-transformation.",
+    "Does the image satisfy the following visual requirement? Pink and gold light ribbons swirl around her.",
+    "Does the image satisfy the following visual requirement? A detailed frilly dress materializes around her.",
+    "Does the image satisfy the following visual requirement? Her wide eyes sparkle.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses vibrant Sailor Moon-like shojo styling with glitter, sparkles, and lens flares."
+  ]
+}

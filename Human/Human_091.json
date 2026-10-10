@@ -1,0 +1,9 @@
+{
+  "sample_id": "Human_091",
+  "category": "Human",
+  "prompt": "A candid shot of Donald Trump in a quiet moment, reviewing strategic maps in a dimly lit command center.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Donald Trump reviews strategic maps in a dim command center.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has a quiet, candid photographic feel."
+  ]
+}

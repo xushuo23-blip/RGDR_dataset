@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_342",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts the molecular mechanism of dCas9-KRAB-mediated epigenetic silencing. An orange dCas9 protein, explicitly labeled as 'dCas9', is shown bound to a green sgRNA, explicitly labeled as 'sgRNA', which is base-paired with a black DNA double helix, illustrating sequence-specific targeting. The dCas9 is fused to a pink oval domain, explicitly labeled as 'KRAB'. An arrow originates from this KRAB domain and points to a blue nucleosome structure associated with the DNA, where three green spheres labeled 'Me3' are attached, representing the deposition of H3K9me3 marks; this complex is explicitly labeled as 'H3K9me3'. Downstream along the DNA strand, a large red 'X' symbol is placed over the helix, visually indicating the repression or silencing of transcription at that locus. The spatial arrangement demonstrates a causal chain: the dCas9-sgRNA complex localizes the KRAB domain to the target site, which then recruits machinery to deposit H3K9me3, leading directly to transcriptional blockade.",
+  "checklist": [
+    "Is the label 'dCas9' spelled correctly and positioned near the orange protein?",
+    "Is the label 'sgRNA' spelled correctly and positioned near the green structure?",
+    "Is the label 'KRAB' spelled correctly and positioned near the pink oval domain?",
+    "Is the label 'Me3' spelled correctly and positioned near the green spheres?",
+    "Is the label 'H3K9me3' spelled correctly and positioned near the nucleosome complex?",
+    "Are green spheres visually attached to a blue nucleosome structure associated with the DNA?",
+    "Is a red 'X' symbol positioned over the DNA helix downstream from the nucleosome?",
+    "Is the DNA double helix structure continuous and consistent, without physically impossible breaks or distortions?",
+    "Is the orange dCas9 protein visually fused to the pink oval domain?",
+    "Is the green sgRNA depicted as base-paired with the black DNA double helix?",
+    "Is there a directional arrow originating from the KRAB domain and pointing to the blue nucleosome?",
+    "Are all directional arrows logically connected, avoiding orphaned arrows that point to empty space or unrelated components?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_620",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the dynamic reorganization of chromatin architecture across cell cycle phases labeled 'Prometa', 'Ana/telo', and 'G1', showing [chromatin loop extrusion], [CRE loop dissolution], and [gene domain establishment]. The blue chromatin fiber progressively folds, with [CREs] maintaining linear positions but changing spatial proximity. [Cohesin] appears at loop bases in Ana/telo and G1, stabilizing loops; two cohesin icons anchor a loop in G1. [CTCF] localizes at loop anchors as boundary elements—one in Ana/telo within a loop, two in G1 flanking a cohesin-stabilized loop. Prometa shows only CREs on a linear fiber; Ana/telo shows partial loops with initial cohesin and CTCF; G1 displays stabilized loops and a dotted magenta arc indicating an extruding loop unleashed by CTCF depletion. Legend labels: 'cohesin', 'CTCF', 'CREs'.",
+  "checklist": [
+    "Is the label 'Prometa' spelled correctly and associated with the first phase?",
+    "Is the label 'Ana/telo' spelled correctly and associated with the second phase?",
+    "Is the label 'G1' spelled correctly and associated with the third phase?",
+    "Is the legend label 'cohesin' spelled correctly?",
+    "Is the legend label 'CTCF' spelled correctly?",
+    "Is the legend label 'CREs' spelled correctly?",
+    "Are the Cohesin entities visualized as red dumbbell-shaped icons?",
+    "Are the CTCF entities visualized as green hexagons?",
+    "Are the CREs depicted as magenta squares located along the blue chromatin fiber?",
+    "In the G1 phase representation, are there exactly two cohesin icons anchoring a loop?",
+    "In the G1 phase representation, are there two CTCF icons flanking a cohesin-stabilized loop?",
+    "Are the distinct entities (Cohesin, CTCF, CREs) clearly separated from one another without structural fusion or impossible overlaps?",
+    "Does the blue chromatin fiber visually progress from a linear structure in Prometa to partial loops in Ana/telo and stabilized loops in G1?",
+    "In the G1 phase, is there a dotted magenta arc visually representing the extruding loop?",
+    "Does the diagram depict only the three requested stages (Prometa, Ana/telo, G1) without hallucinated intermediate steps or ghost phases?"
+  ]
+}

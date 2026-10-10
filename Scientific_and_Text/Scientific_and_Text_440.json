@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_440",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of immunomodulating nano-adaptors (imNAs) in cancer immunotherapy. The central imNA is shown with multivalent binding via Fc-specific noncovalent interaction, displaying antibody arms for PD1 and PDL1 that mediate cell bridging between T cell and Tumor cell, facilitating immune synapse formation and leading to cytokine release. Labels include 'T cell', 'Tumor cell', 'PD1', 'PDL1', 'Enhanced interaction', and 'IFNγ, perforin, granzyme'.",
+  "checklist": [
+    "Is the label 'T cell' spelled correctly and associated with the T cell?",
+    "Is the label 'Tumor cell' spelled correctly and associated with the Tumor cell?",
+    "Is the label 'PD1' spelled correctly and associated with the PD1 receptor area?",
+    "Is the label 'PDL1' spelled correctly and associated with the PDL1 receptor area?",
+    "Is the label 'Enhanced interaction' spelled correctly?",
+    "Is the label 'IFNγ, perforin, granzyme' spelled correctly?",
+    "Is the central imNA depicted as a distinct object displaying antibody arms?",
+    "Are the T cell and Tumor cell depicted as distinct cellular entities?",
+    "Are the T cell and Tumor cell clearly separated without being structurally fused?",
+    "Is the imNA positioned spatially between the T cell and Tumor cell to represent cell bridging?",
+    "Is the release of cytokines visually represented (e.g., by particles or arrows emanating from the complex)?",
+    "Do the directional indicators for cytokine release originate from the interaction complex without forming orphaned loops?",
+    "Do the antibody arms of the imNA visually connect to the cell surfaces to represent the binding logic?",
+    "Is the diagram free of impossible states, such as the extracellular imNA being depicted inside a cell nucleus?"
+  ]
+}

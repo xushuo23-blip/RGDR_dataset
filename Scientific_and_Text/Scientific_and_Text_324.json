@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_324",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the RNA Bind-n-Seq (RBNS) workflow for identifying Bicc1-binding RNA motifs. The visualization begins with a circular plasmid, explicitly labeled as 'Plasmid', containing a gene segment labeled 'Bicc1' fused to a distinct purple and blue region labeled 'FLAG tag'. An arrow labeled 'Transfection' points from this plasmid to a petri dish labeled '293FT cell O/E Bicc1', depicting the introduction of the plasmid into cells for overexpression. A subsequent arrow labeled 'Lysis' connects the petri dish to a test tube labeled 'Cell lysate', which contains small green circles representing released cellular components. Below this, a separate panel shows a grey sphere labeled 'Magnetic bead' conjugated to a Y-shaped structure labeled 'Anti-FLAG antibody'. To the right, multiple wavy lines in cyan, blue, and grey, collectively labeled 'Random RNA library (20-mer)', represent diverse RNA sequences. A large black bracket visually links the 'Cell lysate' and the 'Random RNA library (20-mer)' to the 'Anti-FLAG antibody'–'Magnetic bead' complex, indicating their mixture and subsequent immunoprecipitation step where only complexes bound via the FLAG-tagged Bicc1 are retained. The entire diagram uses clean, flat vector graphics with minimal shading and clear, sans-serif text labels to emphasize the experimental logic and molecular interactions.",
+  "checklist": [
+    "Is the label 'Plasmid' spelled correctly and associated with the circular object?",
+    "Is the label 'Bicc1' spelled correctly and associated with the gene segment?",
+    "Is the label 'FLAG tag' spelled correctly and associated with the purple and blue region?",
+    "Is the label 'Transfection' spelled correctly and associated with the arrow pointing to the petri dish?",
+    "Is the label '293FT cell O/E Bicc1' spelled correctly and associated with the petri dish?",
+    "Is the label 'Lysis' spelled correctly and associated with the arrow connecting the dish to the test tube?",
+    "Is the label 'Cell lysate' spelled correctly and associated with the test tube?",
+    "Is the label 'Magnetic bead' spelled correctly and associated with the grey sphere?",
+    "Is the label 'Anti-FLAG antibody' spelled correctly and associated with the Y-shaped structure?",
+    "Is the label 'Random RNA library (20-mer)' spelled correctly and associated with the wavy lines?",
+    "Is there an arrow visually pointing from the circular plasmid to the petri dish?",
+    "Is there an arrow visually connecting the petri dish to the test tube?",
+    "Is there a visual bracket or link connecting the cell lysate and RNA library to the antibody-bead complex?",
+    "Are all directional indicators (arrows) logically connected with valid start and end points, avoiding orphaned loops or backward flows?",
+    "Is the plasmid depicted as a circular object containing a distinct purple and blue region?",
+    "Is the antibody visually represented as a Y-shaped structure conjugated to a grey sphere?",
+    "Are the RNA library elements depicted as wavy lines in cyan, blue, and grey colors?",
+    "Does the test tube visually contain small green circles representing cellular components?",
+    "Is the diagram free of impossible states, such as the plasmid being linear or the antibody floating without attachment to the bead?"
+  ]
+}

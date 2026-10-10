@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_119",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, explicitly labeled as 'a', depicting the single-molecule fluorescence assay for determining the pentameric stoichiometry of the T4 motor. The T4 Capsid is rendered as a large, gray, icosahedral shell composed of repeating spherical units, positioned at the bottom and serving as the container for packaged DNA. At its portal vertex, five orange spheres labeled 'Subunit' form a ring structure representing the motor; each sphere has a green Cy3 label attached, visually indicating fluorescently tagged gp17 proteins. Packaged DNA is illustrated as a double helix coiled inside the capsid, with red Cy5 labels attached at intervals along the strand, signifying encapsidated 45-bp DNA molecules. Additional DNA strands are shown entering the capsid, also marked with red Cy5 labels. The entire complex is anchored to the substrate via a Y-shaped T4 Antibody bound to the capsid surface; this antibody is linked to a small blue hexagon labeled 'Biotin', which binds to a blue square labeled 'NeutrAvidin' fixed on the gray surface below, ensuring immobilization for imaging. A legend in the lower right corner explicitly labels green circles as 'Cy3' and red circles as 'Cy5'. The pentameric stoichiometry is visually represented by the five orange subunits forming a ring around the DNA entry point. The Cy3 labeling efficiency (p=0.66) is implied by the presence of green tags on some but not all subunits, consistent with partial labeling. The binomial distribution modeling the photobleaching steps is not depicted in this panel but is referenced in the figure caption as being fitted to data in panel c.",
+  "checklist": [
+    "Is the label 'a' spelled correctly?",
+    "Is the label 'Subunit' spelled correctly and associated with the orange spheres?",
+    "Is the label 'Biotin' spelled correctly and associated with the blue hexagon?",
+    "Is the label 'NeutrAvidin' spelled correctly and associated with the blue square?",
+    "Is the text 'Cy3' spelled correctly and positioned in the lower right corner?",
+    "Is the text 'Cy5' spelled correctly and positioned in the lower right corner?",
+    "Are exactly five orange spheres arranged in a ring structure at the portal vertex?",
+    "Does the diagram avoid depicting DNA strands passing through the solid walls of the capsid shell, ensuring entry is only via the portal vertex?",
+    "Is the T4 Capsid depicted as a large, gray icosahedral shell composed of repeating spherical units?",
+    "Are green Cy3 labels visually attached to the orange motor subunits?",
+    "Is the packaged DNA illustrated as a double helix coiled inside the capsid with red Cy5 labels attached?",
+    "Is the T4 Antibody depicted as a Y-shaped structure bound to the capsid surface?",
+    "Is the Biotin depicted as a blue hexagon linked to the antibody?",
+    "Is the NeutrAvidin depicted as a blue square fixed on the surface?",
+    "Are the T4 Antibody, Biotin, and NeutrAvidin depicted as distinct linked components rather than a single fused object?"
+  ]
+}

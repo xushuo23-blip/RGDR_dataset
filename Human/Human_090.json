@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_090",
+  "category": "Human",
+  "prompt": "A vibrant, dynamic illustration of Miles Morales as Spider-Man, mid-swing through a glitching, multi-dimensional Brooklyn, rendered in the iconic 'Spider-Verse' art style.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Miles Morales as Spider-Man swings through Brooklyn.",
+    "Does the image satisfy the following visual requirement? Brooklyn appears glitching and multidimensional.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses a vibrant, dynamic Spider-Verse illustration style."
+  ]
+}

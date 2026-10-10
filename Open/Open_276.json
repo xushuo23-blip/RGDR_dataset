@@ -1,0 +1,16 @@
+{
+  "sample_id": "Open_276",
+  "category": "Open",
+  "prompt": "Weathered and solitary, the Bodie School House stands as a testament to time, its light gray wooden exterior and dark brown roof contrasting sharply against the expansive golden prairie that stretches endlessly around it. The structure, modest in size yet rich in character, features a symmetrical design with evenly spaced windows on either side, each framed by simple white trim that hints at its once-pristine condition. A small, red brick chimney rises from the left side of the building, adding a touch of rustic charm, while a central entrance, marked by a dark brown door and flanked by steps leading up to it, invites curiosity. Above the door, a small sign reads \"Bodie School,\" though the finer details are partially obscured by age and distance. The roofline is accentuated by a triangular gable adorned with a small finial, lending a quaint architectural detail. The surrounding landscape is a sea of dry, golden grass, undisturbed except for a narrow paved path leading to the schoolhouse, emphasizing its isolation. The overcast sky casts a soft, diffused light over the scene, enhancing the melancholic beauty of this historic site. The stillness of the air and the vast openness of the prairie evoke a sense of nostalgia and solitude, as if the schoolhouse itself holds the whispers of countless stories and memories from a bygone era.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary weathered wooden schoolhouse stands amid dry golden prairie grass.",
+    "Does the image satisfy the following visual requirement? The exterior is light gray and the roof is dark brown.",
+    "Does the image satisfy the following visual requirement? The building has a symmetrical facade with evenly spaced white-trimmed windows.",
+    "Does the image satisfy the following visual requirement? A small red brick chimney rises from the building's left side.",
+    "Does the image satisfy the following visual requirement? A central dark brown door is reached by steps.",
+    "Does the image satisfy the following visual requirement? A small aged sign above the door bears the wording \"Bodie School\".",
+    "Does the image satisfy the following visual requirement? A triangular gable with a small finial accents the roofline.",
+    "Does the image satisfy the following visual requirement? A narrow paved path leads through the grass to the schoolhouse.",
+    "Does the image satisfy the following visual requirement? An overcast sky provides soft diffused light."
+  ]
+}

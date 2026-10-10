@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_317",
+  "category": "Open",
+  "prompt": "A whimsical cartoon-style unicorn cake adorned with vibrant flowers and a golden horn, featuring a playful face and pastel accents, exudes a fun yet glamorous charm perfect for a best friend who appreciates creativity over hipster trends.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A unicorn cake has colorful flowers and a golden horn.",
+    "Does the image satisfy the following visual requirement? Its face is playful and its decorations use pastel accents.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The cake has whimsical, fun, glamorous cartoon styling."
+  ]
+}

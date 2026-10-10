@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_139",
+  "category": "Open",
+  "prompt": "Oblique aerial perspective showcasing a serene rural landscape with a prominent three-arched stone viaduct spanning a winding river, surrounded by a quaint village, expansive agricultural fields, and distant hills, viewed from the northeast.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An oblique aerial view shows a rural landscape.",
+    "Does the image satisfy the following visual requirement? A stone viaduct has exactly three arches.",
+    "Does the image satisfy the following visual requirement? The viaduct spans a winding river.",
+    "Does the image satisfy the following visual requirement? A village, agricultural fields, and distant hills surround the viaduct."
+  ]
+}

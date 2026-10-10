@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_720",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating biocatalytic reductive amination and cofactor regeneration cycle, showing Reductive amination catalyzed by LE-AmDHs converting R-C(=O)-R' and NH3 to R-CH(NH2)-R' and H2O, with stereoselective NH2 indicated by wedge bond; Cofactor recycling via Cb-FDH oxidizing HCOO- to HCO3- while regenerating NADH/H+ from NAD+, depicted as a circular arrow between NAD+ and NADH/H+; Substrate specificity implied by prochiral ketone structures. Labels: 'LE-AmDHs', 'Cb-FDH', 'R-C(=O)-R'', 'NH3', 'H2O', 'R-CH(NH2)-R'', 'NAD+', 'NADH/H+', 'HCOO-', 'HCO3-'.",
+  "checklist": [
+    "Is the label 'LE-AmDHs' spelled correctly and associated with the reductive amination reaction?",
+    "Is the label 'Cb-FDH' spelled correctly and associated with the cofactor recycling section?",
+    "Is the label 'R-C(=O)-R'' spelled correctly?",
+    "Is the label 'NH3' spelled correctly?",
+    "Is the label 'H2O' spelled correctly?",
+    "Is the label 'R-CH(NH2)-R'' spelled correctly?",
+    "Is the label 'NAD+' spelled correctly and positioned near the circular arrow?",
+    "Is the label 'NADH/H+' spelled correctly and positioned near the circular arrow?",
+    "Is the label 'HCOO-' spelled correctly?",
+    "Is the label 'HCO3-' spelled correctly?",
+    "Does the diagram visually depict the chemical conversion of the ketone structure to the amine structure?",
+    "Is the NH2 group on the product structure visually distinguished with a wedge bond to represent stereoselectivity?",
+    "Does the visualization show the coupling of HCOO- oxidation to HCO3- with the NAD+/NADH transformation?",
+    "Are the chemical structures drawn without fundamental errors like pentavalent carbons or floating bonds?",
+    "Is there a clear directional indicator (arrow) showing the progression from reactants (ketone/NH3) to products (amine/H2O)?",
+    "Is the cofactor regeneration depicted specifically as a circular or cyclic arrow flow between NAD+ and NADH/H+?",
+    "Are all directional arrows connected to valid start and end points, ensuring no orphaned flow indicators in the cycle?"
+  ]
+}

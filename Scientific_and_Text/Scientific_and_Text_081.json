@@ -1,0 +1,32 @@
+{
+  "sample_id": "Scientific_and_Text_081",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the photoexcitation and intramolecular rotation-driven fluorescence umpolung mechanism in DC-IN-NH2. At the bottom left, the ground state molecule DC-IN-NH2 is depicted as a fused orange block labeled 'A−π' and green block labeled 'IN−NH2', representing the acceptor-π bridge and indazole donor with amino substitution, respectively. A red upward arrow labeled 'S0→LE' with annotation 'Δθ = 12° rotation' indicates photoexcitation from S0 to the locally excited (LE) state, accompanied by a small dihedral angle change. The LE state is shown as a horizontal dashed blue line above the S1 potential energy curve, with a yellow-green dipole symbol (δ⁻/δ⁺) indicating partial charge separation. From the LE state, a curved black path leads to the twisted excited state, marked by a red diagonal arrow labeled 'rotation' and annotated 'Δθ = 90°', visualizing large-scale torsional motion around the bond between indazole and π-bridge. At the far right, the twisted state is represented by two spatially separated blocks: an orange block labeled 'A-' and a green block labeled 'D+', explicitly labeled as 'Complete charge transfer'. A blue vertical arrow on the right side is explicitly labeled as 'ΔERDE > 0', indicating a positive energy difference that drives rotation. Finally, a dashed red downward arrow from the twisted state back to S0 depicts non-radiative decay due to complete charge separation. All key processes and entities are integrated into a single coherent energy landscape diagram with axis labeled 'S1' and 'S0' for electronic states.",
+  "checklist": [
+    "Is the label 'A−π' spelled correctly and positioned on the orange block at the bottom left?",
+    "Is the label 'IN−NH2' spelled correctly and positioned on the green block at the bottom left?",
+    "Is the label 'S0→LE' spelled correctly and positioned near the red upward arrow?",
+    "Is the text 'Δθ = 12° rotation' spelled correctly and positioned near the red upward arrow?",
+    "Is the label 'δ⁻/δ⁺' spelled correctly and positioned near the yellow-green dipole symbol?",
+    "Is the label 'rotation' spelled correctly and positioned near the red diagonal arrow?",
+    "Is the text 'Δθ = 90°' spelled correctly and positioned near the red diagonal arrow?",
+    "Is the label 'A-' spelled correctly and positioned on the orange block at the far right?",
+    "Is the label 'D+' spelled correctly and positioned on the green block at the far right?",
+    "Is the text 'Complete charge transfer' spelled correctly and positioned near the separated blocks at the far right?",
+    "Is the text 'ΔERDE > 0' spelled correctly and positioned near the blue vertical arrow on the right side?",
+    "Is the label 'S1' spelled correctly and positioned on the energy axis?",
+    "Is the label 'S0' spelled correctly and positioned on the energy axis?",
+    "Is there a blue vertical arrow located on the right side of the diagram?",
+    "Is there a red upward arrow depicting the transition from the ground state to the locally excited state?",
+    "Is there a red diagonal arrow pointing from the locally excited state to the twisted state?",
+    "Are the energy states depicted with a consistent vertical hierarchy, ensuring the excited state level is visually higher than the ground state level without inversion?",
+    "Is the ground state molecule at the bottom left depicted as a fused orange block connected to a green block?",
+    "Is the locally excited state represented by a horizontal dashed blue line?",
+    "Is there a yellow-green dipole symbol associated with the locally excited state?",
+    "Is the twisted excited state at the far right shown as two spatially separated blocks (one orange, one green)?",
+    "Are the orange and green blocks in the twisted state clearly separated by space, ensuring they are not visually fused together?",
+    "Is there a curved black path connecting the locally excited state to the twisted excited state?",
+    "Is there a dashed red downward arrow pointing from the twisted state back to the ground state level?",
+    "Does the diagram flow logically from the ground state to the twisted state and back to the ground state without any disconnected or circular 'ghost' paths?"
+  ]
+}

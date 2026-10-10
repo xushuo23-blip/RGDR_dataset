@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_560",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Guided Activation Theory's computational architecture, with labeled entities 'Task rule inputs', 'Sensory inputs', 'Conjunctive representations', and 'Motor outputs'. Conjunctive activations form the central layer enclosed in a dashed box, receiving inputs from Task rule inputs and Sensory inputs and projecting to Motor outputs. Functional connectivity weights are represented by dense crisscrossing lines between layers.",
+  "checklist": [
+    "Is the label 'Task rule inputs' spelled correctly and associated with the corresponding input entity?",
+    "Is the label 'Sensory inputs' spelled correctly and associated with the corresponding input entity?",
+    "Is the label 'Conjunctive representations' spelled correctly and associated with the central layer?",
+    "Is the label 'Motor outputs' spelled correctly and associated with the output entity?",
+    "Does the diagram visually depict the central layer receiving connections from both 'Task rule inputs' and 'Sensory inputs' and projecting to 'Motor outputs'?",
+    "Are the functional connectivity weights represented by dense crisscrossing lines between the layers?",
+    "Does the diagram maintain logical architectural flow, ensuring there are no direct connections from inputs to outputs that bypass the central conjunctive layer?",
+    "Is the central layer (Conjunctive representations) visually enclosed in a dashed box?",
+    "Are the 'Task rule inputs' and 'Sensory inputs' depicted as distinct visual entities separate from the central layer?",
+    "Is the 'Motor outputs' entity depicted as a distinct visual entity separate from the central layer?",
+    "Are the distinct layers (inputs, central, output) clearly defined and separated, ensuring they are not fused into a single amorphous structure?"
+  ]
+}

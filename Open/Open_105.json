@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_105",
+  "category": "Open",
+  "prompt": "Five vibrant Easter eggs with polka dots--pink, yellow, pink, teal, and pink--rest nestled among lush green grass against a soft gradient turquoise background, evoking the festive spirit of Easter.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Exactly five polka-dotted Easter eggs are depicted.",
+    "Does the image satisfy the following visual requirement? The egg colors are three pink, one yellow, and one teal.",
+    "Does the image satisfy the following visual requirement? The eggs rest among lush green grass.",
+    "Does the image satisfy the following visual requirement? The background is a soft turquoise gradient.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image conveys a festive Easter atmosphere."
+  ]
+}

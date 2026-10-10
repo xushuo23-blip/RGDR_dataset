@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_111",
+  "category": "Open",
+  "prompt": "Cozy porch featuring a white teepee tent supported by wooden poles, positioned beside a wicker chair adorned with vibrant red and floral-patterned cushions, set against a backdrop of lush greenery and a yellow house facade.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A white teepee tent on a porch is supported by wooden poles.",
+    "Does the image satisfy the following visual requirement? A wicker chair stands beside it.",
+    "Does the image satisfy the following visual requirement? The chair has red cushions and floral-patterned cushions.",
+    "Does the image satisfy the following visual requirement? Lush greenery and a yellow house facade form the backdrop.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The porch feels cozy."
+  ]
+}

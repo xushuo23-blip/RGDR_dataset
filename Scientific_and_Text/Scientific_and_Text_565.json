@@ -1,0 +1,16 @@
+{
+  "sample_id": "Scientific_and_Text_565",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts the energy level alignment at a ZnO–QD junction, showing Fermi level alignment, electrostatic potential gain, and vacuum level shift. The ZnO and QD entities are labeled 'ZnO' and 'QD', respectively. A continuous horizontal line labeled 'EF' represents the Fermi level (EF) spanning both materials. A double-headed arrow labeled '2.6 eV' indicates the electrostatic potential gain from surface states in the QD.",
+  "checklist": [
+    "Is the label 'ZnO' spelled correctly and associated with the ZnO entity?",
+    "Is the label 'QD' spelled correctly and associated with the QD entity?",
+    "Is the label 'EF' spelled correctly and positioned near the continuous horizontal line?",
+    "Is the label '2.6 eV' spelled correctly and positioned near the double-headed arrow?",
+    "Is the Fermi level visually represented as a continuous horizontal line spanning both the ZnO and QD materials?",
+    "Is the electrostatic potential gain depicted by a double-headed arrow?",
+    "Does the diagram avoid logical contradictions, such as the Fermi level line being fragmented or non-horizontal, which would violate the depicted equilibrium state?",
+    "Are the ZnO and QD materials depicted as distinct, identifiable entities or regions within the junction?",
+    "Are the ZnO and QD entities structurally coherent, ensuring they are not visually merged into a single amorphous shape without a clear interface?"
+  ]
+}

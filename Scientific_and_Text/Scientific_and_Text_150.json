@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_150",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the pre-aggregation state of ultra-low velocity zones at the northern edge of the Pacific Large Low-Velocity Province. The scene is vertically stratified: the bottom layer is a solid red band explicitly labeled as 'Outer Core', serving as the base reference plane. Above it, a thin black horizontal line labeled 'CMB' marks the core-mantle boundary. Resting directly on the CMB are multiple small, irregularly shaped red patches labeled 'Small ULVZs', scattered along the interface between the Pacific LLVP and the incoming slab. On the left, a large brown wedge-shaped structure labeled 'Pacific LLVP' dominates the upper mantle region, featuring a steep northern slope; inside it, an orange curved arrow points inward toward its northern edge, visually representing internal convergent mantle flow. From the top right, a large light-blue downward-pointing arrow labeled 'Slab' enters the mantle at an angle, directed toward the LLVP margin, indicating slab-driven convergent flow. The entire configuration visually constrains the small ULVZs to accumulate along the LLVP’s northern edge under the combined influence of internal LLVP flow and slab-driven convergence, setting the stage for their eventual aggregation into a mega-sized ULVZ.",
+  "checklist": [
+    "Is the label 'Outer Core' spelled correctly and associated with the solid red band at the bottom?",
+    "Is the label 'CMB' spelled correctly and associated with the thin black horizontal line?",
+    "Is the label 'Small ULVZs' spelled correctly and associated with the small red patches?",
+    "Is the label 'Pacific LLVP' spelled correctly and associated with the large brown wedge-shaped structure?",
+    "Is the label 'Slab' spelled correctly and associated with the large light-blue downward-pointing arrow?",
+    "Is the Outer Core depicted as a solid red band located at the bottom of the image?",
+    "Is the CMB depicted as a thin black horizontal line resting directly above the Outer Core?",
+    "Is the Pacific LLVP depicted as a large, brown, wedge-shaped structure?",
+    "Does the Pacific LLVP feature a steep northern slope?",
+    "Are the Small ULVZs depicted as multiple small, irregularly shaped red patches?",
+    "Is the Slab depicted as a large, light-blue arrow entering from the top right?",
+    "Are the distinct structures (Pacific LLVP, Slab, and ULVZs) clearly separated without being fused into a single mass?",
+    "Is there an orange curved arrow inside the Pacific LLVP pointing inward toward its northern edge?",
+    "Is the light-blue Slab arrow angled specifically toward the margin of the Pacific LLVP?",
+    "Are the Small ULVZs positioned along the interface between the Pacific LLVP and the incoming Slab?",
+    "Does the diagram maintain logical consistency by ensuring the flow arrows (orange and blue) point toward the accumulation zone rather than diverging away from it?"
+  ]
+}

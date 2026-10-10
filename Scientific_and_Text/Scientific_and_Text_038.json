@@ -1,0 +1,32 @@
+{
+  "sample_id": "Scientific_and_Text_038",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the 3D-unet architecture for deep learning augmentation in electron tomography. On the far left, a 3D cube labeled '1' represents the input volume: a noisy, sparse point cloud depicting an imperfect tomogram. This volume feeds into the encoder path via a solid blue arrow labeled 'Convolution (down-sampling)', leading to a series of translucent blue cubes representing feature maps with channel counts explicitly labeled as '24', then '48', and finally '96' at the bottleneck. Between these feature maps, red arrows labeled 'Max-pooling' indicate spatial downsampling without changing channel count (e.g., from 24 to 24). The decoder path begins at the bottleneck and proceeds right-to-left: light blue arrows labeled 'Convolution (up-sampling)' connect feature maps that increase in spatial size, while green arrows labeled 'Convolution' represent intermediate processing steps. Skip connections are visualized by dotted lines—blue, green, and orange—that link corresponding encoder and decoder layers; for instance, an orange arrow labeled 'Concatenate' merges the 24-channel encoder output with the 48-channel decoder input, forming a combined '24+48' feature map. The final reconstructed output volume, also labeled '1', appears on the far right as a denser, more structured point cloud, indicating artifact suppression. A legend in the lower right corner explicitly labels all arrow types: 'Convolution (down-sampling)', 'Max-pooling', 'Convolution (up-sampling)', 'Convolution', and 'Concatenate'.",
+  "checklist": [
+    "Is the label '1' spelled correctly and associated with the input volume on the far left?",
+    "Is the label 'Convolution (down-sampling)' spelled correctly and associated with a solid blue arrow?",
+    "Is the label '24' spelled correctly and associated with a feature map?",
+    "Is the label '48' spelled correctly and associated with a feature map?",
+    "Is the label '96' spelled correctly and associated with the bottleneck feature map?",
+    "Is the label 'Max-pooling' spelled correctly and associated with a red arrow?",
+    "Is the label 'Convolution (up-sampling)' spelled correctly and associated with a light blue arrow?",
+    "Is the label 'Convolution' spelled correctly and associated with a green arrow?",
+    "Is the label 'Concatenate' spelled correctly and associated with an orange arrow?",
+    "Is the label '24+48' spelled correctly and associated with a combined feature map?",
+    "Is the label '1' spelled correctly and associated with the output volume on the far right?",
+    "Are the labels in the legend ('Convolution (down-sampling)', 'Max-pooling', 'Convolution (up-sampling)', 'Convolution', 'Concatenate') spelled correctly and positioned in the lower right corner?",
+    "Does the diagram depict a symmetric encoder-decoder architecture (U-net structure)?",
+    "Negative Check: Are the connections between the encoder and decoder layers logically consistent, ensuring no impossible flows or disconnected floating layers?",
+    "Is the input volume depicted as a 3D cube containing a noisy, sparse point cloud?",
+    "Are the feature maps visualized as translucent blue cubes?",
+    "Are the down-sampling convolution steps depicted as solid blue arrows?",
+    "Are the max-pooling steps depicted as red arrows?",
+    "Are the up-sampling convolution steps depicted as light blue arrows?",
+    "Are the skip connections visualized as dotted lines (blue, green, or orange)?",
+    "Is the output volume depicted as a 3D cube containing a denser, more structured point cloud than the input?",
+    "Negative Check: Are the distinct objects (cubes, arrows, lines) clearly separated without being fused into amorphous shapes?",
+    "Does the workflow flow from the input volume on the left, through the bottleneck, to the output volume on the right?",
+    "Do the dotted skip connection lines visually link corresponding encoder layers to decoder layers?",
+    "Negative Check: Do all directional arrows have valid start and end points, avoiding orphaned loops or arrows pointing to nothing?"
+  ]
+}

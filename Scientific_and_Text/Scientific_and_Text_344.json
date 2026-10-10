@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_344",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style visualization. The top panel depicts a green T7 promoter arrow pointing right, followed by a 5 base pair spacer labeled '5bp', then an orange QUAS element (a square with diagonal lines) immediately upstream of a green GFP coding box; a large red 'X' is superimposed over the GFP box, explicitly labeled as indicating transcriptional repression or no expression in the absence of QF. The bottom panel mirrors the top but includes an additional orange T7 promoter driving expression of an orange QF protein box to the right of the GFP construct; an arrow originates from the QF box and points toward the QUAS-GFP region, culminating in a green circle representing activated GFP expression, illustrating that QF binding to QUAS enables transcriptional activation. The spatial separation between the T7 promoter and QUAS is explicitly labeled as '5bp'. The conditional activation — only when QF is present — demonstrates position-dependent regulation. The process begins with IPTG inducing T7RNAP (implied), allowing transcription initiation at the T7 promoter, visualized as the T7 arrow pointing toward the QUAS-GFP construct. The binding of QF to QUAS triggers GFP production, shown by the transition from no expression (red X) to expression (green circle), depicting the stepwise activation process dependent on the activator protein.",
+  "checklist": [
+    "Is the label '5bp' spelled correctly and positioned near the spacer between the T7 promoter and the QUAS element?",
+    "In the top panel, is a large red 'X' visually superimposed over the green GFP box?",
+    "In the bottom panel, is there a green circle depicted to represent activated GFP expression?",
+    "Is the QUAS element visualized as an orange square containing diagonal lines?",
+    "Does the top panel strictly depict the repression state, ensuring it does not contain the green circle associated with activation?",
+    "In the bottom panel, is there a directional arrow originating from the orange QF box and pointing toward the QUAS-GFP region?",
+    "Is the T7 promoter depicted as an arrow pointing toward the QUAS-GFP construct to indicate transcription initiation?",
+    "Do all directional indicators (such as the T7 arrow and QF interaction arrow) have valid start and end points, without terminating in empty space or forming isolated loops?"
+  ]
+}

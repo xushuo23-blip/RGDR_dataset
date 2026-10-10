@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_478",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [pH-dependent catalytic activity] of [Ceria nanoparticles (CNPs)] in regulating [Reactive oxygen species (ROS)] within kidney tissue, divided by a dashed vertical line into 'Neutral' and 'Acidic' environments. In the 'Neutral' panel labeled 'Neutral', CNPs actively drive the [ROS scavenging cycle], converting ROS into O2 and H2O, with blue triangles indicating [oxygen vacancy (Vo) regeneration]; in the 'Acidic' panel labeled 'Acidic', [H+ inhibition of Ce4+/Ce3+ conversion] is shown as [Hydrogen ions (H+)] block CNP-ROS interaction, halting catalysis and causing ROS accumulation. The layout demonstrates [pH-dependent activation/inactivation] and [Redox homeostasis restoration] only under neutral conditions. Key entities—[Ceria nanoparticles (CNPs)], [Reactive oxygen species (ROS)], [Hydrogen ions (H+)], [Kidney cells], and [Blood vessel]—are consistently rendered across panels.",
+  "checklist": [
+    "Is the label 'Neutral' spelled correctly and positioned near the neutral environment panel?",
+    "Is the label 'Acidic' spelled correctly and positioned near the acidic environment panel?",
+    "Is the diagram divided by a dashed vertical line separating the two environments?",
+    "Are blue triangles visible in the panel associated with neutral conditions to represent oxygen vacancy regeneration?",
+    "Does the panel associated with acidic conditions visually depict Hydrogen ions (H+) preventing the interaction between CNPs and ROS?",
+    "Is the catalytic conversion of ROS into O2 and H2O absent in the panel associated with acidic conditions, ensuring no impossible catalytic activity is shown where H+ inhibition occurs?",
+    "Are Ceria nanoparticles (CNPs) rendered as consistent distinct particles across the diagram?",
+    "Are Reactive oxygen species (ROS) depicted as distinct shapes (e.g., starbursts) distinguishable from the nanoparticles?",
+    "Are Hydrogen ions (H+) rendered as distinct particles specifically within the panel associated with acidic conditions?",
+    "Are Kidney cells depicted as clusters of cell-like structures (e.g., ovals)?",
+    "Is a blood vessel depicted as a distinct tubular structure spanning the image?",
+    "Are the Ceria nanoparticles (CNPs) and Kidney cells depicted as separate objects, ensuring they are not structurally fused or blended together?",
+    "In the panel associated with neutral conditions, is there a visual flow (e.g., arrows) showing the conversion of ROS into O2 and H2O?",
+    "Does the diagram visually show a higher accumulation of ROS in the panel associated with acidic conditions compared to the neutral panel?",
+    "Are the directional indicators (arrows) for the ROS conversion process free of logical errors, such as arrows pointing from products (O2/H2O) back to reactants (ROS)?"
+  ]
+}

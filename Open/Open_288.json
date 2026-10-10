@@ -1,0 +1,14 @@
+{
+  "sample_id": "Open_288",
+  "category": "Open",
+  "prompt": "Bustling colony of Emperor penguins, set against a vast, stark-white landscape of snow and ice characteristic of their native Antarctica. In the foreground, two majestic adult Emperor penguins stand as devoted parents. Their sleek, torpedo-shaped bodies are covered in dense, waterproof feathers—a pristine white on their bellies and a deep black on their heads, backs, and flippers. Striking patches of bright yellow and orange adorn the sides of their necks and upper chests, a vibrant splash of color against the monochrome surroundings. One parent on the right gently bows its head, looking down upon a small, fluffy chick standing independently on the snow. To the left, the other adult demonstrates remarkable parental care, sheltering an even smaller chick within its brood pouch—a warm fold of feathered skin. This tiny chick, resting securely on its parent's feet to stay off the freezing ground, peeks its head out to observe the world. The chicks are covered in thick, silvery-gray downy feathers for insulation. Their faces feature a distinct black cap and white patches around the eyes, giving them a charming and slightly masked appearance. In the background, the rest of the colony forms a dense huddle, a crucial cooperative behavior Emperor penguins use to conserve body heat and survive the extreme cold of the Antarctic winter. Many of these penguins are seen in various postures; some stand alert while others are hunched over, likely resting or sleeping. The entire scene beautifully illustrates the cycle of life and the strong communal and parental bonds necessary for survival in one of the planet's most unforgiving environments.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An Emperor penguin colony occupies a broad white landscape of snow and ice.",
+    "Does the image satisfy the following visual requirement? Two adult Emperor penguins stand in the foreground with white bellies, black heads, backs, and flippers, and yellow-orange neck and upper-chest patches.",
+    "Does the image satisfy the following visual requirement? The right adult bows its head toward a small chick standing independently on the snow.",
+    "Does the image satisfy the following visual requirement? The left adult shelters a smaller chick in its brood pouch, with the chick resting on the adult's feet and peeking out.",
+    "Does the image satisfy the following visual requirement? The chicks have silvery-gray down, black caps, and white eye-area patches.",
+    "Does the image satisfy the following visual requirement? A dense huddle of penguins fills the background.",
+    "Does the image satisfy the following visual requirement? Some background penguins stand alert while others hunch over."
+  ]
+}

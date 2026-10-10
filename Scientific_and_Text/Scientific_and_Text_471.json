@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_471",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating bidirectional extracellular electron transfer (EET) in a Bio-Cathode Electrochemical System (BCES). The cathode and anode are labeled orange cylindrical electrodes separated by a central membrane, with a red 'e⁻' arrow indicating electron transfer directionality into the cathode chamber and a green wavy arrow pointing to 'O₂/Fe³⁺' to depict cathodic reduction process. A potentiostat connects to all three electrodes—cathode, anode, and reference electrode—to enforce redox potential control, while the membrane maintains electrode polarization by enabling ion migration without mixing chambers. The system is labeled 'BCES' to contextualize electrochemical system operation.",
+  "checklist": [
+    "Is the label 'e⁻' spelled correctly and positioned near the red arrow?",
+    "Is the label 'O₂/Fe³⁺' spelled correctly and positioned near the green wavy arrow?",
+    "Is the label 'BCES' spelled correctly and associated with the electrochemical system?",
+    "Is the potentiostat visually connected to the cathode, anode, and reference electrode to enforce potential control?",
+    "Does the membrane physically separate the cathode and anode chambers to maintain polarization?",
+    "Is the circuit diagram free of impossible states, such as disconnected wires or floating electrodes that defy the circuit logic?",
+    "Are the cathode and anode electrodes depicted as cylindrical in shape?",
+    "Are the cathode and anode electrodes colored orange?",
+    "Is the reference electrode visible as a distinct component?",
+    "Are the cathode, anode, and membrane clearly separated objects, ensuring they are not fused together?",
+    "Is there an arrow pointing into the cathode chamber to indicate electron transfer?",
+    "Is the electron transfer arrow colored red?",
+    "Is there a wavy arrow pointing towards the 'O₂/Fe³⁺' label?",
+    "Is the wavy arrow colored green?",
+    "Do the directional arrows follow a logical flow without hallucinated 'ghost' steps or orphaned loops?"
+  ]
+}

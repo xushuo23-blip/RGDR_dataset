@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_667",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a thalamocortical network model with hippocampal ablation at testing time. A black square labeled 'Stimulus population (STIM)' projects to green circular region 'Hippocampus (HPC)' and blue circular region 'Thalamus (THL)'. HPC contains recurrently connected white nodes, receives input from STIM, and projects to orange circular region 'Cortex (CTX)'. THL contains recurrently connected white nodes, receives input from STIM, and projects to HPC. CTX contains recurrently connected white nodes and receives input solely from HPC. The diagram represents the Training phase (STIM → HPC/THL), Consolidation phase (spontaneous internal activity in HPC–THL–CTX), and Testing phase (memory recall via CTX output).",
+  "checklist": [
+    "Is the label 'Stimulus population (STIM)' spelled correctly and associated with the black square?",
+    "Is the label 'Hippocampus (HPC)' spelled correctly and associated with the green circular region?",
+    "Is the label 'Thalamus (THL)' spelled correctly and associated with the blue circular region?",
+    "Is the label 'Cortex (CTX)' spelled correctly and associated with the orange circular region?",
+    "Is the Stimulus population visually represented as a black square?",
+    "Is the Hippocampus visually represented as a green circular region?",
+    "Does the Hippocampus region contain recurrently connected white nodes?",
+    "Is the Thalamus visually represented as a blue circular region?",
+    "Does the Thalamus region contain recurrently connected white nodes?",
+    "Is the Cortex visually represented as an orange circular region?",
+    "Does the Cortex region contain recurrently connected white nodes?",
+    "Are the STIM, HPC, THL, and CTX regions clearly distinct and separated, avoiding any structural fusion?",
+    "Are there directional arrows projecting from the Stimulus population to both the Hippocampus and the Thalamus?",
+    "Is there a directional arrow projecting from the Thalamus to the Hippocampus?",
+    "Is there a directional arrow projecting from the Hippocampus to the Cortex?",
+    "Does the Cortex receive input solely from the Hippocampus, with no direct connections from the Stimulus population or Thalamus?",
+    "Do all directional indicators (arrows) have clear start and end points connecting the specific regions, without any orphaned or floating loops?"
+  ]
+}

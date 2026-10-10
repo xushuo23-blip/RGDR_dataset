@@ -1,0 +1,16 @@
+{
+  "sample_id": "Human_157",
+  "category": "Human",
+  "prompt": "The reflection of a woman's is captured within the dark frame of a car's side-view mirror on a damp, overcast day. She is in the process of taking a self-portrait, holding a smartphone with a distinctive case that features a pattern of green monstera leaves on a white background. As she grips the phone, a large, striking ring with a round blue stone is prominent on her finger. Although her face is partially hidden by the phone, her dark, bold lipstick is a noticeable feature. She seems to be wearing a light-colored jacket, possibly pink or beige, with black long sleeves visible underneath. The surface of the mirror itself, as well as the car window seen in the reflection, is speckled with numerous small raindrops, indicating recent or current rainfall. The main background of the photograph, outside the car, is a dense, lush wall of green foliage. The broad, waxy leaves of this hedge are a deep shade of green and are thoroughly wet, glistening with countless water droplets that catch the ambient light. Peeking out from the upper parts of the greenery are small clusters of delicate white blossoms. The overall aesthetic of the image is moody and atmospheric, characterized by a cool, muted color palette that emphasizes the textures of the wet leaves and the creative framing of the selfie.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A woman's reflected selfie is framed by a dark car side-view mirror on an overcast wet day.",
+    "Does the image satisfy the following visual requirement? She holds a smartphone whose white case has green monstera-leaf patterns.",
+    "Does the image satisfy the following visual requirement? A large ring with a round blue stone appears on her gripping hand.",
+    "Does the image satisfy the following visual requirement? The phone partly hides her face, but dark lipstick is visible.",
+    "Does the image satisfy the following visual requirement? She wears a light-colored jacket over black long sleeves.",
+    "Does the image satisfy the following visual requirement? Raindrops speckle the mirror and reflected car window.",
+    "Does the image satisfy the following visual requirement? Dense dark-green broad waxy foliage fills the exterior background with visible water droplets.",
+    "Does the image satisfy the following visual requirement? Small clusters of white blossoms peek from the upper parts of the greenery.",
+    "Does the image satisfy the following visual requirement? Cool muted colors and reflective framing give the image a moody photographic appearance."
+  ]
+}

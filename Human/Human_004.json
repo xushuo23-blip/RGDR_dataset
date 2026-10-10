@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_004",
+  "category": "Human",
+  "prompt": "In the quiet embrace of morning light filtering through the window, a solitary figure sits in contemplative stillness, their hands clasped in a gesture of introspection, as the warmth of wood and the gentle rustle of leaves outside weave a tapestry of solitude and serenity, inviting reflection on the enduring journey of life after 60.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Morning light enters through a window.",
+    "Does the image satisfy the following visual requirement? A solitary older figure sits with clasped hands.",
+    "Does the image satisfy the following visual requirement? Wood and leaves outside the window are depicted.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes contemplative stillness, warmth, solitude, and serenity."
+  ]
+}

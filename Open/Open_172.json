@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_172",
+  "category": "Open",
+  "prompt": "A modern cocktail bar on the open-air observation deck of the Eiffel Tower. A bartender is expertly crafting a drink, while patrons watch and admire the panoramic sunset view over Paris.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A modern cocktail bar is situated on the open-air observation deck of the Eiffel Tower.",
+    "Does the image satisfy the following visual requirement? A bartender prepares a drink.",
+    "Does the image satisfy the following visual requirement? Patrons watch and admire a panoramic sunset view over Paris."
+  ]
+}

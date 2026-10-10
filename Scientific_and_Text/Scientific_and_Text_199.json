@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_199",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, minimalist scientific illustration style with flat colors and labeled components. The central scene depicts an ultrafast force-clamp spectroscopy setup: two grey silica spheres are suspended by orange conical optical traps, each trap originating from a grey circular quadrant photodiode (QPD) positioned above, and controlled by a grey rectangular acousto-optic deflector (AOD) below. A linear F-actin filament, visualized as a chain of pink spheres, is stretched taut between the two trapped beads, forming a dumbbell structure. A third grey silica sphere, fixed on the coverslip surface, anchors an orange Y-shaped α-catenin homodimer that binds to the actin filament, shown in magnified detail within a circular inset. Force vectors are explicitly labeled: black arrows indicate F1 (on the right bead) and F2 (on the left bead), while a red arrow labeled 'F = F1 - F2' indicates the net force acting on the dumbbell. All key components — QPD, AOD, actin, α-catenin homodimer, and silica sphere — are explicitly labeled as shown in the diagram. The entire apparatus is mounted on a transparent coverslip base, with dashed lines outlining the optical path and feedback control system.",
+  "checklist": [
+    "Is the label 'F1' spelled correctly and positioned near the black arrow on the right bead?",
+    "Is the label 'F2' spelled correctly and positioned near the black arrow on the left bead?",
+    "Is the text 'F = F1 - F2' spelled correctly and positioned near the red arrow?",
+    "Is the label 'QPD' spelled correctly and positioned near the grey circular component?",
+    "Is the label 'AOD' spelled correctly and positioned near the grey rectangular component?",
+    "Is the label 'actin' spelled correctly and positioned near the chain of pink spheres?",
+    "Is the label 'α-catenin homodimer' spelled correctly and positioned near the orange Y-shaped structure?",
+    "Is the label 'silica sphere' spelled correctly and positioned near a grey sphere?",
+    "Is the α-catenin homodimer depicted as an orange Y-shaped structure?",
+    "Is the interaction between the α-catenin homodimer and the actin filament shown within a magnified circular inset?",
+    "Is the F-actin filament visualized as a linear chain of pink spheres?",
+    "Is the F-actin filament stretched between two grey beads to form a dumbbell structure?",
+    "Are the optical traps depicted as orange conical structures?",
+    "Is the QPD depicted as a grey circular object positioned above the optical traps?",
+    "Is the AOD depicted as a grey rectangular box positioned below the optical traps?",
+    "Are the silica spheres, actin filament, and optical traps clearly distinct objects without being fused into a single amorphous shape?",
+    "Is there a black arrow visually indicating a force acting on the right bead?",
+    "Is there a black arrow visually indicating a force acting on the left bead?",
+    "Is there a red arrow visually indicating the net force?",
+    "Are the force vector arrows aligned with the axis of the beads and filament, avoiding physically impossible directions like pointing perpendicular to the tension?"
+  ]
+}

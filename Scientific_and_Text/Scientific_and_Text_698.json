@@ -1,0 +1,16 @@
+{
+  "sample_id": "Scientific_and_Text_698",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style. The 'Targeted Spatial' entity is transformed into the 'E1 matrix' via a directional arrow labeled 'Cells', with 'Genes' positioned above the 'E1 matrix'.",
+  "checklist": [
+    "Is the label 'Targeted Spatial' spelled correctly and associated with the source entity?",
+    "Is the label 'E1 matrix' spelled correctly and associated with the destination entity?",
+    "Is the label 'Cells' spelled correctly and associated with the directional arrow?",
+    "Is the label 'Genes' spelled correctly and positioned above the object labeled 'E1 matrix'?",
+    "Is the 'Targeted Spatial' component depicted as a distinct visual entity?",
+    "Is the 'E1 matrix' depicted as a distinct visual entity?",
+    "Are the 'Targeted Spatial' entity and 'E1 matrix' clearly separated without being structurally fused or overlapping?",
+    "Is there a directional arrow visually connecting the 'Targeted Spatial' entity to the 'E1 matrix'?",
+    "Does the diagram depict the transformation flow directly between the two entities without hallucinated intermediate steps or orphaned arrows?"
+  ]
+}

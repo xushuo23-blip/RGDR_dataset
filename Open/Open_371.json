@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_371",
+  "category": "Open",
+  "prompt": "A high-contrast black and white photograph of an old, weathered tree stump in a misty forest. The deep shadows and bright highlights emphasize the rough texture of the bark and the soft, ethereal quality of the fog.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A weathered tree stump stands in a misty forest.",
+    "Does the image satisfy the following visual requirement? Deep shadows and bright highlights reveal rough bark and soft fog.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses high-contrast black-and-white photography."
+  ]
+}

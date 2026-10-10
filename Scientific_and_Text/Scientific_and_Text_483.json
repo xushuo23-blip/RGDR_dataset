@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_483",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, minimalist scientific illustration style with flat colors and clear geometric forms. On the left, two labeled sections depict 'Weak el-ph coupling' (top) and 'Strong el-ph coupling' (bottom), each showing an Electron (e) interacting with Phonon modes (E'', A2'', E', A1) via directional arrows indicating coupling strength. On the right, panel b shows a Brillouin zone with High-symmetry points (K, Q, M, Γ) labeled and connected by arrows representing Electron-phonon scattering paths that obey Momentum conservation. Closed-loop scattering routes (e.g., K→Q→K') illustrate Quantum interference effect due to Two-phonon excitation, while Layer-number dependent symmetry is implied by the contrast between monolayer and bilayer behavior in scattering suppression at K-point.",
+  "checklist": [
+    "Is the label 'Weak el-ph coupling' spelled correctly and positioned at the top of the left section?",
+    "Is the label 'Strong el-ph coupling' spelled correctly and positioned at the bottom of the left section?",
+    "Is the label 'e' spelled correctly and associated with the Electron representation?",
+    "Is the label 'E''' spelled correctly and associated with a phonon mode?",
+    "Is the label 'A2''' spelled correctly and associated with a phonon mode?",
+    "Is the label 'E'' spelled correctly and associated with a phonon mode?",
+    "Is the label 'A1' spelled correctly and associated with a phonon mode?",
+    "Is the label 'K' spelled correctly and positioned at a high-symmetry point in the Brillouin zone?",
+    "Is the label 'Q' spelled correctly and positioned at a high-symmetry point in the Brillouin zone?",
+    "Is the label 'M' spelled correctly and positioned at a high-symmetry point in the Brillouin zone?",
+    "Is the label 'Γ' spelled correctly and positioned at a high-symmetry point in the Brillouin zone?",
+    "Is the Brillouin zone in panel b depicted as a hexagonal geometric form?",
+    "Are the Electron (e) and Phonon modes visually distinct objects in the left panel, without being fused into a single undefined shape?",
+    "Does the 'Strong el-ph coupling' section visually depict a higher density or magnitude of directional arrows compared to the 'Weak el-ph coupling' section?",
+    "Are there directional arrows connecting the high-symmetry points in the Brillouin zone to represent scattering paths?",
+    "Do all directional arrows in the diagram have valid start and end points, avoiding orphaned lines that do not connect to any entity?",
+    "Is the quantum interference effect visualized by a closed-loop route of arrows (e.g., K→Q→K') within the Brillouin zone?",
+    "Does the diagram avoid impossible geometric states, such as the Brillouin zone having a non-hexagonal shape (e.g., circular or square) which would violate lattice symmetry laws?"
+  ]
+}

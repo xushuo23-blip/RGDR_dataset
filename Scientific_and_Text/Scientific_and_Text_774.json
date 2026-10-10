@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_774",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, a flexible hydrogel fiber is linked to three material properties: 'Anti-freeze' labeled with a snowflake icon, 'Self-regeneration' shown via a circular arrow diagram with molecular structures, and 'Ionic conductivity' depicted with Na+ and SO4^2- ions and directional arrows. Two applications branch from the fiber: 'Motion monitoring' illustrated by a flexed human arm connected to a monitor showing a sinusoidal waveform, and 'Impact monitoring' shown with a tennis racket struck by a ball, connected to the same monitor displaying an output signal. All five labels are rendered in bold black text adjacent to their respective elements.",
+  "checklist": [
+    "Is the label 'Anti-freeze' spelled correctly and positioned adjacent to the snowflake icon?",
+    "Is the label 'Self-regeneration' spelled correctly and positioned adjacent to the circular arrow diagram?",
+    "Is the label 'Ionic conductivity' spelled correctly and positioned adjacent to the ions?",
+    "Is the label 'Motion monitoring' spelled correctly and positioned adjacent to the flexed arm or monitor?",
+    "Is the label 'Impact monitoring' spelled correctly and positioned adjacent to the tennis racket or monitor?",
+    "Is a snowflake icon depicted to represent the anti-freeze property?",
+    "Is a circular arrow diagram containing molecular structures visible?",
+    "Are Na+ and SO4^2- ions depicted near the hydrogel fiber?",
+    "Are directional arrows present alongside the ions to indicate mobility?",
+    "Are the chemical notations for the ions (Na+, SO4^2-) visually consistent, avoiding impossible charge assignments or gibberish symbols?",
+    "Is a flexed human arm depicted?",
+    "Is the flexed arm connected to a monitor displaying a sinusoidal waveform?",
+    "Is a tennis racket shown being struck by a ball?",
+    "Is the tennis racket connected to a monitor displaying an output signal?",
+    "Do the connection wires from the arm and racket lead directly to the monitor without terminating in empty space or forming unconnected loops?"
+  ]
+}

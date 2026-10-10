@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_370",
+  "category": "Open",
+  "prompt": "A majestic lion's head rendered in a geometric illustration style. The mane is an explosion of sharp, angular polygons and triangles in shades of gold and brown. The face is a symmetrical composition of circles and clean lines, creating a powerful and abstract portrait.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A lion's head has a mane formed from gold and brown polygons and triangles.",
+    "Does the image satisfy the following visual requirement? The face is symmetrical and built from circles and clean lines.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The portrait uses powerful abstract geometric illustration."
+  ]
+}

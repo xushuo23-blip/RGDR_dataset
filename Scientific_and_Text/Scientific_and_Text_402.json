@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_402",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, explicitly labeled as 'c', illustrating the H2O2 detection mechanism of the SWNT/(GT)15 nanosensor. The scene is divided into two vertical panels connected by a rightward arrow, depicting a before-and-after state of electron transfer and recombination. In both panels, SWNT/(GT)15 appears at the bottom, emitting a red glow in the left panel that diminishes in the right panel to imply fluorescence quenching. Above each nanotube, a H2O2 molecule is drawn with its HOMO of H2O2 labeled in green text and positioned higher than the conduction bands. A vertical axis labeled 'Electron energy' runs along the left side. In the left panel, a green arrow labeled 'e⁻' points from HOMO of H2O2 to the conduction bands, indicating electron transfer; multiple 'e⁻' populate the conduction bands. Below it, the valence bands show no charge carriers initially. In the right panel, a 'Hole' appears within the valence bands, with an arrow showing electron movement toward it. A curved gray arrow labeled 'Non-radiative recombination' points from an electron in the conduction bands back to the valence bands, bypassing photon emission. The process links electron transfer, hole formation, and non-radiative recombination, resulting in fluorescence quenching.",
+  "checklist": [
+    "Is the label 'c' spelled correctly?",
+    "Is the label 'HOMO of H2O2' spelled correctly and positioned near the H2O2 molecule?",
+    "Is the label 'Electron energy' spelled correctly and positioned along the vertical axis on the left side?",
+    "Is the label 'e⁻' spelled correctly and associated with the green arrow?",
+    "Is the label 'Hole' spelled correctly and associated with the valence bands in the right panel?",
+    "Is the label 'Non-radiative recombination' spelled correctly and associated with the curved gray arrow?",
+    "Is the visual representation of the HOMO of H2O2 positioned higher on the vertical axis than the conduction bands?",
+    "Are the conduction bands visually depicted above the valence bands along the energy axis?",
+    "Are the energy levels depicted consistently without impossible states, such as the valence band appearing physically higher than the conduction band?",
+    "Is the SWNT/(GT)15 nanosensor depicted at the bottom of the panels?",
+    "Is the H2O2 molecule depicted above the SWNT/(GT)15?",
+    "Does the SWNT/(GT)15 in the left panel exhibit a red glow?",
+    "Does the SWNT/(GT)15 in the right panel appear visually dimmer than in the left panel?",
+    "Are the H2O2 molecule and the SWNT/(GT)15 clearly distinct objects without being fused together?",
+    "Is there a rightward arrow connecting the left panel to the right panel?",
+    "Is there a green arrow pointing from the HOMO of H2O2 to the conduction bands in the left panel?",
+    "Is there a curved gray arrow pointing from the conduction bands to the valence bands in the right panel?",
+    "Do all process arrows (electron transfer, recombination) have clear start and end points without floating or looping ambiguously?"
+  ]
+}

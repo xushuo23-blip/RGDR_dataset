@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_927",
+  "category": "Scientific & Text",
+  "prompt": "A black leather wristwatch features a white face with heartfelt text reading, \"To my wife, you are 'the coolest sweetest most hy gorgeous woman I have ever seen, you are my best friend and my life.'\"",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A wristwatch with a black leather strap has a white face.",
+    "Does the image satisfy the following visual requirement? The face displays the dedication To my wife, you are 'the coolest sweetest most hy gorgeous woman I have ever seen, you are my best friend and my life.'"
+  ]
+}

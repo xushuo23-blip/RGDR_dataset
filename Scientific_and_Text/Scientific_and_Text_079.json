@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_079",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the catalytic cycle for arylacylation of alkene is depicted as a clockwise loop. At the top left, aldehyde 1 (R¹CHO) reacts with an NHC catalyst to form Breslow intermediate A, shown as a tetrahedral adduct with an OH group and R¹ substituent bonded to the former carbonyl carbon, connected via double bond to the thiazolium ring. Below A, intermediate B — the enolate form of A — is explicitly labeled as bearing a negatively charged oxygen coordinated to Cs⁺, formed via deprotonation by Cs₂CO₃, which also yields CsOH and CO₂ as side products. From B, a blue-labeled arrow marked 'SET' connects to the generation of aryl radical D (a phenyl ring with a single unpaired electron dot) and intermediate C, with –CsI explicitly noted as a byproduct, visually representing mesolytic cleavage of the C(sp2)–I bond in iodobenzene. The aryl radical D then adds to styrene 4 (R²CH=CHPh), entering from the bottom right, forming benzylic radical E, visualized by a curved arrow indicating radical addition. Intermediate C couples with E via another curved arrow denoting radical-radical coupling, yielding final product 6 (R¹C(O)CH(R²)CH₂Ph) at the top right and regenerating the NHC catalyst. The entire cycle proceeds without external energy input, visually implying thermodynamic unfavorability overcome by the closed-loop mechanism.",
+  "checklist": [
+    "Is the text 'SET' spelled correctly and positioned on the arrow connecting intermediate B to the generation of aryl radical D?",
+    "Is the text '-CsI' spelled correctly and positioned near the generation of aryl radical D and intermediate C?",
+    "Is the mesolytic cleavage visually represented by the release of a byproduct alongside the formation of the aryl radical?",
+    "Is the cycle depicted as a closed loop without visual indicators of external energy input (such as light sources or batteries)?",
+    "Are the chemical structures free of impossible states, such as carbon atoms with five bonds or inconsistent bonding logic?",
+    "Is Aldehyde 1 depicted as R¹CHO located at the top left of the diagram?",
+    "Does Breslow intermediate A visually feature a tetrahedral adduct with an OH group and R¹ substituent?",
+    "Is intermediate B depicted as an enolate with a negatively charged oxygen coordinated to Cs⁺, positioned below intermediate A?",
+    "Is the aryl radical D visualized as a phenyl ring with a single unpaired electron dot?",
+    "Is Styrene 4 shown as R²CH=CHPh entering the cycle from the bottom right?",
+    "Is the final product 6 depicted with the structure R¹C(O)CH(R²)CH₂Ph located at the top right?",
+    "Are all distinct chemical entities (such as the phenyl rings and thiazolium ring) clearly separated without physically fusing into undefined blobs?",
+    "Is the overall catalytic cycle depicted as a clockwise loop?",
+    "Is there a blue arrow connecting intermediate B to the generation of aryl radical D?",
+    "Is the reaction between aryl radical D and styrene 4 visualized by a curved arrow indicating radical addition?",
+    "Is the coupling between intermediate C and benzylic radical E shown via a curved arrow?",
+    "Do all directional arrows in the diagram have valid start and end points, ensuring no orphaned loops or disconnected flow indicators?"
+  ]
+}

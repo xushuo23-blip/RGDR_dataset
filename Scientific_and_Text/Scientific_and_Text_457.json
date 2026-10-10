@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_457",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [Allosteric inhibition], [Epitope binding], and [Competitive exclusion] between [Bezlotoxumab antibody] and [CSPG4 Repeat1] for binding to [TcdB holotoxin]. [TcdB holotoxin] is labeled 'TcdB' with epitope sites E1 and E2 labeled 'E1' and 'E2'. [Bezlotoxumab antibody] is labeled 'Bezlo' with its [Fab fragment] and [Fc fragment] labeled 'Fab' and 'Fc'. [CSPG4 Repeat1] is labeled 'CSPG4'. The diagram shows [Allosteric conformational change] via curved arrows, and [Binding competition assay] panels labeled '+Bezlo' and '+CSPG4' indicating [Inhibition of toxin-receptor interaction] with a red 'T' symbol blocking CSPG4 binding when Bezlo is pre-bound.",
+  "checklist": [
+    "Is the label 'TcdB' spelled correctly and positioned near the TcdB holotoxin?",
+    "Is the label 'E1' spelled correctly and positioned near the first epitope site?",
+    "Is the label 'E2' spelled correctly and positioned near the second epitope site?",
+    "Is the label 'Bezlo' spelled correctly and positioned near the Bezlotoxumab antibody?",
+    "Is the label 'Fab' spelled correctly and positioned near the Fab fragment?",
+    "Is the label 'Fc' spelled correctly and positioned near the Fc fragment?",
+    "Is the label 'CSPG4' spelled correctly and positioned near the CSPG4 Repeat1?",
+    "Is the label '+Bezlo' spelled correctly and positioned near the corresponding assay panel?",
+    "Is the label '+CSPG4' spelled correctly and positioned near the corresponding assay panel?",
+    "Does the Bezlotoxumab antibody visually exhibit a structure containing distinct Fab and Fc fragments?",
+    "Is the TcdB holotoxin depicted with distinct regions corresponding to epitope sites E1 and E2?",
+    "Are the Bezlotoxumab antibody and TcdB holotoxin depicted as distinct, separate objects without being fused into a single amorphous shape?",
+    "Does the diagram visually represent the logic of competitive exclusion where the presence of Bezlo precludes CSPG4 binding?",
+    "Is the red 'T' symbol positioned logically to indicate blocking at the binding interface, rather than appearing as a random or decorative element unrelated to the interaction?",
+    "Are curved arrows present to visually indicate the allosteric conformational change?",
+    "Is a red 'T' symbol depicted specifically blocking the CSPG4 binding interaction?",
+    "Are there distinct visual panels or sections representing the '+Bezlo' and '+CSPG4' assay conditions?",
+    "Do the curved arrows indicating conformational change have clear start or end points relative to the TcdB structure, avoiding orphaned loops in empty space?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_327",
+  "category": "Open",
+  "prompt": "A detailed black-and-white architectural sketch showcases the front elevation of a classic ranch-style home, featuring a symmetrical design with a gabled roof, large windows, and a two-car garage, rendered in a clean, hand-drawn style with precise lines and shading to highlight its vintage charm and suburban appeal.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A ranch-style home is shown in a symmetrical front elevation.",
+    "Does the image satisfy the following visual requirement? It has a gabled roof, large windows, and a two-car garage.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image is a detailed black-and-white hand-drawn architectural sketch with precise lines and shading."
+  ]
+}

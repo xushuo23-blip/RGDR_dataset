@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_584",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the J-PET detector transverse view, explicitly labeled as 'd' in the top-left corner. The visualization depicts a circular array of [plastic scintillator modules] forming the [photon detection modules]; three modules are highlighted to indicate recorded photon interactions. At the center, a [vacuum chamber wall] surrounds the [ortho-positronium annihilation point] — marked at the origin of three outgoing photon momentum vectors. Two photons carry 511 keV energy and one carries 1275 keV, with trajectories radiating outward to strike the detection modules. The angles between these vectors are labeled as θ1, θ2, and θ3, with θ1 and θ2 summing to more than 180°, visually enforcing the angular constraint [θ1 + θ2 > 180°] required by [momentum conservation] in o-Ps → 3γ decays. The geometric closure of the three vectors from a single point implicitly visualizes zero net initial momentum. [Compton-scattered photons] are implied by energy deposits such as 1275 keV that may originate from secondary processes.",
+  "checklist": [
+    "Is the label 'd' spelled correctly and positioned in the top-left corner?",
+    "Is the text '511 keV' spelled correctly and associated with the photon trajectories?",
+    "Is the text '1275 keV' spelled correctly and associated with the photon trajectories?",
+    "Is the label 'θ1' spelled correctly and positioned between the momentum vectors?",
+    "Is the label 'θ2' spelled correctly and positioned between the momentum vectors?",
+    "Is the label 'θ3' spelled correctly and positioned between the momentum vectors?",
+    "Are the plastic scintillator modules arranged in a circular array?",
+    "Are exactly three modules visually highlighted (e.g., distinct color or brightness) to indicate recorded interactions?",
+    "Is the vacuum chamber wall depicted as a structure surrounding the central annihilation point?",
+    "Is the ortho-positronium annihilation point visible as the specific origin point where the three vectors intersect?",
+    "Are the photon detection modules clearly separated from the central vacuum chamber wall, ensuring they are not fused into a single solid mass?",
+    "Are there exactly three photon momentum vectors radiating outward from the central point?",
+    "Do the angles corresponding to θ1 and θ2 visually appear to sum to more than 180 degrees?",
+    "Do the photon vectors clearly originate from the central point, ensuring they do not appear as unconnected lines floating in space without a common origin?"
+  ]
+}

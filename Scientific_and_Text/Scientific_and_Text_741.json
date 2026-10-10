@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_741",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the metabolic vulnerabilities and targeted therapeutic strategies in H3K27M-mutant diffuse intrinsic pontine glioma (DIPG) subpopulations. From the 'H3K27M OPC-like tumors' cluster, black upward arrows point to 'Cholesterol homeostasis' and 'OXPHOS', each connected via red lines to 'Statins' and 'OXPHOS inhibitors', respectively. From the 'H3K27M AC-like tumors' cluster, a black upward arrow points to 'EMT', connected via a blue line to 'Sensitivity to Ferroptosis agents'.",
+  "checklist": [
+    "Is the label 'H3K27M OPC-like tumors' spelled correctly and associated with a specific cluster?",
+    "Is the label 'Cholesterol homeostasis' spelled correctly and positioned near a black upward arrow?",
+    "Is the label 'OXPHOS' spelled correctly and positioned near a black upward arrow?",
+    "Is the label 'Statins' spelled correctly and positioned near a red line?",
+    "Is the label 'OXPHOS inhibitors' spelled correctly and positioned near a red line?",
+    "Is the label 'H3K27M AC-like tumors' spelled correctly and associated with a specific cluster?",
+    "Is the label 'EMT' spelled correctly and positioned near a black upward arrow?",
+    "Is the label 'Sensitivity to Ferroptosis agents' spelled correctly and positioned near a blue line?",
+    "Is there a black upward arrow pointing from the 'H3K27M OPC-like tumors' cluster to 'Cholesterol homeostasis'?",
+    "Is 'Cholesterol homeostasis' connected to 'Statins' via a red line?",
+    "Is there a black upward arrow pointing from the 'H3K27M OPC-like tumors' cluster to 'OXPHOS'?",
+    "Is 'OXPHOS' connected to 'OXPHOS inhibitors' via a red line?",
+    "Is there a black upward arrow pointing from the 'H3K27M AC-like tumors' cluster to 'EMT'?",
+    "Is 'EMT' connected to 'Sensitivity to Ferroptosis agents' via a blue line?",
+    "Does the diagram avoid impossible states, such as red lines connecting to the 'H3K27M AC-like tumors' pathway or blue lines connecting to the 'H3K27M OPC-like tumors' pathway?",
+    "Does the diagram depict a clear upward flow from the tumor clusters to their respective metabolic states?",
+    "Does the diagram depict only the requested stages without hallucinated 'ghost' steps or extra nodes in the pathways?"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_020",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a proton exchange membrane fuel cell (PEMFC) using H3PO4@NKCOF-10 as the solid electrolyte membrane, explicitly labeled as 'Solid electrolyte membrane' with vertical text orientation and rendered in blue. The scene depicts the full operational process: on the left, a gray rectangular slab labeled 'Anode' in orange receives two green arrows marked 'H2', representing hydrogen gas inlet; on the right, a matching gray slab labeled 'Cathode' in orange receives two blue arrows marked 'O2' for oxygen inlet and emits two green arrows marked 'H2O' downward, indicating water outlet. Between them, the central solid electrolyte membrane features a hexagonal mesh pattern and is traversed by multiple red arrows labeled 'H+', visually demonstrating proton conduction via the Grotthuss mechanism under low activation energy conditions (Ea < 0.4 eV). A blue external circuit connects the top of the anode and cathode, passing through a glowing yellow light bulb at the center, with purple arrows labeled 'e-' indicating electron flow from anode to cathode, symbolizing electrical output. This entire configuration illustrates the electrochemical law governing fuel cell operation under specified conditions (60°C, 1.0 atm, 100% RH), where reactant consumption, proton transport, electron transfer, and product formation occur simultaneously and directionally.",
+  "checklist": [
+    "Is the label 'Solid electrolyte membrane' spelled correctly and associated with the central vertical layer?",
+    "Is the label 'Anode' spelled correctly and positioned near the gray slab on the left?",
+    "Is the label 'H2' spelled correctly and associated with the green arrows on the left?",
+    "Is the label 'Cathode' spelled correctly and positioned near the gray slab on the right?",
+    "Is the label 'O2' spelled correctly and associated with the blue arrows on the right?",
+    "Is the label 'H2O' spelled correctly and associated with the green arrows at the bottom right?",
+    "Is the label 'H+' spelled correctly and associated with the red arrows in the central membrane?",
+    "Is the label 'e-' spelled correctly and associated with the purple arrows on the external circuit?",
+    "Is the Anode depicted as a gray rectangular slab?",
+    "Is the Cathode depicted as a gray rectangular slab?",
+    "Does the central Solid electrolyte membrane feature a hexagonal mesh pattern?",
+    "Are the H2 gas inlets represented by two green arrows?",
+    "Are the O2 gas inlets represented by two blue arrows?",
+    "Is the H2O outlet represented by two green arrows pointing downward?",
+    "Is the external circuit depicted as a blue line connecting the top of the anode and cathode?",
+    "Is there a glowing yellow light bulb positioned at the center of the external circuit?",
+    "Are the anode, cathode, and electrolyte membrane depicted as distinct, separate structures without being fused together?",
+    "Do the red arrows traverse the central membrane from left to right to represent proton transport?",
+    "Do the purple arrows along the external circuit indicate electron flow from the anode to the cathode?",
+    "Are all directional flow indicators (arrows) logically connected to their source and destination without orphaned loops or random directions?",
+    "Does the diagram visually enforce the electrochemical principle that protons (H+) flow through the membrane while electrons (e-) flow exclusively through the external circuit?",
+    "Does the visualization avoid the impossible state of electrons (e-) passing through the solid electrolyte membrane?"
+  ]
+}

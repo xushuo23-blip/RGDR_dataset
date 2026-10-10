@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_628",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram depicting [Cortical expansion-induced fiber reorganization] in subcortical tissue under cortical expansion. Panel a, labeled 'Ellipsoidal geometry (T = 1.0)', shows three rows representing increasing [Ellipsoidal geometry] with aspect ratios AR = 1.01, 1.10, and 1.25. Each row contains solid ellipsoids (left) with radially oriented [Fiber orientation vectors], and ellipsoids with an explicitly labeled 'Inner lumen' (right), where [Fiber orientation vectors] become tangential near the lumen interface and align parallel to the long axis. Panel b, labeled 'Early fiber evolution', illustrates [Temporal evolution of fiber orientation] from T = 0.0 to T = 0.75, showing progressive rotation of [Fiber orientation vectors] from radial to tangential alignment due to [Mechanical stress-driven fiber alignment].",
+  "checklist": [
+    "Is the label 'Ellipsoidal geometry (T = 1.0)' spelled correctly and positioned near Panel a?",
+    "Is the label 'Inner lumen' spelled correctly and positioned associated with the ellipsoids on the right side of Panel a?",
+    "Is the label 'Early fiber evolution' spelled correctly and positioned near Panel b?",
+    "Do the ellipsoids in Panel a appear in three distinct rows showing progressively increasing elongation or aspect ratios?",
+    "Is a distinct hollow or differentiated central region representing the inner lumen visible within the ellipsoids on the right side of Panel a?",
+    "Do the solid ellipsoids on the left side of Panel a display fiber vectors oriented in a radial pattern?",
+    "Do the ellipsoids with an inner lumen on the right side of Panel a display fiber vectors that align tangentially near the lumen interface or parallel to the long axis?",
+    "Are the ellipsoids depicted as coherent shapes where the inner lumen is strictly contained within the outer boundary, avoiding structural impossibilities like the lumen floating outside the tissue?",
+    "Does Panel b visually depict a sequential progression of states representing the time evolution from T = 0.0 to T = 0.75?",
+    "Does the sequence in Panel b show the fiber vectors changing orientation from a radial alignment to a tangential alignment over the depicted steps?",
+    "Is the temporal evolution in Panel b free of logical contradictions, such as fibers reverting randomly to chaotic states instead of following the radial-to-tangential progression?"
+  ]
+}

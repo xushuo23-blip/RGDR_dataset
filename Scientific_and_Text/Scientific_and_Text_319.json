@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_319",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the central focus is Step 2 of the simulation scheme for RNA-seq reads. Two parallel horizontal gray bars represent the two haplotypic gene bodies, each marked with small vertical ticks indicating polymorphic sites. Short horizontal black bars above and below these gene body lines depict simulated RNA-seq reads distributed uniformly across the length of each haplotype. A large rounded rectangle labeled 'Step2: RNA-seq reads' encloses this entire visual structure. From this rectangle, two diagonal arrows point downward to a set of mathematical formulas. The first formula, explicitly labeled as 'Library size ~ Negative Binomial', indicates the statistical model for library size generation. Below it, the text 'θ0,i ~ Beta' is centered, visually positioned as an intermediate parameter between library size and final read count. Further down, the equation θ_i^h = θ0,i × {aFC, if alternative allele; 1, if reference allele} is displayed with a large curly brace grouping the two conditional cases, illustrating how allelic fold change modifies baseline abundance based on genotype. Finally, at the bottom, the text 'Y_i^h ~ Negative Binomial' explicitly labels the distribution governing haplotypic read counts. All textual elements are rendered in clear, bold font, with arrows visually linking the graphical representation of reads to their underlying probabilistic models.",
+  "checklist": [
+    "Is the text 'Step2: RNA-seq reads' spelled correctly and positioned inside a large rounded rectangle?",
+    "Is the text 'Library size ~ Negative Binomial' spelled correctly and positioned below the rounded rectangle?",
+    "Is the text 'θ0,i ~ Beta' spelled correctly and positioned centered below the library size formula?",
+    "Is the text 'θ_i^h = θ0,i × {aFC, if alternative allele; 1, if reference allele}' spelled correctly and positioned below the Beta distribution parameter?",
+    "Is the text 'Y_i^h ~ Negative Binomial' spelled correctly and positioned at the bottom of the diagram?",
+    "Does the equation involving 'aFC' visually feature a large curly brace grouping two conditional cases?",
+    "Are the mathematical symbols (e.g., θ, ~) rendered as distinct, valid notations without appearing as gibberish or visual noise?",
+    "Are there two parallel horizontal gray bars representing the haplotypic gene bodies?",
+    "Do the horizontal gray bars contain small vertical ticks indicating polymorphic sites?",
+    "Are there short horizontal black bars distributed above and below the gene body lines?",
+    "Is the visual structure of gene bodies and reads enclosed within a large rounded rectangle?",
+    "Are there two diagonal arrows pointing downward from the rectangle towards the mathematical formulas?",
+    "Does the diagram depict a direct flow from the visual reads to the formulas without any hallucinated intermediate steps or orphaned arrows?"
+  ]
+}

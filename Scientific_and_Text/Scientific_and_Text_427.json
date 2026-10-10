@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_427",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in clean black-and-white line art with minimal shading, depicting a quantum circuit for a [Quantum-controlled delayed-choice experiment]. The top horizontal wire represents the [Control qubit |ψ⟩_C], explicitly labeled as 'sin(α/2)|0⟩_C + e^iδcos(α/2)|1⟩_C', and terminates at a detector symbol after passing through a block labeled 'Ĥ_2'. A vertical entanglement link connects this control qubit to the second [Generalized Hadamard operator Ĥ_d] on the [Target photon |0⟩_T] path below, illustrating [State-process entanglement]. The target photon path begins at the left and sequentially passes through three square blocks: first [Generalized Hadamard operator Ĥ_d], then [Phase operator θ̂_d], then another [Generalized Hadamard operator Ĥ_d] — the latter being conditionally activated via the entanglement link, demonstrating the [Wave-particle transition]. Below the first [Generalized Hadamard operator Ĥ_d] block, an arrow points to the equation '|Ψ⟩_0 = 1/√d Σ_{k=0}^{d-1} |k⟩'. In panel d, a simplified representation shows input state ρ_0 entering a block labeled '[Measurement operator M̂_m]', which is controlled by parameters '{α, δ}' shown as a dot connected above the block; the output leads to a detector symbol. The layout embodies the [Wave-particle duality relation] and features [Delayed-choice measurement] through post-factum basis selection.",
+  "checklist": [
+    "Is the label 'sin(α/2)|0⟩_C + e^iδcos(α/2)|1⟩_C' spelled correctly and positioned on the top horizontal wire?",
+    "Is the label 'Ĥ_2' spelled correctly and positioned on a block on the top wire?",
+    "Is the label 'Ĥ_d' spelled correctly?",
+    "Is the label 'θ̂_d' spelled correctly?",
+    "Is the label '|Ψ⟩_0 = 1/√d Σ_{k=0}^{d-1} |k⟩' spelled correctly and positioned below the first operator block?",
+    "Is the label 'Measurement operator M̂_m' spelled correctly and positioned on a block in panel d?",
+    "Is the label '{α, δ}' spelled correctly and positioned near a dot connected above the measurement block?",
+    "Is the delayed-choice logic represented by a vertical entanglement link connecting the top control wire to the second operator block on the bottom path?",
+    "Does the diagram avoid showing the control and target wires merging directly into a single line, maintaining them as distinct paths connected only by the specific entanglement link?",
+    "Is the control qubit depicted as a horizontal wire at the top that terminates at a detector symbol?",
+    "Does the target photon path consist of a sequence of three distinct square blocks?",
+    "Is the measurement operator in panel d shown as a block with a control dot connected above it?",
+    "Are the operator blocks and detector symbols structurally distinct from the wires, ensuring no objects are fused together illogically?",
+    "Does the target photon path flow sequentially from left to right through the series of operator blocks?",
+    "Is there a directional arrow pointing specifically from the area below the first operator block to the equation text?",
+    "Does the target path sequence contain exactly three operator blocks, avoiding any hallucinated extra steps or ghost blocks?"
+  ]
+}

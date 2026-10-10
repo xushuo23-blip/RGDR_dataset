@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_118",
+  "category": "Open",
+  "prompt": "Golden-brown French toast stacked neatly on a white plate, generously topped with sliced bananas, caramelized peanuts, and a drizzle of rich peanut butter sauce, dusted with powdered sugar, served at Cafe 222.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Golden-brown French toast is stacked on a white plate.",
+    "Does the image satisfy the following visual requirement? Sliced bananas and caramelized peanuts top the toast.",
+    "Does the image satisfy the following visual requirement? Peanut butter sauce is drizzled over the toast.",
+    "Does the image satisfy the following visual requirement? Powdered sugar dusts the dish."
+  ]
+}

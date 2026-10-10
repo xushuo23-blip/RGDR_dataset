@@ -1,0 +1,9 @@
+{
+  "sample_id": "Human_084",
+  "category": "Human",
+  "prompt": "A wide-angle shot of Bill Gates, standing alone in a vast, green field in Africa, observing the results of a new agricultural technology he funded.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Bill Gates stands alone in a vast green field in an African agricultural setting.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses a wide-angle view."
+  ]
+}

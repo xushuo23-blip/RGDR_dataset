@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_387",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the homeostatic feedback loop involving hypoxia, lactate release, and carotid body-mediated hyperventilation. The diagram features four key nodes: 'hypoxia' (in a blue-bordered rectangle), 'lactate release from tissues' (in a gray-bordered rectangle), 'carotid body' (in an oval), and 'hyperventilation' (in a gray-bordered rectangle), all interconnected by black arrows with regulatory symbols. A green plus sign (+) is explicitly labeled on the arrow originating from 'hypoxia' and pointing to 'lactate release from tissues', indicating that hypoxia promotes lactate release. Another green plus sign (+) is placed on the arrow from 'hypoxia' to 'carotid body', showing direct activation of the carotid body by low oxygen. A third green plus sign (+) appears on the arrow from 'lactate release from tissues' to 'carotid body', indicating that lactate also activates the carotid body. From the 'carotid body', a green plus sign (+) marks the arrow leading to 'hyperventilation', signifying that carotid body activation triggers increased breathing. Finally, a red minus sign (−) is explicitly labeled on the arrow returning from 'hyperventilation' to 'hypoxia', representing the negative feedback mechanism where hyperventilation reduces tissue hypoxia. The entire structure forms a closed-loop system, visually emphasizing the potentiation of the hypoxic response through lactate sensing and the role of the carotid body in maintaining physiological balance via this feedback circuit.",
+  "checklist": [
+    "Is the text 'hypoxia' spelled correctly and associated with a blue-bordered rectangle?",
+    "Is the text 'lactate release from tissues' spelled correctly and associated with a gray-bordered rectangle?",
+    "Is the text 'carotid body' spelled correctly and associated with an oval shape?",
+    "Is the text 'hyperventilation' spelled correctly and associated with a gray-bordered rectangle?",
+    "Is the symbol '+' visible near the arrow connecting 'hypoxia' to 'lactate release from tissues'?",
+    "Is the symbol '+' visible near the arrow connecting 'hypoxia' to 'carotid body'?",
+    "Is the symbol '+' visible near the arrow connecting 'lactate release from tissues' to 'carotid body'?",
+    "Is the symbol '+' visible near the arrow connecting 'carotid body' to 'hyperventilation'?",
+    "Is the symbol '−' (or '-') visible near the arrow connecting 'hyperventilation' to 'hypoxia'?",
+    "Is the regulatory indicator on the arrow from 'hypoxia' to 'lactate release from tissues' colored green?",
+    "Is the regulatory indicator on the arrow from 'carotid body' to 'hyperventilation' colored green?",
+    "Is the regulatory indicator on the arrow from 'hyperventilation' back to 'hypoxia' colored red?",
+    "Is the diagram free of logical contradictions, such as a green (positive) indicator being placed on the negative feedback loop from 'hyperventilation' to 'hypoxia'?",
+    "Is there a directional arrow pointing from 'lactate release from tissues' to 'carotid body'?",
+    "Is there a directional arrow pointing from 'hypoxia' to 'carotid body'?",
+    "Do the arrows form a continuous closed-loop system connecting the four key nodes?",
+    "Is the process flow free of hallucinated intermediate steps or 'ghost' nodes not mentioned in the prompt?"
+  ]
+}

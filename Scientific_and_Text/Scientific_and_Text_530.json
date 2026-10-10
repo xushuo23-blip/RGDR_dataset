@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_530",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the scene depicts the core geometry of Bragg ptychography involving the Bragg condition, reciprocal space sampling, and the Nyquist sampling theorem. A hard x-ray probe illuminates a crystalline thin film sample in the laboratory frame, with the diffracted beam captured by a 2D detector labeled 'Detector plane' positioned at angle 2θB relative to the incident direction. The exit wave vector kf is shown pointing toward the detector. Reciprocal space is represented by the reciprocal space frame labeled 'Measurement frame' with axes q1, q2, and q3; q3 is labeled '(rocking curve)' to indicate angular scanning for reciprocal space sampling. The Bragg angle θB is marked between q1 and the surface normal. The relationship between probe size and angular step Δθ reflects the Nyquist sampling theorem.",
+  "checklist": [
+    "Is the label 'Detector plane' spelled correctly and associated with the 2D detector?",
+    "Is the label 'Measurement frame' spelled correctly and associated with the reciprocal space coordinate system?",
+    "Is the label 'q1' spelled correctly and positioned near one of the axes of the reciprocal frame?",
+    "Is the label 'q2' spelled correctly and positioned near one of the axes of the reciprocal frame?",
+    "Is the label 'q3' spelled correctly and positioned near one of the axes of the reciprocal frame?",
+    "Is the label '(rocking curve)' spelled correctly and associated with the q3 axis?",
+    "Is the label 'kf' spelled correctly and positioned near the exit wave vector?",
+    "Is the label '2θB' (or '2thetaB') spelled correctly and positioned to indicate the angle of the detector relative to the incident direction?",
+    "Is the label 'θB' (or 'thetaB') spelled correctly and positioned between the q1 axis and the surface normal?",
+    "Is the hard x-ray probe visually depicted as illuminating the crystalline thin film sample?",
+    "Is the crystalline thin film sample depicted as a distinct thin object?",
+    "Is the 2D detector visually represented as a planar object?",
+    "Is the reciprocal space frame visually composed of three distinct axes (q1, q2, q3)?",
+    "Are the crystalline sample and the 2D detector clearly separated in space without being fused or overlapping?",
+    "Is the detector plane positioned at a noticeable angle (representing 2θB) relative to the incident beam path, rather than directly behind the sample?",
+    "Is the exit wave vector kf depicted pointing specifically toward the detector plane?",
+    "Is the Bragg angle θB visually located specifically between the q1 axis and the surface normal of the sample?",
+    "Does the diagram maintain geometric consistency by ensuring the diffracted beam (kf) originates from the sample surface rather than appearing from empty space or an unrelated point?"
+  ]
+}

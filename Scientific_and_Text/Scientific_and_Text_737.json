@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_737",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, maternal loading of slow-1 mRNA is shown with a circular cell labeled 'Maternal load' containing wavy lines; genotype 'slow-1(fs); grow-1(-)' with '(fs/fs)' is indicated below. A green oval labeled 'slow-1 mRNA' connects via a black arrow labeled 'Licensing' to block a gray 'piRNA' arrow from reaching the 'slow-1' gene schematic, illustrating inhibition of piRNA targeting. The outcome 'TA is active' appears in a green rounded rectangle, showing activation of TA element.",
+  "checklist": [
+    "Is the label 'Maternal load' spelled correctly and associated with the circular cell?",
+    "Is the text 'slow-1(fs); grow-1(-)' spelled correctly and positioned below the circular cell?",
+    "Is the text '(fs/fs)' spelled correctly and associated with the genotype text?",
+    "Is the label 'slow-1 mRNA' spelled correctly and associated with the green oval?",
+    "Is the label 'Licensing' spelled correctly and associated with the black arrow?",
+    "Is the label 'piRNA' spelled correctly and associated with the gray arrow?",
+    "Is the label 'slow-1' spelled correctly and associated with the gene schematic?",
+    "Is the text 'TA is active' spelled correctly and associated with the green rounded rectangle?",
+    "Does the diagram visually depict the blocking mechanism where the black arrow intersects or stops the gray arrow before it reaches the gene?",
+    "Is the diagram free of logical contradictions, ensuring the 'piRNA' arrow does not bypass the 'Licensing' block to touch the 'slow-1' gene?",
+    "Does the circular cell contain wavy lines representing mRNA?",
+    "Is the 'slow-1 mRNA' object depicted as a green oval?",
+    "Is the 'piRNA' object depicted as a gray arrow?",
+    "Is the 'Licensing' connection depicted as a black arrow?",
+    "Is the 'TA is active' container depicted as a green rounded rectangle?",
+    "Does the 'Licensing' arrow originate specifically from the 'slow-1 mRNA' oval without originating from empty space or an unrelated object?"
+  ]
+}

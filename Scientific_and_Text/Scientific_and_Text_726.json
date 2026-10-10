@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_726",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the reactive wetting process during Li–S/CNF fabrication. The upper panel depicts the initial state: a blue sphere labeled 'Molten Li' positioned above a yellow layer labeled 'Sulfur', which coats a gray rectangular substrate labeled 'Carbon'. The lower panel visualizes the dynamic spreading phase: the molten Li spreads across the carbon surface, with a 'Reaction front' marked by a diagonal line. Three opposing forces are shown as arrows: an orange arrow labeled 'Chemical reaction-induced force' pointing leftward from the reaction front; a green arrow labeled 'Surface tension' pointing rightward along the droplet surface; and a gray arrow labeled 'Friction on substrate' pointing rightward along the carbon bottom edge.",
+  "checklist": [
+    "Is the label 'Molten Li' spelled correctly and associated with the blue sphere in the upper panel?",
+    "Is the label 'Sulfur' spelled correctly and associated with the yellow layer in the upper panel?",
+    "Is the label 'Carbon' spelled correctly and associated with the gray rectangular substrate in the upper panel?",
+    "Is the label 'Reaction front' spelled correctly and associated with the diagonal line in the lower panel?",
+    "Is the label 'Chemical reaction-induced force' spelled correctly and associated with the orange arrow in the lower panel?",
+    "Is the label 'Surface tension' spelled correctly and associated with the green arrow in the lower panel?",
+    "Is the label 'Friction on substrate' spelled correctly and associated with the gray arrow in the lower panel?",
+    "Is there an orange arrow pointing leftward originating from the reaction front?",
+    "Is there a green arrow pointing rightward along the droplet surface?",
+    "Is there a gray arrow pointing rightward along the bottom edge of the carbon substrate?",
+    "Does the diagram avoid impossible force representations, such as friction or tension arrows pointing perpendicular to the surface instead of tangentially?",
+    "Does the upper panel depict a blue sphere positioned above a yellow layer coating a gray substrate?",
+    "Does the lower panel visualize the blue molten Li spreading across the carbon surface?",
+    "Is the reaction front visually distinguished by a diagonal line in the lower panel?",
+    "Does the diagram depict exactly two distinct phases (upper and lower panels) without hallucinating extra intermediate steps or unrelated background objects?"
+  ]
+}

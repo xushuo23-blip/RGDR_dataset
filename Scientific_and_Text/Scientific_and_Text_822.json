@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_822",
+  "category": "Scientific & Text",
+  "prompt": "Overview map showcasing a detailed layout of six distinct infrastructure projects--PROJECT #2, PROJECT #3, PROJECT #5 (appearing twice), PROJECT #8, and BRURTY#5--along the 44th Ave East corridor. The map features a grid-like street pattern intersected by major roads, including 30th Ave, 38th Ave E, 57th Ave E, and Conbled, alongside highways 39, 52, and 54. Each project is marked with numbered indicators (1 through 6) and color-coded labels in green, orange, and blue, providing clear visual distinctions. Key locations such as Zahne, Martini/nr, AVI60tt, and Cas/N are labeled, while additional landmarks like Caruso Rd and Combr Bv are noted for context. The map employs a clean, schematic style with minimalistic design elements, emphasizing clarity and organization to highlight the spatial relationships between the projects and surrounding areas. The inclusion of highway markers and street names enhances the navigational utility of the map, making it a comprehensive resource for understanding the scope and location of these development initiatives.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The schematic map shows six distinct infrastructure project locations.",
+    "Does the image satisfy the following visual requirement? The project labels include PROJECT #2.",
+    "Does the image satisfy the following visual requirement? The project labels include PROJECT #3.",
+    "Does the image satisfy the following visual requirement? PROJECT #5 appears as the label for two distinct project locations.",
+    "Does the image satisfy the following visual requirement? The project labels include PROJECT #8.",
+    "Does the image satisfy the following visual requirement? The project labels include BRURTY#5.",
+    "Does the image satisfy the following visual requirement? The projects are situated along the corridor labeled 44th Ave East.",
+    "Does the image satisfy the following visual requirement? The map has a grid-like street pattern intersected by major roads.",
+    "Does the image satisfy the following visual requirement? The map includes a road labeled 30th Ave.",
+    "Does the image satisfy the following visual requirement? The map includes a road labeled 38th Ave E.",
+    "Does the image satisfy the following visual requirement? The map includes a road labeled 57th Ave E.",
+    "Does the image satisfy the following visual requirement? The map includes a road labeled Conbled.",
+    "Does the image satisfy the following visual requirement? A highway labeled 39 is shown.",
+    "Does the image satisfy the following visual requirement? A highway labeled 52 is shown.",
+    "Does the image satisfy the following visual requirement? A highway labeled 54 is shown.",
+    "Does the image satisfy the following visual requirement? The six project indicators are numbered 1 through 6.",
+    "Does the image satisfy the following visual requirement? The project labels use green, orange, and blue color coding.",
+    "Does the image satisfy the following visual requirement? The map includes the location label Zahne.",
+    "Does the image satisfy the following visual requirement? The map includes the location label Martini/nr.",
+    "Does the image satisfy the following visual requirement? The map includes the location label AVI60tt.",
+    "Does the image satisfy the following visual requirement? The map includes the location label Cas/N.",
+    "Does the image satisfy the following visual requirement? The map includes the landmark label Caruso Rd.",
+    "Does the image satisfy the following visual requirement? The map includes the landmark label Combr Bv.",
+    "Does the image satisfy the following visual requirement? The map uses a clean schematic style with clear, organized labels and minimal decorative detail."
+  ]
+}

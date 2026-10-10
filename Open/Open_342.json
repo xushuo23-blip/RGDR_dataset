@@ -1,0 +1,13 @@
+{
+  "sample_id": "Open_342",
+  "category": "Open",
+  "prompt": "An intimate boudoir decorated in the Rococo style, featuring walls with delicate, curving floral motifs and C & S shaped scrolls. The furniture, including a chaise lounge and a vanity table, has serpentine shapes and is crafted from light-colored wood with gilded accents. A noblewoman in a luxurious silk dressing gown sits at her vanity, which is cluttered with ornate silver and porcelain cosmetic jars. The room is filled with soft, natural light from a large window, highlighting the pastel color scheme of rose pink, soft green, and ivory.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Boudoir walls have curved floral motifs and C- and S-shaped scrolls.",
+    "Does the image satisfy the following visual requirement? A chaise lounge and vanity have serpentine forms, light wood, and gilded accents.",
+    "Does the image satisfy the following visual requirement? A noblewoman in a silk dressing gown sits at the vanity.",
+    "Does the image satisfy the following visual requirement? Silver and porcelain cosmetic jars cover the vanity.",
+    "Does the image satisfy the following visual requirement? A large window casts soft natural light over a rose-pink, soft-green, and ivory palette.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The room uses an intimate Rococo style."
+  ]
+}

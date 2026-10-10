@@ -1,0 +1,30 @@
+{
+  "sample_id": "Scientific_and_Text_173",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style visualization of a 3D circuit lattice designed to demonstrate hybrid 3D skin-topological-topological (STT) and 3D skin-skin-skin (SSS) corner effects. The scene centers on two stacked unit cells, each rendered as a green-shaded cubic structure aligned with a 3D coordinate system (x, y, z axes explicitly labeled in purple at top-left). Each unit cell contains four color-coded sublattices: green 'a', blue 'b', yellow 'c', and red 'd', positioned at cube corners and serving as electrical nodes. These sublattices are interconnected by capacitors labeled 'C2' (depicted as parallel lines) and inductors labeled 'L2' (coiled lines), forming a volumetric network extending along the z-axis. White rectangular blocks labeled 'INIC' are placed between sublattices along x, y, and z directions; each INIC features directional arrows (red or blue) indicating non-reciprocal coupling — visualizing the non-Hermitian skin effect through asymmetric current flow that accumulates modes at boundaries. The arrangement of sublattices implies topological localization, with voltage distributions (not shown here but referenced in caption) expected to confine modes to corners rather than bulk. Sublattice symmetry is represented by symmetric placement of nodes, while its breaking is implied by unequal voltage amplitudes in corner modes. Resonance frequency is enforced by uniform component values across all branches: C1=1nF, L1=3.3uH, C2=2.2nF, L2=1.5uH (explicitly labeled on respective components), ensuring identical ω₀ = 1/√(LC) for all LC pairs. Boundary conditions are defined by open-ended connections — unconnected terminals of C2 components at the edges of the schematic — enabling observation of skin and topological boundary modes under open constraints. Big arrows in the original figure (c/d) indicate pumping directions, but here the INIC arrows serve as proxies for directional mode propagation.",
+  "checklist": [
+    "Is the label 'x' spelled correctly and positioned near the top-left?",
+    "Is the label 'y' spelled correctly and positioned near the top-left?",
+    "Is the label 'z' spelled correctly and positioned near the top-left?",
+    "Is the label 'a' spelled correctly and associated with a green node?",
+    "Is the label 'b' spelled correctly and associated with a blue node?",
+    "Is the label 'c' spelled correctly and associated with a yellow node?",
+    "Is the label 'd' spelled correctly and associated with a red node?",
+    "Is the label 'C2' spelled correctly and associated with a capacitor (parallel lines)?",
+    "Is the label 'L2' spelled correctly and associated with an inductor (coiled lines)?",
+    "Is the label 'INIC' spelled correctly and associated with a white rectangular block?",
+    "Is the text 'C1=1nF' spelled correctly and associated with a component?",
+    "Is the text 'L1=3.3uH' spelled correctly and associated with a component?",
+    "Is the text 'C2=2.2nF' spelled correctly and associated with a component?",
+    "Is the text 'L2=1.5uH' spelled correctly and associated with a component?",
+    "Do the INIC components feature directional arrows (red or blue) to visualize non-reciprocal coupling?",
+    "Are there visible open-ended connections (unconnected terminals) at the edges of the schematic to define the boundary conditions?",
+    "Does the diagram avoid depicting the circuit as a fully closed system without open terminals, ensuring the required open boundary conditions are visible?",
+    "Does the scene center on two stacked unit cells rendered as green-shaded cubic structures?",
+    "Are the sublattices depicted as color-coded nodes (green, blue, yellow, red) positioned at the cube corners?",
+    "Are white rectangular blocks (INICs) placed between sublattices along the x, y, and z directions?",
+    "Are the capacitors visually represented as parallel lines?",
+    "Are the inductors visually represented as coiled lines?",
+    "Does the image avoid structural impossibilities such as the sublattices (nodes) floating outside the unit cell structure or being fused together?"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_368",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the nerve injury-induced pain pathway mediated by CXCL12-CXCR4-ATF4 signaling and its downstream effect on TRPM3 membrane trafficking. The scene begins with a red starburst labeled 'Nerve injury' positioned at the upper left, emitting a lightning bolt to signify acute damage; from it, a blue arrow points rightward to a pink cloud explicitly labeled 'CXCL12', indicating chemokine release as the initial response. A second blue arrow extends downward from 'CXCL12' to an orange oval labeled 'ATF4', accompanied by a red upward-pointing arrow next to the ATF4 oval, visually denoting transcriptional upregulation. This causal chain is constrained by the implicit requirement of CXCR4 activation, as stated in the figure caption (part d), though CXCR4 itself is not drawn. In the cytoplasmic region, a blue TRPM3 channel icon interacts with the orange 'ATF4' oval and a green oval labeled 'KIF17'; a curved blue arrow connects these three components, illustrating the formation of the ATF4/KIF17/TRPM3 complex near a dashed line representing the intracellular side of the plasma membrane. From this complex, a solid red arrow labeled '(+)' points upward to two blue TRPM3 channels embedded within a wavy red line representing the plasma membrane, signifying positive regulation of TRPM3 translocation to the cell surface. The entire process culminates in increased thermal sensitivity, as implied by the final membrane-localized TRPM3 channels.",
+  "checklist": [
+    "Is the label 'Nerve injury' spelled correctly and positioned at the upper left near the red starburst?",
+    "Is the label 'CXCL12' spelled correctly and associated with a pink cloud?",
+    "Is the label 'ATF4' spelled correctly and associated with an orange oval?",
+    "Is the label 'KIF17' spelled correctly and associated with a green oval?",
+    "Is the label '(+)' spelled correctly and associated with a solid red arrow?",
+    "Is there a red starburst emitting a lightning bolt?",
+    "Is there a blue arrow pointing from the red starburst to the pink cloud?",
+    "Is there a blue arrow extending downward from the pink cloud to the orange oval?",
+    "Is there a red upward-pointing arrow positioned next to the orange oval?",
+    "Does the diagram avoid visually depicting 'CXCR4' as a distinct object, adhering to the constraint that it is not drawn?",
+    "Are a blue TRPM3 icon, an orange oval, and a green oval depicted interacting together?",
+    "Is there a curved blue arrow connecting the TRPM3, ATF4, and KIF17 components?",
+    "Is there a dashed line depicted near the cytoplasmic complex?",
+    "Is there a solid red arrow pointing upward from the complex to a wavy red line?",
+    "Are there two blue TRPM3 channels embedded within the wavy red line?",
+    "Do all directional arrows clearly connect specific components without pointing to empty space or forming isolated loops?"
+  ]
+}

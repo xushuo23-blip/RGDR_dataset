@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_506",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram showing [docking angle] labeled '20°' between an orange arrow connecting Cα atoms labeled 'V_L C88' and 'V_H C96', and a green horizontal axis labeled 'N' parallel to [HLA-B*07:02] α1 and α2 helices labeled 'α1' and 'α2'; [parallel orientation] indicated by the orange arrow traversing diagonally across the helices, aligned with the peptide-binding groove.",
+  "checklist": [
+    "Is the label '20°' spelled correctly and positioned near the docking angle representation?",
+    "Is the label 'V_L C88' spelled correctly and positioned near the corresponding Cα atom representation?",
+    "Is the label 'V_H C96' spelled correctly and positioned near the corresponding Cα atom representation?",
+    "Is the label 'N' spelled correctly and positioned near the green horizontal axis?",
+    "Is the label 'α1' spelled correctly and positioned near the α1 helix?",
+    "Is the label 'α2' spelled correctly and positioned near the α2 helix?",
+    "Is the docking angle visually defined by the intersection of an orange arrow and a green horizontal axis?",
+    "Does the orange arrow visually connect the locations representing the Cα atoms?",
+    "Is the green axis depicted horizontally?",
+    "Is the green axis positioned parallel to the α1 and α2 helices?",
+    "Does the angle between the orange arrow and the green axis appear to be an acute angle (approximately 20 degrees)?",
+    "Does the orange arrow traverse diagonally across the representation of the helices?",
+    "Does the diagram avoid depicting the orange arrow and green axis as perpendicular or parallel, ensuring the specific acute angle relationship is maintained?",
+    "Are the α1 and α2 helices visually represented (e.g., as ribbons or wavy lines)?",
+    "Are the α1 and α2 helices clearly distinguishable from each other, avoiding any structural fusion?"
+  ]
+}

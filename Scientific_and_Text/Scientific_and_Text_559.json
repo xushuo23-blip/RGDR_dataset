@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_559",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, explicitly labeled as 'fog-2 Δmm_144306', depicting Chromosomal translocation in C. elegans chromosomes repaired via Microhomology-mediated end joining (TMEJ). Five circular chromosome rings labeled I, II, III, IV, X are arranged radially with Megabase scale markers. Translocation arcs connect non-homologous chromosomes, representing inter-chromosomal rearrangements.",
+  "checklist": [
+    "Is the text 'fog-2 Δmm_144306' spelled correctly and present in the image?",
+    "Is the label 'I' spelled correctly and associated with a chromosome ring?",
+    "Is the label 'II' spelled correctly and associated with a chromosome ring?",
+    "Is the label 'III' spelled correctly and associated with a chromosome ring?",
+    "Is the label 'IV' spelled correctly and associated with a chromosome ring?",
+    "Is the label 'X' spelled correctly and associated with a chromosome ring?",
+    "Are there exactly five circular chromosome rings arranged in a radial pattern?",
+    "Are there visual scale markers (such as ticks or lines) present along the chromosome rings?",
+    "Are there curved lines (arcs) visible that connect the chromosome rings?",
+    "Are the five chromosome rings distinct and clearly separated, ensuring they are not fused into a single amorphous shape?",
+    "Do the translocation arcs visually connect two different chromosome rings (inter-chromosomal) rather than starting and ending on the same ring?",
+    "Are all translocation arcs logically anchored to the chromosome rings, ensuring no arcs are floating in empty space without valid endpoints?"
+  ]
+}

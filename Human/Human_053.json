@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_053",
+  "category": "Human",
+  "prompt": "Two actors from *In the Heights* share an intimate moment on stage, with the woman in a delicate cream dress adorned with floral patterns gently touching the lapel of the man's brown suit, set against a brick wall backdrop illuminated by focused stage lighting.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two actors in an \"In the Heights\" stage scene share an intimate moment.",
+    "Does the image satisfy the following visual requirement? The woman wears a cream dress with floral patterns.",
+    "Does the image satisfy the following visual requirement? She gently touches the lapel of the man's brown suit.",
+    "Does the image satisfy the following visual requirement? Focused stage lighting illuminates a brick-wall backdrop."
+  ]
+}

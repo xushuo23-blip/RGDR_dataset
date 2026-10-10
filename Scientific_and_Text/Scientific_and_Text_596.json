@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_596",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the NDV-HXP-S genome construct showing [NDV-HXP-S genome] with labeled genes [NP, P, M, HN], a central [HexaPro Spike protein] block, and a modified [NDV F gene with L289A mutation] labeled 'F' and annotated 'L289A'. The [HexaPro Spike protein] is magnified below with internal marks labeled 'HexaPro stabilizing mutations' and annotated at its junction with 'NDV-F TM/CT' as 'polybasic cleavage site deleted (682RRAR685 to A)'.",
+  "checklist": [
+    "Is the label 'NP' spelled correctly and associated with a gene block?",
+    "Is the label 'P' spelled correctly and associated with a gene block?",
+    "Is the label 'M' spelled correctly and associated with a gene block?",
+    "Is the label 'HN' spelled correctly and associated with a gene block?",
+    "Is the label 'F' spelled correctly and associated with the modified gene block?",
+    "Is the annotation 'L289A' spelled correctly and associated with the 'F' gene block?",
+    "Is the label 'HexaPro stabilizing mutations' spelled correctly and associated with internal marks on the magnified protein?",
+    "Is the label 'NDV-F TM/CT' spelled correctly and associated with the junction of the protein?",
+    "Is the text 'polybasic cleavage site deleted (682RRAR685 to A)' spelled correctly and associated with the junction?",
+    "Is the NDV-HXP-S genome depicted as a linear schematic map containing multiple gene blocks?",
+    "Are the genes NP, P, M, and HN represented as distinct blocks within the genome map?",
+    "Is the HexaPro Spike protein represented as a central block positioned within the genome map?",
+    "Is there a magnified linear view of the HexaPro Spike protein displayed below the main genome map?",
+    "Is the modified F gene depicted as a distinct block separate from the HexaPro Spike block?",
+    "Are all gene blocks clearly separated without being fused into a single continuous shape?",
+    "Does the magnified HexaPro Spike protein visualization feature internal vertical marks or ticks representing mutations?",
+    "Is the junction between the spike protein and the NDV-F TM/CT visually distinguished (e.g., by a segment change or boundary marker)?",
+    "Is the magnified view logically connected to or aligned with the central block in the genome map, avoiding the appearance of an unrelated or floating object?"
+  ]
+}

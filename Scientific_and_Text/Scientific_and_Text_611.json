@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_611",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the Guided Activation Theory is visualized as a three-layered neural architecture featuring [Sensory cortex], [PFC (Task context)], [Association areas (Conjunction hubs)], and [Motor cortex], with directed red lines illustrating [Activity flow mapping] and a left-to-right spatial layout depicting [Representational transformation]. Labels for 'Sensory cortex', 'PFC (Task context)', 'Association areas (Conjunction hubs)', 'Motor cortex', and the title 'Guided Activation Theory (Miller & Cohen, 2001)' are rendered in bold sans-serif font.",
+  "checklist": [
+    "Is the label 'Sensory cortex' spelled correctly?",
+    "Is the label 'PFC (Task context)' spelled correctly?",
+    "Is the label 'Association areas (Conjunction hubs)' spelled correctly?",
+    "Is the label 'Motor cortex' spelled correctly?",
+    "Is the title 'Guided Activation Theory (Miller & Cohen, 2001)' spelled correctly?",
+    "Is the Sensory cortex depicted as a distinct component within the neural architecture?",
+    "Is the PFC (Task context) depicted as a distinct component within the neural architecture?",
+    "Are the Association areas (Conjunction hubs) depicted as a distinct component within the neural architecture?",
+    "Is the Motor cortex depicted as a distinct component within the neural architecture?",
+    "Are the distinct cortical regions (Sensory, PFC, Association, Motor) clearly separated without being fused into a single amorphous shape?",
+    "Are there directed red lines connecting the cortical regions to illustrate activity flow?",
+    "Does the diagram exhibit a left-to-right spatial layout representing the transformation from sensory input to motor output?",
+    "Do the directed lines connect valid start and end points within the architecture, avoiding arrows that point to empty space or form isolated loops?"
+  ]
+}

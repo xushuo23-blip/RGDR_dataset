@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_764",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating conditional gene expression via a LoxP-STOP-LoxP cassette and tissue-specific promoter. Top panel labeled 'R26Brg1/+' shows the CAGGS promoter upstream of a STOP cassette flanked by LoxP sites, blocking Myc-BRG1 expression. A grey curved arrow labeled 'Villin-Cre' indicates Cre-lox recombination that excises the STOP cassette. Bottom panel labeled 'Brg1IEC-OE/+' shows the activated state where the CAGGS promoter drives Myc-BRG1 expression, demonstrating genetic engineering and transgenic mouse model generation for tissue-specific overexpression in intestinal epithelial cells.",
+  "checklist": [
+    "Is the label 'R26Brg1/+' spelled correctly and positioned near the top panel?",
+    "Is the label 'Villin-Cre' spelled correctly and associated with the grey curved arrow?",
+    "Is the label 'Brg1IEC-OE/+' spelled correctly and positioned near the bottom panel?",
+    "In the top panel, is the CAGGS promoter depicted upstream of a STOP cassette?",
+    "In the top panel, is the STOP cassette visually depicted as being flanked by LoxP sites?",
+    "In the bottom panel, is the CAGGS promoter shown directly connected to or driving the Myc-BRG1 gene?",
+    "Is the diagram free of logical contradictions, such as the STOP cassette still being present in the activated bottom panel?",
+    "Is there a curved arrow visually indicating the Cre-lox recombination event?",
+    "Is the curved arrow indicating the recombination event colored grey?",
+    "Does the diagram visually distinguish the transition from the inactive state in the top panel to the activated state in the bottom panel?",
+    "Is the diagram free of disconnected or looping arrows that do not logically lead from the pre-recombination state to the post-recombination state?"
+  ]
+}

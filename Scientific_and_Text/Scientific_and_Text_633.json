@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_633",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the process of Endosperm cellularization from 1 to 3 days after pollination (DAP). The visualization begins with a large, oval-shaped Endosperm enclosed by a thick outer boundary, containing a central yellow region and numerous Nucleus labeled 'Nucleus' distributed along the inner periphery during the Syncytial phase. Black lines labeled 'Cell wall' form a reticulate network starting from the periphery inward during the Cellularization phase, progressively partitioning the syncytium into individual cells until full cellularization is achieved in the final stage. The sequence is connected by blue arrows with the label '1-3DAP' above the panels.",
+  "checklist": [
+    "Is the label 'Nucleus' spelled correctly and associated with the structures along the inner periphery?",
+    "Is the label 'Cell wall' spelled correctly and associated with the black lines?",
+    "Is the label '1-3DAP' spelled correctly and positioned above the panels near the blue arrows?",
+    "Is the Endosperm depicted as a large, oval-shaped structure enclosed by a thick outer boundary?",
+    "Does the Endosperm contain a visible central yellow region?",
+    "Are the Nuclei distributed along the inner periphery of the Endosperm in the initial stage?",
+    "Are the Cell walls visualized as black lines forming a reticulate network?",
+    "Are the Nuclei depicted as distinct, separate entities without being fused into the boundary or each other?",
+    "Is the sequence of stages connected by blue arrows?",
+    "Does the visualization show the cell walls forming progressively from the periphery inward?",
+    "Does the final stage depict the syncytium partitioned into individual cells?",
+    "Do the directional arrows connect the stages in a linear sequence without forming orphaned loops or pointing in reverse?"
+  ]
+}

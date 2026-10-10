@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_714",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the process 'Maternal load' is shown with a pipette injecting into a cell containing maternal slow-1 mRNA and Protein, with genotype labeled 'slow-1(Δ); grow-1(−)' and '(Δ/Δ)'. A black bar labeled 'Licensing' extends from 'mRNA' to block 'piRNA'-mediated repression of the paternal 'slow-1' gene (marked 'P'), allowing transcription. The outcome 'TA is active' is displayed in a green rounded rectangle.",
+  "checklist": [
+    "Is the label 'slow-1(Δ); grow-1(−)' spelled correctly and associated with the genotype area?",
+    "Is the label '(Δ/Δ)' spelled correctly and associated with the genotype area?",
+    "Is the label 'Licensing' spelled correctly and associated with the black bar?",
+    "Is the label 'mRNA' spelled correctly and associated with the origin of the licensing bar?",
+    "Is the label 'piRNA' spelled correctly and associated with the repression mechanism?",
+    "Is the label 'slow-1' spelled correctly and associated with the paternal gene?",
+    "Is the label 'P' spelled correctly and associated with the paternal gene?",
+    "Is the text 'TA is active' spelled correctly and positioned inside the green rounded rectangle?",
+    "Is the 'Licensing' mechanism visually depicted as a black bar?",
+    "Does the black 'Licensing' bar visually originate from the mRNA element?",
+    "Does the black 'Licensing' bar visually block or intersect the piRNA-mediated repression mechanism?",
+    "Is the diagram free of logical contradictions, such as the licensing bar originating from the paternal gene or pipette instead of the mRNA?",
+    "Is a pipette visually depicted injecting material into a cell?",
+    "Does the cell visually contain elements representing mRNA and Protein?",
+    "Is the 'TA is active' outcome visually enclosed in a green rounded rectangle?",
+    "Is the process flow concise, containing only the requested injection and repression logic without hallucinated extra steps or orphaned arrows?"
+  ]
+}

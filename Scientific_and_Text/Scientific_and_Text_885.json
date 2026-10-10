@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_885",
+  "category": "Scientific & Text",
+  "prompt": "A Shimano STOMLUMO display mounted on a bicycle stem shows ride data, including \"3Km\" and \"KH,\" while a STEPIRO light illuminates above it.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Shimano STOMLUMO display is mounted on a bicycle stem.",
+    "Does the image satisfy the following visual requirement? The display shows 3Km and KH.",
+    "Does the image satisfy the following visual requirement? A STEPIRO light is illuminated above the display."
+  ]
+}

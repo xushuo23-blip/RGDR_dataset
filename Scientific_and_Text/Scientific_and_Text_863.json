@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_863",
+  "category": "Scientific & Text",
+  "prompt": "Welcome to CAROUSEL! A vibrant illustration features a hand holding a bowl of ramen topped with greens, an egg, and a cherry tomato, accompanied by chopsticks and a speech bubble saying 'CANIN WOMES!' against a bold red background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A vibrant illustration shows a hand holding a ramen bowl topped with greens, an egg, and a cherry tomato.",
+    "Does the image satisfy the following visual requirement? Chopsticks accompany the bowl against a bold red background.",
+    "Does the image satisfy the following visual requirement? A speech bubble reads CANIN WOMES!."
+  ]
+}

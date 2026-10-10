@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_247",
+  "category": "Open",
+  "prompt": "Mountain peaks transform into colossal spoons, delicately scooping ethereal clouds into a radiant, golden cauldron suspended amidst the heavens.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Mountain peaks transform into enormous spoons.",
+    "Does the image satisfy the following visual requirement? The spoons scoop clouds into a glowing golden cauldron.",
+    "Does the image satisfy the following visual requirement? The cauldron is suspended in the sky."
+  ]
+}

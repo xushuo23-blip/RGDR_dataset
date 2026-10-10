@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_453",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in clean 2D chemical structure style with color-coded atoms and explicit text labels. The scene depicts Hydroalkylation of Terminal acyl enamine with Alkyl iodide using Ni(COD)2, L41, and Ph2SiD2 under mild conditions. Enantioselectivity is enforced by L41, leading to a single chiral product; Regioselectivity is shown by exclusive Deuterium labeling at the β-carbon relative to nitrogen; Irreversible Ni-H insertion is implied by absence of deuterium at α-carbon. Text labels include: 'R1-I', 'Ni(COD)2 (10 mol%)', 'L41 (12 mol%)', 'K3PO4·H2O (3 equiv)', 'Ph2SiD2 (3 equiv)', 'Et2O/DMF = 3:1 (0.1 M)', 'rt, 12 h'.",
+  "checklist": [
+    "Is the text label 'R1-I' spelled correctly?",
+    "Is the text label 'Ni(COD)2 (10 mol%)' spelled correctly?",
+    "Is the text label 'L41 (12 mol%)' spelled correctly?",
+    "Is the text label 'K3PO4·H2O (3 equiv)' spelled correctly?",
+    "Is the text label 'Ph2SiD2 (3 equiv)' spelled correctly?",
+    "Is the text label 'Et2O/DMF = 3:1 (0.1 M)' spelled correctly?",
+    "Is the text label 'rt, 12 h' spelled correctly?",
+    "Does the product structure visually indicate stereochemistry (e.g., using wedges or dashes) to represent a single chiral product?",
+    "Is a Deuterium atom (labeled D) visually attached to the β-carbon relative to the nitrogen in the product structure?",
+    "Is the α-carbon relative to the nitrogen in the product structure visually free of Deuterium (D) labels?",
+    "Are all chemical structures free of fundamental valency violations (e.g., pentavalent carbon) or impossible bonding states?",
+    "Does the terminal acyl enamine structure visually contain a nitrogen atom bonded to both a carbonyl group and a vinyl group?",
+    "Is the Alkyl iodide structure visually depicted with an Iodine atom (I) bonded to an R group?",
+    "Are the reactant and product structures clearly distinct and not visually fused together?",
+    "Is there a reaction arrow visually indicating the transformation from the reactants to the product?",
+    "Is the diagram free of hallucinated 'ghost' steps or disconnected arrows that do not lead to the product?"
+  ]
+}

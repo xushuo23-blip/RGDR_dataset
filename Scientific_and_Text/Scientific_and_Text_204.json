@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_204",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a DNA minicircle undergoing cooperative base exposure, explicitly labeled as 'Site 1', 'Site 2', and 'Site 3'. The DNA minicircle is rendered as a closed, circular double helix constrained into a figure-eight plectonemic superhelix, shown in grey with colored segments highlighting key regions. Site 1, labeled in red, is located at the bottom apex of the plectoneme loop, depicted as a sharply bent red curved segment; an inset magnified view shows local base pair disruption represented by a red dot within the double helix. Site 2, labeled in blue, is positioned diametrically opposite at the top apex of the plectoneme loop, shown as a blue curved segment with an identical inset showing a red dot indicating flipped-out base. Site 3, labeled in green, is situated on the side of the DNA minicircle, not at a superhelical apex, and is shown as a green curved segment integrated into the main body of the loop. The Superhelical apex is visually defined by the tight bends at the top and bottom of the figure-eight structure where Sites 2 and 1 are localized. The Plectoneme loop is illustrated as the interwound figure-eight conformation composed of two lobes connected at the center. Base pair disruption is visualized via red dots in the insets for Sites 1 and 2. Mechanical correlation is represented by a red dashed line with an arrow pointing from Site 2 to Site 1, crossing the central axis of the minicircle to indicate strain transfer. Writhe facilitation is shown by a large black right-pointing arrow between the initial and final states, indicating structural compaction: the plectoneme loop containing Site 1 (red) becomes smaller, facilitating writhe, which in turn reduces the size of the loop containing Site 2 (blue). Cooperative denaturation is illustrated by the reciprocal relationship — disruption at Site 2 induces bending at Site 1, which promotes further disruption at Site 2, forming a feedback loop supported by the directional mechanical correlation and dual disruption sites. The transformation also shows that Site 3 remains structurally unaffected during this process.",
+  "checklist": [
+    "Is the label 'Site 1' spelled correctly and positioned near the bottom apex or the red curved segment?",
+    "Is the label 'Site 2' spelled correctly and positioned near the top apex or the blue curved segment?",
+    "Is the label 'Site 3' spelled correctly and positioned near the side of the minicircle or the green curved segment?",
+    "Is the DNA minicircle depicted as a closed figure-eight plectonemic superhelix colored in grey?",
+    "Is Site 1 shown as a red curved segment located at the bottom apex of the plectoneme loop?",
+    "Is there an inset view for Site 1 showing a red dot representing base pair disruption?",
+    "Is Site 2 shown as a blue curved segment located at the top apex of the plectoneme loop?",
+    "Is there an inset view for Site 2 showing a red dot representing base pair disruption?",
+    "Is Site 3 shown as a green curved segment situated on the side of the loop, distinct from the apices?",
+    "Is the figure-eight structure rendered as a single continuous loop without impossible breaks or fused segments that defy topological constraints?",
+    "Is there a red dashed line with an arrow pointing from Site 2 to Site 1?",
+    "Does the red dashed line explicitly cross the central axis of the minicircle?",
+    "Is a large black right-pointing arrow present to indicate the transition between initial and final states?",
+    "Does the final state depict the plectoneme loop containing Site 1 as smaller or more compact compared to the initial state?",
+    "Do all directional indicators (red dashed line, black arrow) have clear start and end points without floating aimlessly or forming orphaned loops?"
+  ]
+}

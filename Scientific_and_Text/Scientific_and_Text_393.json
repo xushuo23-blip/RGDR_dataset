@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_393",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in flat vector style with minimal shading and clean outlines. At the top, a red downward-pointing triangle labeled 'SpyTag (T)' is shown combining via a grey arrow with a green chevron labeled 'SpyCatcher (C)', forming a fused red-green shape — explicitly labeled as 'covalent bond formation under mild conditions'. Below this, two sets of ELP backbones are depicted: on the left, grey bars labeled 'ELPs' carry either two red triangles ('T₂') or three red triangles ('T₃'); on the right, similar grey bars labeled 'ELPs' carry either two green chevrons ('C₂') or three green chevrons ('C₃'). These represent monomers released from engineered bacteria. Two test tubes are shown beneath: one labeled 'T' containing red liquid, the other labeled 'C' containing green liquid; both are connected by a '+' symbol and an arrow pointing down into a petri dish. Inside the petri dish, grey wavy ELP chains are shown interlaced with alternating red triangles and green chevrons, visually representing covalent polymerization. Free red triangles, free green chevrons, and star-shaped aggregates (red and green) are scattered around the chains, illustrating the semi-interpenetrating network (sIPN) structure formed by interlacing polymeric components. The entire scene occurs in aqueous medium within the petri dish, visually supporting biocompatible polymerization without harsh reagents or high temperatures. The density-dependent lysis is implied by the bacterial release of monomers into the confined petri dish environment, where concentration drives polymerization.",
+  "checklist": [
+    "Is the label 'SpyTag (T)' spelled correctly and positioned near the red downward-pointing triangle at the top?",
+    "Is the label 'SpyCatcher (C)' spelled correctly and positioned near the green chevron at the top?",
+    "Is the label 'covalent bond formation under mild conditions' spelled correctly and positioned near the fused red-green shape?",
+    "Is the label 'ELPs' spelled correctly and positioned near the grey bars on the left?",
+    "Is the label 'T₂' spelled correctly and positioned near the grey bars carrying two red triangles?",
+    "Is the label 'T₃' spelled correctly and positioned near the grey bars carrying three red triangles?",
+    "Is the label 'ELPs' spelled correctly and positioned near the grey bars on the right?",
+    "Is the label 'C₂' spelled correctly and positioned near the grey bars carrying two green chevrons?",
+    "Is the label 'C₃' spelled correctly and positioned near the grey bars carrying three green chevrons?",
+    "Is the label 'T' spelled correctly and positioned on the test tube containing red liquid?",
+    "Is the label 'C' spelled correctly and positioned on the test tube containing green liquid?",
+    "Does the top schematic visually depict the logic of a red triangle and a green chevron combining to form a single fused red-green shape?",
+    "Does the diagram avoid visual contradictions such as the fused shape appearing as a completely different geometric form or color unrelated to the input components (red triangle and green chevron)?",
+    "Is there a directional arrow indicating flow from the test tubes labeled 'T' and 'C' down into the petri dish?",
+    "Are grey wavy ELP chains depicted inside the petri dish interlaced with alternating red triangles and green chevrons?",
+    "Are star-shaped aggregates and free monomers (red triangles and green chevrons) visually present around the chains in the petri dish to illustrate the network structure?",
+    "Does the diagram avoid illogical flow indicators, such as arrows pointing from the petri dish back into the test tubes?"
+  ]
+}

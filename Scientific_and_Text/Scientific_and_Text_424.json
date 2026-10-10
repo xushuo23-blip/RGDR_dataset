@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_424",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating spin-selective optical transitions in 2D Dion–Jacobson perovskites. The diagram shows Rashba band splitting as two conduction bands labeled |+n> and |-n>, with spin-orbit coupling indicated by spin-up state |+1> and spin-down state |-1> at their respective band bottoms. Inversion symmetry breaking is shown via asymmetric optical selection rules: circularly polarized light σ+ excites only |+n>, and σ- excites only |-n>. Optical excitation is depicted from valence band minimum (VBM) to conduction band maximum (CBM) + n states, with spin-selective transition enforced by exclusive σ+/σ- coupling. Hot-carrier relaxation is implied by intraband vertical transitions from |+1> to |+n> and |-1> to |-n>. Labels include VBM, CBM, CBM+n, |+n>, |-n>, |+1>, |-1>, σ+, and σ-.",
+  "checklist": [
+    "Is the label '|+n>' spelled correctly?",
+    "Is the label '|-n>' spelled correctly?",
+    "Is the label '|+1>' spelled correctly?",
+    "Is the label '|-1>' spelled correctly?",
+    "Is the label 'VBM' spelled correctly?",
+    "Is the label 'CBM' spelled correctly?",
+    "Is the label 'CBM+n' spelled correctly?",
+    "Is the label 'σ+' spelled correctly?",
+    "Is the label 'σ-' spelled correctly?",
+    "Are two distinct conduction bands visible, representing the Rashba band splitting?",
+    "Is inversion symmetry breaking visually represented by asymmetric optical selection rules (σ+ exciting only |+n> and σ- exciting only |-n>)?",
+    "Does the diagram avoid showing symmetric excitation (e.g., σ+ exciting both bands), which would violate the inversion symmetry breaking rule?",
+    "Are the VBM and CBM depicted as distinct lines or energy levels?",
+    "Are the spin-up state |+1> and spin-down state |-1> visually distinguished (e.g., by arrows or markers) at the bottoms of the conduction bands?",
+    "Are σ+ and σ- depicted as distinct visual entities representing circularly polarized light?",
+    "Are the conduction bands and valence bands clearly separated structures without being fused into a single block?",
+    "Are optical excitation arrows depicted originating from the VBM and terminating at the conduction band states?",
+    "Is the spin-selective transition shown by exclusive coupling of σ+ to the |+n> band and σ- to the |-n> band?",
+    "Are intraband vertical transitions depicted connecting |+1> to |+n> and |-1> to |-n> to imply hot-carrier relaxation?",
+    "Do all directional indicators (arrows for excitation and relaxation) have valid start and end points without being orphaned or floating in empty space?"
+  ]
+}

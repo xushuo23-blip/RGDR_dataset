@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_844",
+  "category": "Scientific & Text",
+  "prompt": "A neon sign featuring a football helmet design displays the text \"BUSCH LIGHT\" in bright orange letters against a dark background, mounted on a brick wall.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A football-helmet-shaped neon sign is mounted on a brick wall against dark surroundings.",
+    "Does the image satisfy the following visual requirement? BUSCH LIGHT appears in bright orange letters on the sign."
+  ]
+}

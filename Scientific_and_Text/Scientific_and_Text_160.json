@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_160",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean 2D cartoon style with flat colors and minimal shading. The central light blue elongated structure labeled 'NP_n' is flanked on its left by 'NP_{n+1}' and on its right by 'NP_{n-1}', forming a repeating helical unit that encloses a linear RNA strand. The RNA backbone runs horizontally through the NP cleft, composed of alternating pentose sugar rings (black lines) and yellow circles explicitly labeled 'P' for phosphate groups; hexagonal bases are attached to each sugar — those facing inward toward the NP are colored pink, while those facing outward are cyan. A pink curved ribbon labeled 'α16' lies beneath the RNA strand, positioned between the RNA backbone and the NP body, visually confining the RNA into the positively charged cleft. Multiple red spheres labeled 'K142', 'K153', and 'R156' extend from the inner surface of 'NP_n' toward phosphate groups on the RNA backbone, each connected by a red dashed line indicating electrostatic interaction. A pink sphere labeled 'H292' also extends from 'NP_n' toward a phosphate group, linked by a red dashed line. In contrast, a gray sphere labeled 'K230' extends toward a cyan-colored RNA base, connected by a gray dashed line, indicating base-specific contact. All key residues and structural elements are explicitly labeled as shown: 'NP_n', 'NP_{n+1}', 'NP_{n-1}', 'K142', 'K153', 'R156', 'H292', 'K230', 'α16', and each phosphate group marked 'P'. The schematic emphasizes sequence-independent binding by showing all interactions targeting the phosphate backbone without depicting specific base pairing.",
+  "checklist": [
+    "Is the label 'NP_n' spelled correctly and associated with the central light blue structure?",
+    "Is the label 'NP_{n+1}' spelled correctly and positioned to the left of 'NP_n'?",
+    "Is the label 'NP_{n-1}' spelled correctly and positioned to the right of 'NP_n'?",
+    "Is the label 'P' spelled correctly and associated with the yellow circles?",
+    "Is the label 'α16' spelled correctly and positioned beneath the RNA strand?",
+    "Is the label 'K142' spelled correctly and associated with a red sphere?",
+    "Is the label 'K153' spelled correctly and associated with a red sphere?",
+    "Is the label 'R156' spelled correctly and associated with a red sphere?",
+    "Is the label 'H292' spelled correctly and associated with a pink sphere?",
+    "Is the label 'K230' spelled correctly and associated with a gray sphere?",
+    "Is the central structure depicted as a light blue elongated shape?",
+    "Does the RNA backbone consist of alternating pentose sugar rings (black lines) and yellow circles?",
+    "Are the RNA bases depicted as hexagonal shapes?",
+    "Are the inward-facing RNA bases colored pink?",
+    "Are the outward-facing RNA bases colored cyan?",
+    "Is the ribbon structure beneath the RNA depicted as pink and curved?",
+    "Are the residues corresponding to K142, K153, and R156 depicted as red spheres?",
+    "Is the residue corresponding to H292 depicted as a pink sphere?",
+    "Is the residue corresponding to K230 depicted as a gray sphere?",
+    "Are the distinct spheres and RNA components clearly separated without being fused into undefined blobs?",
+    "Are the red spheres connected to the yellow phosphate groups by red dashed lines?",
+    "Is the pink sphere connected to a yellow phosphate group by a red dashed line?",
+    "Is the gray sphere connected to a cyan-colored RNA base by a gray dashed line?",
+    "Are all interaction lines connected to specific structural elements rather than terminating in empty space?"
+  ]
+}

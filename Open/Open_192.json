@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_192",
+  "category": "Open",
+  "prompt": "A sleek commercial shot of the Apple iPhone 15 Pro Max in Natural Titanium, with dramatic lighting emphasizing its aerospace-grade titanium design and the iconic Apple logo.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An Apple iPhone 15 Pro Max has a Natural Titanium finish.",
+    "Does the image satisfy the following visual requirement? The Apple logo is visible.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has sleek commercial styling with dramatic lighting emphasizing the phone's metal finish."
+  ]
+}

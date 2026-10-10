@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_851",
+  "category": "Scientific & Text",
+  "prompt": "Circular badge featuring \"LANCASHIRE AIRE AND LONS'DALE REGIMENT\" with a prominent \"27\" at the center, surrounded by a castle silhouette and decorative floral patterns.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A circular badge displays LANCASHIRE AIRE AND LONS'DALE REGIMENT.",
+    "Does the image satisfy the following visual requirement? 27 is prominent in its center, with a castle silhouette and decorative floral patterns around it."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_631",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the process of Melt spinning and In-situ high-speed drawing is visualized as a vertical sequence. At the top, Molten composite is shown as a downward-pointing arrow labeled 'Molten composite'. Below it, Spinneret is rendered as a rectangular block with an opening, labeled 'Spinneret' to its right. A filament extends vertically downward from the Spinneret, tapering in diameter, annotated with a horizontal double-headed arrow labeled 'Diameter'. A vertical dashed line labeled 'Distance' runs alongside the filament. At the bottom, Guide wheel is depicted as a solid grey circle labeled 'Guide wheel', with the filament wrapping around its circumference.",
+  "checklist": [
+    "Is the label 'Molten composite' spelled correctly and associated with the downward-pointing arrow?",
+    "Is the label 'Spinneret' spelled correctly and positioned to the right of the rectangular block?",
+    "Is the label 'Diameter' spelled correctly and associated with the horizontal double-headed arrow?",
+    "Is the label 'Distance' spelled correctly and associated with the vertical dashed line?",
+    "Is the label 'Guide wheel' spelled correctly and associated with the solid grey circle?",
+    "Is the Molten composite visually represented as a downward-pointing arrow at the top of the diagram?",
+    "Is the Spinneret depicted as a rectangular block with an opening?",
+    "Is the Guide wheel depicted as a solid grey circle located at the bottom of the diagram?",
+    "Does the filament visually wrap around the circumference of the Guide wheel?",
+    "Are the Spinneret and Guide wheel clearly separated as distinct objects without being fused together?",
+    "Does the filament extend vertically downward from the Spinneret while visibly tapering in diameter?",
+    "Is there a horizontal double-headed arrow visually depicted on or near the filament?",
+    "Is there a vertical dashed line visually depicted running alongside the filament?",
+    "Does the filament flow continuously from the spinneret to the guide wheel without any disconnected segments or orphaned loops?"
+  ]
+}

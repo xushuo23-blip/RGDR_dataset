@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_887",
+  "category": "Scientific & Text",
+  "prompt": "The logo features a red and yellow cross-like design alongside the text \"DUNLAP CODDINGTON\" in bold black letters, with the tagline \"Specialists in Intellectual Paperty Law\" below it.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A logo has a red-and-yellow cross-like symbol alongside bold black DUNLAP CODDINGTON.",
+    "Does the image satisfy the following visual requirement? The tagline Specialists in Intellectual Paperty Law appears below."
+  ]
+}

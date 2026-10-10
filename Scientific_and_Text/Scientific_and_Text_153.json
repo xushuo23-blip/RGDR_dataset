@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_153",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts an immune synapse involving a macrophage, a CAR T cell, and a tumor cell. On the left and right sides of the frame, two large, irregularly shaped blue macrophages with spiky protrusions are shown; each is explicitly labeled as 'Macrophage' and displays multiple Y-shaped receptors on its surface, explicitly labeled as 'SIRPα'. Positioned centrally is a round, yellow CAR T cell, explicitly labeled as 'CAR T cell', which features brown antigen-binding domains on its surface. On its membrane, two distinct molecular structures are depicted: a small, light-blue structure labeled '47E' and another labeled '47WT'. The '47WT' molecule is bound by a blue Y-shaped antibody, explicitly labeled as 'αCD47', while the '47E' molecule remains unbound, visually emphasizing its engineered resistance to antibody blockade. At the bottom left, a pink, amorphous tumor cell, explicitly labeled as 'Tumor', is shown being engulfed by one of the macrophages, with the macrophage’s membrane visibly wrapping around it. A legend box in the top left corner includes icons for 'αCD47', 'Antigen', '47WT', '47E', and 'SIRPα', each paired with its corresponding visual symbol. This scene illustrates the CD47-SIRPα interaction delivering a 'don't eat me' signal, the selective blockade of wild-type CD47 by αCD47, and the resulting phagocytosis regulation that spares the 47E-expressing CAR T cell while enabling tumor clearance.",
+  "checklist": [
+    "Is the text 'Macrophage' spelled correctly and positioned near the large blue cells on the left and right sides?",
+    "Is the text 'SIRPα' spelled correctly and associated with the Y-shaped receptors on the macrophage surface?",
+    "Is the text 'CAR T cell' spelled correctly and positioned near the central yellow cell?",
+    "Is the text '47E' spelled correctly and associated with the small light-blue structure on the CAR T cell?",
+    "Is the text '47WT' spelled correctly and associated with the corresponding molecular structure on the CAR T cell?",
+    "Is the text 'αCD47' spelled correctly and associated with the blue Y-shaped antibody?",
+    "Is the text 'Tumor' spelled correctly and positioned near the pink cell at the bottom left?",
+    "Are the texts 'αCD47', 'Antigen', '47WT', '47E', and 'SIRPα' spelled correctly and located within a legend box in the top left corner?",
+    "Are the macrophages depicted as large, irregularly shaped blue cells with spiky protrusions?",
+    "Is the CAR T cell depicted as a round, yellow cell featuring brown antigen-binding domains?",
+    "Is the tumor cell depicted as a pink, amorphous mass?",
+    "Is the 47E molecule depicted as a small, light-blue structure on the CAR T cell membrane?",
+    "Are the SIRPα receptors depicted as Y-shaped structures on the surface of the macrophages?",
+    "Is the αCD47 antibody depicted as a blue Y-shaped molecule?",
+    "Are the CAR T cell, Macrophages, and Tumor cell depicted as distinct entities without being fused into a single indeterminate mass (except where engulfment is specified)?",
+    "Is the αCD47 antibody shown physically bound to the 47WT molecule on the CAR T cell?",
+    "Is the 47E molecule depicted as unbound, with no antibody attached to it?",
+    "Is the macrophage depicted actively engulfing the tumor cell, with its membrane wrapping around the tumor?",
+    "Does the diagram avoid showing the αCD47 antibody bound to the 47E molecule, ensuring the engineered resistance logic is maintained?"
+  ]
+}

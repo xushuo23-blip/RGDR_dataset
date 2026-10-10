@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_856",
+  "category": "Scientific & Text",
+  "prompt": "Red box featuring cartoon characters holding drinks, labeled 'BUZZED FIRST EXPANSION PACK' with '180 CARDS' and promotional text highlighting a rethinking game.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A red game box depicts cartoon characters holding drinks.",
+    "Does the image satisfy the following visual requirement? The box displays BUZZED FIRST EXPANSION PACK and 180 CARDS.",
+    "Does the image satisfy the following visual requirement? Additional promotional wording refers to the source-described rethinking game."
+  ]
+}

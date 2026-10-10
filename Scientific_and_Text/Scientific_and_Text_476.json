@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_476",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the figure presents a four-panel visualization of the Vectorial Doppler Effect using Spatially Variant Polarization. Panels a and c depict Vectorial Polarization Fields (VPFs) with a Moving Particle positioned relative to the Radial Vector (r), under Angular Velocity (Ω) indicated via right-hand rule; panels b and d show Two-Dimensional Doppler Polarization Signals (DPSs) as spiraling trajectories labeled with axes V, H, t, connected by a double-headed arrow labeled 'Chirality Inversion'. The Detection of Rotational Velocity is demonstrated through the Chirality Inversion Process and Signal Generation via Scattering, with equations for E(v,t) and E(-v,t) showing the Doppler Phase Shift.",
+  "checklist": [
+    "Is the label 'Chirality Inversion' spelled correctly and positioned near the double-headed arrow connecting the signal plots?",
+    "Is the axis label 'V' spelled correctly and positioned near the vertical axis of the signal plots?",
+    "Is the axis label 'H' spelled correctly and positioned near the horizontal axis of the signal plots?",
+    "Is the axis label 't' spelled correctly and positioned near the time axis of the signal plots?",
+    "Is the equation text 'E(v,t)' spelled correctly and positioned near the signal plot corresponding to velocity v?",
+    "Is the equation text 'E(-v,t)' spelled correctly and positioned near the signal plot corresponding to velocity -v?",
+    "Do the Vectorial Polarization Fields (VPFs) in panels a and c display a cylindrical pattern of arrows indicating azimuthal variation?",
+    "Does the diagram visually depict the relationship between the two signal plots using a connecting element like a double-headed arrow?",
+    "Does the diagram avoid visual contradictions, such as the mathematical equations containing gibberish or symbols unrelated to the Doppler Phase Shift context?",
+    "Is the Moving Particle depicted as a distinct object (e.g., a sphere) within the VPF panels?",
+    "Do the Two-Dimensional Doppler Polarization Signals (DPSs) appear as spiraling trajectories within the defined axes?",
+    "Is the Radial Vector (r) visually represented as a line connecting the central axis to the particle?",
+    "Is the Angular Velocity (Ω) represented by a distinct directional arrow along the z-axis?",
+    "Are the four panels (a, b, c, d) clearly separated and distinct, ensuring they are not fused into a single chaotic image?",
+    "Do the two signal plots (panels b and d) display opposite spiraling directions (handedness) to illustrate the Chirality Inversion Process?",
+    "Is the direction of rotation visually indicated using a convention like the right-hand rule or curved indicators?",
+    "Does the diagram depict the signal generation flow without adding hallucinated intermediate steps or orphaned directional arrows?"
+  ]
+}

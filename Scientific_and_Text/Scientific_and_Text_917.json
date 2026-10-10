@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_917",
+  "category": "Scientific & Text",
+  "prompt": "An orange background highlights the '5 Benefits of On-time Maintenance,' listing reduced downtime, improved efficiency, increased safety, and longer asset age, alongside gears and a person working at a desk.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The graphic has an orange background.",
+    "Does the image satisfy the following visual requirement? The heading displays the legible text \"5 Benefits of On-time Maintenance\".",
+    "Does the image satisfy the following visual requirement? Reduced downtime is listed as a maintenance benefit.",
+    "Does the image satisfy the following visual requirement? Improved efficiency is listed as a maintenance benefit.",
+    "Does the image satisfy the following visual requirement? Increased safety is listed as a maintenance benefit.",
+    "Does the image satisfy the following visual requirement? Longer asset age is listed as a maintenance benefit.",
+    "Does the image satisfy the following visual requirement? Gear illustrations accompany the maintenance information.",
+    "Does the image satisfy the following visual requirement? A person working at a desk is depicted alongside the maintenance information."
+  ]
+}

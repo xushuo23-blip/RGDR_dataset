@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_724",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the molecular mechanism of MOF-dependent chromatin targeting is depicted: WT MOF and K274R MOF labeled icons show Catalytic activity dependence via a 'Writing' arrow to H4K16ac (labeled 'ac' on 'H4' at 'K16'), with a red 'X' blocking K274R MOF; Reader domain recognition is shown by a 'Recognition' arrow from 'ac' to MLL4 PHD6, illustrating Acetyllysine recognition specificity and implying Chromatin targeting.",
+  "checklist": [
+    "Is the label 'WT MOF' spelled correctly and associated with an icon?",
+    "Is the label 'K274R MOF' spelled correctly and associated with an icon?",
+    "Is the label 'Writing' spelled correctly and associated with an arrow?",
+    "Is the label 'ac' spelled correctly and positioned near the 'H4' and 'K16' labels?",
+    "Is the label 'H4' spelled correctly?",
+    "Is the label 'K16' spelled correctly?",
+    "Is the label 'X' present?",
+    "Is the label 'Recognition' spelled correctly and associated with an arrow?",
+    "Is the label 'MLL4 PHD6' spelled correctly?",
+    "Is the 'X' symbol colored red and positioned to visually block the path from K274R MOF?",
+    "Is the MLL4 PHD6 icon visually connected to the 'ac' label or site to illustrate specific recognition?",
+    "Does the diagram avoid depicting a functional, unblocked 'Writing' pathway originating from the K274R MOF mutant?",
+    "Is there a directional arrow originating from the WT MOF icon pointing towards the H4/K16 region?",
+    "Is there a directional arrow originating from the acetylated H4 region pointing towards the MLL4 PHD6 icon?",
+    "Do all directional arrows have valid start and end points, avoiding orphaned loops or disconnected flows?"
+  ]
+}

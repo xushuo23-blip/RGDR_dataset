@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_721",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the [Kindred cell system validation] process for [SCAN-SNV genotyping workflow] performance assessment. The diagram begins with a 'Bulk sample from cell line' connected to a 'Fibroblast cell line'. From this, single cells undergo either [MDA amplification] (labeled 'MDA amplified single cells') or clonal expansion (labeled 'Clonally expanded single cells') after 'Brief expansion ~20–30 cells'. A subset of three closely related cells — IL-11, IL-12, and IL-1c — are grouped in a bold rectangle labeled 'Kindred group'. Green stars indicate mutations labeled '* \"Somatic\" mutation if not present in cell line sample'. Shared stars across all three represent true somatic variants; private ones suggest artifacts.",
+  "checklist": [
+    "Is the label 'Bulk sample from cell line' spelled correctly?",
+    "Is the label 'Fibroblast cell line' spelled correctly?",
+    "Is the label 'MDA amplified single cells' spelled correctly?",
+    "Is the label 'Clonally expanded single cells' spelled correctly?",
+    "Is the label 'Brief expansion ~20–30 cells' spelled correctly?",
+    "Is the label 'IL-11' spelled correctly and associated with the Kindred group?",
+    "Is the label 'IL-12' spelled correctly and associated with the Kindred group?",
+    "Is the label 'IL-1c' spelled correctly and associated with the Kindred group?",
+    "Is the label 'Kindred group' spelled correctly and positioned near or on a bold rectangle?",
+    "Is the label '* \"Somatic\" mutation if not present in cell line sample' spelled correctly?",
+    "Does the diagram visually depict a connection starting from a bulk sample source leading to a fibroblast cell line?",
+    "Is the branching process shown where single cells undergo either MDA amplification or clonal expansion?",
+    "Are three distinct cell representations visually grouped together within a bold rectangle?",
+    "Does the diagram contain only the requested stages (Bulk, Fibroblast, Amplification/Expansion, Kindred Group) without hallucinated 'ghost' steps or unrelated cell types?",
+    "Are green stars visually present to represent mutations?",
+    "Are the green stars distributed such that they appear on the grouped cells to represent shared or private variants?",
+    "Are the mutation indicators (green stars) clearly distinct from the cell structures, ensuring the symbolic markers are not fused with the biological entities?"
+  ]
+}

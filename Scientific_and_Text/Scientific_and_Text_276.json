@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_276",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the monosynaptic rabies tracing strategy to label vH neurons projecting to specific PFC cell types. The visualization begins with a sagittal brain schematic showing injection of CTXβ (labeled in blue) and FLEX TVA/G (text explicitly labeled as 'FLEX TVA/G') into the prefrontal cortex (PFC, explicitly labeled) of either CaMKII-Cre or VGAT-Cre mice (text explicitly labeled as 'CaMKII-Cre or VGAT-Cre' along the left axis). After 2 weeks (text explicitly labeled as '2 weeks'), a second injection of EnvA Rabies (labeled in magenta, text explicitly labeled as 'EnvA Rabies') is delivered into the same PFC region. Following an additional 7 days (text explicitly labeled as '7 days'), retrograde trans-synaptic labeling results in magenta-fluorescent rabies-positive neurons appearing in the ventral hippocampus (vH, explicitly labeled), depicted as a magnified sagittal view of the hippocampal formation with a dashed box highlighting the CA1/subiculum region. Within this boxed area, magenta dots represent rabies-labeled vH-PFC projection neurons, clustered specifically in the deep layer for excitatory PFC starters (CaMKII-Cre) and distributed across both superficial and deep layers for inhibitory starters (VGAT-Cre), reflecting the differential connectivity patterns described in the EntityStructure.",
+  "checklist": [
+    "Is the text 'FLEX TVA/G' spelled correctly?",
+    "Is the text 'PFC' spelled correctly?",
+    "Is the text 'CaMKII-Cre or VGAT-Cre' spelled correctly and positioned along the left axis?",
+    "Is the text '2 weeks' spelled correctly?",
+    "Is the text 'EnvA Rabies' spelled correctly?",
+    "Is the text '7 days' spelled correctly?",
+    "Is the text 'vH' spelled correctly?",
+    "Does the diagram visually represent the sagittal brain schematic showing the prefrontal cortex (PFC)?",
+    "Is the injection of CTXβ visually depicted using the color blue?",
+    "Is the injection of EnvA Rabies visually depicted using the color magenta?",
+    "Does the visualization include a magnified sagittal view of the hippocampal formation (vH)?",
+    "Is there a dashed box visually highlighting the CA1/subiculum region within the magnified vH view?",
+    "Are the rabies-labeled vH-PFC projection neurons visually represented as magenta dots?",
+    "Does the diagram visually distinguish the clustering of magenta dots in the deep layer for the CaMKII-Cre (excitatory) context?",
+    "Does the diagram visually distinguish the distribution of magenta dots across both superficial and deep layers for the VGAT-Cre (inhibitory) context?",
+    "Are the magnified vH region and the main brain schematic distinct and clearly separated, ensuring the magnified view does not fuse illogically with the whole brain structure?",
+    "Does the diagram illustrate a sequential flow starting with the first injection (CTXβ/FLEX TVA/G) followed by a 2-week interval?",
+    "Does the flow show the second injection (EnvA Rabies) occurring specifically after the 2-week interval?",
+    "Does the process visually conclude with the appearance of retrograde labeling in the vH after the additional 7-day interval?",
+    "Do all directional indicators (arrows) connecting the injection steps and timelines have valid start and end points, avoiding orphaned loops or disconnected steps?"
+  ]
+}

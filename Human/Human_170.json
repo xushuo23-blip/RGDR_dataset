@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_170",
+  "category": "Human",
+  "prompt": "A heartwarming, slice-of-life anime scene. A high school girl with long brown hair and a sailor uniform sits by a sunlit window on a train, looking out at the passing cherry blossom trees. The art style is soft and painterly, in the style of a modern Kyoto Animation work, with a focus on detailed backgrounds and gentle lighting.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A high-school girl has long brown hair and wears a sailor uniform.",
+    "Does the image satisfy the following visual requirement? She sits by a sunlit train window, looking at cherry-blossom trees outside.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The slice-of-life scene uses soft, painterly Kyoto Animation-inspired styling with detailed backgrounds and gentle lighting."
+  ]
+}

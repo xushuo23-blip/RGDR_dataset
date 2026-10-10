@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_087",
+  "category": "Open",
+  "prompt": "Elegant wedding reception tables are adorned with vibrant floral centerpieces featuring burgundy, pink, yellow, and green blooms, complemented by gold vases and white linens, alongside neatly arranged red napkins tied with twine, clear wine glasses, and tiered dessert stands, all set against a backdrop of lush greenery and a white lattice structure.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Wedding reception tables have floral centerpieces with burgundy, pink, yellow, and green blooms.",
+    "Does the image satisfy the following visual requirement? Gold vases and white linens decorate the tables.",
+    "Does the image satisfy the following visual requirement? Red napkins are tied with twine.",
+    "Does the image satisfy the following visual requirement? Clear wine glasses and tiered dessert stands are neatly arranged.",
+    "Does the image satisfy the following visual requirement? Lush greenery and a white lattice structure form the backdrop."
+  ]
+}

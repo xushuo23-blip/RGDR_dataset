@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_203",
+  "category": "Open",
+  "prompt": "A colossal whale, hollowed out to cradle a warmly lit library, drifts serenely beneath the ocean's surface, its shelves brimming with books that seem to glow with the whispers of forgotten worlds.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A colossal whale drifts below the ocean surface.",
+    "Does the image satisfy the following visual requirement? Its hollow interior contains a warmly lit library.",
+    "Does the image satisfy the following visual requirement? Shelves are filled with seemingly glowing books.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The underwater scene feels serene and mysterious."
+  ]
+}

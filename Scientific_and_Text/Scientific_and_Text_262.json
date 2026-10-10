@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_262",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, two circular cellular entities are depicted side by side: the left one labeled 'Cell type A' in light blue gradient and the right one labeled 'Cell type B' in light pink gradient. Within Cell type A, two gene expression units are shown — the upper unit contains a blue exon with a black arrow indicating active transcription, and the lower unit contains a red exon also with a black arrow indicating active transcription. In Cell type B, the upper gene unit has a blue exon with an active black arrow, while the lower gene unit has a red exon marked with a red 'X' over its promoter region, indicating transcriptional repression. A blue dashed arrow labeled 'cyto-cis' originates from the active red-exon unit in Cell type A and points to the inactive red-exon unit in Cell type B, illustrating a regulatory interaction within the same cellular context. A red dashed arrow labeled 'cyto-trans' also originates from the active red-exon unit in Cell type A and points to the inactive red-exon unit in Cell type B, illustrating a regulatory interaction across different cellular contexts. The entire scene visualizes differential gene regulation between cell types through transcriptional activation (black arrows) and repression (red 'X'), with explicit labels for all key components.",
+  "checklist": [
+    "Is the label 'Cell type A' spelled correctly and positioned near the left circular entity?",
+    "Is the label 'Cell type B' spelled correctly and positioned near the right circular entity?",
+    "Is the label 'cyto-cis' spelled correctly and positioned near a blue dashed arrow?",
+    "Is the label 'cyto-trans' spelled correctly and positioned near a red dashed arrow?",
+    "Is the entity on the left depicted as a circular object with a light blue gradient?",
+    "Does the left entity contain two distinct gene units, one with a blue exon and one with a red exon?",
+    "Is the entity on the right depicted as a circular object with a light pink gradient?",
+    "Is the 'cyto-cis' interaction visualized as a blue dashed arrow?",
+    "Is the 'cyto-trans' interaction visualized as a red dashed arrow?",
+    "Are the two circular cellular entities clearly separated and not fused into a single shape?",
+    "Do both gene units in the left cell feature black arrows indicating active transcription?",
+    "Does the upper blue exon unit in the right cell feature a black arrow indicating active transcription?",
+    "Does the lower red exon unit in the right cell feature a red 'X' over its promoter region?",
+    "Does the blue dashed arrow originate from the red-exon unit in the left cell and point to the red-exon unit in the right cell?",
+    "Does the red dashed arrow originate from the red-exon unit in the left cell and point to the red-exon unit in the right cell?",
+    "Do all directional arrows have valid start and end points on specific gene units, without pointing to empty space or forming orphaned loops?"
+  ]
+}

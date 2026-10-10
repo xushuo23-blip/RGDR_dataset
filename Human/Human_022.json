@@ -1,0 +1,9 @@
+{
+  "sample_id": "Human_022",
+  "category": "Human",
+  "prompt": "In a quiet embrace of connection, two souls find solace and joy, their shared laughter echoing the warmth of a bond that transcends words, embodying the timeless pursuit of love and understanding.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two figures appear together in an intimate moment, laughing.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes solace, joy, warmth, love, and mutual understanding."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "sample_id": "Human_040",
+  "category": "Human",
+  "prompt": "Mary, Queen of Scots, stands gracefully by a large arched window, her golden crown gleaming atop her intricately styled hair, as she wears a regal gown adorned with fur trim and ornate jewelry, exuding elegance and historical grandeur.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Mary, Queen of Scots, stands by a large arched window.",
+    "Does the image satisfy the following visual requirement? She wears a golden crown over intricately styled hair.",
+    "Does the image satisfy the following visual requirement? Her regal gown has fur trim.",
+    "Does the image satisfy the following visual requirement? She wears ornate jewelry.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene conveys historical grandeur and elegance."
+  ]
+}

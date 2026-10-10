@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_222",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental strategy to test bone metastasis of G-CSF-deficient 4T1.2 cells. The scene features a line drawing of a mouse in profile, with a red heart symbol at its thoracic cavity indicating the primary injection site; an arrow originates from a cluster of pink, elongated tumour cells on the left and points directly to the heart, explicitly depicting intracardiac injection. Below the mouse, three text labels are vertically stacked: '4T1.2-shCtrl' identifying the control cell line, followed by '4T1.2-shCsf3-1' and '4T1.2-shCsf3-2', identifying the two G-CSF knockdown cell lines. A horizontal timeline bar spans above the mouse and bone, labeled with '0' at the left end and '12' at the right end, indicating the 12-day experimental duration. At the '12' time point, a line drawing of a long bone (femur or tibia) is shown on the far right, with small red dots clustered at its metaphyseal end, visually representing metastatic lesions formed after systemic circulation and homing of injected tumour cells. The entire visualization uses minimalistic black outlines with selective color highlights (red for heart and metastases, pink for tumour cells) to emphasize key biological entities and processes.",
+  "checklist": [
+    "Is the label '4T1.2-shCtrl' spelled correctly and positioned below the mouse?",
+    "Is the label '4T1.2-shCsf3-1' spelled correctly and positioned below the '4T1.2-shCtrl' label?",
+    "Is the label '4T1.2-shCsf3-2' spelled correctly and positioned below the '4T1.2-shCsf3-1' label?",
+    "Is the label '0' visible and positioned at the left end of the timeline bar?",
+    "Is the label '12' visible and positioned at the right end of the timeline bar?",
+    "Is the mouse depicted as a line drawing in profile view?",
+    "Is there a red heart symbol located specifically in the thoracic cavity of the mouse?",
+    "Are there pink, elongated tumor cells clustered on the left side of the image?",
+    "Is a long bone (femur or tibia) depicted on the far right side of the image?",
+    "Are there small red dots clustered at the metaphyseal end of the long bone?",
+    "Negative Check: Are the mouse and the bone depicted as separate structural entities without being fused together or anatomically distorted?",
+    "Is there an arrow originating from the cluster of tumor cells and pointing directly to the heart?",
+    "Is there a horizontal timeline bar positioned above the mouse and bone?",
+    "Negative Check: Does the injection arrow clearly connect the cells to the heart without pointing to empty space or forming a closed loop?"
+  ]
+}

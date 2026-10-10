@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_566",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in black-and-white line art with standard electronic symbols. The circuit depicts a 2D/CMOS hybrid microchip implementing an implication logic gate using two parallel 1T1M branches. Each branch begins at a circular top electrode labeled 'TE1' and 'TE2'; below each is a Memristor M1 connected to the gate of a Transistor G1. The drains of both Transistor G1 devices connect to Output Node V_out, which links to Read Resistor R_read leading to ground. Kirchhoff's Current Law is demonstrated by the summation of branch currents at V_out, and Ohm's Law determines V_out via current through R_read based on Memristor M1 conductance states. A label 'IMPLICATION' identifies the logic function.",
+  "checklist": [
+    "Is the label 'TE1' spelled correctly and positioned near the circular top electrode of the first branch?",
+    "Is the label 'TE2' spelled correctly and positioned near the circular top electrode of the second branch?",
+    "Is the label 'IMPLICATION' spelled correctly?",
+    "Is the label 'M1' spelled correctly and associated with the memristor symbols?",
+    "Is the label 'G1' spelled correctly and associated with the transistor symbols?",
+    "Is the label 'V_out' spelled correctly and positioned near the output junction?",
+    "Is the label 'R_read' spelled correctly and associated with the resistor symbol?",
+    "Are there two distinct parallel branches depicted, each containing one Memristor and one Transistor?",
+    "Is the Memristor M1 positioned vertically between the top electrode and the gate of the Transistor G1 in each branch?",
+    "Is the Transistor G1 depicted as a standard MOSFET symbol with gate, source, and drain terminals?",
+    "Are the drains of both Transistor G1 devices connected to the common Output Node V_out?",
+    "Is the Read Resistor R_read connected between the Output Node V_out and a ground symbol?",
+    "Are the distinct components (Memristors, Transistors) clearly separated without being fused into amorphous shapes?",
+    "Does the diagram visually represent Kirchhoff's Current Law by showing two distinct lines from the transistor drains merging into a single path at V_out?",
+    "Does the circuit topology support Ohm's Law logic by placing the Read Resistor R_read in a series path that leads to ground?",
+    "Is the schematic free of logical impossibilities, such as the ground connection being placed at the input electrodes instead of the end of the circuit?"
+  ]
+}

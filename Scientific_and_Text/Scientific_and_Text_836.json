@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_836",
+  "category": "Scientific & Text",
+  "prompt": "A vibrant neon sign by Chris Bracey, featuring bold and playful typography, illuminates the exterior of God's Own Junkyard in London, showcasing a retro and cyberpunk-inspired aesthetic with striking red and blue hues against a brick wall backdrop.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A neon sign with bold, playful typography illuminates the exterior of God's Own Junkyard.",
+    "Does the image satisfy the following visual requirement? Red and blue light contrasts with a brick wall.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The design has a Chris Bracey-inspired retro and cyberpunk aesthetic."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_226",
+  "category": "Open",
+  "prompt": "A majestic bird in flight transforms its outstretched wings into a sprawling cityscape, where skyscrapers seamlessly emerge and dissolve into a flock of delicate paper cranes drifting away.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A bird flies with outstretched wings.",
+    "Does the image satisfy the following visual requirement? The wings transform into a cityscape.",
+    "Does the image satisfy the following visual requirement? Skyscrapers merge into delicate paper cranes drifting away."
+  ]
+}

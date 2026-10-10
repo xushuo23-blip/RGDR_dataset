@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_572",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Rydberg-like energy level structure with gate-tunable energy shift and Fermi sea coupling. The A3s exciton and A2s exciton are shown as solid blue horizontal lines stacked vertically by principal quantum number, each paired below with its corresponding A3± exciton-polaron and A2± exciton-polaron as orange dashed lines, where the energy separation encodes the gate-induced binding energy and many-body interaction strength.",
+  "checklist": [
+    "Is the text 'A3s' spelled correctly and associated with the upper solid blue line?",
+    "Is the text 'A2s' spelled correctly and associated with the lower solid blue line?",
+    "Is the text 'A3±' spelled correctly and associated with the upper orange dashed line?",
+    "Is the text 'A2±' spelled correctly and associated with the lower orange dashed line?",
+    "Are the A3s and A2s excitons depicted as solid blue horizontal lines?",
+    "Are the A3± and A2± exciton-polarons depicted as orange dashed horizontal lines?",
+    "Is the A3s line positioned vertically higher than the A2s line to represent the Rydberg energy level structure?",
+    "Is the A3± dashed line positioned directly below the A3s solid line?",
+    "Is the A2± dashed line positioned directly below the A2s solid line?",
+    "Does the diagram ensure that the dashed polaron lines are not positioned above their corresponding solid exciton lines, preserving the binding energy logic?",
+    "Are the solid blue lines and orange dashed lines structurally distinct, ensuring they are not fused or morphing into each other?"
+  ]
+}

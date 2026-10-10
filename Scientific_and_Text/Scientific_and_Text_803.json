@@ -1,0 +1,11 @@
+{
+  "sample_id": "Scientific_and_Text_803",
+  "category": "Scientific & Text",
+  "prompt": "Circular embroidery hoop featuring a hand-stitched design with pastel floral wreath and the word \"Hope\" in the center, suspended as a festive ornament against a backdrop of green pine branches and warm holiday lights.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A circular embroidery hoop is suspended as a festive ornament.",
+    "Does the image satisfy the following visual requirement? A hand-stitched pastel floral wreath decorates the hoop.",
+    "Does the image satisfy the following visual requirement? The legible word \"Hope\" is centered within the wreath.",
+    "Does the image satisfy the following visual requirement? Green pine branches and warm holiday lights form the backdrop."
+  ]
+}

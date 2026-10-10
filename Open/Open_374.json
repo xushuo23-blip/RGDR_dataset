@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_374",
+  "category": "Open",
+  "prompt": "An aerial photograph capturing the intricate patterns of a glacial river delta. Channels of milky blue water braid through vast plains of dark sediment and sand. The low sun highlights the textures of the landscape, revealing the delicate, vein-like network of waterways.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An aerial view shows a glacial river delta.",
+    "Does the image satisfy the following visual requirement? Milky blue channels braid across dark sediment and sand.",
+    "Does the image satisfy the following visual requirement? Low sunlight reveals the textured, vein-like waterways.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses detailed landscape photography."
+  ]
+}

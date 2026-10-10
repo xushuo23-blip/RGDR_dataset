@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_185",
+  "category": "Open",
+  "prompt": "A festive, detailed photograph of St. Basil's Cathedral in Moscow's Red Square, covered in snow, with colorful Christmas market lights glowing at twilight.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? St. Basil's Cathedral in Moscow's Red Square is covered in snow.",
+    "Does the image satisfy the following visual requirement? Colorful Christmas-market lights glow at twilight.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has a detailed photographic style and festive atmosphere."
+  ]
+}

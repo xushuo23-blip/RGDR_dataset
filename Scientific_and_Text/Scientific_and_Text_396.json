@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_396",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a single action potential waveform on a voltage vs. time plot, rendered in red against a white background with black axes. The vertical axis is explicitly labeled as 'Amplitude' and marked with tick values including '+30mV', '0', '-55mV', '-70mV', and '-90mV'. A dashed horizontal line at -70mV represents the resting membrane potential and is explicitly labeled 'Threshold' with a blue arrowhead pointing to the exact point where the rising phase of the red AP trace crosses this line to initiate firing. The AP waveform begins near -70mV, rises sharply to a peak above +30mV, then descends through a steep downward slope labeled in red text as 'Repolarization', followed by a dip below the -70mV threshold labeled in red text as 'Hyperpolarization' before gradually returning toward baseline. A blue curved arrow spans horizontally across the AP waveform from the threshold crossing to the end of repolarization, explicitly labeled 'AP duration', indicating the width measured at half-maximal amplitude. This visualization integrates key electrophysiological metrics — threshold, amplitude, duration, repolarization, and hyperpolarization — to illustrate the process of action potential generation and quantify neuronal excitability as described in the figure caption for panels b, c, e, f.",
+  "checklist": [
+    "Is the text 'Amplitude' spelled correctly and positioned along the vertical axis?",
+    "Is the text '+30mV' spelled correctly and positioned near the corresponding tick mark?",
+    "Is the text '0' spelled correctly and positioned near the corresponding tick mark?",
+    "Is the text '-55mV' spelled correctly and positioned near the corresponding tick mark?",
+    "Is the text '-70mV' spelled correctly and positioned near the corresponding tick mark?",
+    "Is the text '-90mV' spelled correctly and positioned near the corresponding tick mark?",
+    "Is the text 'Threshold' spelled correctly and positioned near the dashed horizontal line?",
+    "Is the text 'Repolarization' spelled correctly and positioned near the downward slope of the waveform?",
+    "Is the text 'Hyperpolarization' spelled correctly and positioned near the dip below the -70mV level?",
+    "Is the text 'AP duration' spelled correctly and positioned near the blue curved arrow?",
+    "Is the threshold visually represented by a dashed horizontal line aligned with the -70mV level?",
+    "Is there a blue arrowhead pointing specifically to the point where the rising phase of the waveform crosses the dashed threshold line?",
+    "Does the red waveform exhibit a steep downward slope immediately following the peak?",
+    "Does the waveform visually dip below the -70mV threshold line after the downward slope before returning to baseline?",
+    "Is there a blue curved arrow spanning horizontally across the waveform?",
+    "Is the voltage vs. time plot free of impossible states, such as the peak voltage being lower than the resting potential or the waveform looping backward in time?",
+    "Is the action potential depicted as a single red waveform against a white background with black axes?",
+    "Does the waveform originate near the -70mV level and rise sharply to a peak visibly above the +30mV mark?",
+    "Is the diagram free of hallucinated additional waveforms or ghost steps not part of the single action potential event?"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sample_id": "Scientific_and_Text_831",
+  "category": "Scientific & Text",
+  "prompt": "Meticulously detailed diagram from a vintage automotive repair manual, showing the exploded view of a V8 engine. The background is a pale, off-white grid paper, slightly yellowed with age. The title at the top of the page, \"Ford Flathead V8 - 1949 Model - Assembly Guide\", is printed in a strong, mechanical, sans-serif font. The main illustration is a clean, black-and-white line drawing of the engine components, each with a leader line pointing to a number. To the right, a legend box titled \"Component List\" matches the numbers to part names. For example, \"1. Cylinder Head\", \"2. Piston Assembly\", \"3. Crankshaft\". Below the main diagram, a smaller box labeled \"TORQUE SPECIFICATIONS\" contains a two-column table. The left column lists the part, such as \"Head Bolts\", and the right column lists the value, \"65-70 ft-lbs\". In the bottom right corner of the page, in very small print, it reads \"Manual P/N 49-F-ENG-01, Copyright 1948, Dearborn Motor Company\".",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A vintage repair-manual page shows a detailed black-and-white exploded V8 engine drawing on lightly yellowed off-white grid paper.",
+    "Does the image satisfy the following visual requirement? The top title reads Ford Flathead V8 - 1949 Model - Assembly Guide in a mechanical sans-serif font.",
+    "Does the image satisfy the following visual requirement? Leader lines connect illustrated engine components to numbered callouts.",
+    "Does the image satisfy the following visual requirement? A right-side Component List matches numbers to names, including 1. Cylinder Head, 2. Piston Assembly, and 3. Crankshaft.",
+    "Does the image satisfy the following visual requirement? A box below labeled TORQUE SPECIFICATIONS contains a two-column table.",
+    "Does the image satisfy the following visual requirement? The table pairs Head Bolts with 65-70 ft-lbs.",
+    "Does the image satisfy the following visual requirement? Small lower-right text reads Manual P/N 49-F-ENG-01, Copyright 1948, Dearborn Motor Company."
+  ]
+}

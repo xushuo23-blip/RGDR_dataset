@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_123",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean 2D scientific illustration style with distinct color coding and labeled arrows. The scene depicts fluid flow over a textured solid substrate coated with lubricant. On the left, under the heading 'No-slip', red velocity vectors (labeled 'u') decrease linearly to zero at the interface, explicitly labeled as 'us=0', indicating adherence to the no-slip boundary condition. In the center and right regions, labeled 'Partial Slip', the red velocity vectors do not decay to zero at the interface; instead, blue arrows labeled 'us>0' indicate non-zero interfacial slip velocity. The flowing liquid is shown as a light blue layer above the interface, explicitly labeled 'flowing liquid μw'. Beneath it, a yellow, irregularly shaped lubricant layer coats the gray, rough solid substrate, explicitly labeled 'lubricant μo', with variable thickness pooling into valleys. A white pocket labeled 'gas' represents a trapped nanobubble within the lubricant, located over a valley in the substrate. The lubricant film thickness 'ho' is annotated with a vertical double-headed arrow spanning from the top of the gray solid substrate to the top of the yellow lubricant layer. A horizontal double-headed arrow labeled 's' spans the width of one substrate valley. All key variables and conditions are explicitly labeled as described, including axis-like annotations for ho and s, and text labels for all physical components and flow states.",
+  "checklist": [
+    "Is the heading 'No-slip' spelled correctly and located on the left side of the diagram?",
+    "Is the label 'u' spelled correctly and associated with the red velocity vectors?",
+    "Is the label 'us=0' spelled correctly and located at the interface on the left?",
+    "Is the label 'Partial Slip' spelled correctly and located in the center or right regions?",
+    "Is the label 'us>0' spelled correctly and associated with the blue arrows?",
+    "Is the label 'flowing liquid μw' spelled correctly and associated with the light blue layer?",
+    "Is the label 'lubricant μo' spelled correctly and associated with the yellow layer?",
+    "Is the label 'gas' spelled correctly and associated with the white pocket?",
+    "Is the annotation 'ho' spelled correctly and associated with a vertical double-headed arrow?",
+    "Is the annotation 's' spelled correctly and associated with a horizontal double-headed arrow?",
+    "Do the red velocity vectors on the left decrease linearly to zero at the interface?",
+    "Do the red velocity vectors in the center and right regions show a non-zero length at the interface (indicating slip)?",
+    "Are there blue arrows located at the interface in the center/right regions indicating non-zero interfacial velocity?",
+    "Does the vertical double-headed arrow (for ho) span specifically from the top of the solid substrate to the top of the lubricant layer?",
+    "Does the horizontal double-headed arrow (for s) span the width of one substrate valley?",
+    "Are the velocity vectors consistently oriented to show a unified flow direction without physically impossible reversals or chaotic random directions?",
+    "Is the flowing liquid depicted as a light blue layer positioned above the interface?",
+    "Is the lubricant depicted as a yellow layer coating the substrate?",
+    "Does the lubricant layer show variable thickness, specifically pooling into the valleys of the substrate?",
+    "Is the solid substrate rendered as a gray surface with a rough texture containing peaks and valleys?",
+    "Is the gas nanobubble depicted as a white pocket?",
+    "Is the gas nanobubble located within the lubricant layer and positioned over a valley in the solid substrate?",
+    "Are the velocity vectors rendered in red?",
+    "Is the gas nanobubble clearly distinct and contained within the lubricant, not fused into the solid substrate or floating freely in the upper liquid layer?"
+  ]
+}

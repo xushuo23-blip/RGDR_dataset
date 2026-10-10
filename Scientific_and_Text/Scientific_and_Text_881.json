@@ -1,0 +1,8 @@
+{
+  "sample_id": "Scientific_and_Text_881",
+  "category": "Scientific & Text",
+  "prompt": "A black headlight switch features a button with directional arrows and the label \"LIGHTS OFF\" indicating its function.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A black headlight switch has directional-arrow markings and a button labeled LIGHTS OFF."
+  ]
+}

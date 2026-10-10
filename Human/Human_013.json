@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_013",
+  "category": "Human",
+  "prompt": "A child stands on a pebble-strewn shore, arms outstretched toward the rhythmic embrace of the sea, embodying a profound sense of freedom and wonder amidst the timeless dance of waves and stones.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A child stands on a pebble-covered shore.",
+    "Does the image satisfy the following visual requirement? The child's arms are outstretched toward the sea.",
+    "Does the image satisfy the following visual requirement? Waves are visible beside the shore.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes freedom and wonder."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_434",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Δg effect-induced singlet-triplet mixing in a spin-polarized system under an external magnetic field. Left and right light blue double-cone structures labeled 'S' and 'T0' represent singlet and triplet states, aligned with magnetic field vector 'B, z'. Within each cone, electron spin and hole spin precess around 'B, z' with angular frequencies 'ωe' and 'ωh', respectively. Central panel shows time-evolving elliptical orbits of spin vectors with label 'Time' and condition 'ωh ≠ ωe', indicating differential Larmor precession driving singlet-triplet mixing. Cones encode Zeeman splitting via vertical energy displacement; alignment preference implies spin polarization. Axes labeled 'x' and 'y' define transverse precession plane.",
+  "checklist": [
+    "Is the label 'S' spelled correctly and positioned near the left double-cone structure?",
+    "Is the label 'T0' spelled correctly and positioned near the right double-cone structure?",
+    "Is the label 'B, z' spelled correctly and positioned near the magnetic field vector?",
+    "Is the label 'ωe' spelled correctly and positioned near the electron spin representation?",
+    "Is the label 'ωh' spelled correctly and positioned near the hole spin representation?",
+    "Is the label 'Time' spelled correctly and positioned in the central panel?",
+    "Is the text 'ωh ≠ ωe' spelled correctly and positioned in the central panel?",
+    "Is the label 'x' spelled correctly and positioned near a transverse axis?",
+    "Is the label 'y' spelled correctly and positioned near a transverse axis?",
+    "Does the diagram depict vertical energy displacement within the conical structures to represent Zeeman splitting?",
+    "Are the magnetic field vectors and precession axes consistent, ensuring the field is not depicted perpendicular to the cone's symmetry axis?",
+    "Are the double-cone structures colored light blue as specified?",
+    "Is the magnetic field vector depicted as an arrow aligned with the vertical symmetry axis of the cones?",
+    "Are the electron and hole spins depicted as distinct vectors or arrows within the cones?",
+    "Are the left and right double-cone structures clearly separated and not fused into a single object?",
+    "Do the spin vectors within the cones show directional indicators (arrows or trajectories) representing precession around the vertical axis?",
+    "Does the central panel visually depict time-evolving elliptical orbits to represent the mixing process?",
+    "Do all precession trajectories have valid directional indicators without orphaned loops or ambiguous start/end points?"
+  ]
+}

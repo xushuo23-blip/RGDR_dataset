@@ -1,0 +1,18 @@
+{
+  "sample_id": "Human_125",
+  "category": "Human",
+  "prompt": "Two men, clad in richly adorned, fur-lined robes, stand in a grand, warmly lit hall, their intense expressions capturing a moment of dramatic confrontation. On the left, Alden Ehrenreich, dressed in a dark blue robe accented with gold trim and red detailing, faces off against Ralph Fiennes, who wears a regal red robe with similar embellishments, including a prominent gold chain. The setting exudes opulence, with soft golden light streaming through the background, casting a warm glow over the scene and highlighting the intricate textures of their garments. The composition is tightly framed, focusing on the men's profiles as they stare intently at one another, their postures rigid and their faces etched with determination, suggesting a clash of wills beneath the surface. The atmosphere is charged with tension, underscored by the weight of power and destiny that hangs heavy in the air, evoking a sense of high stakes and dramatic intensity. The image, captured from *Hail, Caesar!*, masterfully blends photorealistic detail with cinematic lighting to convey a powerful narrative moment.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two men stand facing one another in a grand hall.",
+    "Does the image satisfy the following visual requirement? The man on the left is depicted as Alden Ehrenreich.",
+    "Does the image satisfy the following visual requirement? The other man is depicted as Ralph Fiennes.",
+    "Does the image satisfy the following visual requirement? Both men wear richly decorated fur-lined robes.",
+    "Does the image satisfy the following visual requirement? The left man's robe is dark blue with gold trim and red detailing.",
+    "Does the image satisfy the following visual requirement? The other man's robe is red with gold-trimmed embellishments.",
+    "Does the image satisfy the following visual requirement? A prominent gold chain adorns the red-robed man.",
+    "Does the image satisfy the following visual requirement? The men stare intently at one another with rigid postures and determined expressions.",
+    "Does the image satisfy the following visual requirement? The composition is tightly framed around their profiles.",
+    "Does the image satisfy the following visual requirement? Soft golden light streams through the background and illuminates the robes.",
+    "Does the image satisfy the following visual requirement? The image combines photorealistic detail with dramatic cinematic lighting."
+  ]
+}

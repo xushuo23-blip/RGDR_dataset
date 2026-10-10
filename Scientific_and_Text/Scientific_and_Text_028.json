@@ -1,0 +1,32 @@
+{
+  "sample_id": "Scientific_and_Text_028",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the antibacterial mechanism of the Bi2S3/Ti3C2Tx Schottky catalyst under 808 nm NIR irradiation. On the left, a mouse model with a skin wound is shown receiving red laser irradiation labeled '808 nm', targeting a cluster of yellow spheres explicitly labeled as 'S. aureus' at the infection site. The central panel depicts a 3D cross-section of infected skin tissue, where green spiky clusters labeled 'ROS' surround dark gray bacterial cells within the dermis. Above this, a magnified view of a bacterial cell membrane shows a bilayer of blue spheres with red starburst icons indicating rupture points and teal molecular shapes labeled 'Damaged protein' escaping into the extracellular space, accompanied by the text labels 'Damaged cell membrane' and 'Protein leakage'. To the right, the Bi2S3/Ti3C2Tx Schottky catalyst is rendered as a layered structure: a cyan rectangular block labeled 'Ti3C2Tx' beneath a purple oval labeled 'Bi2S3'. At their interface, curved purple arrows indicate electron (e-) transfer from Bi2S3 to Ti3C2Tx, while upward-pointing arrows labeled 'e- e- e-' on the Ti3C2Tx side and 'h+ h+ h+' on the Bi2S3 side visualize the contact potential difference and built-in electric field. No reverse arrows are drawn from Ti3C2Tx back to Bi2S3, illustrating charge transfer inhibition. A legend in the top-left corner includes symbols for 'S. aureus' (yellow circle), 'Dead S. aureus' (gray circle), and 'Damaged protein' (teal shape).",
+  "checklist": [
+    "Is the label '808 nm' spelled correctly and positioned near the red laser irradiation?",
+    "Is the label 'S. aureus' spelled correctly and positioned near the cluster of yellow spheres?",
+    "Is the label 'ROS' spelled correctly and positioned near the green spiky clusters?",
+    "Is the label 'Damaged protein' spelled correctly and positioned near the teal molecular shapes?",
+    "Is the label 'Damaged cell membrane' spelled correctly and positioned near the bilayer of blue spheres?",
+    "Is the label 'Protein leakage' spelled correctly and positioned near the escaping teal shapes?",
+    "Is the label 'Ti3C2Tx' spelled correctly and positioned on or near the cyan rectangular block?",
+    "Is the label 'Bi2S3' spelled correctly and positioned on or near the purple oval?",
+    "Is the label 'e- e- e-' spelled correctly and positioned on the Ti3C2Tx side of the interface?",
+    "Is the label 'h+ h+ h+' spelled correctly and positioned on the Bi2S3 side of the interface?",
+    "Is the label 'Dead S. aureus' spelled correctly and positioned within the legend?",
+    "Are there curved purple arrows visually indicating electron transfer originating from the Bi2S3 layer and pointing to the Ti3C2Tx layer?",
+    "Are there upward-pointing arrows visually associated with the charge accumulation zones on both the Ti3C2Tx and Bi2S3 sides?",
+    "Is the diagram free of any reverse arrows pointing from Ti3C2Tx back to Bi2S3, ensuring the depiction of charge transfer inhibition is logically consistent?",
+    "Is the Ti3C2Tx component visually rendered as a cyan rectangular block?",
+    "Is the Bi2S3 component visually rendered as a purple oval positioned above the Ti3C2Tx block?",
+    "Does the bacterial cell membrane appear as a bilayer composed of blue spheres?",
+    "Are red starburst icons visually integrated into the blue sphere bilayer to represent rupture points?",
+    "Are the ROS visually depicted as green spiky clusters surrounding dark gray bacterial cells?",
+    "Are the teal molecular shapes visually distinct from the blue spheres, representing a separate entity (damaged protein)?",
+    "Is the legend visually composed of a yellow circle, a gray circle, and a teal shape corresponding to the described entities?",
+    "Are the Bi2S3 oval and Ti3C2Tx block depicted as distinct, separate geometric forms rather than being fused into a single amorphous shape?",
+    "Is a red laser beam visually depicted as being directed towards the mouse model's skin wound?",
+    "Are teal molecular shapes depicted as spatially escaping from the ruptured membrane area into the surrounding space?",
+    "Is the red laser beam depicted with a clear external origin terminating at the wound, without originating from within the mouse body or passing through it illogically?"
+  ]
+}

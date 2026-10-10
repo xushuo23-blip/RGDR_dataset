@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_048",
+  "category": "Human",
+  "prompt": "Claire Foy and Matt Smith, dressed in regal attire, stand side by side in a formal setting, with Claire wearing an elegant tiara and a beaded gown, while Matt dons a classic black tuxedo with a bow tie and pocket square.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Claire Foy and Matt Smith stand side by side in a formal setting.",
+    "Does the image satisfy the following visual requirement? Claire wears a tiara and beaded gown.",
+    "Does the image satisfy the following visual requirement? Matt wears a black tuxedo with a bow tie and pocket square."
+  ]
+}

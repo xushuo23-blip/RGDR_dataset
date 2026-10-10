@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_062",
+  "category": "Human",
+  "prompt": "Red Riding Hood, depicted in a striking red cloak and adorned with a detailed pendant, stands amidst a misty forest, exuding an air of mystery and adventure.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Red Riding Hood stands in a misty forest.",
+    "Does the image satisfy the following visual requirement? She wears a red cloak and a detailed pendant.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes mystery and adventure."
+  ]
+}

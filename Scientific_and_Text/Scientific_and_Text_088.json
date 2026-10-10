@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_088",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a universal framework for highly multiplexed imaging, centered around an iterative cycle of >90 cycles yielding >140 layers. The workflow begins at the top left with 'Unstained tissue', depicted as a grayscale histological section with no color, representing the initial state before labeling. This transitions to step 2, 'Immunofluorescence', visualized as Y-shaped antibody molecules binding to tissue targets, each tagged with green or red fluorescent labels to indicate indirect protein detection. Step 3, 'Stained tissue', is shown as a multi-layered image stack with superimposed blue, green, and red dots mapping protein distributions across tissue architecture. Step 4, 'Antibody elution', depicts antibodies detaching from the tissue surface and floating away, symbolizing chemical removal necessary for tissue reuse in subsequent cycles. A large pink circular arrow encircles these four steps, emphasizing the closed-loop nature of the process. Below the cycle, the imaging setup includes a 'Custom 3D-printed chamber frame' holding multiple tissue sections in wells filled with 'Imaging medium', mounted on a 'Coated glass coverslip (adjustable size)' beneath which a 'Fluorescence microscopy' objective lens is positioned to capture images after each staining round. The text 'Iterative cycles >90 cycles >140 layers' is explicitly labeled within the central loop, and all component labels — including 'Unstained tissue', 'Immunofluorescence', 'Stained tissue', 'Antibody elution', 'Custom 3D-printed chamber frame', 'Imaging medium', 'Coated glass coverslip (adjustable size)', and 'Fluorescence microscopy' — are clearly annotated adjacent to their respective visual elements.",
+  "checklist": [
+    "Is the label 'Unstained tissue' spelled correctly and positioned at the top left of the diagram?",
+    "Is the label 'Immunofluorescence' spelled correctly and positioned near the Y-shaped antibody visualization?",
+    "Is the label 'Stained tissue' spelled correctly and positioned near the multi-layered image stack?",
+    "Is the label 'Antibody elution' spelled correctly and positioned near the detaching antibody visualization?",
+    "Is the text 'Iterative cycles >90 cycles >140 layers' spelled correctly and positioned within the central loop?",
+    "Is the label 'Custom 3D-printed chamber frame' spelled correctly and positioned adjacent to the chamber structure?",
+    "Is the label 'Imaging medium' spelled correctly and positioned adjacent to the wells?",
+    "Is the label 'Coated glass coverslip (adjustable size)' spelled correctly and positioned adjacent to the coverslip visual?",
+    "Is the label 'Fluorescence microscopy' spelled correctly and positioned adjacent to the objective lens?",
+    "Is there a large pink circular arrow encircling the four steps to represent the closed-loop nature of the iterative cycle?",
+    "Does the diagram avoid depicting antibodies binding to the tissue during the 'Antibody elution' step, ensuring the visual logic of removal is maintained?",
+    "Is the 'Unstained tissue' depicted as a grayscale histological section without color?",
+    "Are the antibodies in the 'Immunofluorescence' step visualized as Y-shaped molecules with green or red tags?",
+    "Is the 'Stained tissue' shown as a multi-layered image stack with superimposed blue, green, and red dots?",
+    "Is the 'Fluorescence microscopy' objective lens positioned beneath the coated glass coverslip?",
+    "Are the distinct components of the imaging setup (chamber frame, coverslip, objective lens) clearly separated without being fused into a single amorphous object?",
+    "In the 'Antibody elution' step, are the antibodies visually depicted as detaching from the tissue surface and floating away?",
+    "Does the circular flow arrow clearly connect the four steps in a closed loop without orphaned segments or pointing in contradictory directions?"
+  ]
+}

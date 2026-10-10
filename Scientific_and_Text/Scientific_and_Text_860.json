@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_860",
+  "category": "Scientific & Text",
+  "prompt": "A blue circular logo featuring the Disney \"Frozen Jr.\" text surrounded by white snowflakes.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A blue circular logo displays Disney branding and the text Frozen Jr.",
+    "Does the image satisfy the following visual requirement? White snowflakes surround the lettering."
+  ]
+}

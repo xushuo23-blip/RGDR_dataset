@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_642",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the reversible differentiation of melanocyte stem cells (McSCs) in response to UVB irradiation, composed of three horizontally arranged panels. The left panel labeled 'SC niche' shows [Undifferentiated McSC]. A purple lightning bolt labeled 'UVB' points to the middle panel showing [Pigment producing McSC] and scattered [Pigment granule]. A black arrow labeled 'Revert back' points to the right panel showing [Undifferentiated McSC] again.",
+  "checklist": [
+    "Is the text 'SC niche' spelled correctly and associated with the left panel?",
+    "Is the text 'UVB' spelled correctly and associated with the lightning bolt?",
+    "Is the text 'Revert back' spelled correctly and associated with the arrow?",
+    "Is the Undifferentiated McSC depicted as an oval-shaped cell?",
+    "Is the Undifferentiated McSC colored beige?",
+    "Does the Undifferentiated McSC feature a visible central nucleus?",
+    "Is the Pigment producing McSC depicted as a red cell?",
+    "Does the Pigment producing McSC have a star-like shape with dendritic processes?",
+    "Are there small black dots representing pigment granules scattered in the middle panel?",
+    "Are the distinct cell types clearly defined without structural fusion or impossible geometries?",
+    "Is the UVB stimulus represented by a purple lightning bolt?",
+    "Does the lightning bolt point towards the middle panel?",
+    "Is the reversion process represented by a black arrow?",
+    "Does the black arrow point towards the right panel?",
+    "Does the diagram contain only the three specified panels without extra hallucinated steps or orphaned arrows?"
+  ]
+}

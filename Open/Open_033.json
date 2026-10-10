@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_033",
+  "category": "Open",
+  "prompt": "Perched atop a rugged shoreline, this beach house stands as a sanctuary of serenity, where the rhythmic whisper of waves and the gentle rustle of palm leaves invite introspection and a profound connection to the timeless embrace of nature.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A beach house stands on a rugged shoreline.",
+    "Does the image satisfy the following visual requirement? Waves and palm leaves appear in the setting.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, introspection, and connection with nature."
+  ]
+}

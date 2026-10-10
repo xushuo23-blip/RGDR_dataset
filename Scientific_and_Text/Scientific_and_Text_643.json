@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_643",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating EPR effect-mediated accumulation, •OH-triggered conversion, and ratiometric signal switching of the 1-NP nanoprobe. The scene includes a blood vessel labeled 'Blood vessel', tumor tissue labeled 'Tumor tissue', and a legend showing 'FL780/FL1113' and 'PA755/PA905' with corresponding 'High' and 'Low' states before and after •OH exposure.",
+  "checklist": [
+    "Is the label 'Blood vessel' spelled correctly and positioned near the vascular structure?",
+    "Is the label 'Tumor tissue' spelled correctly and positioned near the tissue area?",
+    "Is the text 'FL780/FL1113' spelled correctly and located within the legend area?",
+    "Is the text 'PA755/PA905' spelled correctly and located within the legend area?",
+    "Is the text 'High' spelled correctly and associated with the signal states in the legend?",
+    "Is the text 'Low' spelled correctly and associated with the signal states in the legend?",
+    "Is the 1-NP nanoprobe depicted as a spherical particle with a visible core structure?",
+    "Is the blood vessel illustrated as a tubular structure with a distinct wall?",
+    "Is the tumor tissue depicted as an amorphous matrix containing scattered nuclei?",
+    "Are the blood vessel and tumor tissue clearly distinguishable without being fused into a single undefined mass?",
+    "Does the diagram visually depict the movement of nanoparticles exiting the blood vessel and entering the tumor tissue?",
+    "Are there visual indicators (such as wavy lines or reaction symbols) near the nanoprobe representing the •OH-triggered conversion?",
+    "Does the process flow strictly from the vessel to the tumor without hallucinated intermediate organs or unrelated biological structures?"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": "Open_284",
+  "category": "Open",
+  "prompt": "The breathtaking, full-shot of the Tengwang Pavilion (Tengwang Ge) in Nanchang, Jiangxi, China, at night under a clear, star-dusted sky. The ancient, multi-tiered pagoda stands as a magnificent centerpiece, its traditional Chinese architectural grandeur brilliantly illuminated against the deep indigo backdrop of the cosmos. The pavilion itself is a masterpiece of design, featuring at least seven visible tiers, each with its own gracefully up-curved eaves, a hallmark of classic Chinese structures. The roofs are layered with dark tiles that contrast beautifully with the building's warm, golden glow. Intricate details are highlighted by the lighting, including vibrant red pillars and beams that frame each level, and ornate, decorative brackets supporting the elaborate roof structures. A prominent golden plaque with Chinese calligraphy is visible above the main entrance on a lower tier. At the very pinnacle of the structure, a golden finial reaches towards the stars, completing the majestic silhouette. The entire pavilion is bathed in a warm, inviting light from a sophisticated illumination system, making it shine like a jewel in the night. This light not only accentuates its complex architecture but also casts a soft radiance on the surrounding plaza. In the foreground, a spacious, paved courtyard stretches out before the pavilion. The ground, made of dark, polished stone, is damp and reflective, suggesting recent rainfall, and it mirrors the building's brilliant lights, creating a beautiful symmetry between the structure and the ground it stands on. A large, traditional bronze incense burner, known as a ding, is positioned prominently in the courtyard, adding a sense of ceremony and history to the scene. Stone steps lead up from the plaza to the main entrance, inviting visitors to ascend into the historic edifice. The atmosphere is one of serene majesty and timelessness. The juxtaposition of the ancient, man-made wonder with the vast, natural beauty of the starry night sky creates a powerful and contemplative mood, evoking a sense of peace and awe. The clarity of the night allows for a multitude of stars to be visible, adding a magical, celestial quality to the entire composition.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Tengwang Pavilion is shown in a full view as the central architectural subject.",
+    "Does the image satisfy the following visual requirement? The scene is set at night under a clear, star-filled sky.",
+    "Does the image satisfy the following visual requirement? The pavilion has at least seven visible tiers.",
+    "Does the image satisfy the following visual requirement? Each visible tier has gracefully up-curved eaves.",
+    "Does the image satisfy the following visual requirement? The roofs are covered with dark tiles.",
+    "Does the image satisfy the following visual requirement? Red pillars and beams frame the pavilion's levels.",
+    "Does the image satisfy the following visual requirement? Decorative brackets support the roof structures.",
+    "Does the image satisfy the following visual requirement? A golden plaque bearing Chinese calligraphy is visible above the main entrance on a lower tier.",
+    "Does the image satisfy the following visual requirement? A golden finial is positioned at the very top of the pavilion.",
+    "Does the image satisfy the following visual requirement? Warm golden illumination lights the pavilion against the deep indigo night sky.",
+    "Does the image satisfy the following visual requirement? The pavilion's illumination casts a soft glow on the surrounding plaza.",
+    "Does the image satisfy the following visual requirement? A spacious paved courtyard extends across the foreground in front of the pavilion.",
+    "Does the image satisfy the following visual requirement? The courtyard surface is made of dark, polished stone.",
+    "Does the image satisfy the following visual requirement? The courtyard surface appears damp and reflective.",
+    "Does the image satisfy the following visual requirement? The pavilion's lights are reflected in the courtyard surface.",
+    "Does the image satisfy the following visual requirement? A large traditional bronze incense burner, described as a ding, stands prominently in the courtyard.",
+    "Does the image satisfy the following visual requirement? Stone steps lead from the plaza to the pavilion's main entrance.",
+    "Does the image satisfy the following visual requirement? The illuminated traditional architecture and starry sky convey a serene, majestic atmosphere."
+  ]
+}

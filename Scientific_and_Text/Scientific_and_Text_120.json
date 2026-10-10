@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_120",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanical linkage between F-actin and the plasma membrane via the cadherin-catenin complex. At the top, F-actin is depicted as a double-helical filament composed of repeating spherical subunits (beads), explicitly labeled as 'F-actin', forming a structural scaffold above the plasma membrane. Below it, multiple orange Y-shaped α-catenin molecules are shown bound to F-actin; each is connected via a blue oval β-catenin, explicitly labeled as 'β-catenin', which bridges to a vertical chain of purple spheres representing the E-cadherin cluster, explicitly labeled as 'E-cadherin cluster'. The plasma membrane, explicitly labeled as 'plasma membrane', is rendered as a bilayer of green wavy lines with embedded proteins, separating the intracellular space below from the extracellular environment above. The linear array of α-catenin molecules indicates their role as mechanical linkers, while their clustered arrangement near the E-cadherin cluster suggests cooperative binding. The spatial orientation implies directional force application along the actin filament axis, supporting the concept of force-dependent binding and directional asymmetry in catch bond formation.",
+  "checklist": [
+    "Is the label 'F-actin' spelled correctly and positioned near the double-helical filament at the top?",
+    "Is the label 'β-catenin' spelled correctly and positioned near the blue oval structure?",
+    "Is the label 'E-cadherin cluster' spelled correctly and positioned near the vertical chain of purple spheres?",
+    "Is the label 'plasma membrane' spelled correctly and positioned near the green wavy bilayer?",
+    "Is F-actin depicted as a double-helical filament composed of repeating spherical subunits (beads)?",
+    "Is the F-actin filament positioned at the top of the image, forming a scaffold above the plasma membrane?",
+    "Are the α-catenin molecules depicted as orange Y-shaped structures?",
+    "Are the α-catenin molecules shown bound to the F-actin filament?",
+    "Is β-catenin depicted as a blue oval structure bridging the connection between α-catenin and the E-cadherin cluster?",
+    "Is the E-cadherin cluster represented as a vertical chain of purple spheres embedded in the plasma membrane?",
+    "Is the plasma membrane rendered as a bilayer of green wavy lines with embedded proteins?",
+    "Are the distinct molecular components (F-actin, α-catenin, β-catenin, E-cadherin) clearly separated and identifiable, without being fused into an amorphous mass?",
+    "Does the diagram show a clustered arrangement of α-catenin molecules near the E-cadherin cluster to suggest cooperative binding?",
+    "Is the spatial orientation of the linkage aligned to imply directional force application along the axis of the F-actin filament?",
+    "Does the diagram maintain logical consistency by ensuring the mechanical linkage sequence (F-actin -> α-catenin -> β-catenin -> E-cadherin) is preserved without skipping steps or disconnected components?"
+  ]
+}

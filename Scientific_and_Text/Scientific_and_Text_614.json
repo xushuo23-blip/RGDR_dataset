@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_614",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, flat vector style with distinct color coding and labeled components. On the far left, 'input geometry' is perturbed by 'δ' labeled '(disturbance)', feeding into 'NN committee'. Output flows to 'PES' with gradient energy coloring, annotated with 'uncertainty'. Curved arrows labeled 'adversarial attack' connect molecular insets on PES to high-uncertainty regions, closing an active learning loop via adversarial sampling.",
+  "checklist": [
+    "Is the text 'input geometry' spelled correctly and positioned on the far left?",
+    "Is the symbol 'δ' visible near the input geometry?",
+    "Is the text '(disturbance)' spelled correctly and associated with the symbol 'δ'?",
+    "Is the text 'NN committee' spelled correctly and positioned near the neural network structure?",
+    "Is the text 'PES' spelled correctly and associated with the gradient surface?",
+    "Is the text 'uncertainty' spelled correctly and annotated on or near the PES?",
+    "Is the text 'adversarial attack' spelled correctly and positioned on or near the curved arrows?",
+    "Is the 'input geometry' visually represented as a molecular structure (e.g., ball-and-stick)?",
+    "Is the 'NN committee' depicted as a structured neural network representation (e.g., layers or nodes)?",
+    "Does the 'PES' appear as a surface plot with distinct gradient energy coloring?",
+    "Are there distinct molecular insets visible on or near the PES surface?",
+    "Are the molecular insets depicted as distinct objects rather than being structurally fused into the PES surface mesh?",
+    "Is there a visual indication of flow or connection from the 'NN committee' to the 'PES'?",
+    "Are there curved arrows connecting the molecular insets to specific regions on the PES?",
+    "Do the curved arrows clearly originate from the molecular insets and point to the PES regions without terminating in empty space?"
+  ]
+}

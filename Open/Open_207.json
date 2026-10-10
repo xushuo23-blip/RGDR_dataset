@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_207",
+  "category": "Open",
+  "prompt": "A colossal wooden bucket suspended by ropes pours golden sand onto a vibrant garden of wildflowers, where each grain transforms into fleeting blooms before vanishing into the dark void below.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A colossal wooden bucket hangs from ropes.",
+    "Does the image satisfy the following visual requirement? It pours golden sand onto a garden of wildflowers.",
+    "Does the image satisfy the following visual requirement? The grains are depicted transforming into blooms.",
+    "Does the image satisfy the following visual requirement? The blooms fade toward a dark void below."
+  ]
+}

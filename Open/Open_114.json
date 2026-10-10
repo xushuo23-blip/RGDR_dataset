@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_114",
+  "category": "Open",
+  "prompt": "Two vibrant palm trees stand majestically on a sandy beach, flanked by lush green shrubs and bordered by neatly arranged brown stones, leading toward the turquoise ocean under a clear blue sky dotted with fluffy white clouds.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two palm trees stand on a sandy beach.",
+    "Does the image satisfy the following visual requirement? Green shrubs flank the trees and neatly arranged brown stones border the planting.",
+    "Does the image satisfy the following visual requirement? The turquoise ocean appears beyond.",
+    "Does the image satisfy the following visual requirement? White clouds dot a blue sky."
+  ]
+}

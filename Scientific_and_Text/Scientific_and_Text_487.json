@@ -1,0 +1,33 @@
+{
+  "sample_id": "Scientific_and_Text_487",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, explicitly labeled as 'Spin pinning effect for triplet oxygen evolution on the oxyhydroxide', illustrating Spin-electron transfer and Triplet oxygen formation. In panel (a), Oxygen p-orbitals are shown with paired electrons in a singlet state. Two substrate configurations: Ferromagnetic substrate with aligned magnetic domains overlaid by Oxyhydroxide layer under Spin Pinning; Non-magnetic substrate with random spins overlaid by Oxyhydroxide in Spin Unaligned state. Spin-down electrons selectively transfer to the spin-pinned layer (green arrows), while non-selective transfer occurs to the unaligned layer (orange arrows). In panel (b), Path 1 from spin-pinned system yields O2^2- with parallel spins (↑↑); Path 2 from spin-unaligned system yields O2^2- with antiparallel spins (↑↓), representing favorable triplet vs. unfavorable singlet outcomes. Labeled components include: 'Oxygen Orbitals', 'p_x, p_y', 'p_z', 'Oxyhydroxide', 'Ferromagnetic substrate', 'Spin Pinning', 'Non-magnetic substrate', 'Spin Unaligned', 'O2^2-', 'Path 1', 'Path 2'.",
+  "checklist": [
+    "Is the title 'Spin pinning effect for triplet oxygen evolution on the oxyhydroxide' spelled correctly?",
+    "Is the label 'Oxygen Orbitals' spelled correctly and associated with the orbital structures?",
+    "Is the label 'p_x' spelled correctly?",
+    "Is the label 'p_y' spelled correctly?",
+    "Is the label 'p_z' spelled correctly?",
+    "Is the label 'Oxyhydroxide' spelled correctly and associated with the relevant layer?",
+    "Is the label 'Ferromagnetic substrate' spelled correctly and associated with the aligned substrate?",
+    "Is the label 'Spin Pinning' spelled correctly?",
+    "Is the label 'Non-magnetic substrate' spelled correctly and associated with the random-spin substrate?",
+    "Is the label 'Spin Unaligned' spelled correctly?",
+    "Is the label 'O2^2-' spelled correctly?",
+    "Is the label 'Path 1' spelled correctly?",
+    "Is the label 'Path 2' spelled correctly?",
+    "Is the Ferromagnetic substrate visually depicted with aligned magnetic domains (e.g., uniformly pointing arrows)?",
+    "Is the Non-magnetic substrate visually depicted with random spins (e.g., randomly oriented arrows)?",
+    "Is the Oxyhydroxide layer depicted as overlaying the substrate layers?",
+    "Are the Oxygen p-orbitals shown containing paired electrons (singlet state)?",
+    "Are the Ferromagnetic and Non-magnetic substrate configurations clearly distinguished as separate setups or distinct parts, not fused into a single ambiguous block?",
+    "Are green arrows used to depict the transfer of electrons to the spin-pinned layer?",
+    "Are orange arrows used to depict the transfer of electrons to the spin-unaligned layer?",
+    "Does Path 1 visually lead to an O2^2- product with parallel spins (↑↑)?",
+    "Does Path 2 visually lead to an O2^2- product with antiparallel spins (↑↓)?",
+    "Do the transfer arrows originate from the Oxygen p-orbitals and point towards the Oxyhydroxide layer without forming orphaned loops?",
+    "Does the diagram logically associate the Spin Pinning configuration (Ferromagnetic) with the formation of parallel spins (↑↑)?",
+    "Does the diagram logically associate the Spin Unaligned configuration (Non-magnetic) with the formation of antiparallel spins (↑↓)?",
+    "Is the diagram free of contradictory spin states, such as the Ferromagnetic substrate showing random spins or the Non-magnetic substrate showing aligned spins?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_662",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for [Quantitative interaction proteomics]. The visualization begins with two petri dishes explicitly labeled as 'DMSO' and 'GTPP', representing the control and treatment conditions, respectively. A downward arrow connects both dishes to the next stage, labeled 'Crosslinking and IP', indicating that cells from both conditions undergo identical downstream processing. Within this stage, a light pink oval represents the cytosolic environment, containing a central orange circular entity labeled 'DNAJA1'. This [DNAJA1] molecule is shown bound via red lines to three distinct geometric shapes symbolizing its interacting partners, including [HSP70] (grey circle) and [Mitochondrial proteins] (orange hexagon). The final stage is labeled 'LC-MS/MS', depicted as a grey rounded rectangle enclosing a bar graph visualizing the output of [LC-MS/MS analysis].",
+  "checklist": [
+    "Is the label 'DMSO' spelled correctly and associated with a petri dish?",
+    "Is the label 'GTPP' spelled correctly and associated with a petri dish?",
+    "Is the label 'Crosslinking and IP' spelled correctly and positioned near the second stage?",
+    "Is the label 'DNAJA1' spelled correctly and associated with the central orange circular entity?",
+    "Is the label 'LC-MS/MS' spelled correctly and associated with the final stage?",
+    "Is the DNAJA1 entity visually depicted as an orange circle?",
+    "Is the DNAJA1 entity positioned within a light pink oval representing the cytosol?",
+    "Is the DNAJA1 entity connected via red lines to three distinct geometric shapes?",
+    "Is the HSP70 partner depicted as a grey circle bound to the DNAJA1 entity?",
+    "Are the Mitochondrial proteins represented as an orange hexagon bound to the DNAJA1 entity?",
+    "Are the distinct geometric shapes (orange circle, grey circle, orange hexagon) clearly separated and not fused into a single amorphous blob?",
+    "Are there two distinct petri dishes depicted at the beginning of the workflow?",
+    "Is there a downward arrow connecting the petri dishes to the 'Crosslinking and IP' stage?",
+    "Is the final stage depicted as a grey rounded rectangle enclosing a bar graph?",
+    "Does the workflow proceed linearly from the petri dishes to the final stage without hallucinated 'ghost' steps or orphaned arrows?"
+  ]
+}

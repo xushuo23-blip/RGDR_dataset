@@ -1,0 +1,16 @@
+{
+  "sample_id": "Scientific_and_Text_683",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the transformation pipeline from geodesic features to learned soft grid and then to filters in the MaSIF framework. On the left, a circular diagram labeled 'Map geodesic features to learned soft grid' shows the mapping of surface geometry into a polar coordinate system. A rightward arrow leads to a box labeled 'N filters', with 'K rotations' indicated between them to denote rotational invariance. Inside the box, multiple circular diagrams represent filters applied across K rotations, each divided into colored radial segments corresponding to feature channels.",
+  "checklist": [
+    "Is the text 'Map geodesic features to learned soft grid' spelled correctly and positioned near the circular diagram on the left?",
+    "Is the text 'N filters' spelled correctly and associated with the box on the right?",
+    "Is the text 'K rotations' spelled correctly and positioned between the left circular diagram and the right box?",
+    "Does the diagram on the left visually represent a polar coordinate system (e.g., using concentric rings or radial lines)?",
+    "Does the box on the right contain multiple circular diagrams?",
+    "Are the circular filter diagrams divided into colored radial segments?",
+    "Are the multiple circular diagrams inside the box clearly distinct from one another, avoiding fusion into a single mass?",
+    "Is there a rightward pointing arrow connecting the left circular diagram to the box on the right?",
+    "Does the directional arrow clearly connect the specific components (diagram to box) without floating in empty space or pointing nowhere?"
+  ]
+}

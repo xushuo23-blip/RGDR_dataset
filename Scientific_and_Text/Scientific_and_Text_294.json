@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_294",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the proton-coupled 'trap-and-flip' mechanism of the LtaA transporter. The protein is depicted as a transmembrane structure composed of four helices: TM2 and TM5 (yellow) form the N-terminal domain, while TM8 and TM11 (blue) constitute the C-terminal domain; together they enclose a central amphipathic cavity. A gray wedge-shaped hydrophilic pocket, explicitly labeled as 'HL', is positioned at the cytoplasmic side near the TM2/TM11 interface and remains structurally conserved across states. A small purple sphere with a plus sign, representing the proton (H+), is shown bound within the central cavity during inward-facing conformations and released to the cytoplasm upon transition to the outward-facing state. The glycolipid substrate — drawn as a black molecule with two wavy tails and a headgroup — enters from the cytoplasmic leaflet, becomes fully enclosed within the cavity during the trapping phase, and exits into the extracellular leaflet after conformational switching. The transport cycle is visualized as a four-step process: (1) Inward-facing state binds lipid via cytoplasmic opening; (2) Helices rotate to trap lipid inside the cavity; (3) Outward-facing state releases lipid to extracellular space; (4) Proton release resets the transporter. Bidirectional vertical arrows connect top (inward-facing) and bottom (outward-facing) panels to indicate conformational cycling. Curved black arrows trace the lipid’s path through the cavity, while a double-headed arrow links H+ movement to the conformational switch, emphasizing proton coupling. All helices are explicitly labeled with their numbers (2, 5, 8, 11), and the hydrophilic pocket is explicitly labeled as 'HL'.",
+  "checklist": [
+    "Is the label 'HL' spelled correctly and positioned near the TM2/TM11 interface at the cytoplasmic side?",
+    "Is the label '2' spelled correctly and associated with a yellow helix?",
+    "Is the label '5' spelled correctly and associated with a yellow helix?",
+    "Is the label '8' spelled correctly and associated with a blue helix?",
+    "Is the label '11' spelled correctly and associated with a blue helix?",
+    "Are the helices representing the N-terminal domain colored yellow?",
+    "Are the helices representing the C-terminal domain colored blue?",
+    "Is the hydrophilic pocket depicted as a gray, wedge-shaped region located at the cytoplasmic side?",
+    "Is the proton represented as a small purple sphere marked with a plus sign?",
+    "Is the glycolipid substrate depicted as a black molecule with a headgroup and two wavy tails?",
+    "Are the distinct molecular components (helices, proton, substrate) clearly separated without being fused into a single amorphous mass?",
+    "Are there bidirectional vertical arrows connecting the top (inward-facing) and bottom (outward-facing) panels to indicate conformational cycling?",
+    "Are there curved black arrows tracing the path of the lipid substrate through the cavity?",
+    "Is there a double-headed arrow linking the proton's movement to the conformational switch?",
+    "Do all directional indicators (arrows) have valid start and end points relative to the molecular components, without forming orphaned loops or pointing to empty space?"
+  ]
+}

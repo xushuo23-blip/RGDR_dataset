@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_130",
+  "category": "Open",
+  "prompt": "Mercedes-Benz Marco Polo campervan showcases its versatile design with an open side door revealing a cozy interior featuring a foldable bench and a spacious layout, while its elevated pop-up roof highlights the dual sleeping areas ideal for family adventures.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Mercedes-Benz Marco Polo campervan has an open side door.",
+    "Does the image satisfy the following visual requirement? The door reveals a spacious interior with a foldable bench.",
+    "Does the image satisfy the following visual requirement? An elevated pop-up roof exposes a second sleeping area."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_195",
+  "category": "Open",
+  "prompt": "A vintage-style commercial shot of a classic Coca-Cola glass bottle, with condensation dripping down its contoured shape and the vibrant red and white logo taking center stage.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A classic contoured Coca-Cola glass bottle is covered in condensation.",
+    "Does the image satisfy the following visual requirement? Its red-and-white logo is prominent.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has vintage commercial styling."
+  ]
+}

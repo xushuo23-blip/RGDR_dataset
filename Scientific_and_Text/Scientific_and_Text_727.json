@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_727",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the simplified analytical model for [Frequency comb generation] in qHTs, featuring a pink circular node labeled 'a1' and a green circular node labeled 'b'. An orange wavy arrow labeled 'r2' pointing to 'a1' represents [Parametric down-conversion]. A red self-loop on 'a1' labeled 'r1' indicates gain saturation as part of the [Nonlinear interaction process]. A black double-headed arrow labeled 'G' connects 'a1' and 'b', defining the [Strong coupling regime] when G exceeds Γ. A green wavy arrow labeled 'Γ' points away from 'b', and a red wavy arrow labeled 'κ1' points away from 'a1'. The comb spacing is governed by the [Comb spacing formula] f_max=2√((G^2-(Γ/2)^2)). All elements are labeled with text: 'a1', 'b', 'r1', 'r2', 'G', 'κ1', 'Γ'.",
+  "checklist": [
+    "Is the label 'a1' spelled correctly and positioned near the pink circular node?",
+    "Is the label 'b' spelled correctly and positioned near the green circular node?",
+    "Is the label 'r2' spelled correctly and positioned near the orange wavy arrow?",
+    "Is the label 'r1' spelled correctly and positioned near the red self-loop?",
+    "Is the label 'G' spelled correctly and positioned near the black double-headed arrow?",
+    "Is the label 'Γ' spelled correctly and positioned near the green wavy arrow?",
+    "Is the label 'κ1' spelled correctly and positioned near the red wavy arrow?",
+    "Is the formula 'f_max=2√((G^2-(Γ/2)^2))' spelled correctly?",
+    "Is the arrow associated with 'r2' visually depicted as orange and wavy?",
+    "Does the orange wavy arrow point towards the pink circular node 'a1'?",
+    "Is the arrow associated with 'G' visually depicted as black and double-headed?",
+    "Does the black double-headed arrow connect the pink node 'a1' and the green node 'b'?",
+    "Does the diagram avoid depicting the coupling 'G' as a unidirectional arrow (it must be bidirectional)?",
+    "Is there a red self-loop attached to the pink node 'a1'?",
+    "Is there a green wavy arrow pointing away from the green node 'b'?",
+    "Is there a red wavy arrow pointing away from the pink node 'a1'?",
+    "Does the diagram avoid including undefined nodes or arrows not specified in the prompt (e.g., ghost steps)?"
+  ]
+}

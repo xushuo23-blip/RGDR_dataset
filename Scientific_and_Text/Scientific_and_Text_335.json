@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_335",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the energy transfer and intersystem crossing (ISC) pathways in the mH/G UOP system. The vertical axis represents energy levels, explicitly labeled as S1G at the top, T1G below it, and S0G at the ground state baseline. A solid blue upward arrow labeled 'Exc.' originates from S0G and terminates at S1G, depicting photon absorption. From S1G, a solid blue downward arrow labeled 'Fluo.' points directly to S0G, representing fluorescence decay. Multiple curved dashed arrows labeled 'ISC' branch out from S1G and point toward a vertically stacked, green-to-blue gradient band explicitly labeled 'Tunable T1H', indicating non-radiative spin-flip transitions that populate the host's triplet state; the varying lengths of these arrows visually encode the tunable energy gap (ΔESGTH) and modulated ISC efficiency based on host triplet energy alignment. A wavy dashed arrow connects the 'Tunable T1H' band to T1G, signifying energy transfer. Finally, a solid orange downward arrow labeled 'Phos.' descends from T1G to S0G, illustrating delayed phosphorescence emission. The entire diagram is structured to show that the host’s triplet energy level must lie between S1G and T1G to enable efficient ISC and prevent quenching.",
+  "checklist": [
+    "Is the label 'S1G' spelled correctly and positioned near the top of the vertical axis?",
+    "Is the label 'T1G' spelled correctly and positioned below the 'S1G' label?",
+    "Is the label 'S0G' spelled correctly and positioned near the ground state baseline?",
+    "Is the label 'Exc.' spelled correctly and associated with the solid blue upward arrow?",
+    "Is the label 'Fluo.' spelled correctly and associated with the solid blue downward arrow?",
+    "Is the label 'ISC' spelled correctly and associated with the curved dashed arrows?",
+    "Is the label 'Tunable T1H' spelled correctly and associated with the green-to-blue gradient band?",
+    "Is the label 'Phos.' spelled correctly and associated with the solid orange downward arrow?",
+    "Is the 'Tunable T1H' band visually positioned vertically between the S1G and T1G energy levels?",
+    "Are the dashed arrows connecting S1G to the 'Tunable T1H' band depicted with varying lengths?",
+    "Does the 'Tunable T1H' band exhibit a green-to-blue gradient visual appearance?",
+    "Is the diagram free of fundamental energy level violations, such as the S0G ground state being positioned higher than the excited states (S1G or T1G)?",
+    "Is there a solid blue upward arrow originating from the S0G level and terminating at the S1G level?",
+    "Is there a solid blue downward arrow pointing directly from the S1G level to the S0G level?",
+    "Are there multiple curved dashed arrows branching out from S1G toward the 'Tunable T1H' band?",
+    "Is there a wavy dashed arrow connecting the 'Tunable T1H' band to the T1G level?",
+    "Is there a solid orange downward arrow descending from the T1G level to the S0G level?",
+    "Are all directional arrows (Exc., Fluo., ISC, Phos.) connected to specific energy levels or bands without floating in empty space or forming orphaned loops?"
+  ]
+}

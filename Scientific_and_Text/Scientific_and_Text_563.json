@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_563",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts a layered heterostructure with a BFO layer and an LSMO layer separated by an interface layer. Within the BFO layer, a phonon propagates horizontally to the right. In the LSMO layer, a magnon propagates to the right along with precessing spins. The interface layer is marked with black zigzag arrows indicating both magnetoelastic coupling and interfacial exchange coupling, which mediate hybridization between the phonon and magnon, enabling their co-propagation. Labels 'BFO', 'LSMO', 'phonon', and 'magnon' are rendered in the image.",
+  "checklist": [
+    "Is the label 'BFO' spelled correctly and associated with the BFO layer?",
+    "Is the label 'LSMO' spelled correctly and associated with the LSMO layer?",
+    "Is the label 'phonon' spelled correctly and associated with the phonon representation?",
+    "Is the label 'magnon' spelled correctly and associated with the magnon representation?",
+    "Is the BFO layer depicted as a distinct layer within the heterostructure?",
+    "Is the LSMO layer depicted as a distinct layer within the heterostructure?",
+    "Is there a distinct interface layer physically separating the BFO and LSMO layers?",
+    "Is the phonon represented as a wave or propagating entity within the BFO layer?",
+    "Is the phonon depicted propagating horizontally to the right?",
+    "Is the magnon represented as a wave or propagating entity within the LSMO layer?",
+    "Are precessing spins (e.g., spheres with arrows) visualized within the LSMO layer alongside the magnon?",
+    "Is the magnon depicted propagating to the right?",
+    "Are the BFO, LSMO, and interface layers clearly defined as separate regions without ambiguous blending or fusion?",
+    "Are black zigzag arrows present within or at the interface layer?",
+    "Do the zigzag arrows visually suggest a coupling mechanism (e.g., spanning the interface or connecting layers)?",
+    "Is the diagram free of spatial logic errors, such as the interface layer being positioned somewhere other than between the BFO and LSMO layers?"
+  ]
+}

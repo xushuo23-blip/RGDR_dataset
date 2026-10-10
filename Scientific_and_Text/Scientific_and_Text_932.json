@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_932",
+  "category": "Scientific & Text",
+  "prompt": "Buzz Lightyear and Woody stand together with Slinky Dog in front of a bright blue sky, accompanied by the vibrant 'TOY STORY 2' logo featuring bold yellow and red colors, alongside 'Disney ITAY 31' text.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Buzz Lightyear, Woody, and Slinky Dog stand together before a bright-blue sky.",
+    "Does the image satisfy the following visual requirement? A TOY STORY 2 logo uses bold yellow and red colors.",
+    "Does the image satisfy the following visual requirement? Disney ITAY 31 text accompanies it."
+  ]
+}

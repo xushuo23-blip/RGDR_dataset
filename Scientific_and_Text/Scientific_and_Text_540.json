@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_540",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the heat transfer enhancement problem setup showing [Design domain] with [Adiabatic boundary condition] at top and right edges, [Copper pipe] at bottom-left curved edge with [Heat flux constraint] indicated by inward-pointing arrows, and [Design variable nodes] arranged in a 10×10 grid within the domain under [Volume constraint]; labels 'Adiabatic', 'Heat flux', 'Copper', and 'Design domain (copper and wax)' rendered at respective locations.",
+  "checklist": [
+    "Is the label 'Adiabatic' spelled correctly and positioned near the top or right edges?",
+    "Is the label 'Heat flux' spelled correctly and positioned near the bottom-left curved edge?",
+    "Is the label 'Copper' spelled correctly and positioned near the bottom-left curved edge?",
+    "Is the label 'Design domain (copper and wax)' spelled correctly and associated with the main domain area?",
+    "Are the top and right edges of the domain visually distinguished to represent the adiabatic boundary condition?",
+    "Are there arrows pointing inward at the bottom-left curved edge to represent the heat flux constraint?",
+    "Does the arrangement of design variable nodes visually approximate a 10x10 grid pattern?",
+    "Are the heat flux arrows consistently oriented inward, avoiding chaotic directions or outward flows that contradict the physical constraint?",
+    "Is the design domain depicted with a distinct curved boundary at the bottom-left?",
+    "Are the design variable nodes visually contained entirely within the boundaries of the design domain?",
+    "Are the design variable nodes distinct individual elements, ensuring they are not fused into a single amorphous mass?"
+  ]
+}

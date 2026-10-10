@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_093",
+  "category": "Open",
+  "prompt": "Cozy glamping tent interior featuring a wooden bed with crisp white linens and a plaid pillow, positioned beneath mustard-yellow curtains that frame a serene view of lush greenery and a small outdoor seating area with a purple table and chair.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A glamping tent contains a wooden bed with white linens and a plaid pillow.",
+    "Does the image satisfy the following visual requirement? Mustard-yellow curtains hang above the bed and frame the outside view.",
+    "Does the image satisfy the following visual requirement? Lush greenery and a small outdoor seating area are visible.",
+    "Does the image satisfy the following visual requirement? The seating area has a purple table and chair.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The interior feels cozy."
+  ]
+}

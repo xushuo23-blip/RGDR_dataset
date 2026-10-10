@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_089",
+  "category": "Open",
+  "prompt": "Organized belt collection showcasing ten distinct leather belts in various colors and patterns, neatly hung on gold hooks within a wooden storage unit, reminiscent of vintage Vogue magazine styling from the 1980s.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Ten distinct leather belts have varied colors and patterns.",
+    "Does the image satisfy the following visual requirement? They hang neatly from gold hooks inside a wooden storage unit.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The styling recalls 1980s Vogue fashion imagery."
+  ]
+}

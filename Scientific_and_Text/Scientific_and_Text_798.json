@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_798",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the mechanistic pathway begins with two electrophiles labeled 'X' and 'X'' undergoing 'C–X activation' to form a stabilized intermediate labeled 'Or'. Below this intermediate is a gray rectangular box labeled 'Stabilizing substituents needed to avoid side reactions'. From the intermediate, 'C–C formation' leads to the coupled product. An arrow from 'C–C formation' points to a gray rounded rectangle labeled 'Limited scope'. A direct horizontal arrow from the initial electrophiles to the product is labeled 'Electrochemistry (Lin 2022 - ref. 18) or enzyme catalysis (Hyster 2022 - ref. 17)'.",
+  "checklist": [
+    "Is the label 'X' spelled correctly and associated with an electrophile?",
+    "Is the label 'X'' spelled correctly and associated with an electrophile?",
+    "Is the text 'C–X activation' spelled correctly?",
+    "Is the label 'Or' spelled correctly and associated with the intermediate?",
+    "Is the text 'Stabilizing substituents needed to avoid side reactions' spelled correctly and positioned inside or near a gray rectangular box below the intermediate?",
+    "Is the text 'C–C formation' spelled correctly?",
+    "Is the text 'Limited scope' spelled correctly and positioned inside or near a gray rounded rectangle?",
+    "Is the text 'Electrochemistry (Lin 2022 - ref. 18) or enzyme catalysis (Hyster 2022 - ref. 17)' spelled correctly and associated with a direct horizontal arrow?",
+    "Is there a gray rectangular box positioned visually below the intermediate step?",
+    "Is there a gray rounded rectangle indicated by an arrow originating from the 'C–C formation' step?",
+    "Are the gray constraint boxes visually distinct from the chemical entities, ensuring they do not appear as reactants participating in the bond formation?",
+    "Is the 'C–X activation' step depicted as a pathway or arrow leading from the electrophiles to the intermediate?",
+    "Is the 'C–C formation' step depicted as a pathway or arrow leading from the intermediate to the coupled product?",
+    "Is there a direct horizontal arrow connecting the initial electrophiles to the final product?",
+    "Are the directional indicators (arrows) for the reaction pathways logically oriented from reactants to products without forming orphaned loops or dead ends?"
+  ]
+}

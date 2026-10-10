@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_475",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image illustrates the auxin-inducible degron system for targeted protein degradation. On the left, before auxin addition, the SKP1-CUL1-RTX1 E3 ubiquitin ligase complex is shown separate from mAID-tagged MPP8. A red star labeled 'Auxin/IAA' triggers OsTIR1 to bind the mAID tag, recruiting the E3 ligase complex to catalyze attachment of a Polyubiquitin chain to MPP8, leading to proteasomal degradation. Labels include 'SKP1', 'CUL1', 'RTX1', 'OsTIR1', 'mAID', 'MPP8', 'Auxin/IAA', and 'Polyubiquitin'.",
+  "checklist": [
+    "Is the label 'SKP1' spelled correctly?",
+    "Is the label 'CUL1' spelled correctly?",
+    "Is the label 'RTX1' spelled correctly?",
+    "Is the label 'OsTIR1' spelled correctly?",
+    "Is the label 'mAID' spelled correctly?",
+    "Is the label 'MPP8' spelled correctly?",
+    "Is the label 'Auxin/IAA' spelled correctly and positioned near or associated with a red star?",
+    "Is the label 'Polyubiquitin' spelled correctly?",
+    "Is the Auxin/IAA molecule visually represented as a red star?",
+    "Is the MPP8 protein depicted with a distinct mAID tag attached to it?",
+    "Is the Polyubiquitin structure depicted as a chain attached to MPP8?",
+    "Are the distinct protein subunits (SKP1, CUL1, RTX1) clearly separated or defined within the E3 ligase complex, avoiding amorphous fusion?",
+    "Does the left side of the diagram show the SKP1-CUL1-RTX1 complex visually separate from the mAID-tagged MPP8?",
+    "Is the recruitment of the E3 ligase complex to the mAID tag shown to occur sequentially after the interaction with the Auxin/IAA?",
+    "Does the diagram avoid showing the Polyubiquitin chain attached to MPP8 in the initial 'before auxin' state on the left?",
+    "Does the diagram visually establish that OsTIR1 binding to the mAID tag is strictly triggered by the presence of the Auxin/IAA red star?",
+    "Does the diagram avoid depicting the E3 ligase complex binding directly to MPP8 without the mediation of the mAID tag or OsTIR1?"
+  ]
+}

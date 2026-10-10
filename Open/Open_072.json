@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_072",
+  "category": "Open",
+  "prompt": "Industrial-grade pillow bag snack packaging machine featuring stainless steel construction, three transparent bags filled with golden chips, a hopper above, a control panel with red, green, and yellow buttons, and a mobile base with casters, designed for efficient chip packaging operations.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A pillow-bag snack packaging machine has stainless-steel construction.",
+    "Does the image satisfy the following visual requirement? Three transparent bags contain golden chips.",
+    "Does the image satisfy the following visual requirement? A hopper is positioned above the machine.",
+    "Does the image satisfy the following visual requirement? The control panel has red, green, and yellow buttons.",
+    "Does the image satisfy the following visual requirement? The machine has a mobile base with casters."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_353",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of nucleosome positioning via remodeler ruler-barrier interaction in example 2. The horizontal axis represents spatial position relative to a fixed barrier, explicitly labeled as 'barrier' and depicted as a vertical blue rectangle on the left. The vertical axis represents sliding rate, with no explicit label but implied by context. The graph is divided into three regions: A (left of equilibrium), B (centered around peak bias), and C (right of peak), each explicitly labeled above the x-axis. A red curve, representing the sliding rate to the left, rises sharply from zero at the barrier, peaks within region B, and decays gradually through region C, indicating a strong directional bias toward the barrier when the nucleosome is within the ruler’s sensing range. A blue horizontal line, representing the constant sliding rate to the right, serves as a baseline across all regions A, B, and C. The intersection of the red and blue curves is marked by a dashed vertical arrow pointing upward, explicitly labeled as the dynamic equilibrium point — the position where net sliding bias vanishes and nucleosome positioning stabilizes. This visualization captures the process: remodeler engagement near the barrier induces distance-dependent leftward bias (region B), repulsion occurs when nucleosome enters region A (red curve below blue), and stabilization occurs at the equilibrium point.",
+  "checklist": [
+    "Is the text 'barrier' spelled correctly and positioned near or associated with the vertical blue rectangle on the left?",
+    "Is the text 'A' spelled correctly and positioned above the x-axis in the region left of the equilibrium?",
+    "Is the text 'B' spelled correctly and positioned above the x-axis in the central region around the peak?",
+    "Is the text 'C' spelled correctly and positioned above the x-axis in the region to the right of the peak?",
+    "Is the text 'dynamic equilibrium point' spelled correctly and positioned near or associated with the dashed vertical arrow?",
+    "Does the red curve rise sharply from the barrier, peak within region B, and decay gradually through region C?",
+    "Is the blue line depicted as a horizontal constant baseline extending across regions A, B, and C?",
+    "Do the red curve and the blue horizontal line intersect at a specific point to visually define the equilibrium?",
+    "Is the diagram free of logical contradictions, such as the red curve being identical to the blue line or the curves failing to intersect within the graph limits?",
+    "Is the barrier visually depicted as a vertical blue rectangle located on the left side of the diagram?",
+    "Is there a dashed vertical arrow pointing upward located specifically at the intersection of the red and blue curves?",
+    "Is the diagram free of hallucinated flow indicators, ensuring the dashed arrow is the only vertical indicator and originates/terminates logically at the curve intersection?"
+  ]
+}

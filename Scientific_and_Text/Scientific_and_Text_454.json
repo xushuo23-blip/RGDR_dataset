@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_454",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic energy diagram rendered in a clean, scientific illustration style with parabolic band structures and labeled axes, the [MoS2 monolayer] is shown on the left with labeled K-point and bandgap Δ, while the [WTe2 monolayer] appears on the right intersected by Fermi level E_F. A red [circularly polarized photons] beam (σ+) excites [spin-polarized electrons] in WTe2 with energy ε1 < Δ, enabling [remote optical excitation]. The excited electron transfers via a wavy arrow to the MoS2 K-point, illustrating [electron transfer] and [valley Hall transport], with the transferred electron locked to [valley pseudospin] and no hole involvement. A green σ+ probe beam (ε2) targets MoS2 for detection. The process reflects [Berry curvature] through valley-dependent trajectory, [Fermi level tuning] via E_F position, and [bandgap constraint] through ε1 < Δ. Axes E and k are labeled.",
+  "checklist": [
+    "Is the label 'K' spelled correctly and positioned near the MoS2 band structure?",
+    "Is the label 'Δ' spelled correctly and positioned near the MoS2 bandgap?",
+    "Is the label 'E_F' spelled correctly and positioned near the Fermi level line?",
+    "Is the label 'σ+' spelled correctly and associated with the red beam?",
+    "Is the label 'σ+' spelled correctly and associated with the green beam?",
+    "Is the label 'ε1' spelled correctly and associated with the red beam?",
+    "Is the label 'ε2' spelled correctly and associated with the green beam?",
+    "Is the axis label 'E' spelled correctly?",
+    "Is the axis label 'k' spelled correctly?",
+    "Is the MoS2 monolayer depicted as a parabolic band structure on the left side of the diagram?",
+    "Is the WTe2 monolayer depicted as a band structure on the right side of the diagram?",
+    "Is there a red beam representing circularly polarized photons (e.g., helical or with rotation indicators) exciting the WTe2?",
+    "Is there a green beam representing the probe targeting the MoS2?",
+    "Are the MoS2 and WTe2 structures clearly separated spatially (left vs right) without being fused into a single object?",
+    "Does the red excitation beam specifically target the WTe2 structure, enabling remote excitation?",
+    "Is the electron transfer visualized by a wavy arrow connecting the WTe2 structure to the MoS2 K-point?",
+    "Does the electron transfer arrow clearly originate at WTe2 and end at MoS2, without forming an isolated loop or pointing into empty space?",
+    "Is the Fermi level (E_F) shown intersecting the WTe2 band structure?",
+    "Is the bandgap Δ visually indicated between the valence and conduction bands of the MoS2?",
+    "Is the diagram free of visual representations of holes (e.g., empty circles) in the valence bands, strictly adhering to the 'no hole involvement' constraint?"
+  ]
+}

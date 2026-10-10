@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_351",
+  "category": "Open",
+  "prompt": "An interior scene in the Fauvist style, reminiscent of Matisse's 'The Red Studio'. The walls of the room are painted in a deep, uniform vermilion. A window opens to a simplified green landscape, and the furniture is outlined with bold, spontaneous brushstrokes and filled with flat, emotional color.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An interior has uniformly deep vermilion walls.",
+    "Does the image satisfy the following visual requirement? A window opens onto a simplified green landscape.",
+    "Does the image satisfy the following visual requirement? Furniture has bold outlines and flat colors.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses spontaneous Fauvist brushwork recalling Matisse's \"The Red Studio\"."
+  ]
+}

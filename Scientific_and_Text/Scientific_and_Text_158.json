@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_158",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the transverse optical absorption process in a single-walled carbon nanotube (SW-CNT) under plasmonic excitation. A horizontal gray cylinder representing the SW-CNT is positioned at the top center, interacting with electric fields emanating from an implied AgNW probe tip below. The red lobe labeled '-E∥' extends downward along the x-axis into the pink-shaded ROI∥ region, indicating the parallel electric field component aligned with the nanotube axis. The blue lobe labeled '-E⊥' extends downward into the blue-shaded ROI⊥ region along the y-axis, representing the perpendicular electric field component. Both detection regions are bounded by dashed lines and explicitly labeled as 'ROI⊥' and 'ROI∥'. On the right panel, an energy band structure diagram shows parabolic bands with indices '+1', '0', and '+1' marked on the right side; two orange vertical arrows indicate allowed transverse transitions between these bands, explicitly labeled 'Δn = ±1', visually enforcing the selection rule that transverse absorption requires a change in band index of ±1. The entire scene integrates the spatial configuration of fields and detection zones with the quantum mechanical transition rules governing optical response.",
+  "checklist": [
+    "Is the label '-E∥' spelled correctly and associated with the red lobe?",
+    "Is the label '-E⊥' spelled correctly and associated with the blue lobe?",
+    "Is the label 'ROI⊥' spelled correctly and associated with the blue-shaded region?",
+    "Is the label 'ROI∥' spelled correctly and associated with the pink-shaded region?",
+    "Are the indices '+1', '0', and '+1' spelled correctly and positioned on the right side of the parabolic bands?",
+    "Is the label 'Δn = ±1' spelled correctly and associated with the orange vertical arrows?",
+    "Is the SW-CNT depicted as a horizontal gray cylinder positioned at the top center?",
+    "Is the E∥ field visualized as a red lobe extending downward?",
+    "Is the ROI∥ region depicted as pink-shaded and bounded by dashed lines?",
+    "Is the E⊥ field visualized as a blue lobe extending downward?",
+    "Is the ROI⊥ region depicted as blue-shaded and bounded by dashed lines?",
+    "Does the right panel display parabolic energy bands?",
+    "Are the red and blue lobes visually distinct objects, ensuring they are not fused into a single undefined shape?",
+    "Are there two orange vertical arrows positioned between the parabolic bands to indicate transitions?",
+    "Do the orange transition arrows clearly connect distinct energy bands rather than floating in empty space or connecting a band to itself?"
+  ]
+}

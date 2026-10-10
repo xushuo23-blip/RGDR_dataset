@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_371",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the conformational change of the CAMYEL BRET sensor in response to cAMP concentration, explicitly labeled as 'CAMYEL sensor'. The visualization depicts two states: on the left, a red cAMP molecule is bound to the sensor, forcing its two gray structural domains into an open conformation; this state is explicitly labeled 'lesser BRET' and features a small curved arrow indicating low energy transfer. The Citrine fluorophore (mustard yellow sphere) is attached to one domain, and RLuc (light blue sphere with wavy lines) to the other, positioned far apart. On the right, the absence of cAMP allows the sensor to adopt a closed conformation, bringing Citrine and RLuc into close proximity; this state is explicitly labeled 'greater BRET' with a large curved arrow indicating high energy transfer. A bidirectional black arrow between the two states, labeled 'cAMP', visually links the molecular ligand to the sensor's structural transition. This layout establishes a quantitative scientific law: higher cAMP levels correlate with lower BRET signal intensity, and vice versa, by directly mapping the molecular state to the measurable output.",
+  "checklist": [
+    "Is the label 'CAMYEL sensor' spelled correctly?",
+    "Is the label 'lesser BRET' spelled correctly and associated with the open conformation state?",
+    "Is the label 'greater BRET' spelled correctly and associated with the closed conformation state?",
+    "Is the label 'cAMP' spelled correctly and positioned near the bidirectional arrow between the two states?",
+    "Does the left state depict the Citrine and RLuc fluorophores positioned far apart?",
+    "Does the left state feature a small curved arrow indicating low energy transfer?",
+    "Does the right state depict the Citrine and RLuc fluorophores in close proximity?",
+    "Does the right state feature a large curved arrow indicating high energy transfer?",
+    "Is the diagram free of logical contradictions, such as the 'greater BRET' state showing the fluorophores far apart or the cAMP molecule bound?",
+    "Is there a bidirectional black arrow connecting the two sensor states?",
+    "Is a red cAMP molecule visually bound to the sensor in the open state?",
+    "Is the red cAMP molecule absent from the sensor in the closed state?",
+    "Is the Citrine fluorophore depicted as a mustard yellow sphere?",
+    "Is the RLuc fluorophore depicted as a light blue sphere with wavy lines?",
+    "Are the structural domains of the sensor depicted as gray?",
+    "Is the process flow restricted to the two requested states without hallucinated intermediate steps or orphaned directional arrows?"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_277",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for single-cell RNA sequencing of malignant cells from progressing Vκ*MYC mice. At the top, a horizontal color gradient bar transitions from light blue (Early-MM) to dark red (Active-MM), explicitly labeled as 'Disease progression monitoring', visually indicating increasing disease severity across the cohort. Below this bar, the 'Vκ*MYC mice' group is displayed on the left with sample sizes explicitly labeled: 'Early-MM (n=5)', 'Intermediate-MM (n=3)', and 'Active-MM (n=7)'. Beneath this, the control group is shown as '+ Age-matched C57BL6/KalwRij controls (n=3)'. The lower panel depicts a three-step sample collection and processing workflow: starting at the bottom left, a beige femur with red marrow inside is labeled 'Dissect femur'; an arrow points right to a test tube containing blue liquid with suspended red cells, labeled 'Extract bone marrow'; another arrow leads to a light blue microfluidic chip with two cells inside chambers, labeled 'Single-cell RNA-seq (10x Genomics)'. This final device visually represents the single-cell RNA sequencing process, where individual cells are isolated and prepared for transcriptomic analysis.",
+  "checklist": [
+    "Is the text 'Disease progression monitoring' spelled correctly and associated with the color gradient bar?",
+    "Is the text 'Vκ*MYC mice' spelled correctly and positioned on the left side of the diagram?",
+    "Is the text 'Early-MM (n=5)' spelled correctly and associated with the Vκ*MYC mice group?",
+    "Is the text 'Intermediate-MM (n=3)' spelled correctly and associated with the Vκ*MYC mice group?",
+    "Is the text 'Active-MM (n=7)' spelled correctly and associated with the Vκ*MYC mice group?",
+    "Is the text '+ Age-matched C57BL6/KalwRij controls (n=3)' spelled correctly and positioned below the Vκ*MYC mice group?",
+    "Is the text 'Dissect femur' spelled correctly and associated with the beige femur?",
+    "Is the text 'Extract bone marrow' spelled correctly and associated with the test tube?",
+    "Is the text 'Single-cell RNA-seq (10x Genomics)' spelled correctly and associated with the microfluidic chip?",
+    "Is the horizontal color gradient bar visually depicted transitioning from light blue to dark red?",
+    "Is the femur depicted as a beige bone containing red marrow inside?",
+    "Does the test tube visually contain blue liquid with suspended red cells?",
+    "Is the microfluidic chip depicted as light blue with two cells visible inside chambers?",
+    "Are the femur, test tube, and microfluidic chip depicted as distinct, separate objects without being fused together?",
+    "Is there a directional arrow pointing from the femur to the test tube?",
+    "Is there a directional arrow pointing from the test tube to the microfluidic chip?",
+    "Does the workflow diagram depict only the three requested steps (femur, extraction, sequencing) without any hallucinated 'ghost' steps or arrows pointing to empty space?"
+  ]
+}

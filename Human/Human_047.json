@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_047",
+  "category": "Human",
+  "prompt": "Two joyful children, accompanied by a playful puppy, explore a vibrant forest trail filled with blooming yellow flowers and towering trees, embodying the spirit of adventure and friendship.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two children explore a forest trail with a puppy.",
+    "Does the image satisfy the following visual requirement? Yellow flowers bloom beside the trail.",
+    "Does the image satisfy the following visual requirement? Tall trees surround the trail.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The children look joyful and the puppy playful, conveying friendship and adventure."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_183",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts a 2D lattice Hamiltonian as a regular grid of grey circles connected by thin grey lines, representing the underlying quantum system. At the center of this lattice, two red spheres labeled 'A^a' and 'A^a*' are positioned side-by-side, symbolizing the Hermitian jump operator and its adjoint as local perturbations. Surrounding these central operators is a dashed diamond-shaped boundary, explicitly labeled with 'ℋ^a' inside it, which represents the parent Hamiltonian acting on a doubled system implied by purification. This diamond region visually encloses the quasi-local term ℒ^a, whose spatial influence is bounded by a radius explicitly marked as '~β' on the right via a vertical scale bar. The equation 'ℋ^a |√ρ_β⟩ = 0' is rendered at the top of the image, symbolically linking the purified Gibbs state to the zero-eigenstate condition of ℋ^a. The entire structure implicitly visualizes quantum detailed balance through the construction of ℋ^a from A^a and A^a*, while the dashed boundary and '~β' label illustrate the exponential decay of influence governed by Lieb–Robinson bounds.",
+  "checklist": [
+    "Is the label 'A^a' spelled correctly and associated with one of the central red spheres?",
+    "Is the label 'A^a*' spelled correctly and associated with the other central red sphere?",
+    "Is the label 'ℋ^a' spelled correctly and positioned inside the dashed diamond-shaped boundary?",
+    "Is the label '~β' spelled correctly and positioned near a vertical scale bar on the right?",
+    "Is the equation 'ℋ^a |√ρ_β⟩ = 0' spelled correctly and positioned at the top of the image?",
+    "Does the background depict a regular 2D grid composed of grey circles connected by thin grey lines?",
+    "Are there exactly two red spheres positioned side-by-side at the center of the lattice?",
+    "Is there a dashed diamond-shaped boundary surrounding the central region?",
+    "Are the central red spheres clearly separated from each other and distinct from the background grid circles (not fused)?",
+    "Is there a vertical scale bar visually depicted on the right side of the diagram?",
+    "Does the dashed diamond boundary logically enclose the central spheres completely without intersecting them or floating unconnected to the central cluster?"
+  ]
+}

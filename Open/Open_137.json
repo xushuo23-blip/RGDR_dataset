@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_137",
+  "category": "Open",
+  "prompt": "Stacked Holly-Day Mint Brownies, featuring three layers of rich chocolate brownies topped with vibrant green mint frosting and dotted with festive red candy, rest elegantly on a white plate, surrounded by scattered red candies and additional brownies in the background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Three layers of chocolate brownies are stacked on a white plate.",
+    "Does the image satisfy the following visual requirement? Green mint frosting tops the brownies.",
+    "Does the image satisfy the following visual requirement? Red candies decorate the frosting.",
+    "Does the image satisfy the following visual requirement? More red candies are scattered nearby and additional brownies appear in the background."
+  ]
+}

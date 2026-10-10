@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_895",
+  "category": "Scientific & Text",
+  "prompt": "A hand holds a smartphone displaying the MirchiFun.com app interface, featuring a list of music lyrics apps with options like \"Mirchi Songs\" and others, alongside the text \"Best Music Lyrics App\" and a prompt to \"Subscribe Now.\"",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A hand holds a smartphone showing a MirchiFun.com interface.",
+    "Does the image satisfy the following visual requirement? A list of music-lyrics apps includes Mirchi Songs.",
+    "Does the image satisfy the following visual requirement? The interface displays Best Music Lyrics App and Subscribe Now."
+  ]
+}

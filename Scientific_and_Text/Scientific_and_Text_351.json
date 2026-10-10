@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_351",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the androgen-dependent mono-ADP-ribosylation of the androgen receptor (AR) and its subsequent capture via macrodomain recognition. The scene begins in a 'Cell Culture' phase, where an unmodified AR (depicted as a black circle labeled 'AR') is shown receiving inputs from '+R1881' and 'Endog. NAD+', with a downward arrow labeled 'Mono ART' indicating the enzymatic transfer of ADP-ribose. The resulting modified entity is visually represented as a black circle labeled 'AR' with a covalently attached 'ADP-ribose' moiety, explicitly labeled to denote cysteine-specific modification. This ADP-ribosylated AR then transitions into the 'Pull-down' phase, indicated by a downward arrow leading to its binding with a blue pie-chart-like structure labeled 'GST-Af1521 Macrodomain', which is further annotated with 'Af1521' and 'Macrodomain' text. The entire process is framed vertically by two large brackets: the upper bracket labeled 'Cell Culture' encompasses the modification step, and the lower bracket labeled 'Pull-down' encloses the capture step, emphasizing the experimental workflow. All key entities and transitions are explicitly labeled as described, ensuring visual fidelity to the biochemical logic of ligand-selective ADP-ribosylation and macrodomain-mediated isolation.",
+  "checklist": [
+    "Is the label 'Cell Culture' spelled correctly and positioned near the upper bracket?",
+    "Is the label 'AR' spelled correctly and associated with the black circle (unmodified)?",
+    "Is the text '+R1881' spelled correctly and positioned near the input area?",
+    "Is the text 'Endog. NAD+' spelled correctly and positioned near the input area?",
+    "Is the label 'Mono ART' spelled correctly and positioned near the downward arrow indicating transfer?",
+    "Is the label 'ADP-ribose' spelled correctly and associated with the moiety attached to the AR?",
+    "Is the label 'Pull-down' spelled correctly and positioned near the lower bracket?",
+    "Is the label 'GST-Af1521 Macrodomain' spelled correctly and associated with the blue pie-chart-like structure?",
+    "Is the annotation 'Af1521' spelled correctly?",
+    "Is the annotation 'Macrodomain' spelled correctly?",
+    "Is the ADP-ribose moiety visually depicted as physically attached to the black circle representing the modified AR?",
+    "Does the diagram show the inputs (+R1881 and Endog. NAD+) visually associated with the modification step (the arrow)?",
+    "Is the diagram free of logical errors, such as the GST-Af1521 Macrodomain binding to the unmodified AR (black circle without ADP-ribose)?",
+    "Is the unmodified AR visually represented as a black circle?",
+    "Is the GST-Af1521 Macrodomain visually represented as a blue pie-chart-like structure?",
+    "Are the 'Cell Culture' and 'Pull-down' phases visually distinguished by vertical brackets framing the respective steps?",
+    "Does the overall process flow vertically downwards from the initial cell culture phase to the final pull-down capture?",
+    "Is the workflow free of hallucinated loops or upward-pointing arrows that would contradict the sequential progression?"
+  ]
+}

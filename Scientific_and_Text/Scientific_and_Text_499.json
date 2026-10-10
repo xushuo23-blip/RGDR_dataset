@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_499",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram style visualization of band diagrams for CQD solar cells under different fabrication conditions, explicitly labeled as 'Spin-coated' in panel (d) and 'Humid air' in panel (e). The band diagram displays a color gradient from blue (E_fn side) to red (E_fp side), with quasi-Fermi levels labeled 'E_fn' and 'E_fp'. Electrons and holes are shown as blue and red spheres, respectively. Panel (d) illustrates Charge carrier transport via blue arrows and Poor charge collection via a dashed red arrow and dotted oval. Panel (e) includes an Inter-band trap state (black bar) between E_fn and E_fp, showing Trap-assisted recombination (electron capture followed by recombination with a hole and sunburst) and Interfacial recombination (red wavy arrow at interface with sunburst). Labels 'Poor charge collection', 'Inter-band trap state', and 'Interfacial recombination' are rendered adjacent to their features.",
+  "checklist": [
+    "Is the label 'Spin-coated' spelled correctly and associated with panel (d)?",
+    "Is the label 'Humid air' spelled correctly and associated with panel (e)?",
+    "Is the label 'E_fn' spelled correctly and positioned near the blue side or electron quasi-Fermi level?",
+    "Is the label 'E_fp' spelled correctly and positioned near the red side or hole quasi-Fermi level?",
+    "Is the label 'Poor charge collection' spelled correctly and positioned near the dashed red arrow or dotted oval?",
+    "Is the label 'Inter-band trap state' spelled correctly and positioned near the black bar feature?",
+    "Is the label 'Interfacial recombination' spelled correctly and positioned near the red wavy arrow feature?",
+    "Is the 'Inter-band trap state' visualized as a black bar located between the E_fn and E_fp levels in panel (e)?",
+    "Is 'Interfacial recombination' depicted by a red wavy arrow accompanied by a sunburst symbol at the interface in panel (e)?",
+    "Is 'Poor charge collection' illustrated by a dashed red arrow and a dotted oval in panel (d)?",
+    "Are the diagrams free of logical contradictions, such as the 'Inter-band trap state' (black bar) appearing in the 'Spin-coated' panel (d) where it is not defined?",
+    "Are electrons visually represented as blue spheres?",
+    "Are holes visually represented as red spheres?",
+    "Does the band diagram display a color gradient transitioning from blue on the E_fn side to red on the E_fp side?",
+    "Are the electron (blue) and hole (red) spheres distinct and clearly separated, ensuring they are not fused into undefined shapes?",
+    "Is charge carrier transport indicated by blue arrows in panel (d)?",
+    "Is trap-assisted recombination shown in panel (e) as electron capture followed by recombination with a hole and a sunburst symbol?",
+    "Do all directional indicators (arrows) for transport and recombination have valid start and end points, avoiding orphaned loops or unconnected paths?"
+  ]
+}

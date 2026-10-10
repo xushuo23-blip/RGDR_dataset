@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_414",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the synergistic phototaxis mechanism of AIE/Au nanomotors. The central entity is an [AIE polymersome] with a bilayer structure, asymmetrically coated on its bottom half with a [Hemispherical Au nanoshell], forming a [Janus nanoparticle]. To the left, the [TPEDC moiety] is covalently linked to the polymer backbone [PEG44-P(AIE)14]. Two excitation wavelengths are shown: [λ_ex (AIE) = 405 nm] and [λ_NIR = 760 nm], representing [Two-photon absorption]. A purple arrow labeled 'Energy Transduction' indicates [Energy transduction] from the AIE layer to the Au shell, linking [λ_em (AIE) = 500-800 nm] to [Plasmonic heating], which drives [Phototactic propulsion] via [Thermophoresis]. The process constitutes a multi-step [Energy transduction cascade] initiated by [Two-photon activation].",
+  "checklist": [
+    "Is the label 'Energy Transduction' spelled correctly and positioned near the purple arrow?",
+    "Is the text 'λ_ex (AIE) = 405 nm' spelled correctly and positioned near the corresponding excitation wave?",
+    "Is the text 'λ_NIR = 760 nm' spelled correctly and positioned near the corresponding excitation wave?",
+    "Is the text 'λ_em (AIE) = 500-800 nm' spelled correctly and positioned associated with the AIE emission or link?",
+    "Is the text 'PEG44-P(AIE)14' spelled correctly and positioned near the polymer backbone representation?",
+    "Is the central AIE polymersome visually depicted with a bilayer structure?",
+    "Is the Hemispherical Au nanoshell depicted as a coating specifically on the bottom half of the polymersome?",
+    "Is the TPEDC moiety depicted as a chemical structure or distinct unit covalently linked to the left of the polymer backbone?",
+    "Are the AIE core and Au shell depicted as distinct but attached components, without being fused into a homogenous blob or showing the shell floating detached?",
+    "Are there two distinct visual indicators (such as waves or beams) representing the two excitation wavelengths (405 nm and 760 nm)?",
+    "Is there a purple arrow visually connecting the AIE layer to the Au shell to represent energy transduction?",
+    "Does the diagram maintain logical causality by ensuring excitation waves are directed towards the particle, rather than originating from it (violating absorption logic)?",
+    "Does the diagram visually depict a sequential flow from excitation waves, through the transduction arrow, to the final effect (heating/propulsion)?",
+    "Is there a visual indication of propulsion or motion (e.g., motion lines or directional indicators) resulting from the particle's activation?",
+    "Is the flow of the diagram free from orphaned loops or 'ghost' steps that do not correspond to the described excitation-transduction-propulsion sequence?"
+  ]
+}

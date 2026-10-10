@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_176",
+  "category": "Open",
+  "prompt": "A male Raggiana Bird-of-Paradise performing its elaborate courtship dance, displaying its brilliant red and orange plumes in the forests of New Guinea.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A male Raggiana bird-of-paradise is posed in a courtship display.",
+    "Does the image satisfy the following visual requirement? It displays red and orange plumes.",
+    "Does the image satisfy the following visual requirement? The setting is a New Guinea forest."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_244",
+  "category": "Open",
+  "prompt": "A serene forest forms an ethereal botanical Möbius strip, where trees seamlessly loop and intertwine, defying gravity and creating a mystical pathway into the heart of nature.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Trees form an interwoven, looping botanical Möbius strip.",
+    "Does the image satisfy the following visual requirement? The formation creates a gravity-defying forest pathway.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The forest feels serene and mystical."
+  ]
+}

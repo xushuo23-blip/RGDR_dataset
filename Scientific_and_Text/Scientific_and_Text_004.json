@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_004",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the conditional ph-KD system. The diagram begins with the 'ey flippase' construct, depicted as a pink rectangular box labeled 'ey flippase', which drives tissue-specific expression of FLP recombinase (a pink diamond labeled 'FLP') in the eye imaginal disc. FLP catalyzes recombination between two FRT sites flanking a red 'STOP' cassette, which is embedded within an actin promoter ('act') sequence shown as orange segments. Upon excision of the STOP cassette, the actin promoter directly drives expression of Gal4, represented as a blue rectangle labeled 'Gal4'. This activated Gal4 then binds to UAS promoters to drive transcription of target genes such as ph-RNAi. The system's temperature sensitivity is mediated by Gal80ts, shown as a purple oval labeled 'Gal80ts', encoded by the 'tubGal80ts' construct (a purple rectangular box). At 18°C (permissive temperature), Gal80ts physically interacts with Gal4 (indicated by a solid arrow or overlap), inhibiting its transcriptional activity. At 29°C (restrictive temperature), Gal80ts is inactivated (dashed line or absence of inhibition), allowing Gal4 to activate downstream gene expression. This reversible mechanism enables transient depletion: shifting flies from 29°C back to 18°C restores Gal80ts repression, turning off Gal4 and halting ph-RNAi expression. All key components — 'ey flippase', 'FLP', 'FRT', 'STOP', 'act', 'Gal4', 'tubGal80ts', and 'Gal80ts' — are explicitly labeled as shown in the diagram, with arrows indicating the direction of genetic recombination, transcriptional activation, and temperature-dependent regulatory interactions.",
+  "checklist": [
+    "Is the label 'ey flippase' spelled correctly and associated with a pink rectangular box?",
+    "Is the label 'FLP' spelled correctly and associated with a pink diamond?",
+    "Is the label 'FRT' spelled correctly and positioned near the STOP cassette?",
+    "Is the label 'STOP' spelled correctly and associated with a red cassette?",
+    "Is the label 'act' spelled correctly and associated with orange segments?",
+    "Is the label 'Gal4' spelled correctly and associated with a blue rectangle?",
+    "Is the label 'tubGal80ts' spelled correctly and associated with a purple rectangular box?",
+    "Is the label 'Gal80ts' spelled correctly and associated with a purple oval?",
+    "Does the diagram visually distinguish between the 18°C (permissive) and 29°C (restrictive) states regarding Gal80ts activity?",
+    "Is the diagram free of logical contradictions, such as Gal80ts inhibiting Gal4 at the restrictive temperature (29°C)?",
+    "Is the 'ey flippase' construct depicted as a pink rectangular box?",
+    "Is the FLP recombinase depicted as a pink diamond?",
+    "Is the STOP cassette depicted as a red component flanked by FRT sites?",
+    "Are the 'act' promoter sequences depicted as orange segments?",
+    "Is the Gal4 protein depicted as a blue rectangle?",
+    "Is the Gal80ts protein depicted as a purple oval?",
+    "Are the distinct genetic components (like FLP and Gal4) clearly separated without structurally impossible fusions?",
+    "Is there a directional indicator (arrow) showing 'ey flippase' driving the expression of FLP?",
+    "Is there a visual representation of FLP catalyzing the recombination or excision of the STOP cassette?",
+    "Does the diagram show the actin promoter ('act') driving Gal4 expression after the STOP cassette is excised?",
+    "Is the physical interaction or inhibition of Gal4 by Gal80ts visually indicated (e.g., by an arrow or overlap)?",
+    "Is the flow of genetic regulation depicted linearly without hallucinated loops where downstream proteins (like Gal4) retroactively activate their own upstream drivers?"
+  ]
+}

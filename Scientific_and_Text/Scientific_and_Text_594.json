@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_594",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental strategy to record input from vH neurons onto PFC interneurons. Top panel shows viral injection strategy in Calb1-Cre mice with ChR2 expression in superficial (creON-ChR2) or deep (creOFF-ChR2) vH neurons and Dlx mRuby labeling in PFC interneurons; bottom panel depicts synaptic connectivity from ChR2-expressing axons to Dlx+ interneurons, demonstrating how distinct vH populations engage different components of the PFC inhibitory network and reflect the inhibition–excitation balance through differential targeting of FS+ and FS- interneurons.",
+  "checklist": [
+    "Is the text 'creON-ChR2' spelled correctly and positioned near the superficial vH neurons?",
+    "Is the text 'creOFF-ChR2' spelled correctly and positioned near the deep vH neurons?",
+    "Is the text 'Calb1-Cre' spelled correctly?",
+    "Is the text 'Dlx mRuby' spelled correctly and associated with the PFC interneurons?",
+    "Is the text 'FS+' spelled correctly?",
+    "Is the text 'FS-' spelled correctly?",
+    "Is the text 'vH' spelled correctly?",
+    "Is the text 'PFC' spelled correctly?",
+    "Is the diagram vertically organized into two distinct panels (top and bottom) as requested?",
+    "Does the top panel visually depict vH neurons, potentially distinguished by a purple color or injection site graphic?",
+    "Are the PFC interneurons visually depicted, potentially using orange coloration to represent Dlx mRuby labeling?",
+    "Are ChR2-expressing axons shown as lines extending from the vH region to the PFC region?",
+    "Does the bottom panel visually illustrate synaptic connectivity targeting FS+ and/or FS- interneurons?",
+    "Are the vH and PFC regions depicted as spatially distinct entities without being fused into a single undefined structure?",
+    "Does the diagram avoid impossible connectivity states, such as axons originating from nowhere or terminating without a target?"
+  ]
+}

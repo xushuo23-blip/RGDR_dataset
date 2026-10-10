@@ -1,0 +1,12 @@
+{
+  "sample_id": "Scientific_and_Text_814",
+  "category": "Scientific & Text",
+  "prompt": "Vibrant and picturesque, the streets of Galway City come alive with a dazzling array of colorful buildings painted in bold hues of red, green, blue, yellow, and purple, each structure standing out against the clear blue sky. The narrow road, flanked by these cheerful facades, is lined with neatly placed potted plants that add a touch of greenery to the lively scene. Hanging from the buildings are various eye-catching signs, including \"Twice as Nice,\" \"Wooden Heart,\" \"Mushuck,\" \"Claddagh KMS Museum,\" and \"Woodend Mixed Hostel,\" each contributing to the charm and character of the area. Pedestrians can be seen strolling leisurely along the street, their figures small but adding a sense of scale and activity to the vibrant setting. The composition draws the viewer's gaze down the street, where the colors and signs create a harmonious blend of culture and creativity, perfectly capturing the essence of Galway's inviting and welcoming atmosphere. This photorealistic depiction, rich in detail and color, evokes a sense of warmth and joy, making it a quintessential representation of the city's unique charm.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A photorealistic narrow city street is lined with buildings painted red, green, blue, yellow, and purple beneath a clear blue sky.",
+    "Does the image satisfy the following visual requirement? Potted plants line the road.",
+    "Does the image satisfy the following visual requirement? Hanging signs display Twice as Nice, Wooden Heart, Mushuck, Claddagh KMS Museum, and Woodend Mixed Hostel.",
+    "Does the image satisfy the following visual requirement? Small pedestrian figures walk along the street.",
+    "Does the image satisfy the following visual requirement? The composition leads the eye down the colorful street with a warm welcoming atmosphere."
+  ]
+}

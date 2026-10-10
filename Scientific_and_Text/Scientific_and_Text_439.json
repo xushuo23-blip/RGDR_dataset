@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_439",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the RABBITT sideband principle. Two parallel blue upward arrows labeled 'HH2m+1' and 'HH2m-1' from initial state Ei represent absorption of neighboring high-harmonic XUV photons, followed by orange double-headed arrows labeled 'IR' connecting to a common final state SB2m, depicting quantum interference in a two-photon transition. The vertical axis labeled 'Ekin' shows a photoelectron spectrum with grey triangular high-harmonic peaks at HH2m±1 and an orange shaded sideband midway between them, illustrating energy conservation. The structure forms a comb-like spectrum due to attosecond pulse train excitation, with the IR probe field enabling the two-photon excitation pathways that lead to interference oscillation in sideband intensity as a function of pump-probe delay.",
+  "checklist": [
+    "Is the label 'HH2m+1' spelled correctly and positioned near a blue upward arrow?",
+    "Is the label 'HH2m-1' spelled correctly and positioned near a blue upward arrow?",
+    "Is the label 'IR' spelled correctly and positioned near an orange double-headed arrow?",
+    "Is the label 'Ekin' spelled correctly and positioned near the vertical axis?",
+    "Is the orange sideband visually positioned midway between the two grey high-harmonic peaks to illustrate energy conservation?",
+    "Do the blue upward arrows and orange IR arrows visually converge to a common final state (SB2m) to depict quantum interference?",
+    "Are the energy levels arranged logically on the axis without the sideband appearing outside the range defined by the two neighboring harmonic peaks?",
+    "Are there two parallel upward arrows colored blue?",
+    "Are the high-harmonic peaks depicted as grey triangular shapes?",
+    "Is the sideband depicted as an orange shaded region?",
+    "Are the IR probe field indicators shown as orange double-headed arrows?",
+    "Are the grey high-harmonic peaks and the orange sideband distinct, separate visual elements rather than fused into a single shape?",
+    "Do the blue arrows point upward, indicating the direction of the initial excitation?",
+    "Do the orange IR arrows visually connect the high-harmonic paths to the central sideband?",
+    "Are all directional indicators (arrows) connected to specific states or axes, ensuring no 'orphaned' arrows are floating without valid start or end points?"
+  ]
+}

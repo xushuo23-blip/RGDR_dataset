@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_213",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the quantum pathways of chiral Raman scattering in monolayer ReS2, explicitly labeled as 'k1' and 'k2' at the bottom of two identical side-by-side energy band diagrams. Each diagram features a lower parabolic energy band shaded in blue (ground state) and an upper parabolic energy band shaded in red (excited state). At k1, two vertical black arrows represent the Raman scattering cycle: T1 points upward from the blue band to the red band, and T2 points downward from the red band to the blue band; both are accompanied by small circular arrows near their tops indicating phonon coupling events. Similarly, at k2, T3 (upward transition) and T4 (downward transition) mirror the structure at k1, also featuring phonon coupling indicators. The spatial separation of k1 and k2 along the horizontal axis visually encodes inter-k interference, implying that the total Raman amplitude arises from coherent summation of all four pathways (T1–T4), which is essential for generating the observed chiral response. All labels — 'k1', 'k2', 'T1', 'T2', 'T3', 'T4' — are rendered in black sans-serif font adjacent to their respective elements.",
+  "checklist": [
+    "Is the label 'k1' spelled correctly and positioned near the bottom of the left energy band diagram?",
+    "Is the label 'k2' spelled correctly and positioned near the bottom of the right energy band diagram?",
+    "Is the label 'T1' spelled correctly and positioned near the upward arrow in the left diagram?",
+    "Is the label 'T2' spelled correctly and positioned near the downward arrow in the left diagram?",
+    "Is the label 'T3' spelled correctly and positioned near the upward arrow in the right diagram?",
+    "Is the label 'T4' spelled correctly and positioned near the downward arrow in the right diagram?",
+    "Are there two distinct, side-by-side energy band diagrams visible in the image?",
+    "Does each diagram feature a lower parabolic energy band shaded in blue and an upper parabolic energy band shaded in red?",
+    "Are small circular arrows present near the tops of the vertical transition arrows to indicate phonon coupling?",
+    "Are the k1 and k2 diagrams spatially separated along the horizontal axis without fusing into a single structure?",
+    "Do the vertical arrows corresponding to T1 and T3 point upward from the blue band to the red band?",
+    "Do the vertical arrows corresponding to T2 and T4 point downward from the red band to the blue band?",
+    "Do all vertical transition arrows clearly connect the lower and upper bands without floating in empty space or forming orphaned loops?"
+  ]
+}

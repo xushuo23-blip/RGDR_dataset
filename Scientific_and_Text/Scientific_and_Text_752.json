@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_752",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts CCL2-CCR2 chemotaxis and Tumour microenvironment activation: 'Resting microglia' transition to 'Activated microglia' labeled 'Activation', initiating secretion of 'CCL2' that forms a gradient guiding 'Monocyte' (labeled 'CCR2') across 'Endothelial cells' into the 'Tumour peri-vascular area'. This illustrates Monocyte recruitment, followed by Macrophage differentiation into 'BMDM' labeled 'Differentiation', and culminating in Tumour cell killing marked by 'Tumour killing' arrows targeting 'Tumour cells' with a red 'X'.",
+  "checklist": [
+    "Is the text 'Resting microglia' spelled correctly and positioned near the corresponding cells?",
+    "Is the text 'Activated microglia' spelled correctly and positioned near the corresponding cells?",
+    "Is the label 'Activation' spelled correctly and positioned near the transition between microglia states?",
+    "Is the text 'CCL2' spelled correctly and positioned near the secreted substance?",
+    "Is the text 'Monocyte' spelled correctly and positioned near the corresponding cell?",
+    "Is the label 'CCR2' spelled correctly and positioned near the Monocyte?",
+    "Is the text 'Endothelial cells' spelled correctly and positioned near the barrier structure?",
+    "Is the text 'Tumour peri-vascular area' spelled correctly and positioned near the specific region?",
+    "Is the text 'BMDM' spelled correctly and positioned near the differentiated cell?",
+    "Is the label 'Differentiation' spelled correctly and positioned near the transformation step?",
+    "Is the text 'Tumour killing' spelled correctly and positioned near the arrows targeting tumour cells?",
+    "Is the text 'Tumour cells' spelled correctly and positioned near the target cells?",
+    "Is the text 'X' spelled correctly and positioned near the Tumour cells?",
+    "Does the image visually depict a CCL2 concentration gradient originating from the Activated microglia?",
+    "Are 'Resting microglia' and 'Activated microglia' visually distinct to represent the state transition?",
+    "Is the CCL2 gradient physically consistent, ensuring concentration does not increase away from the source without a secondary cause?",
+    "Does the diagram visually show Monocytes crossing the Endothelial cell barrier?",
+    "Is the differentiation into BMDM visually depicted as a transformation step following recruitment?",
+    "Are there directional arrows explicitly pointing towards Tumour cells to represent the killing process?",
+    "Is the 'X' marker on the Tumour cells colored red?",
+    "Are the directional arrows logical, ensuring the flow proceeds from recruitment to killing without circular loops or backward steps?"
+  ]
+}

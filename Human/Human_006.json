@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_006",
+  "category": "Human",
+  "prompt": "In a serene yet charged moment beneath the dappled shade of ancient trees, Christ extends a hand of compassion to the rich young man, whose vulnerability is palpable in his exposed form and the weight of his red cloak--a poignant tableau of spiritual yearning, moral conflict, and the timeless struggle between earthly desires and divine purpose.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Christ extends a compassionate hand toward a rich young man.",
+    "Does the image satisfy the following visual requirement? The young man has an exposed form and a red cloak.",
+    "Does the image satisfy the following visual requirement? The figures are beneath ancient trees with dappled shade.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes vulnerability, spiritual yearning, and moral conflict."
+  ]
+}

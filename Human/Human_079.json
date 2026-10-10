@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_079",
+  "category": "Human",
+  "prompt": "A solemn, daguerreotype-style photograph of Abraham Lincoln in a quiet, book-lined study, reading the Emancipation Proclamation by the flickering light of a single oil lamp.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Abraham Lincoln reads the Emancipation Proclamation in a book-lined study.",
+    "Does the image satisfy the following visual requirement? A single oil lamp illuminates him.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has a solemn daguerreotype style."
+  ]
+}

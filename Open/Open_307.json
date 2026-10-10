@@ -1,0 +1,17 @@
+{
+  "sample_id": "Open_307",
+  "category": "Open",
+  "prompt": "Product shot of glossy, dark-roasted coffee beans as they are frozen in time, cascading from above into and around a vibrant yellow rectangular container. The modern container, distinguished by its white rim and dark blue lid, stands centrally, nestled in a substantial mound of matching coffee beans that create a textured base. In the immediate foreground, a liquid surface with soft, gentle ripples creates a clear, golden reflection of the container and the pile of beans, adding depth and a sense of luxury to the composition. The entire scene is illuminated by dramatic, focused lighting against a smooth, warm background that transitions in a gradient from golden-yellow at the bottom to a rich, dark brown at the top, highlighting the motion of the falling beans and creating a warm, inviting, and high-end atmosphere.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Glossy dark-roasted coffee beans are shown falling from above.",
+    "Does the image satisfy the following visual requirement? The falling beans cascade into and around a yellow rectangular container.",
+    "Does the image satisfy the following visual requirement? The container has a white rim and a dark blue lid.",
+    "Does the image satisfy the following visual requirement? The container is centrally positioned.",
+    "Does the image satisfy the following visual requirement? The container is nestled in a mound of matching coffee beans.",
+    "Does the image satisfy the following visual requirement? A liquid surface with gentle ripples occupies the immediate foreground.",
+    "Does the image satisfy the following visual requirement? The liquid surface shows a golden reflection of the container and the pile of beans.",
+    "Does the image satisfy the following visual requirement? Dramatic focused lighting highlights the falling beans and the container.",
+    "Does the image satisfy the following visual requirement? The smooth background transitions from golden yellow at the bottom to rich dark brown at the top.",
+    "Does the image satisfy the following visual requirement? The image is composed as a polished product photograph with a warm atmosphere."
+  ]
+}

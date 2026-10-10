@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_290",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental timeline and setup for optogenetic behavioral testing in mice. The scene is divided into two sequential panels connected by a rightward arrow labeled 'i.p. saline or fentanyl'. The left panel, explicitly labeled as 'Pre-session (20 min)', depicts a brown mouse positioned in the lower-left corner of a transparent wireframe cubic operant chamber with diagonally striped flooring. A thin yellow optical fiber extends from the top center of the chamber down to the mouse’s head, terminating in a bright yellow curved line labeled 'Laser 5 s', indicating delivery of a 5-second laser pulse. Two black rectangular levers are mounted on the left wall of the chamber. The right panel, explicitly labeled as 'Session (60 min)', mirrors the identical chamber structure and mouse position, with the same 'Laser 5 s' stimulation protocol active. The arrow between panels visually enforces the causal sequence: baseline behavior under optogenetic control during pre-session, followed by intraperitoneal injection (saline or fentanyl), then continued behavior monitoring during session under unchanged optogenetic conditions.",
+  "checklist": [
+    "Is the text 'i.p. saline or fentanyl' spelled correctly and positioned on the rightward arrow connecting the two panels?",
+    "Is the text 'Pre-session (20 min)' spelled correctly and positioned as a label for the left panel?",
+    "Is the text 'Laser 5 s' spelled correctly and associated with the bright yellow curved line near the mouse's head?",
+    "Is the text 'Session (60 min)' spelled correctly and positioned as a label for the right panel?",
+    "Is a brown mouse depicted in the lower-left corner of the operant chamber?",
+    "Is the operant chamber depicted as a transparent wireframe cube?",
+    "Does the flooring of the chamber feature a diagonally striped pattern?",
+    "Are two black rectangular levers visible on the left wall of the chamber?",
+    "Does a thin yellow optical fiber extend from the top center of the chamber down to the mouse's head?",
+    "Is a bright yellow curved line visible near the mouse's head representing the laser pulse?",
+    "Are the mouse, levers, and wireframe walls depicted as distinct, separate objects without structural fusion or impossible overlaps?",
+    "Is there a rightward arrow visually connecting the left panel to the right panel?",
+    "Does the right panel visually mirror the left panel, maintaining the identical chamber structure and mouse position?",
+    "Does the diagram depict exactly two sequential panels without hallucinated 'ghost' steps or orphaned arrows pointing nowhere?"
+  ]
+}

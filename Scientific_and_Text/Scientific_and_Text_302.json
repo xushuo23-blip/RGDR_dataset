@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_302",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the onset of random X-chromosome inactivation (XCI) during female embryonic stem cell differentiation. The visual begins with two parental mouse strains: a green C57BL/6J (B6) mouse and an orange Cast/EiJ (Cast) mouse, explicitly labeled as 'C57BL6/J (B6)' and 'Cast/EiJ (Cast)', respectively, whose cross generates female embryonic stem cells (labeled 'Embryonic Stem Cells' with a female symbol). At Day 0, each cell contains two active X chromosomes — one green (B6 allele) and one orange (Cast allele), both depicted with wavy lines indicating transcriptional activity. A vertical timeline on the right, labeled 'Component 2' with axis ticks at 2, 0, -2, -4, -6, is explicitly marked with arrows pointing to 'Day 0', 'Day 1', 'Day 2', 'Day 3', and 'Day 4', representing the temporal progression of differentiation. By Day 2, Xist RNA (black wavy lines) appears on one randomly chosen X chromosome — either the green B6 or orange Cast — initiating silencing. By Day 4, the selected X chromosome is condensed into a dark, compact structure (inactive), while the other remains active and wavy-lined, visually demonstrating monoallelic expression. The entire process is framed by a central gray arrow labeled 'X-Chromosome Inactivation', emphasizing the biological law of dosage compensation. Two parallel differentiation paths are shown, each culminating in a cell where only one X chromosome (either green or orange) remains active, illustrating the stochastic, random choice underlying XCI.",
+  "checklist": [
+    "Is the label 'C57BL6/J (B6)' spelled correctly and positioned near the green mouse?",
+    "Is the label 'Cast/EiJ (Cast)' spelled correctly and positioned near the orange mouse?",
+    "Is the label 'Embryonic Stem Cells' spelled correctly and associated with the female symbol?",
+    "Is the label 'Component 2' spelled correctly and positioned on the vertical timeline axis?",
+    "Is the label 'Day 0' spelled correctly and positioned at the start of the timeline?",
+    "Is the label 'Day 1' spelled correctly and positioned on the timeline?",
+    "Is the label 'Day 2' spelled correctly and positioned on the timeline?",
+    "Is the label 'Day 3' spelled correctly and positioned on the timeline?",
+    "Is the label 'Day 4' spelled correctly and positioned at the end of the timeline?",
+    "Is the label 'X-Chromosome Inactivation' spelled correctly and positioned on the central gray arrow?",
+    "Do the two parallel differentiation paths depict distinct outcomes, with one path showing the green X being silenced and the other showing the orange X being silenced?",
+    "At Day 4, does each cell visually demonstrate monoallelic expression by containing exactly one active X chromosome (wavy lines) and one inactive X chromosome (condensed)?",
+    "Are the cells at Day 4 free of impossible states, such as containing two active X chromosomes or zero active X chromosomes, which would violate dosage compensation rules?",
+    "Is the vertical timeline visually marked with specific axis ticks at 2, 0, -2, -4, and -6?",
+    "At Day 2, are black wavy lines representing Xist RNA visible on exactly one of the X chromosomes?",
+    "Does the diagram visually depict the transformation of the selected X chromosome into a dark, compact structure by Day 4?",
+    "Are the parental mice visually distinguished by their specific colors, with one being green and the other orange?",
+    "Is the differentiation flow depicted linearly from Day 0 to Day 4 without hallucinated 'ghost' steps or orphaned loops outside the specified timeline?"
+  ]
+}

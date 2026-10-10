@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_083",
+  "category": "Open",
+  "prompt": "Gustave Mascart's oil painting depicts a solitary chestnut horse with a golden saddle blanket standing gracefully on a sunlit hillside, its shadow cast beneath, under a vast sky dotted with soft, golden clouds.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary chestnut horse stands on a sunlit hillside.",
+    "Does the image satisfy the following visual requirement? A golden saddle blanket rests on the horse.",
+    "Does the image satisfy the following visual requirement? The horse casts a shadow beneath it.",
+    "Does the image satisfy the following visual requirement? Soft golden clouds fill a vast sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has the requested Gustave Mascart oil-painting style."
+  ]
+}

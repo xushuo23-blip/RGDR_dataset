@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_659",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, two parallel vertical scenarios labeled 'e' and 'f' depict the simulation of Cohesin stepwise translocation along DNA and CTCF encounter simulation. DNA is shown as a red wavy line; Cohesin as black curved arrows moving unidirectionally from top to bottom; CTCF as a light blue circular region at the bottom. The '50 bp' label defines the spatial threshold for encounter. In scenario 'e' ('Miss'), the final Cohesin arrow stops before the CTCF circle; in scenario 'f' ('Encounter'), it terminates within the circle. Labels 'Miss' and 'Encounter' are rendered below their respective panels.",
+  "checklist": [
+    "Is the label 'e' spelled correctly and associated with one of the vertical scenarios?",
+    "Is the label 'f' spelled correctly and associated with the other vertical scenario?",
+    "Is the label '50 bp' spelled correctly and associated with the spatial threshold area?",
+    "Is the label 'Miss' spelled correctly and positioned below the scenario labeled 'e'?",
+    "Is the label 'Encounter' spelled correctly and positioned below the scenario labeled 'f'?",
+    "Is the DNA depicted as a red wavy line?",
+    "Is Cohesin represented by black curved arrows?",
+    "Is CTCF shown as a light blue circular region positioned at the bottom?",
+    "Are the DNA, Cohesin arrows, and CTCF regions clearly separated without structural fusion or overlap that defies the schematic logic?",
+    "Do the Cohesin arrows indicate unidirectional movement from top to bottom?",
+    "In the scenario labeled 'e' (Miss), does the final Cohesin arrow visually stop before reaching the CTCF circle?",
+    "In the scenario labeled 'f' (Encounter), does the final Cohesin arrow visually terminate within the CTCF circle?",
+    "Is the diagram free of hallucinated arrows or flow steps that deviate from the requested top-to-bottom path?"
+  ]
+}

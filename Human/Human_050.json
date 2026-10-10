@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_050",
+  "category": "Human",
+  "prompt": "Cute chibi character dressed in a vibrant red kimono adorned with golden floral patterns stands gracefully against a warm, circular backdrop, holding a long bamboo stick with a delicate orange flower, symbolizing the festive spirit of Shichi-Go-San.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A chibi character wears a red kimono with gold floral patterns.",
+    "Does the image satisfy the following visual requirement? The character holds a long bamboo stick with a delicate orange flower.",
+    "Does the image satisfy the following visual requirement? A warm-colored circular backdrop frames the character.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image conveys a festive Shichi-Go-San atmosphere."
+  ]
+}

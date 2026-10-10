@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_918",
+  "category": "Scientific & Text",
+  "prompt": "A gray safe box labeled \"NATIONAL\" features a combination lock with the text \"TESTPEDUST OFFERION\" above it, secured with robust hinges and a key mechanism.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A gray safe is labeled NATIONAL.",
+    "Does the image satisfy the following visual requirement? A combination lock has TESTPEDUST OFFERION above it.",
+    "Does the image satisfy the following visual requirement? Robust hinges and a key mechanism are visible."
+  ]
+}

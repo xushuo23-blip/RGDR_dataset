@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_095",
+  "category": "Open",
+  "prompt": "Elegant bamboo box handbag featuring a traditional tan tattoo print design, adorned with intricate floral patterns and a wooden handle, showcasing a blend of cultural artistry and functional craftsmanship.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A bamboo box handbag has a tan tattoo-print design.",
+    "Does the image satisfy the following visual requirement? Intricate floral patterns decorate the bag.",
+    "Does the image satisfy the following visual requirement? The bag has a wooden handle."
+  ]
+}

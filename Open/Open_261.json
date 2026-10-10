@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_261",
+  "category": "Open",
+  "prompt": "A serene forest pathway dissolves into a tranquil river of liquid mirrors, where the reflections shimmer not with the sky, but with the ethereal dreams of travelers who drift unknowingly through this surreal, dreamlike realm.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A forest path transforms into a river of liquid mirrors.",
+    "Does the image satisfy the following visual requirement? Travelers move through the scene.",
+    "Does the image satisfy the following visual requirement? The mirrors reflect dreamlike visions rather than the sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene feels serene and dreamlike."
+  ]
+}

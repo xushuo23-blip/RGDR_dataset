@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_158",
+  "category": "Human",
+  "prompt": "A regal portrait in the Baroque style, likely inspired by Martin van Meytens, depicts Maria Theresia, Queen of Hungary, adorned in opulent attire and jewelry, seated on an ornate chair against a dramatic backdrop of dark and red curtains, rendered with high-definition detail and classical elegance.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Maria Theresia sits on an ornate chair wearing opulent clothing and jewelry.",
+    "Does the image satisfy the following visual requirement? Dark and red curtains form the backdrop.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The detailed portrait uses a regal Baroque style recalling Martin van Meytens."
+  ]
+}

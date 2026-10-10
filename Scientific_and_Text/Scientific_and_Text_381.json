@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_381",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, depict the AIY 'stress' neuron as a beige, bulbous cell body with a gray membrane outline. At the top left, two black input arrows labeled 'environmental oxidants' and 'bacteria and/or metabolites' point toward the neuron's interior. Inside the neuron, a pink mitochondrion is shown near the top center, explicitly labeled as 'mtH2O2', with an arrow indicating H2O2 diffusion from it. Below this, a yellow oval labeled 'PKC-1' in its 'SH' (thiol) state is shown; a black curved arrow leads from the diffusing H2O2 to this PKC-1, transforming it into its 'SOH' (sulfenic acid) state, also depicted as a yellow oval labeled 'PKC-1'. To the right of this transformation, a cluster of dark-rimmed vesicles labeled 'DCV' contains multiple green square-shaped molecules labeled 'FLP-1'. A thick black curved arrow originates from the DCV cluster and points outward through the plasma membrane, illustrating exocytosis. Outside the neuron, numerous green squares labeled 'FLP-1' are shown dispersing into the extracellular space, representing secretion. The entire process visualizes a linear signaling cascade: external dietary or oxidative stress cues trigger mitochondrial H2O2 production, which sulfenylates PKC-1, leading to DCV exocytosis and FLP-1 release, thereby activating a systemic antioxidant response.",
+  "checklist": [
+    "Is the label 'environmental oxidants' spelled correctly and positioned at the top left near the input arrows?",
+    "Is the label 'bacteria and/or metabolites' spelled correctly and positioned at the top left near the input arrows?",
+    "Is the label 'mtH2O2' spelled correctly and positioned near the pink mitochondrion?",
+    "Is the label 'PKC-1' spelled correctly and associated with the yellow oval structures?",
+    "Is the label 'DCV' spelled correctly and associated with the cluster of dark-rimmed vesicles?",
+    "Is the label 'FLP-1' spelled correctly and associated with the green square-shaped molecules?",
+    "Is the AIY neuron depicted as a beige, bulbous cell body with a gray membrane outline?",
+    "Are there two black input arrows at the top left pointing toward the neuron's interior?",
+    "Is a pink mitochondrion shown near the top center with an arrow indicating diffusion originating from it?",
+    "Is the PKC-1 molecule visually represented as a yellow oval?",
+    "Is there a black curved arrow leading from the H2O2 diffusion path to the PKC-1 oval to represent the transformation?",
+    "Is the DCV cluster depicted as dark-rimmed vesicles containing green square-shaped molecules?",
+    "Is the exocytosis process illustrated by a thick black curved arrow pointing from the DCV cluster outward through the plasma membrane?",
+    "Are green square-shaped molecules shown dispersing into the extracellular space outside the neuron?",
+    "Does the diagram avoid impossible states, such as arrows originating from empty space or the mitochondrion lacking a connection to the signaling pathway?",
+    "Is the signaling flow strictly linear as described, ensuring no directional indicators form orphaned loops or point backwards against the cascade?"
+  ]
+}

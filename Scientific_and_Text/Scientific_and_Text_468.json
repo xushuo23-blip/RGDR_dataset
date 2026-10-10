@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_468",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean 2D scientific illustration style with distinct color-coded spheres and directional arrows. The central 'Core domain' contains densely packed [Gd3+ ion], showing [Energy migration] via curved arrows and [Energy recycling] through looping paths. The surrounding 'Shell domain' consists of uniformly distributed [Y3+ ion], illustrating [Optical inertness] with no energy transfer connections to [Gd3+ ion]. Scattered [Lattic defect] in the shell are shown with crossed-out arrows from [Gd3+ ion], indicating [Energy trapping] and [Energy transfer suppression]. Labels 'Core domain', 'Shell domain', 'Gd3+', 'Y3+', and 'Lattic defect' are rendered as text.",
+  "checklist": [
+    "Is the label 'Core domain' spelled correctly and positioned near the central region?",
+    "Is the label 'Shell domain' spelled correctly and positioned near the surrounding outer region?",
+    "Is the label 'Gd3+' spelled correctly and associated with the densely packed spheres in the center?",
+    "Is the label 'Y3+' spelled correctly and associated with the distributed spheres in the outer shell?",
+    "Is the label 'Lattic defect' spelled correctly and associated with the scattered defects in the shell?",
+    "Are the [Gd3+ ions] depicted as densely packed spheres within the central core region?",
+    "Are the [Y3+ ions] depicted as uniformly distributed spheres in the surrounding shell domain?",
+    "Are the [Gd3+ ions] and [Y3+ ions] rendered in distinct colors to visually differentiate the core from the shell?",
+    "Are the [Lattic defects] visually distinguishable from the ions (e.g., distinct shapes or symbols) and scattered within the shell domain?",
+    "Are the individual spheres representing ions clearly distinct, avoiding any structural impossibility where objects are fused into amorphous blobs?",
+    "Is [Energy migration] visualized via curved arrows connecting the spheres within the central core?",
+    "Is [Energy recycling] depicted through looping paths or arrows within the core domain?",
+    "Is [Energy trapping] shown by arrows extending from the core spheres toward the defects in the shell?",
+    "Do the arrows indicating [Energy trapping] include a visual marker of suppression, such as being crossed out?",
+    "Do all directional arrows clearly originate from and terminate at specific entities, ensuring no arrows are floating aimlessly without valid start or end points?",
+    "Does the diagram demonstrate [Optical inertness] by showing no direct energy transfer arrows connecting the core Gd3+ spheres to the surrounding Y3+ spheres (excluding defect traps)?",
+    "Is the visual logic consistent, ensuring that arrows marked as suppressed (crossed-out) do not simultaneously connect to a destination as if flow were occurring?"
+  ]
+}

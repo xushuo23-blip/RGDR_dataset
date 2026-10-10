@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_096",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the cooperative immune mechanism for remote inflammatory cell death of MHC-deficient and IFN-unresponsive melanoma. On the left, a green spherical CD4+ T cell with a darker green nucleus and two grey TCR-like surface structures is explicitly labeled as 'CD4+ T cell'. It releases small purple spheres labeled 'IFNγ', which are shown via arrows traveling toward both a central grey ovoid melanoma cell and an orange irregularly shaped Mono-mac effector cell on the right. The melanoma cell, labeled 'Melanoma cell' and 'HCmel12 Ciita-KO', features a black nucleus and a purple receptor structure on its surface; adjacent to it, 'MHC-II' is explicitly labeled with a red 'X' over it to indicate absence, and 'Jak1' is labeled beneath the receptor to denote genetic knockout causing IFN-unresponsiveness. The Mono-mac effector cell, labeled 'Mono-mac effector', contains a teal internal structure and releases small blue spheres labeled 'NO'. An arrow points from these 'NO' particles directly to the melanoma cell, indicating cytotoxic action. No direct contact exists between the CD4+ T cell and the melanoma cell, visually representing the process of remote inflammatory cell death mediated by cytokine signaling (IFNγ) activating myeloid cells to release iNOS-dependent nitric oxide.",
+  "checklist": [
+    "Is the label 'CD4+ T cell' spelled correctly and associated with the green spherical cell?",
+    "Is the label 'IFNγ' spelled correctly and associated with the small purple spheres?",
+    "Is the label 'Melanoma cell' spelled correctly and associated with the grey ovoid cell?",
+    "Is the label 'HCmel12 Ciita-KO' spelled correctly and associated with the melanoma cell?",
+    "Is the label 'MHC-II' spelled correctly and positioned near the red 'X'?",
+    "Is the label 'Jak1' spelled correctly and positioned beneath the purple receptor structure?",
+    "Is the label 'Mono-mac effector' spelled correctly and associated with the orange irregular cell?",
+    "Is the label 'NO' spelled correctly and associated with the small blue spheres?",
+    "Is the CD4+ T cell depicted as a green sphere with a darker green nucleus?",
+    "Does the CD4+ T cell feature two grey TCR-like structures extending from its surface?",
+    "Is the Melanoma cell shown as a grey ovoid with a black nucleus?",
+    "Does the Melanoma cell feature a purple receptor structure on its surface?",
+    "Is the Mono-mac effector depicted as an orange irregularly shaped cell with a teal internal structure?",
+    "Are the IFNγ particles visualized as small purple spheres?",
+    "Are the NO particles visualized as small blue spheres?",
+    "Are the CD4+ T cell, Melanoma cell, and Mono-mac effector clearly separated as distinct objects without being fused together?",
+    "Are there arrows indicating IFNγ particles traveling toward both the Melanoma cell and the Mono-mac effector cell?",
+    "Is there an arrow pointing from the NO particles directly to the Melanoma cell?",
+    "Do all directional arrows originate from a specific source (cell or particle) and point to a valid target without forming orphaned loops?",
+    "Is there a red 'X' visually depicted over the area associated with the MHC-II label to represent deficiency?",
+    "Is the diagram arranged such that there is no direct physical contact between the CD4+ T cell and the Melanoma cell, representing the remote mechanism?",
+    "Does the diagram avoid depicting any direct binding or synapse formation between the CD4+ T cell and the Melanoma cell (which would violate the remote inflammatory mechanism)?"
+  ]
+}

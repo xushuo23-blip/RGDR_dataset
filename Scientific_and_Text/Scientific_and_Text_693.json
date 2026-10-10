@@ -1,0 +1,16 @@
+{
+  "sample_id": "Scientific_and_Text_693",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the initial recognition step of PRC1 condensate targeting to chromatin. The scene depicts a segment of chromatin fiber with three nucleosomes, each bearing a Histone tail with Me mark. CBX2 is adjacent to one Me-marked histone tail, with a 'Read' arrow pointing from CBX2 to the Me label. A PRC1 condensate is attached to CBX2, indicating recruitment via the Read H3K27me3 mark process.",
+  "checklist": [
+    "Is the label 'Me' spelled correctly and positioned near the histone tails?",
+    "Is the text 'Read' spelled correctly and associated with the arrow connecting CBX2 and the Me mark?",
+    "Does the chromatin fiber segment visually depict exactly three nucleosomes?",
+    "Is a histone tail structure visible on each of the depicted nucleosomes?",
+    "Is the CBX2 entity positioned adjacent to exactly one of the histone tails?",
+    "Is the PRC1 condensate visually attached to the CBX2 entity?",
+    "Are the nucleosomes, CBX2, and PRC1 condensate depicted as distinct objects without being fused into a single amorphous structure?",
+    "Is there a directional arrow pointing specifically from the CBX2 entity to the Me mark?",
+    "Is the diagram free of hallucinated flow indicators (such as arrows pointing to empty space or unrelated components) other than the specified 'Read' arrow?"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_347",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the magneto-optical effect in monolayer WS2 under an out-of-plane exchange magnetic field. The visualization features two parabolic energy bands: the red K+ valley on the left and the blue K− valley on the right, both explicitly labeled as 'K+' and 'K−' at their respective tops. A central vertical arrow labeled 'B↑' represents the applied exchange magnetic field that breaks time-reversal symmetry, visually separating the two valleys vertically to demonstrate valley degeneracy lifting. The pumping photon energy Eph is shown as a green dashed horizontal line intersecting both valleys, with explicit labels 'Eph' positioned adjacent to each intersection. Valley-selective optical transitions are depicted by upward-pointing arrows: a red σ+ transition within the K+ valley and a blue σ− transition within the K− valley, both originating from the valence band and terminating at the conduction band under Eph excitation. The spectral splitting induced by B↑ is visualized as the vertical energy gap between the bottom of the red K+ band and the blue K− band, corresponding to the observed ~0.5 nm splitting at 78 K. Dashed diagonal arrows labeled 'K− → K+' and 'K+ → K−' indicate inter-valley scattering pathways. All key elements — including the text 'σ+', 'σ−', 'Eph', 'B↑', 'K+', and 'K−' — are rendered in bold, clear font for scientific clarity.",
+  "checklist": [
+    "Is the label 'K+' spelled correctly and positioned near the top of the left parabolic band?",
+    "Is the label 'K−' spelled correctly and positioned near the top of the right parabolic band?",
+    "Is the label 'B↑' spelled correctly and positioned near the central vertical arrow?",
+    "Is the label 'Eph' spelled correctly and positioned adjacent to the green dashed horizontal line?",
+    "Is the label 'σ+' spelled correctly and associated with the red transition arrow?",
+    "Is the label 'σ−' spelled correctly and associated with the blue transition arrow?",
+    "Is the label 'K− → K+' spelled correctly and associated with a diagonal scattering arrow?",
+    "Is the label 'K+ → K−' spelled correctly and associated with a diagonal scattering arrow?",
+    "Is there a central vertical arrow positioned between the two valleys representing the exchange magnetic field?",
+    "Are the two parabolic energy bands vertically separated, with the bottom of the red band at a different height than the bottom of the blue band?",
+    "Is the left parabolic band colored red and the right parabolic band colored blue?",
+    "Are the parabolic bands depicted as smooth, continuous curves without physically impossible breaks or jagged discontinuities?",
+    "Is there a green dashed horizontal line intersecting both parabolic valleys?",
+    "Are there upward-pointing arrows depicted within both the left and right valleys to represent optical transitions?",
+    "Is the transition arrow in the left valley colored red and the transition arrow in the right valley colored blue?",
+    "Are there dashed diagonal arrows connecting the two valleys to indicate inter-valley scattering?",
+    "Do the upward transition arrows clearly originate from the lower part of the band (valence) and point towards the upper part (conduction), without pointing downwards or floating unconnected?"
+  ]
+}

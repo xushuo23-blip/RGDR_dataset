@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_509",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the detailed structure of the artificial sweating skin platform, specifically highlighting the working mechanism of the modified Janus-type wicking layer. The visualization begins with a [Water reservoir] at the bottom, from which water enters laterally via a blue arrow labeled 'water' and is drawn upward through the [Wicking layer] by an internal yellow upward arrow explicitly labeled '[Capillary force]'. Positioned directly above the wicking layer are multiple red horizontal bars, explicitly labeled as '[Hydrophobic \"baffle\"]', forming a structured barrier that restricts water outlets and directs flow. At the top of the assembly sits a [Perforated heater]. A zoomed-in inset within a red dashed box further emphasizes the capillary-driven water transport: a blue upward arrow labeled 'water' enters the reservoir, followed by a yellow upward arrow labeled '[Capillary force]' indicating the driving mechanism within the wicking layer. All components are color-coded and clearly labeled in the legend to the right, including the text '[Perforated heater]', '[Wicking layer]', '[Hydrophobic \"baffle\"]', and '[Water reservoir]'.",
+  "checklist": [
+    "Is the label 'water' spelled correctly and positioned near the lateral blue arrow?",
+    "Is the label 'Capillary force' spelled correctly and positioned near the internal yellow upward arrow?",
+    "Is the label 'Hydrophobic \"baffle\"' spelled correctly and positioned near the red horizontal bars?",
+    "Is the label 'Perforated heater' spelled correctly and positioned near the top component?",
+    "Is the label 'water' inside the inset spelled correctly and positioned near the blue upward arrow?",
+    "Is the label 'Capillary force' inside the inset spelled correctly and positioned near the yellow upward arrow?",
+    "Is the text 'Perforated heater' spelled correctly in the legend?",
+    "Is the text 'Wicking layer' spelled correctly in the legend?",
+    "Is the text 'Hydrophobic \"baffle\"' spelled correctly in the legend?",
+    "Is the text 'Water reservoir' spelled correctly in the legend?",
+    "Is the capillary force visually represented by a yellow arrow pointing upward?",
+    "Are the hydrophobic baffles visually depicted as red horizontal bars?",
+    "Does the diagram avoid showing the yellow capillary force arrow pointing downward, ensuring consistency with the upward driving mechanism?",
+    "Is the Water reservoir positioned at the bottom of the structure?",
+    "Is there a blue arrow depicted entering the reservoir laterally (from the side)?",
+    "Is the Perforated heater located at the top of the assembly?",
+    "Is there a zoomed-in inset enclosed within a red dashed box?",
+    "Is the legend visually positioned to the right of the main diagram?",
+    "Are the Perforated heater and Water reservoir depicted as distinct, separate components rather than fused together?"
+  ]
+}

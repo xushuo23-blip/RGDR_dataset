@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_190",
+  "category": "Open",
+  "prompt": "An awe-inspiring view from behind Christ the Redeemer in Rio de Janeiro, looking down on the city as the sun sets over Sugarloaf Mountain.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Christ the Redeemer is viewed from behind.",
+    "Does the image satisfy the following visual requirement? The view looks down over Rio de Janeiro.",
+    "Does the image satisfy the following visual requirement? The sun sets over Sugarloaf Mountain."
+  ]
+}

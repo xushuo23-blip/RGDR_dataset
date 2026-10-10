@@ -1,0 +1,19 @@
+{
+  "sample_id": "Human_135",
+  "category": "Human",
+  "prompt": "In a large, well-lit warehouse, a man is operating a forklift. The man is wearing a neon yellow safety vest over a dark gray short-sleeved shirt, blue jeans, a brown baseball cap, and work boots. He is seated in the driver's seat of the forklift, looking to his right as he operates the controls with both hands. The forklift is a bright yellow Hyster 40 model, with black accents and wheels. The name \"HYSTER\" is written in black capital letters vertically on the mast. On the side of the forklift, there are logos for \"10 BARREL BREWING CO\" and \"PAPE MATERIAL HANDLING\". The back of the forklift has red and white diagonal safety stripes on the counterweight. The forklift is carrying a large, fully loaded pallet of canned beverages. The pallet is stacked high with black cardboard cases that have \"10 BARREL BREWING CO\" printed on them in white. The entire stack is shrink-wrapped with clear plastic for stability. The forks are raised, positioning the pallet over a metal roller conveyor system on the right side of the frame. The warehouse has a gray concrete floor with some yellow painted markings for guidance. In the background, there is a large stack of empty black pallets, white walls, and an exposed industrial ceiling with metal trusses, pipes, and lighting fixtures.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A man operates a forklift in a large well-lit warehouse.",
+    "Does the image satisfy the following visual requirement? He wears a neon-yellow safety vest over a dark-gray short-sleeved shirt, blue jeans, a brown baseball cap, and work boots.",
+    "Does the image satisfy the following visual requirement? Seated at the controls, he looks to his right with both hands operating the forklift.",
+    "Does the image satisfy the following visual requirement? The forklift is a yellow Hyster 40-style vehicle with black accents and wheels.",
+    "Does the image satisfy the following visual requirement? HYSTER appears in black capital letters vertically on the mast.",
+    "Does the image satisfy the following visual requirement? The forklift's side carries the logos 10 BARREL BREWING CO and PAPE MATERIAL HANDLING.",
+    "Does the image satisfy the following visual requirement? Its rear counterweight has red-and-white diagonal safety stripes.",
+    "Does the image satisfy the following visual requirement? A high pallet of black beverage cases is shrink-wrapped in clear plastic.",
+    "Does the image satisfy the following visual requirement? The cases display 10 BARREL BREWING CO in white.",
+    "Does the image satisfy the following visual requirement? Raised forks position the pallet over a metal roller conveyor on the right.",
+    "Does the image satisfy the following visual requirement? The warehouse has a gray concrete floor with yellow guide markings.",
+    "Does the image satisfy the following visual requirement? Empty black pallets, white walls, and an exposed industrial ceiling with metal trusses, pipes, and lights appear behind."
+  ]
+}

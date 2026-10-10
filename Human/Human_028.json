@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_028",
+  "category": "Human",
+  "prompt": "Under the ethereal glow of the aurora borealis, a solitary figure stands before an illuminated ice igloo, embodying a profound sense of wonder and introspection amidst the serene, otherworldly beauty of the Arctic night.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary figure stands before an illuminated ice igloo.",
+    "Does the image satisfy the following visual requirement? The aurora borealis appears in an Arctic night sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes wonder, introspection, and otherworldly serenity."
+  ]
+}

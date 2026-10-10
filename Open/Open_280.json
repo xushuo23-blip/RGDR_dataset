@@ -1,0 +1,14 @@
+{
+  "sample_id": "Open_280",
+  "category": "Open",
+  "prompt": "Cable cars gracefully ascend along taut wires, offering breathtaking panoramic views of a majestic alpine landscape dominated by towering snow-capped mountains and lush green valleys. The scene is framed by dense evergreen forests that stretch across rolling hills, their dark green hues contrasting beautifully with the vibrant blue sky dotted with fluffy white clouds. In the foreground, a grassy slope dotted with rocks leads up to the cable car system, where red gondolas hang suspended, each carrying passengers who seem to be enjoying the serene journey. The composition highlights the harmonious blend of nature and technology, with the cable cars gliding smoothly against the backdrop of rugged peaks and tranquil valleys, evoking a sense of adventure and awe at the natural beauty. The high-definition details and crisp rendering suggest a vibrant 3D-rendered style, capturing every nuance of the alpine environment, from the texture of the trees to the pristine snow atop the distant mountains. This image encapsulates the essence of a peaceful yet exhilarating journey through a picturesque mountainous region, inviting viewers to imagine themselves suspended between earth and sky, embracing the quiet promise of new horizons.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Red cable-car gondolas hang from taut wires over an alpine landscape.",
+    "Does the image satisfy the following visual requirement? Passengers are visible in the gondolas.",
+    "Does the image satisfy the following visual requirement? Tall snow-capped mountains and green valleys fill the background.",
+    "Does the image satisfy the following visual requirement? Dense evergreen forests cover rolling hills.",
+    "Does the image satisfy the following visual requirement? A grassy slope dotted with rocks occupies the foreground near the cable-car system.",
+    "Does the image satisfy the following visual requirement? The sky is vivid blue with fluffy white clouds.",
+    "Does the image satisfy the following visual requirement? The scene uses crisp, detailed 3D-rendered imagery."
+  ]
+}

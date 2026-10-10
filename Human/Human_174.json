@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_174",
+  "category": "Human",
+  "prompt": "A delicate line art portrait of a woman's face in profile, with her hair flowing into abstract floral patterns, created with fine, elegant lines.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A woman's face is shown in profile.",
+    "Does the image satisfy the following visual requirement? Her hair transforms into abstract floral patterns.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The portrait uses delicate, fine, elegant line art."
+  ]
+}

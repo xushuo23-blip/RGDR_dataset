@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_015",
+  "category": "Human",
+  "prompt": "Embraced by the gentle rhythm of the sea, a senior couple stands on the shore, their intertwined arms a testament to enduring love and shared dreams, as the cruise ship symbolizes the endless journey of life and the promise of new horizons.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A senior couple stands on the seashore with their arms intertwined.",
+    "Does the image satisfy the following visual requirement? A cruise ship appears in the scene.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes enduring love, shared dreams, and new horizons."
+  ]
+}

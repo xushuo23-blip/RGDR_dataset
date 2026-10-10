@@ -1,0 +1,14 @@
+{
+  "sample_id": "Scientific_and_Text_813",
+  "category": "Scientific & Text",
+  "prompt": "Wiring diagram for a ThermonTiic Crosyceuples thermostat, presented in a clean, minimalist vector-style format, illustrates the precise connections required when utilizing an ACC0436 \"Two-Wire\" kit to power the device. The diagram features a central circuit box with labeled terminals including Y, W, H, R, and T, alongside additional connections marked MP and CA at the top. Key components such as \"Mem Wivol\" are highlighted, with yellow wires connecting various terminals to ensure proper functionality. The layout is organized with clear lines and labels, emphasizing the importance of correct wiring for HVAC troubleshooting and setup. The bottom text explicitly recommends the use of the ACC0436 \"Two-Wire\" kit, providing a practical guide for technicians and installers working on thermostat installations. The overall style is technical and high-definition, designed to facilitate easy comprehension and accurate execution of the wiring process.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A clean minimalist vector wiring diagram depicts the requested ThermonTiic Crosyceuples thermostat setup.",
+    "Does the image satisfy the following visual requirement? A central circuit box has terminals labeled Y, W, H, R, and T.",
+    "Does the image satisfy the following visual requirement? Additional top connections are labeled MP and CA.",
+    "Does the image satisfy the following visual requirement? A component labeled Mem Wivol is highlighted.",
+    "Does the image satisfy the following visual requirement? Yellow wires connect terminals using clearly drawn lines.",
+    "Does the image satisfy the following visual requirement? Text at the bottom recommends the ACC0436 Two-Wire kit.",
+    "Does the image satisfy the following visual requirement? Labels and technical linework are clear and legible."
+  ]
+}

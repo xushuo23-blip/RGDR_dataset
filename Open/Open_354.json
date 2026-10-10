@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_354",
+  "category": "Open",
+  "prompt": "An explosive, chaotic canvas of vibrant reds, deep blues, and bright yellows, applied with thick, energetic, and gestural brushstrokes that convey a sense of raw, untamed power, in the style of abstract expressionism.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Vibrant red, deep blue, and bright yellow colors fill the canvas.",
+    "Does the image satisfy the following visual requirement? Thick gestural brushstrokes form a chaotic composition.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses Abstract Expressionism and conveys raw power."
+  ]
+}

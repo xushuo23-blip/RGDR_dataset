@@ -1,0 +1,13 @@
+{
+  "sample_id": "Open_306",
+  "category": "Open",
+  "prompt": "Rain-streaked window captures a classic, moody London scene on an overcast day. In the background, the iconic Elizabeth Tower, popularly known as Big Ben, stands tall against a grey sky. Its famous clock face and neo-Gothic architectural details are softly blurred. Adjacent to the tower, the larger Palace of Westminster, home to the Houses of Parliament, extends along the cityscape. The entire vista is transformed into an impressionistic, almost painterly tableau by the water on the glass pane in the foreground. Rivulets of rain trace vertical paths down the window, distorting the light and shapes of the city beyond. Below the historic landmarks, the wet, reflective asphalt of the street is busy with traffic. Several vibrant red double-decker buses, an unmistakable symbol of London, add a bold splash of color to the muted scene. Centrally positioned among the vehicles is a classic taxi, its yellow and black form also softened by the rainy filter. The overall atmosphere is one of quiet, melancholic observation, capturing a quintessential moment in the bustling, rain-swept capital.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A rainy window frames a moody overcast London view.",
+    "Does the image satisfy the following visual requirement? Big Ben's clock face and neo-Gothic tower details are softly blurred beyond the glass, beside the Palace of Westminster.",
+    "Does the image satisfy the following visual requirement? Vertical rain rivulets distort the city shapes and light.",
+    "Does the image satisfy the following visual requirement? A wet reflective street carries traffic including several red double-decker buses.",
+    "Does the image satisfy the following visual requirement? A yellow-and-black taxi is centrally positioned among the vehicles.",
+    "Does the image satisfy the following visual requirement? Gray light and rain-softened forms give the scene an impressionistic appearance."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_725",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image illustrates RANK-RANKL signaling leading to stem cell exhaustion. The RANK-RANKL receptor complex initiates a cascade involving TRAF6?, activating the BMP pathway, which inhibits the Wnt/β-catenin pathway and suppresses the Self-renewal cycle. Labels 'RANKL', 'RANK', 'TRAF6?', 'BMP pathway', 'Wnt/β-catenin', and 'Self-renewal' are rendered.",
+  "checklist": [
+    "Is the label 'RANKL' spelled correctly?",
+    "Is the label 'RANK' spelled correctly?",
+    "Is the label 'TRAF6?' spelled correctly, including the question mark?",
+    "Is the label 'BMP pathway' spelled correctly?",
+    "Is the label 'Wnt/β-catenin' spelled correctly?",
+    "Is the label 'Self-renewal' spelled correctly?",
+    "Does the diagram visually represent the BMP pathway inhibiting the Wnt/β-catenin pathway (e.g., via a blunt-ended line or specific inhibitory symbol)?",
+    "Is the diagram free of logical contradictions, such as the BMP pathway appearing to activate rather than inhibit the Wnt/β-catenin pathway?",
+    "Is the RANK-RANKL receptor complex depicted as the initiating point of the signaling flow?",
+    "Is the TRAF6 component visually positioned within the cascade sequence before the BMP pathway activation?",
+    "Is the Self-renewal cycle visually shown as the target of suppression at the end of the signaling chain?",
+    "Is the signaling pathway free of disconnected steps, ensuring a continuous visual flow from the receptor to the final suppression outcome without orphaned arrows?"
+  ]
+}

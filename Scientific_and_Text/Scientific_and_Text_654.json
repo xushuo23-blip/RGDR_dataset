@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_654",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, L1-stage C. elegans labeled 'L1' are shown on the left, connected by a horizontal arrow to adult C. elegans on the right, representing developmental progression over time. Co-exposure to FA and Paraquat is indicated by stacked rectangular boxes labeled 'FA' and 'Paraquat' beneath the arrow, with '5 h' denoting treatment duration. The endpoint features adult C. elegans after 72 hours, with '72 h Development scoring' rendered below to signify toxicity assessment via development scoring.",
+  "checklist": [
+    "Is the label 'L1' spelled correctly and positioned near the L1-stage C. elegans on the left?",
+    "Is the label 'FA' spelled correctly and positioned associated with a rectangular box?",
+    "Is the label 'Paraquat' spelled correctly and positioned associated with a rectangular box?",
+    "Is the text '5 h' spelled correctly and positioned near the treatment boxes or the arrow?",
+    "Is the text '72 h Development scoring' spelled correctly and positioned below the adult C. elegans on the right?",
+    "Are the L1-stage C. elegans visually depicted on the left side of the diagram?",
+    "Are the adult C. elegans visually depicted on the right side of the diagram?",
+    "Are the FA and Paraquat containers depicted as stacked rectangular boxes?",
+    "Are the stacked rectangular boxes positioned visually beneath the horizontal arrow?",
+    "Are the C. elegans entities and the rectangular boxes clearly distinct objects without being structurally fused?",
+    "Is there a horizontal arrow visually connecting the L1-stage C. elegans to the adult C. elegans?",
+    "Does the directional indicator (arrow) have valid start and end points corresponding to the L1 and Adult stages respectively, without orphaned loops?"
+  ]
+}

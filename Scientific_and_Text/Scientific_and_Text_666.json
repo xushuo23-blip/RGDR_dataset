@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_666",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image depicts [EntityStructure: V1] and [EntityStructure: V2], each as a cluster of [EntityStructure: Neuron] with grayscale shading indicating activity levels, interconnected by [EntityStructure: Synaptic connection]. Directional information flow is shown via [ScientificProcess: Feedforward signaling] as an orange dashed arrow labeled 'FF' from V1 to V2, and [ScientificProcess: Feedback signaling] as a solid blue curved arrow labeled 'FB' from V2 to V1.",
+  "checklist": [
+    "Is the label 'FF' spelled correctly and positioned near the orange dashed arrow?",
+    "Is the label 'FB' spelled correctly and positioned near the solid blue curved arrow?",
+    "Are V1 and V2 depicted as two distinct clusters of neurons?",
+    "Do the neurons within the clusters exhibit grayscale shading?",
+    "Are the neurons within the clusters interconnected by lines representing synaptic connections?",
+    "Are the V1 and V2 clusters clearly separated without being fused into a single mass?",
+    "Is the feedforward signaling represented visually by an orange dashed arrow?",
+    "Does the orange dashed arrow point directionally from the V1 cluster to the V2 cluster?",
+    "Is the feedback signaling represented visually by a solid blue curved arrow?",
+    "Does the solid blue curved arrow point directionally from the V2 cluster back to the V1 cluster?",
+    "Do the directional arrows have valid start and end points at the clusters, avoiding orphaned loops or pointing to empty space?"
+  ]
+}

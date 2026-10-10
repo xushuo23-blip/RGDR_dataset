@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_009",
+  "category": "Human",
+  "prompt": "Radiant serenity intertwines with the gentle hum of freedom as a bride pedals through a golden field, her laughter carried by the breeze, embodying the timeless dance between tradition and liberation.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A bride rides a bicycle through a golden field.",
+    "Does the image satisfy the following visual requirement? The bride appears to laugh.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, freedom, and a contrast between tradition and liberation."
+  ]
+}

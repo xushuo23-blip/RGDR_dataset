@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_715",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [Optogenetic stimulation], [Paracrine signaling], and [Calcium imaging]. A timeline labeled 'Time' shows a green bar labeled 'GCaMP6s imaging' with blue dots labeled 'ChR2 stimulation'. Below, a pink Delta cell (ChR2+) receives a blue asterisk labeled 'Light'; a dashed arrow labeled 'Sst↑↑' extends to a green Beta cell (GcAMP6+), which contains a downward arrow labeled '↓[Ca2+]i'.",
+  "checklist": [
+    "Is the label 'Time' spelled correctly and associated with the timeline?",
+    "Is the label 'GCaMP6s imaging' spelled correctly and positioned near the green bar?",
+    "Is the label 'ChR2 stimulation' spelled correctly and associated with the blue dots?",
+    "Is the label 'Light' spelled correctly and associated with the blue asterisk?",
+    "Is the label 'Sst↑↑' spelled correctly and associated with the dashed arrow?",
+    "Is the label '↓[Ca2+]i' spelled correctly and positioned inside the green Beta cell?",
+    "Is the light stimulation visually represented by a blue asterisk targeting the pink Delta cell?",
+    "Is the intracellular calcium change represented by a downward arrow located strictly inside the green Beta cell?",
+    "Is the diagram free of logical contradictions, such as the 'Light' asterisk targeting the Beta cell instead of the ChR2+ Delta cell?",
+    "Is there a timeline structure that includes a green bar?",
+    "Are there blue dots visually positioned on the timeline?",
+    "Is the Delta cell visually rendered with a pink color?",
+    "Is the Beta cell visually rendered with a green color?",
+    "Is there a dashed arrow extending from the pink Delta cell towards the green Beta cell?",
+    "Do the directional indicators (arrows) clearly connect the Delta cell to the Beta cell without being orphaned or pointing in the reverse direction?"
+  ]
+}

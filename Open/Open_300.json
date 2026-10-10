@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_300",
+  "category": "Open",
+  "prompt": "Suspended gracefully above the tranquil expanse of a deep blue ocean, a majestic white castle with numerous spires and turrets commands attention, its ethereal presence defying gravity as it hovers serenely. The castle's pristine architecture, rendered in crisp white stone, stands in stark contrast to the vivid azure of the surrounding sea, which mirrors its silhouette perfectly, creating a mesmerizing reflection that shimmers like a mirage beneath the glassy waves. In the foreground, a small sailboat drifts peacefully, bearing two figures who appear minuscule against the grandeur of the castle, adding a touch of human scale and intimacy to the scene. The sky above is a clear, soft blue, dotted with fluffy white clouds that enhance the dreamlike quality of the setting. The overall composition is harmonious, with the castle's imposing structure balanced by the gentle undulations of the water and the serene horizon line, evoking a sense of wonder and tranquility. The image, crafted in a surreal 3D-rendered style, invites viewers into a fantastical world where conversations might ripple through the air without disturbing the calm surface, blending reality with imagination in a captivating display of artistic vision.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A large white-stone castle with many spires and turrets floats above a deep-blue ocean.",
+    "Does the image satisfy the following visual requirement? The castle's silhouette is reflected in the calm azure water below.",
+    "Does the image satisfy the following visual requirement? A small foreground sailboat carries two people, visibly small relative to the castle.",
+    "Does the image satisfy the following visual requirement? The sky is soft blue with fluffy white clouds.",
+    "Does the image satisfy the following visual requirement? The calm horizon and gently undulating water form a balanced surreal 3D-rendered scene."
+  ]
+}

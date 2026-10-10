@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_221",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the radiative Auger emission and excitation of the radiative Auger transition in a quantum dot system. The conduction band (cb), explicitly labeled on the left, is depicted as a horizontal energy level above the valence band (vb), also explicitly labeled. The trion state |t⟩ is visually represented as a composite entity: within the (cb) level, two paired gray arrows indicate two electrons occupying the same orbital; within the (vb) level, an open circle denotes the presence of a hole. From this initial state, two decay pathways are shown. The fundamental optical transition is visualized as a blue downward wavy arrow emitting a photon from the trion state |t⟩ to the ground state |s⟩, which is labeled below and contains a single gray dot on its energy level. The radiative Auger decay is visualized as a red downward wavy arrow from |t⟩ to the excited state |p⟩, which is labeled below and contains a single gray dot on a higher energy level; this red emission path is spatially offset to the right and accompanied by the symbol '+ ε' to indicate energy transfer to the electron, resulting in a red-shifted photon. The excitation process is shown as a blue upward arrow labeled ω₁ from the (vb) to the (cb), forming the trion state |t⟩. The entire process is enclosed within a dashed rectangular boundary, with the text '~1' placed between the excitation and decay processes to denote unit probability or normalization. All key states and transitions are explicitly labeled as '|t⟩', '|s⟩', '|p⟩', '(cb)', '(vb)', 'ω₁', and '+ ε'.",
+  "checklist": [
+    "Is the label '(cb)' spelled correctly and positioned on the left side of the diagram?",
+    "Is the label '(vb)' spelled correctly and positioned near the valence band representation?",
+    "Is the label '|t⟩' spelled correctly and positioned near the trion state representation?",
+    "Is the label '|s⟩' spelled correctly and positioned below the ground state representation?",
+    "Is the label '|p⟩' spelled correctly and positioned below the excited state representation?",
+    "Is the label 'ω₁' spelled correctly and positioned near the blue upward arrow?",
+    "Is the label '+ ε' spelled correctly and positioned near the red emission path?",
+    "Is the text '~1' spelled correctly and positioned between the excitation and decay processes?",
+    "Is the conduction band depicted as a horizontal energy level positioned above the valence band?",
+    "Does the trion state visualization include two paired gray arrows within the conduction band level?",
+    "Does the trion state visualization include an open circle (hole) within the valence band level?",
+    "Is the ground state visually represented by a single gray dot on its energy level?",
+    "Is the excited state visually represented by a single gray dot on an energy level higher than the ground state?",
+    "Are the distinct quantum states (trion, ground, excited) clearly separated visually without being fused into a single object?",
+    "Is the fundamental optical transition depicted as a blue downward wavy arrow?",
+    "Is the radiative Auger decay depicted as a red downward wavy arrow?",
+    "Is the red radiative Auger decay arrow spatially offset to the right relative to the fundamental transition arrow?",
+    "Is the excitation process depicted as a blue upward arrow extending from the valence band to the conduction band?",
+    "Do all transition arrows (upward and downward) have valid start and end points on specific energy bands or states, without floating unconnected in space?"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_833",
+  "category": "Scientific & Text",
+  "prompt": "In the high-octane environment of the Mercedes-AMG Petronas Formula 1 garage, Lewis Hamilton is captured in a moment of intense focus, standing next to his sleek race car. He is wearing his iconic black race suit, which is a canvas of high-performance branding. The primary sponsor, \"PETRONAS,\" is emblazoned in its signature turquoise across the chest and back. Smaller, yet prominent logos for \"INEOS\" and \"CrowdStrike\" are positioned on the sleeves, while the technology sponsor \"AMD\" is visible on the collar. His racing number, \"44,\" is clearly displayed on the leg of the suit in a vibrant yellow. Toto Wolff stands nearby, wearing a black team polo shirt with a large, white \"Mercedes-Benz\" three-pointed star logo on the chest and \"PETRONAS\" written above it. The Formula 1 car itself features massive \"PETRONAS\" lettering on the side pods and rear wing. A stack of tires to the side is clearly marked with the manufacturer's logo, \"Pirelli P ZERO,\" and a red circular band indicating they are the soft compound. In the background, a complex telemetry screen shows a live data feed with labels such as \"Lap Time: 1:18.925,\" \"DRS Status: ENABLED,\" and \"Sector 2: Purple.\" A mechanic in the foreground holds a pit board that reads \"HAM P2 | VER +1.8s,\" adding to the narrative of a closely fought race.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Lewis Hamilton-like driver stands beside a Formula 1 car in a Mercedes-AMG Petronas-style garage wearing a black racing suit.",
+    "Does the image satisfy the following visual requirement? Visible suit branding includes turquoise PETRONAS on the torso, INEOS and CrowdStrike on sleeves, and AMD on the collar.",
+    "Does the image satisfy the following visual requirement? Yellow 44 appears on the suit leg.",
+    "Does the image satisfy the following visual requirement? A Toto Wolff-like person nearby wears a black polo with a white Mercedes three-pointed-star emblem and PETRONAS above it.",
+    "Does the image satisfy the following visual requirement? The car's side pods and rear wing carry large PETRONAS lettering.",
+    "Does the image satisfy the following visual requirement? Stacked tires at the side display Pirelli P ZERO and red circular bands.",
+    "Does the image satisfy the following visual requirement? A background telemetry screen displays Lap Time: 1:18.925, DRS Status: ENABLED, and Sector 2: Purple.",
+    "Does the image satisfy the following visual requirement? A foreground mechanic holds a pit board reading HAM P2 | VER +1.8s."
+  ]
+}

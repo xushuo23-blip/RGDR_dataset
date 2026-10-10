@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_689",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the damage–response process for a given Node i. In the 'Initial state' panel, Node i receives three incoming edges: In-edge x1, In-edge x2, and In-edge x3. A double-headed arrow points to the 'Damage' panel, where In-edge x2 is broken by a red lightning bolt symbol indicating removal, while In-edge x1 and In-edge x3 remain intact. Labels 'Initial state', 'Damage', 'i', 'x1', 'x2', and 'x3' are rendered.",
+  "checklist": [
+    "Is the label 'Initial state' spelled correctly and associated with the first panel?",
+    "Is the label 'Damage' spelled correctly and associated with the second panel?",
+    "Is the label 'i' spelled correctly and associated with the node?",
+    "Is the label 'x1' spelled correctly and associated with the first incoming edge?",
+    "Is the label 'x2' spelled correctly and associated with the second incoming edge?",
+    "Is the label 'x3' spelled correctly and associated with the third incoming edge?",
+    "Is Node i depicted as a distinct entity receiving incoming edges?",
+    "Are there three distinct incoming edges connected to Node i in the 'Initial state' panel?",
+    "Is the lightning bolt symbol specifically red in color?",
+    "Is the symbol breaking the edge shaped like a lightning bolt?",
+    "Are the node and edges clearly distinguishable from each other without being fused into a single mass?",
+    "Are there two distinct panels representing the 'Initial state' and the 'Damage' state?",
+    "Is there a double-headed arrow connecting or pointing to the 'Damage' panel?",
+    "Is In-edge x2 visually broken or interrupted in the 'Damage' panel?",
+    "Do In-edge x1 and In-edge x3 remain continuous and unbroken in the 'Damage' panel?",
+    "Does the diagram depict only the requested 'Initial state' and 'Damage' panels without hallucinated intermediate steps or ghost objects?"
+  ]
+}

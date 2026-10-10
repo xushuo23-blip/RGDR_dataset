@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_280",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a two-phase behavioral experiment in mice using a T-maze to study the effect of optogenetic manipulation on reward contingency reversal. The left panel, explicitly labeled as 'Train', depicts the initial training phase: a grey T-shaped apparatus with a central stem and two choice arms. A black silhouette of a mouse is positioned at the start of the central stem. The left arm is marked with a green circle icon and labeled 'Rewarded' in green text, while the right arm is marked with a red 'X' icon and labeled 'Non-rewarded' in red text. An arrow points from this panel to the right panel, labeled 'Reversal test', indicating the temporal sequence. In the 'Reversal test' panel, the reward contingencies are reversed: the right arm now bears the green circle and 'Rewarded' label in green, and the left arm bears the red 'X' and 'Non-rewarded' label in red. A black silhouette of a mouse is shown inside the central stem, which is overlaid by a blue shaded rectangle explicitly labeled 'Laser on' in blue text, indicating the spatial region where optogenetic stimulation is applied during this phase to manipulate neural activity and assess its impact on behavioral adaptation.",
+  "checklist": [
+    "Is the label 'Train' spelled correctly and positioned near the left panel?",
+    "Is the label 'Rewarded' spelled correctly and positioned near the left arm of the left panel?",
+    "Is the label 'Non-rewarded' spelled correctly and positioned near the right arm of the left panel?",
+    "Is the label 'Reversal test' spelled correctly and positioned near the right panel?",
+    "Is the label 'Rewarded' spelled correctly and positioned near the right arm of the right panel?",
+    "Is the label 'Non-rewarded' spelled correctly and positioned near the left arm of the right panel?",
+    "Is the label 'Laser on' spelled correctly and associated with the blue shaded rectangle in the right panel?",
+    "Is the T-maze depicted as a grey T-shaped apparatus with a central stem and two choice arms?",
+    "Is the mouse represented as a black silhouette?",
+    "Is the rewarded arm visually distinguished by a green circle icon?",
+    "Is the non-rewarded arm visually distinguished by a red 'X' icon?",
+    "Is the optogenetic stimulation represented by a blue shaded rectangle overlaying the central stem?",
+    "Are the distinct objects, such as the mouse silhouette and the maze arms, clearly separated without being fused together?",
+    "Is there a directional arrow pointing from the left panel to the right panel to indicate the temporal sequence?",
+    "Does the right panel visually reverse the icon arrangement of the left panel, placing the green circle on the right arm and the red 'X' on the left arm?",
+    "Is the mouse positioned at the start of the central stem in the left panel and inside the central stem in the right panel?",
+    "Does the diagram depict only the two requested phases without hallucinated intermediate steps or ghost panels?"
+  ]
+}

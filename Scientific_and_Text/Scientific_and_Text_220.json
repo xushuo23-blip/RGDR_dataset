@@ -1,0 +1,30 @@
+{
+  "sample_id": "Scientific_and_Text_220",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for modeling T cell response in human brain slices. On the left, a stylized human head with a transparent skull reveals a sagittal brain section explicitly labeled as 'Neocortex non-infiltrated regions', with a dark tumor mass depicted within the parenchyma to indicate the anatomical source of tissue. A dashed arrow extends from this region toward a dashed rectangular box labeled 'Myeloid cell depletion', which contains two petri dishes: one labeled 'M+' (control) and another labeled 'M−' (depleted), each holding a tissue slice, visually representing the comparative experimental conditions. Below the brain schematic, a test tube filled with red liquid labeled 'Blood' is shown; an arrow points from it to a pipette transferring fluid into a vial labeled 'Magnetic Bead Separation', ending at a cluster of green circular cells labeled 'CD3+ T-cells'. A curved arrow connects these green cells to a second cluster of identical circular cells, each with a red outer ring and green core, labeled 'CTFR-Tagged', indicating fluorescent labeling for tracking. Finally, an arrow extends from the CTFR-tagged cells toward the right edge of the image, implying their inoculation into the neocortical slice culture system to simulate immune-tumor interactions.",
+  "checklist": [
+    "Is the text 'Neocortex non-infiltrated regions' spelled correctly and positioned near the sagittal brain section?",
+    "Is the text 'Myeloid cell depletion' spelled correctly and positioned on or near the dashed rectangular box?",
+    "Is the text 'M+' spelled correctly and positioned near one of the petri dishes?",
+    "Is the text 'M−' spelled correctly and positioned near the other petri dish?",
+    "Is the text 'Blood' spelled correctly and positioned near the test tube?",
+    "Is the text 'Magnetic Bead Separation' spelled correctly and positioned near the vial?",
+    "Is the text 'CD3+ T-cells' spelled correctly and positioned near the cluster of green circular cells?",
+    "Is the text 'CTFR-Tagged' spelled correctly and positioned near the cluster of red/green cells?",
+    "Does the image depict a stylized human head with a transparent skull revealing a sagittal brain section?",
+    "Is a dark tumor mass visible within the brain parenchyma?",
+    "Is the container labeled 'Myeloid cell depletion' depicted as a dashed rectangular box?",
+    "Are there exactly two petri dishes depicted inside the dashed rectangular box?",
+    "Do the petri dishes inside the box each contain a visible tissue slice?",
+    "Is the test tube associated with 'Blood' depicted as filled with red liquid?",
+    "Is a pipette depicted transferring fluid into a vial?",
+    "Are the cells associated with 'CD3+ T-cells' depicted as green and circular?",
+    "Do the cells associated with 'CTFR-Tagged' feature a red outer ring and a green core?",
+    "Are the 'CD3+ T-cells' and 'CTFR-Tagged' cell clusters clearly separated and not fused into a single object?",
+    "Is there a dashed arrow extending from the brain region toward the 'Myeloid cell depletion' box?",
+    "Is there an arrow pointing from the 'Blood' tube to the pipette or vial assembly?",
+    "Is there a curved arrow connecting the green 'CD3+ T-cells' to the 'CTFR-Tagged' cells?",
+    "Is there an arrow extending from the 'CTFR-Tagged' cells toward the right edge of the image?",
+    "Are all directional arrows logically connected to steps in the workflow without any hallucinated loops pointing backwards from the final cells to the initial blood sample?"
+  ]
+}

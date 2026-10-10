@@ -1,0 +1,28 @@
+{
+  "sample_id": "Human_149",
+  "category": "Human",
+  "prompt": "University High Girls Basketball team poses for a formal group photo during the 2018-2019 season, capturing the essence of camaraderie and teamwork. The image features ten players dressed in matching purple uniforms adorned with white lettering spelling \"UNIVERSITY\" and distinct player numbers including 15, 24, 20, 21, 22, 31, 35, 10, 25, and another 24. The players are arranged in two rows--five standing at the back and five seated on a black bench in the front--creating a balanced composition that highlights their unity. Flanking the team are three coaches, easily identifiable by their black shirts; one shirt prominently displays the name \"BUNKI.\" The setting is a well-lit gymnasium with wooden flooring and bleachers visible in the background, adding context to the athletic environment. The photograph is taken from a frontal perspective, ensuring all individuals are clearly visible and centered, emphasizing the team's cohesion. The overall style is straightforward and photorealistic, focusing on capturing the pride and spirit of the University High Girls Basketball team during the specified season.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The basketball team contains ten players.",
+    "Does the image satisfy the following visual requirement? The players wear matching purple uniforms.",
+    "Does the image satisfy the following visual requirement? The uniforms bear legible white lettering spelling \"UNIVERSITY\".",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 15.",
+    "Does the image satisfy the following visual requirement? Two players wear the number 24.",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 20.",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 21.",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 22.",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 31.",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 35.",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 10.",
+    "Does the image satisfy the following visual requirement? The visible player numbers include 25.",
+    "Does the image satisfy the following visual requirement? Five players stand in the back row.",
+    "Does the image satisfy the following visual requirement? Five players sit on a black bench in the front row.",
+    "Does the image satisfy the following visual requirement? Three coaches flank the team.",
+    "Does the image satisfy the following visual requirement? The coaches wear black shirts.",
+    "Does the image satisfy the following visual requirement? One coach's shirt displays the legible name \"BUNKI\".",
+    "Does the image satisfy the following visual requirement? The group is inside a well-lit gymnasium with wooden flooring.",
+    "Does the image satisfy the following visual requirement? Bleachers are visible in the background.",
+    "Does the image satisfy the following visual requirement? The group is viewed from the front, with all individuals clearly visible and centered.",
+    "Does the image satisfy the following visual requirement? The scene is a straightforward, photorealistic formal team photograph."
+  ]
+}

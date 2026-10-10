@@ -1,0 +1,30 @@
+{
+  "sample_id": "Scientific_and_Text_046",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of transcriptional singularity in olfactory sensory neurons, explicitly labeled as 'Greek Island inactivation during the transition to transcriptional singularity'. The left panel depicts a pre-symmetry-breaking state: multiple competing enhancer hubs, each labeled as 'GI' with green circles containing yellow centers, are spatially clustered around distinct OR genes (green triangles with orange transcription arrows), forming chromatin loops. These hubs are bound by GI TFs and transcriptional machinery (blue squares) and produce OR mRNA (pink wavy lines). A transition arrow labeled '(ii)' points from this multi-hub state to the right panel, which shows the post-symmetry-breaking outcome: only one 'Active enhancer hub' (green circle with yellow center) remains transcriptionally competent, while all other hubs are labeled 'Inactivated hubs' (red dashed circles). The transition is triggered by 'OR protein' (yellow star), appearing outside the nucleus in the right panel, which stabilizes the active hub and silences competitors. The legend at the bottom explicitly labels: 'OR gene', 'GI', 'OR mRNA', 'GI TFs and transcriptional machinery', and 'OR protein'.",
+  "checklist": [
+    "Is the title text 'Greek Island inactivation during the transition to transcriptional singularity' spelled correctly?",
+    "Is the label 'GI' spelled correctly and associated with the green circles?",
+    "Is the label '(ii)' spelled correctly and associated with the transition arrow?",
+    "Is the label 'Active enhancer hub' spelled correctly and associated with the single green circle in the right panel?",
+    "Is the label 'Inactivated hubs' spelled correctly and associated with the red dashed circles?",
+    "Is the label 'OR protein' spelled correctly and associated with the yellow star?",
+    "Is the legend text 'OR gene' spelled correctly?",
+    "Is the legend text 'OR mRNA' spelled correctly?",
+    "Is the legend text 'GI TFs and transcriptional machinery' spelled correctly?",
+    "Are the OR genes visually depicted as green triangles?",
+    "Do the green triangles (OR genes) feature orange transcription arrows?",
+    "Are the Greek Island (GI) hubs depicted as green circles with yellow centers?",
+    "Are the GI TFs and transcriptional machinery depicted as blue squares?",
+    "Is the OR mRNA depicted as pink wavy lines?",
+    "Is the OR protein depicted as a yellow star?",
+    "Are the distinct entities (green triangles, blue squares, green circles) clearly separated without structurally impossible fusion?",
+    "Is there a transition arrow pointing from the left panel to the right panel?",
+    "Does the left panel visually depict multiple enhancer hubs clustered around distinct OR genes?",
+    "Does the right panel visually depict only one active enhancer hub remaining?",
+    "Does the diagram avoid hallucinated intermediate steps or orphaned arrows that do not connect the two panels?",
+    "Are the inactivated hubs in the right panel visually distinguished as red dashed circles?",
+    "Is the yellow star (OR protein) positioned outside the nucleus area in the right panel?",
+    "Does the right panel strictly adhere to the singularity law by showing only one active hub, avoiding the impossible state of multiple active hubs?"
+  ]
+}

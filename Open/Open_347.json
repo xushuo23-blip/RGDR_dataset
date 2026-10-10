@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_347",
+  "category": "Open",
+  "prompt": "A bustling Parisian park scene on a sunny afternoon, with people strolling by the river, rendered in the style of Pointillism, with vibrant, distinct dots of color creating a shimmering effect.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? People stroll beside a river in a busy Parisian park on a sunny afternoon.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses Pointillism with vibrant distinct dots producing a shimmering effect."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_161",
+  "category": "Human",
+  "prompt": "A vintage 1940s illustration showcases two women modeling elegant one-piece dresses with tiered sleeves, featuring a classic retro style with soft pastel colors and a timeless silhouette, rendered in a detailed hand-drawn medium with a focus on fashion design.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two women model one-piece dresses with tiered sleeves.",
+    "Does the image satisfy the following visual requirement? The palette uses soft pastels.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image is a detailed hand-drawn 1940s fashion illustration with classic retro silhouettes."
+  ]
+}

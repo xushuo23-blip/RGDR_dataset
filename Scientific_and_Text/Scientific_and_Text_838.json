@@ -1,0 +1,11 @@
+{
+  "sample_id": "Scientific_and_Text_838",
+  "category": "Scientific & Text",
+  "prompt": "A classic Windows 95 desktop interface with a vaporwave aesthetic. The 'My Computer' icon is a marble statue head, and the background is a pixelated sunset over the ocean. Open error message windows display cryptic, poetic phrases in a neon font, and the entire image has a slight glitch and VHS distortion effect.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Windows 95 desktop has a marble statue head as its \"My Computer\" icon.",
+    "Does the image satisfy the following visual requirement? The wallpaper depicts a pixelated sunset over the ocean.",
+    "Does the image satisfy the following visual requirement? Open error windows show cryptic poetic phrases in neon lettering.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses vaporwave styling with subtle glitch and VHS distortion effects."
+  ]
+}

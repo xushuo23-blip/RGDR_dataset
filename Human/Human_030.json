@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_030",
+  "category": "Human",
+  "prompt": "In the ethereal embrace of dawn, Aurora, adorned in a flowing white toga and a floral crown, cradles a vibrant red rose, her senses alive with the fragrant promise of new beginnings and the tender whisper of life’s fleeting beauty.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Aurora appears at dawn wearing a flowing white toga.",
+    "Does the image satisfy the following visual requirement? She wears a floral crown.",
+    "Does the image satisfy the following visual requirement? She holds a vibrant red rose.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image evokes tenderness, new beginnings, and fleeting beauty."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_084",
+  "category": "Open",
+  "prompt": "Luxurious navy-blue 2014 Rolls-Royce Phantom showcased at Miller Motorcars in Greenwich, CT, featuring a polished chrome grille, iconic Spirit of Ecstasy hood ornament, and elegant interior visible through its expansive windows.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A navy-blue 2014 Rolls-Royce Phantom is displayed.",
+    "Does the image satisfy the following visual requirement? It has a polished chrome grille.",
+    "Does the image satisfy the following visual requirement? The Spirit of Ecstasy hood ornament is visible.",
+    "Does the image satisfy the following visual requirement? An elegant interior is visible through expansive windows."
+  ]
+}

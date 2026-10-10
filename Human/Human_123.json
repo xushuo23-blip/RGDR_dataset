@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_123",
+  "category": "Human",
+  "prompt": "A solitary figure walks forward through a mirrored labyrinth of sand, leaving behind a sentient shadow that trails backward, mirroring alternate paths in an endless loop of reflection and choice.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A solitary figure walks forward through a mirrored maze of sand.",
+    "Does the image satisfy the following visual requirement? A shadow trails backward from the figure.",
+    "Does the image satisfy the following visual requirement? The reflections show alternate paths.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The shadow appears independently sentient, suggesting a loop of reflection and choice."
+  ]
+}

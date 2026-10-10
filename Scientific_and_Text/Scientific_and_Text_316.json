@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_316",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the genetic and metabolic design of SYN5183 within a bacterial cell boundary. The FNR regulatory element is explicitly labeled as 'FNR' and shown as a gray box upstream of the pheP and PAL gene promoters, with solid arrows indicating transcriptional activation under anaerobic conditions; this is visually represented by dashed lines connecting FNR to the promoter regions of both pheP (green arrow) and PAL (purple arrow). Phenylalanine (labeled 'Phe') enters the cell via the PheP transporter, depicted as a green membrane-embedded protein with a blue arrow indicating directional transport from extracellular space into the cytoplasm. Intracellular Phe is metabolized by PAL enzymes, visualized as purple molecular complexes labeled 'PAL', converting Phe into trans-cinnamic acid (TCA), shown by curved purple arrows originating from Phe and terminating at TCA molecules labeled 'TCA'. TCA is produced as a secreted biomarker, indicated by multiple purple TCA molecules exiting the cell boundary, with one labeled 'TCA' and an outward-pointing arrow signifying its release into the environment. At the bottom left of the schematic, the genetic deletion ΔdapA is explicitly labeled as 'Δ dapA' with a triangle symbol crossed out, indicating diaminopimelic acid auxotrophy. An additional copy of PAL is placed under the control of the IPTG-inducible promoter Ptac, labeled as 'Ptac' with an arrow pointing to the PAL gene, for strain activation during production.",
+  "checklist": [
+    "Is the label 'FNR' spelled correctly and associated with the gray regulatory box?",
+    "Is the label 'Phe' spelled correctly and associated with the Phenylalanine representation?",
+    "Is the label 'PAL' spelled correctly and associated with the purple enzyme complexes?",
+    "Is the label 'TCA' spelled correctly and associated with the trans-cinnamic acid molecules?",
+    "Is the label 'Δ dapA' spelled correctly and positioned at the bottom left of the schematic?",
+    "Is the label 'Ptac' spelled correctly and associated with the inducible promoter?",
+    "Is the FNR regulatory element depicted as a gray box?",
+    "Are there dashed lines connecting the FNR element to the promoter regions?",
+    "Is the PAL enzyme depicted as a purple molecular complex?",
+    "Is the ΔdapA deletion represented by a triangle symbol that is crossed out?",
+    "Is the diagram free of impossible states, such as the FNR regulatory element being unconnected to the genetic components it is meant to regulate?",
+    "Is the PheP transporter depicted as a green protein embedded in the cell membrane?",
+    "Is there a blue arrow indicating the directional transport of Phe from the extracellular space into the cytoplasm?",
+    "Are there curved purple arrows originating from Phe and terminating at TCA to represent enzymatic conversion?",
+    "Are there multiple purple TCA molecules depicted exiting the cell boundary?",
+    "Is there an outward-pointing arrow signifying the release of TCA into the environment?",
+    "Is the metabolic flow depicted logically without hallucinated steps, ensuring arrows do not point backwards (e.g., TCA entering the cell)?"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_710",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of [Tissue-specific promoter]-driven [Cre expression] and [Tamoxifen induction]-dependent [Cre recombinase activity]. On the left, a gray bar labeled 'Tie2 promoter' drives constitutive [Cre expression] shown as brown dots labeled 'Cre'. On the right, a gray bar labeled 'Cdh5 promoter' drives [Cre expression] of purple dots labeled 'CreERT2', with asterisks labeled 'Tamoxifen' outside the cell indicating [Tamoxifen-induced activation]. The layout outlines the sequential [ScientificProcess]: promoter-driven expression → ligand binding → recombinase activation → [Recombination event]. Both panels include text labels 'Tissue-specific Cre lines example: Tie2-Cre' and 'Tissue-specific CreERT2 lines example: Cdh5-CreERT2', and a legend with '* Tamoxifen' and '● CreERT2'.",
+  "checklist": [
+    "Is the label 'Tie2 promoter' spelled correctly and positioned near a gray bar on the left?",
+    "Is the label 'Cre' spelled correctly and positioned near brown dots?",
+    "Is the label 'Cdh5 promoter' spelled correctly and positioned near a gray bar on the right?",
+    "Is the label 'CreERT2' spelled correctly and positioned near purple dots?",
+    "Is the label 'Tamoxifen' spelled correctly and positioned near asterisks outside the cell?",
+    "Is the text 'Tissue-specific Cre lines example: Tie2-Cre' spelled correctly?",
+    "Is the text 'Tissue-specific CreERT2 lines example: Cdh5-CreERT2' spelled correctly?",
+    "Is the legend text '* Tamoxifen' spelled correctly?",
+    "Is the legend text '● CreERT2' spelled correctly?",
+    "Is the Tie2 promoter visually represented as a gray bar on the left side?",
+    "Are the Cre molecules in the left panel depicted as brown dots?",
+    "Is the Cdh5 promoter visually represented as a gray bar on the right side?",
+    "Are the CreERT2 molecules in the right panel depicted as purple dots?",
+    "Are the Tamoxifen molecules visually represented as asterisks?",
+    "Are the brown dots (Cre) and purple dots (CreERT2) visually distinct and consistent with their respective panels, without mixing colors or shapes?",
+    "Are the Tamoxifen asterisks positioned outside the cell in the Cdh5 panel to indicate the requirement for external induction?",
+    "Does the Tie2-Cre panel (left) exclude Tamoxifen asterisks, ensuring the depiction of constitutive expression without external induction?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_607",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, WT ESCs are connected via curved black arrows to two Teratoma structures (one large grey and one smaller brown), with mitochondria indicated as bright yellow dots within the grey Teratoma; an upward black arrow labeled 'OxPhos' originates near WT ESCs to denote Oxidative phosphorylation activation. Labels 'WT ESCs', 'Teratoma', and 'OxPhos' are rendered.",
+  "checklist": [
+    "Is the label 'WT ESCs' spelled correctly?",
+    "Is the label 'Teratoma' spelled correctly?",
+    "Is the label 'OxPhos' spelled correctly and associated with an upward black arrow?",
+    "Are there exactly two distinct Teratoma structures visible in the diagram?",
+    "Is one of the Teratoma structures depicted as large and grey?",
+    "Is the second Teratoma structure depicted as smaller and brown?",
+    "Are the mitochondria visualized as bright yellow dots?",
+    "Are the bright yellow dots located specifically within the large grey Teratoma structure?",
+    "Are the grey and brown Teratoma structures clearly separated objects rather than a single fused mass?",
+    "Are the WT ESCs connected to the Teratoma structures via curved black arrows?",
+    "Is there an upward-pointing black arrow originating near the WT ESCs?",
+    "Do the curved arrows connect directly from the WT ESCs to the Teratomas without pointing to empty space or forming orphaned loops?"
+  ]
+}

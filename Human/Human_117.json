@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_117",
+  "category": "Human",
+  "prompt": "Time-hunters clad in rugged attire wield compasses shaped like clocks, traversing the sunlit steppes of Chrono-Vale in pursuit of rogue moments that defy the flow of time.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Time-hunters in rugged attire carry clock-shaped compasses.",
+    "Does the image satisfy the following visual requirement? They traverse the sunlit steppes of Chrono-Vale.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene suggests a pursuit of moments that escape normal time."
+  ]
+}

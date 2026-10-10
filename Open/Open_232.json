@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_232",
+  "category": "Open",
+  "prompt": "A colossal human heart, entwined with gnarled roots and barren branches, sprouts from the earth like a tree, its chambers adorned with a vintage clock face whose hands seem to pulse in sync with the rhythms of life and time.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A colossal human heart sprouts from the earth like a tree.",
+    "Does the image satisfy the following visual requirement? Gnarled roots and bare branches intertwine with the heart.",
+    "Does the image satisfy the following visual requirement? A vintage clock face is integrated into its chambers.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene links the rhythms of life and time."
+  ]
+}

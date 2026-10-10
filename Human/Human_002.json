@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_002",
+  "category": "Human",
+  "prompt": "In a hauntingly serene forest bathed in autumnal hues, Jack Skellington stands as a spectral embodiment of eternal solitude, his stitched visage radiating a quiet melancholy that echoes the transient beauty of the fading leaves around him.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Jack Skellington stands in a forest with autumn-colored, fading leaves.",
+    "Does the image satisfy the following visual requirement? His stitched face has a melancholic expression.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes haunting serenity and solitude."
+  ]
+}

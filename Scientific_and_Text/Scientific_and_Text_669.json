@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_669",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the traditional bioprinting system using a rigid nozzle: [Rigid nozzle] penetrating through [Skin], with [Tissue] below and a blue spiral-shaped [Pattern] deposited within it; a horizontal arrow labeled 'Moving' indicates [Nozzle movement], while a continuous stream represents [Ink extrusion], all occurring through a 'Large incision', demonstrating a surgical-level intervention rather than [Minimally invasive printing].",
+  "checklist": [
+    "Is the label 'Moving' spelled correctly and positioned near the horizontal arrow?",
+    "Is the label 'Large incision' spelled correctly and associated with the incision site?",
+    "Is the rigid nozzle depicted penetrating through the skin layer?",
+    "Is the tissue visually positioned below the skin layer?",
+    "Is the deposited pattern colored blue?",
+    "Is the deposited pattern spiral-shaped?",
+    "Is the pattern depicted as being deposited within the tissue?",
+    "Are the skin, tissue, and nozzle depicted as distinct structural entities without being fused into a single amorphous mass?",
+    "Is there a horizontal arrow visually indicating the movement of the nozzle?",
+    "Is a continuous stream shown representing the ink extrusion from the nozzle?",
+    "Is the entry point depicted as a large incision or surgical opening rather than a small puncture?",
+    "Does the ink stream connect logically from the nozzle tip to the pattern without appearing as a disconnected or floating segment?"
+  ]
+}

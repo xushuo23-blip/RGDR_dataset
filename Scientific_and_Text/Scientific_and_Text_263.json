@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_263",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the study workflow for single-cell RNA sequencing of spinal ependymomas. The scene begins on the left with a beige human silhouette in profile, showing the vertebral column; above it, the text '15 Patients' is explicitly labeled as the source cohort. A magnified circular inset highlights a red tumor mass embedded within the spinal cord, anatomically positioned between vertebrae. Three black lines radiate from this tumor, each pointing to and explicitly labeling one of the histopathological subtypes: 'SE', 'EPN', and 'AEP', visually indicating their co-localization within the same disease entity. An arrow extends rightward from this tumor illustration to a circular field filled with densely packed, irregularly shaped cells rendered in multiple pastel colors (pink, green, blue, yellow, purple), representing the dissociated single-cell suspension derived from the resected tissue. Above this cell field, the text 'Resected tumor' is explicitly labeled, denoting the final sample state before sequencing. The entire visual narrative is framed by the starting point '15 Patients' and the endpoint 'Resected tumor', outlining the patient-to-sample pipeline for scRNA-seq analysis.",
+  "checklist": [
+    "Is the text '15 Patients' spelled correctly and positioned above the human silhouette?",
+    "Is the text 'SE' spelled correctly and associated with a line radiating from the tumor?",
+    "Is the text 'EPN' spelled correctly and associated with a line radiating from the tumor?",
+    "Is the text 'AEP' spelled correctly and associated with a line radiating from the tumor?",
+    "Is the text 'Resected tumor' spelled correctly and positioned above the circular cell field?",
+    "Is there a beige human silhouette depicted in profile showing the vertebral column?",
+    "Is a red tumor mass visually embedded within the spinal cord between vertebrae?",
+    "Is the tumor mass presented within a magnified circular inset?",
+    "Are there three black lines radiating from the tumor mass?",
+    "Does the circular field contain densely packed, irregularly shaped cells?",
+    "Are the cells in the circular field rendered in multiple pastel colors (pink, green, blue, yellow, purple)?",
+    "Are the individual cells in the circular field visually distinct from one another, ensuring they are not fused into a single amorphous blob?",
+    "Is there an arrow extending rightward from the tumor illustration to the circular cell field?",
+    "Does the directional arrow clearly originate from the tumor area and terminate at the cell field without pointing to empty space or forming an orphaned loop?"
+  ]
+}

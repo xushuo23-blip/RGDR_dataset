@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_378",
+  "category": "Open",
+  "prompt": "Stunning macro photograph of a spider web adorned with minuscule, spherical water droplets, each reflecting a miniature version of the world. The web's delicate silk threads are in sharp focus. The background is a dark, out-of-focus garden, creating a beautiful bokeh effect. Backlit by the morning sun.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A spider web carries tiny spherical water droplets reflecting the surroundings.",
+    "Does the image satisfy the following visual requirement? The silk threads are sharply focused.",
+    "Does the image satisfy the following visual requirement? A dark out-of-focus garden produces background bokeh.",
+    "Does the image satisfy the following visual requirement? Morning sunlight backlights the web.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses detailed macro photography."
+  ]
+}

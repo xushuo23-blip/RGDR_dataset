@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_255",
+  "category": "Open",
+  "prompt": "A procession of antique typewriters, each perched on delicate legs, marches in perfect formation along a forest path, their mechanical arms poised as if ready to transcribe the whispers of the woodland into an endless scroll of paper stretching toward the horizon.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Antique typewriters march in formation along a forest path.",
+    "Does the image satisfy the following visual requirement? Each typewriter stands on delicate legs.",
+    "Does the image satisfy the following visual requirement? Mechanical arms extend toward a long paper scroll reaching the horizon.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene suggests machines transcribing the forest's whispers."
+  ]
+}

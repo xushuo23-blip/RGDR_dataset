@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_305",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the biochemical pathway of cholesterol metabolism to oxysterols and its downstream transcriptional regulation. On the left, three red spheres explicitly labeled as 'Cholesterol' are shown undergoing a metabolic transformation via a curved black arrow pointing rightward to generate multiple blue spheres explicitly labeled as 'Oxysterols'. Above this conversion arrow, four enzyme names — 'CH25H', 'CYP11A1', 'CYP46A1', and 'CYP27A1' — are vertically listed in black text, indicating their catalytic role in this reaction. One blue 'Oxysterols' sphere is depicted moving downward via a straight black arrow to bind with a heterodimeric receptor complex: a green oval labeled 'LXR' bound to a grey oval on a horizontal line explicitly labeled 'LXRE'. From this LXR-LXRE complex, a right-pointing arrow extends to the gene name 'Abca1', visually representing the activation of gene transcription. The entire scene uses flat, minimalist shapes and solid colors to emphasize molecular relationships without photorealistic detail.",
+  "checklist": [
+    "Is the label 'Cholesterol' spelled correctly and associated with the red spheres?",
+    "Is the label 'Oxysterols' spelled correctly and associated with the blue spheres?",
+    "Is the text 'CH25H' spelled correctly and positioned above the conversion arrow?",
+    "Is the text 'CYP11A1' spelled correctly and positioned above the conversion arrow?",
+    "Is the text 'CYP46A1' spelled correctly and positioned above the conversion arrow?",
+    "Is the text 'CYP27A1' spelled correctly and positioned above the conversion arrow?",
+    "Is the label 'LXR' spelled correctly and associated with the green oval?",
+    "Is the label 'LXRE' spelled correctly and associated with the horizontal line?",
+    "Is the text 'Abca1' spelled correctly and positioned at the end of the right-pointing arrow?",
+    "Are there exactly three red spheres depicted on the left side?",
+    "Is there a curved black arrow pointing rightward connecting the red spheres to the blue spheres?",
+    "Are there multiple blue spheres depicted on the right side?",
+    "Are the four enzyme names listed vertically above the curved conversion arrow?",
+    "Is there a straight black arrow pointing downward from a blue sphere to the receptor complex?",
+    "Is the receptor complex depicted as a green oval bound to a grey oval on a horizontal line?",
+    "Is there a right-pointing arrow extending from the LXR-LXRE complex to the gene name 'Abca1'?",
+    "Does the diagram avoid showing a direct arrow connecting the red 'Cholesterol' spheres to the 'Abca1' gene, ensuring the pathway steps are preserved?",
+    "Does the diagram avoid depicting the enzyme names as spheres or structural objects, ensuring they are presented as text labels indicating catalysis?"
+  ]
+}

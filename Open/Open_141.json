@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_141",
+  "category": "Open",
+  "prompt": "Five vibrant hot air balloons ascend gracefully against a clear blue sky, with colorful patterns of yellow, orange, red, and blue, while a crowd gathers below in a golden field, surrounded by distant hills and tents.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Five hot-air balloons rise into a clear blue sky.",
+    "Does the image satisfy the following visual requirement? The balloons have colorful yellow, orange, red, and blue patterns.",
+    "Does the image satisfy the following visual requirement? A crowd gathers below in a golden field.",
+    "Does the image satisfy the following visual requirement? Hills and tents appear in the distance."
+  ]
+}

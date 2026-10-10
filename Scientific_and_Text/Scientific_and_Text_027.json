@@ -1,0 +1,30 @@
+{
+  "sample_id": "Scientific_and_Text_027",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the molecular cascade linking neuronal activity to gene expression. At the top, an upward-pointing purple arrow labeled 'Neuronal activity' initiates the process. This signal triggers the influx of calcium ions (depicted as blue spheres labeled 'Ca2+') through green, barrel-shaped ion channels embedded in a beige phospholipid bilayer representing the plasma membrane. The Ca2+ ions are shown moving from the extracellular space into the cytoplasm, with dotted curved arrows indicating their diffusion path. A large black downward arrow directs the flow of Ca2+ from the cytoplasm towards a dashed line representing the nuclear envelope into the nucleus. Inside the nucleus, the calcium signal activates the transcription factor CREB, shown as an orange oval labeled 'CREB' with a yellow circle marked 'P' attached, signifying its phosphorylated state. The activated CREB binds to a specific segment of the blue double helix DNA, which is highlighted in purple and explicitly labeled 'FOS promoter'. From this complex, a arrow points to a light purple rectangular box labeled 'FOS', representing the FOS gene. An upward-pointing purple arrow next to the 'FOS' box indicates increased FOS expression. Additionally, a curved black arrow loops from the 'FOS' box back to itself, visually depicting autoregulation of the FOS gene.",
+  "checklist": [
+    "Is the label 'Neuronal activity' spelled correctly and positioned near the upward-pointing purple arrow at the top?",
+    "Is the label 'Ca2+' spelled correctly and associated with the blue spheres?",
+    "Is the label 'CREB' spelled correctly and positioned near the orange oval?",
+    "Is the text 'P' spelled correctly and positioned inside or near the yellow circle?",
+    "Is the label 'FOS promoter' spelled correctly and positioned near the purple highlighted segment of the DNA?",
+    "Is the label 'FOS' spelled correctly and positioned near the light purple rectangular box?",
+    "Is there an upward-pointing purple arrow at the top of the diagram representing the initiation of the cascade?",
+    "Is the phosphorylated state represented by a yellow circle attached to the orange oval?",
+    "Is there a curved black arrow looping from the rectangular box back to itself to depict autoregulation?",
+    "Is the diagram free of impossible states, such as the DNA double helix appearing as a single strand or the regulatory loop connecting to unrelated objects?",
+    "Is the plasma membrane depicted as a beige phospholipid bilayer?",
+    "Are the ion channels depicted as green, barrel-shaped structures?",
+    "Are the green ion channels embedded within the beige phospholipid bilayer?",
+    "Are the calcium ions visually represented as blue spheres?",
+    "Is the DNA depicted as a blue double helix?",
+    "Is a specific segment of the blue DNA double helix highlighted in purple?",
+    "Is the FOS gene represented as a light purple rectangular box?",
+    "Are the distinct objects, such as the ion channels and the membrane, clearly defined without being fused into an unrecognizable mass?",
+    "Are there dotted curved arrows indicating the path of the spheres from the extracellular space into the cytoplasm?",
+    "Is there a large black downward arrow directing flow from the cytoplasm across the dashed line into the nucleus?",
+    "Is there a green arrow pointing from the CREB-DNA complex to the rectangular box?",
+    "Is there an upward-pointing purple arrow located next to the rectangular box indicating increased expression?",
+    "Does the flow of arrows proceed logically from the top (neuronal activity) to the bottom (gene expression) without any arrows pointing in the reverse causal direction?"
+  ]
+}

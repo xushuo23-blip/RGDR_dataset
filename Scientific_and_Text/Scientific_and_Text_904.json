@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_904",
+  "category": "Scientific & Text",
+  "prompt": "YiHai Glass showcases high-grade colored tempered glass sheets in gray, red, and yellow, featuring certifications like CE, CLYIS, SGS, and GESSO ANIGAREM, available at www.yihaglass.com.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A YiHai Glass product display shows gray, red, and yellow glass sheets.",
+    "Does the image satisfy the following visual requirement? Certification-style marks include CE, CLYIS, SGS, and GESSO ANIGAREM.",
+    "Does the image satisfy the following visual requirement? The display includes www.yihaglass.com."
+  ]
+}

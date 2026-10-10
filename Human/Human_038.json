@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_038",
+  "category": "Human",
+  "prompt": "Romantic couple embracing under enchanting fairy lights in a beautifully lit backyard, with a tree wrapped in golden lights and neatly trimmed hedges creating a serene wedding ambiance.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A couple embraces in a backyard under fairy lights.",
+    "Does the image satisfy the following visual requirement? A tree is wrapped in golden lights.",
+    "Does the image satisfy the following visual requirement? Neatly trimmed hedges surround the setting.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes a serene, romantic wedding atmosphere."
+  ]
+}

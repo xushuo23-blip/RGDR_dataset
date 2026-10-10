@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_928",
+  "category": "Scientific & Text",
+  "prompt": "A cozy rustic display features a framed sign reading \"HOT COCOA COME ON IN And Warm Up!\" surrounded by decorative jars and colorful mugs on a white shelf.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A rustic framed sign reads HOT COCOA COME ON IN And Warm Up!.",
+    "Does the image satisfy the following visual requirement? Decorative jars and colorful mugs surround it on a white shelf."
+  ]
+}

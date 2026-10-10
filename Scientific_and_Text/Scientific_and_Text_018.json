@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_018",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the photolithographic fabrication of Marangoni microswimmers. On the left, a transparent glass slide substrate holds a liquid layer explicitly labeled as 'PVA + PEGDA dissolved in DMSO', depicted as a purple circular region. A focused beam of patterned UV light, rendered as a vertical purple column and explicitly labeled 'Patterned UV light', irradiates this solution through a mask or DMD system, inducing localized polymerization. The resulting solidified structures — two yellow rectangular blocks labeled 'A'' and 'B'' — represent the PEGDA hydrogel fuel parts formed at exposed regions, with the entire process captioned as 'UV-polymerization of PEGDA (Fuel part)'. An arrow points to the right panel, which shows the same glass slide mounted on a rotating platform undergoing centrifugal spin-coating; small purple droplets are shown being flung outward from the surface, visually representing the removal of uncured solution. This step is explicitly labeled 'Rotation for spinning off of uncured solution'. The schematic integrates scientific processes: photolithography via spatially controlled UV exposure, spin-coating via rotational motion, fuel loading via initial dissolution of PVA in PEGDA/DMSO, and polymerization via UV-induced crosslinking. Solubility constraint is implied by the use of DMSO for dissolution and subsequent ethanol wash (mentioned in caption but not drawn), which solidifies PVA within the polymeric mesh. The Marangoni effect and surface tension gradient are not directly diagrammed here but are conceptually supported by the text as driving forces for propulsion post-fabrication.",
+  "checklist": [
+    "Is the label 'PVA + PEGDA dissolved in DMSO' spelled correctly and associated with the purple circular liquid region?",
+    "Is the label 'Patterned UV light' spelled correctly and associated with the vertical purple column?",
+    "Is the label 'A'' spelled correctly and associated with one of the yellow rectangular blocks?",
+    "Is the label 'B'' spelled correctly and associated with one of the yellow rectangular blocks?",
+    "Is the caption 'UV-polymerization of PEGDA (Fuel part)' spelled correctly and associated with the photolithography process?",
+    "Is the label 'Rotation for spinning off of uncured solution' spelled correctly and associated with the spinning step?",
+    "Are the PEGDA hydrogel fuel parts colored yellow?",
+    "Are the PEGDA hydrogel fuel parts shaped as rectangular blocks?",
+    "Is the liquid layer depicted as a purple circular region?",
+    "Is the UV light beam rendered as a vertical purple column?",
+    "Are the two yellow blocks (A' and B') clearly separated, ensuring they are not fused into a single mass?",
+    "Does the diagram logically depict the formation of solidified structures specifically at the regions exposed to the UV light beam?",
+    "Is the diagram free of impossible states, such as solidified fuel parts appearing in areas explicitly not targeted by the UV light?",
+    "Does the right panel depict a rotating platform representing the spin-coating process?",
+    "Are small purple droplets shown being flung outward from the rotating surface?",
+    "Is there a directional arrow pointing from the UV exposure panel (left) to the spin-coating panel (right)?",
+    "Is the spin-coating depiction free of physical violations, such as droplets moving inward towards the center instead of outward?"
+  ]
+}

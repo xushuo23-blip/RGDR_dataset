@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_755",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the differential alkylation assay for redox state detection workflow and cysteine oxidation quantification in LPL, showing two parallel pathways labeled 'Untreated' and 'H2O2-treated'. Each pathway depicts the three-step process: 1st alkylation: NEM, Reduction: DTT, and 2nd alkylation: mmPEG24 or d5-NEM. The 'Untreated' pathway shows all four cysteines (S1, S2, S3, S4) labeled with NEM, while the 'H2O2-treated' pathway shows S3 and S4 labeled with NEM and S1–S2 forming a reversible disulfide bridge that, after reduction, are labeled with mmPEG24, demonstrating redox regulation of cysteine residues via the differential alkylation principle.",
+  "checklist": [
+    "Is the label 'Untreated' spelled correctly and positioned near the corresponding pathway?",
+    "Is the label 'H2O2-treated' spelled correctly and positioned near the corresponding pathway?",
+    "Is the text '1st alkylation: NEM' spelled correctly?",
+    "Is the text 'Reduction: DTT' spelled correctly?",
+    "Is the text '2nd alkylation: mmPEG24 or d5-NEM' spelled correctly?",
+    "Are the labels 'S1', 'S2', 'S3', and 'S4' spelled correctly and associated with the cysteine residues?",
+    "In the H2O2-treated pathway, do residues S1 and S2 visually form a connection or bridge prior to the reduction step?",
+    "In the Untreated pathway, are all four cysteines (S1, S2, S3, S4) visually indicated as modified by NEM?",
+    "In the H2O2-treated pathway, are S1 and S2 shown labeled with mmPEG24 (or d5-NEM) specifically after the reduction step?",
+    "Does the diagram avoid showing simultaneous disulfide bridging and alkylation on the same residues (S1/S2) within the same specific reaction stage (preventing impossible chemical states)?",
+    "Does the diagram visually depict two distinct, parallel pathways?",
+    "Does the workflow clearly illustrate a sequential three-step progression (1st alkylation, then Reduction, then 2nd alkylation)?",
+    "Does the process flow proceed linearly without hallucinated extra steps or circular loops that contradict the three-step progression?"
+  ]
+}

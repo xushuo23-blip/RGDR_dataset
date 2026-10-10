@@ -1,0 +1,9 @@
+{
+  "sample_id": "Human_086",
+  "category": "Human",
+  "prompt": "A poignant image of Angelina Jolie, her face etched with emotion, listening to the stories of refugees in a war-torn region.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Angelina Jolie listens to refugees in a war-damaged setting.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? Her face conveys strong emotion and the scene feels poignant."
+  ]
+}

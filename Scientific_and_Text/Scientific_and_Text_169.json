@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_169",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, visualize the active state of TCPTP at the plasma membrane. The cell membrane is rendered as a yellow phospholipid bilayer with hydrophilic heads outward and hydrophobic tails inward. Embedded within it are the transmembrane heterodimer integrin α1β1: the α1 subunit (blue) and β1 subunit (pink), whose extracellular domains bind multicolored collagen fibers labeled 'Collagen', while their cytoplasmic tails are depicted as purple spring-like structures extending into the cytosol. Adjacent to integrin, two cyan transmembrane helices of EGFR are shown, each bearing orange spheres labeled 'P' representing phosphorylated tyrosine residues on their cytoplasmic tails. At the center, the catalytic domain of TCPTP is illustrated as a gray globular structure labeled 'Active TCPTP', featuring a yellow active site pocket where an orange 'P' sphere is being removed from EGFR. A flexible, unstructured purple wavy line — representing the intrinsically disordered region (IDR) of the ITGA1 cytoplasmic tail — binds to loops L1 and L2 on TCPTPCAT, displacing the autoinhibitory TCPTP C-terminal tail (also a purple wavy line) which is now shown detached and floating nearby. Dashed black arrows trace the transfer of phosphate groups ('P') from EGFR’s cytoplasmic tail to TCPTP’s active site, indicating dephosphorylation. All key components are explicitly labeled as 'Integrin', 'α1', 'β1', 'Collagen', 'EGFR', 'Active TCPTP', and 'P'.",
+  "checklist": [
+    "Is the label 'Collagen' spelled correctly and associated with the multicolored fibers?",
+    "Is the label 'P' spelled correctly and associated with the orange spheres?",
+    "Is the label 'Active TCPTP' spelled correctly and associated with the gray globular structure?",
+    "Is the label 'Integrin' spelled correctly and associated with the transmembrane heterodimer?",
+    "Is the label 'α1' spelled correctly and associated with the blue subunit?",
+    "Is the label 'β1' spelled correctly and associated with the pink subunit?",
+    "Is the label 'EGFR' spelled correctly and associated with the cyan transmembrane helices?",
+    "Is the cell membrane rendered as a yellow phospholipid bilayer with hydrophilic heads outward and hydrophobic tails inward?",
+    "Is the Integrin α1 subunit colored blue and the β1 subunit colored pink?",
+    "Are the Integrin cytoplasmic tails depicted as purple spring-like structures extending into the cytosol?",
+    "Are multicolored fibers representing collagen shown bound to the extracellular domains of Integrin?",
+    "Is EGFR illustrated as two cyan transmembrane helices?",
+    "Are orange spheres representing phosphorylated tyrosine residues present on the EGFR cytoplasmic tails?",
+    "Is the TCPTP catalytic domain illustrated as a gray globular structure?",
+    "Does the TCPTP structure feature a yellow active site pocket?",
+    "Are the ITGA1 cytoplasmic tail and the TCPTP C-terminal tail rendered as purple wavy lines?",
+    "Are the transmembrane proteins (Integrin and EGFR) clearly distinct from the lipid bilayer without blending their colors or textures into the membrane background?",
+    "Is an orange sphere shown being removed from EGFR at the TCPTP active site?",
+    "Is the autoinhibitory TCPTP C-terminal tail shown as detached and floating nearby?",
+    "Is the ITGA1 cytoplasmic tail shown binding to the TCPTP catalytic domain?",
+    "Are there dashed black arrows tracing the transfer of phosphate groups from EGFR to TCPTP?",
+    "Does the diagram avoid depicting the TCPTP C-terminal tail as attached to the active site (closed state) while simultaneously showing substrate interaction?"
+  ]
+}

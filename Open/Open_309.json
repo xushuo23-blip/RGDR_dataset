@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_309",
+  "category": "Open",
+  "prompt": "A serene landscape painting rendered in a realistic style, featuring a vast expanse of golden wheat fields under a bright blue sky dotted with fluffy white clouds, with a solitary tree standing as a focal point in the foreground, evoking the essence of rural tranquility.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Golden wheat fields extend beneath a blue sky with fluffy white clouds.",
+    "Does the image satisfy the following visual requirement? A solitary tree is the foreground focal point.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image is a realistic landscape painting conveying rural tranquility."
+  ]
+}

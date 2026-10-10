@@ -1,0 +1,16 @@
+{
+  "sample_id": "Scientific_and_Text_826",
+  "category": "Scientific & Text",
+  "prompt": "The image presents a collage-style web design for Lady Gaga’s official website, featuring a grid layout with six distinct sections, each highlighting different aspects of her career and activities. The top row includes \"HOME,\" showcasing Lady Gaga in a black dress against a dimly lit background, followed by \"NEWS,\" where she appears in a close-up shot with blonde hair and bold red lipstick. The third section, titled \"LADY GAGA,\" displays a promotional image from the film \"A Star Is Born,\" featuring Lady Gaga and Bradley Cooper in a dramatic pose with a cityscape backdrop. The middle row begins with \"A STAR IS BORN,\" showing Lady Gaga in a vibrant, close-up portrait with bright pink lipstick and a stylish outfit. Next is the \"SHOP\" section, featuring a man in casual attire, likely representing merchandise or collaborations. The bottom row starts with \"LIVE IN VEGAS,\" depicting Lady Gaga and a male figure in formal attire, suggesting an event or performance. The central section reads \"FOLLOW PATRON OF THE ARTIST'S AWARDS,\" inviting engagement with her patronage initiatives, while the final section on the right encourages users to \"SIGN UP,\" accompanied by an image of Lady Gaga adjusting her hair. The overall design is sleek and cohesive, blending promotional imagery with clear calls-to-action, emphasizing Lady Gaga’s multifaceted presence in music, film, and philanthropy.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A sleek collage-style website grid presents Lady Gaga-themed promotional sections.",
+    "Does the image satisfy the following visual requirement? The top-row HOME section shows Lady Gaga in a black dress in dim light.",
+    "Does the image satisfy the following visual requirement? The top-row NEWS section shows a close-up with blonde hair and bold red lipstick.",
+    "Does the image satisfy the following visual requirement? The top-row LADY GAGA section shows Lady Gaga and Bradley Cooper posed against a cityscape.",
+    "Does the image satisfy the following visual requirement? The middle-row A STAR IS BORN section shows Lady Gaga in a bright close-up with pink lipstick and stylish clothing.",
+    "Does the image satisfy the following visual requirement? The middle-row SHOP section shows a casually dressed man.",
+    "Does the image satisfy the following visual requirement? The bottom-row LIVE IN VEGAS section shows Lady Gaga and a male figure, both in formal attire.",
+    "Does the image satisfy the following visual requirement? A central section reads FOLLOW PATRON OF THE ARTIST'S AWARDS.",
+    "Does the image satisfy the following visual requirement? A rightmost SIGN UP section shows Lady Gaga adjusting her hair."
+  ]
+}

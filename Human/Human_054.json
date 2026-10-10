@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_054",
+  "category": "Human",
+  "prompt": "Futuristic women in sleek black suits with illuminated accents stand in a high-tech environment, one wearing a headset with a glowing circular interface, evoking the aesthetic of *Tron: Legacy*.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Women in sleek black suits with illuminated accents stand in a high-tech setting.",
+    "Does the image satisfy the following visual requirement? One woman wears a headset with a glowing circular interface.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image evokes the aesthetic of \"Tron: Legacy\"."
+  ]
+}

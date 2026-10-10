@@ -1,0 +1,9 @@
+{
+  "sample_id": "Human_061",
+  "category": "Human",
+  "prompt": "Madame Guillaumin and her daughter Madeleine stand by the banks of the Orge, depicted in an 1891 oil painting by Armand Guillaumin.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Madame Guillaumin and her daughter Madeleine stand beside the Orge.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image has the oil-painting appearance of the requested Armand Guillaumin work."
+  ]
+}

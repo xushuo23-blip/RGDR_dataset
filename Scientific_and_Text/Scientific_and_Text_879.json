@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_879",
+  "category": "Scientific & Text",
+  "prompt": "A minimalist floral arrangement featuring white roses and a vibrant yellow daisy is displayed in a clear glass bottle labeled \"Butcher & See THE DAILY.\"",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A clear glass bottle contains a minimalist arrangement of white roses and a bright yellow daisy.",
+    "Does the image satisfy the following visual requirement? The bottle label reads Butcher & See THE DAILY."
+  ]
+}

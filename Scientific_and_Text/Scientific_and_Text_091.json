@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_091",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of soil nutrient release under acid addition (Case 1: Adding HCl). The top panel depicts a brown, textured rectangular layer labeled 'Soil minerals' with two distinct regions: 'Cation exchange sites' shown as grey circles marked with '+', and 'Anion exchange sites' shown as purple circles marked with '-'. An arrow labeled 'H+' points from outside the system toward the cation exchange sites, accompanied by the text 'protonate exchange sites' and a notation 'pH↓', indicating protonation increases the number of cation sites. A separate arrow labeled 'Cl-' points to the pore water region below, which is rendered as a light purple area explicitly labeled 'Pore water' and contains free-floating ions including Cl-, grey '+' cations, and purple '-' anions. A large grey downward arrow labeled 'changing no. exchange sites' connects the top and bottom panels, with directional indicators: a minus sign with downward arrow for anion sites and a plus sign with upward arrow for cation sites, visually representing the shift in site density. In the bottom panel, the same 'Soil minerals' layer now shows fewer purple anion sites and more grey cation sites. Dashed arrows labeled 'Cation release' point from the mineral surface into the pore water, showing released cations associating with Cl- ions in solution. The entire process is framed vertically by the rotated text 'soil nutrient release' on the left. All key entities — Soil minerals, Cation exchange sites, Anion exchange sites, Pore water, H+, Cl- — are spatially segregated and labeled to emphasize phase separation and ion-specific dynamics governed by pH-dependent protonation.",
+  "checklist": [
+    "Is the label 'Soil minerals' spelled correctly and associated with the brown rectangular layer?",
+    "Is the label 'Cation exchange sites' spelled correctly and associated with the grey circles?",
+    "Is the label 'Anion exchange sites' spelled correctly and associated with the purple circles?",
+    "Is the label 'H+' spelled correctly and positioned near the arrow pointing toward the cation sites?",
+    "Is the text 'protonate exchange sites' spelled correctly and associated with the H+ input?",
+    "Is the notation 'pH↓' spelled correctly and associated with the protonation process?",
+    "Is the label 'Cl-' spelled correctly and associated with the arrow pointing to the pore water or the ions?",
+    "Is the label 'Pore water' spelled correctly and positioned in the light purple area below the minerals?",
+    "Is the text 'changing no. exchange sites' spelled correctly and associated with the large downward arrow?",
+    "Is the label 'Cation release' spelled correctly and associated with the dashed arrows?",
+    "Is the text 'soil nutrient release' spelled correctly and positioned vertically on the left side?",
+    "Is the 'Soil minerals' layer depicted as a brown, textured rectangular area?",
+    "Are the 'Cation exchange sites' visualized as grey circles containing a '+' symbol?",
+    "Are the 'Anion exchange sites' visualized as purple circles containing a '-' symbol?",
+    "Is the 'Pore water' region rendered as a light purple area located below the soil minerals?",
+    "Are the solid 'Soil minerals' and liquid 'Pore water' phases clearly spatially segregated without fusing into a single undefined mass?",
+    "Does the bottom panel visually depict a higher density of grey cation sites compared to the top panel?",
+    "Does the bottom panel visually depict a lower density of purple anion sites compared to the top panel?",
+    "Are the directional indicators for site density changes shown as a minus sign with a downward arrow and a plus sign with an upward arrow?",
+    "Are the charge symbols ('+' and '-') consistently distinct, ensuring no visual contradiction where a '+' symbol appears inside a purple anion circle?",
+    "Is there an arrow indicating 'H+' moving from outside the system toward the cation exchange sites?",
+    "Is there a large grey downward arrow connecting the top panel to the bottom panel?",
+    "Are there dashed arrows indicating movement from the mineral surface into the pore water?",
+    "Do all directional arrows have clear start and end points, avoiding any orphaned loops or arrows pointing nowhere?"
+  ]
+}

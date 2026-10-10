@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_546",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a delocalized Rydberg excitation state. The scene features a central blue sphere labeled 'probe excitation', connected via yellow textured lines labeled 'J' to multiple magenta spheres labeled 'seed excitations'. Each 'seed excitation' is encircled by a red dashed circle labeled 'Rydberg blockade radius'. The arrangement is embedded in a sparse matrix of small gray spheres labeled 'ground state atoms'. The configuration illustrates the random hopping model mediated by dipole-dipole interaction. The word 'delocalized' is rendered at the bottom center, and the panel identifier 'c' is rendered in the top left corner.",
+  "checklist": [
+    "Is the label 'probe excitation' spelled correctly and associated with the central blue sphere?",
+    "Is the label 'J' spelled correctly and associated with the yellow textured lines?",
+    "Is the label 'seed excitations' spelled correctly and associated with the magenta spheres?",
+    "Is the label 'Rydberg blockade radius' spelled correctly and associated with the red dashed circles?",
+    "Is the label 'ground state atoms' spelled correctly and associated with the small gray spheres?",
+    "Is the text 'delocalized' spelled correctly and positioned at the bottom center?",
+    "Is the panel identifier 'c' spelled correctly and positioned in the top left corner?",
+    "Is there a single blue sphere located centrally in the image?",
+    "Are there multiple magenta spheres distributed in the scene?",
+    "Are there yellow textured lines present in the diagram?",
+    "Is each magenta sphere encircled by a red dashed circle?",
+    "Is the background composed of a sparse matrix of small gray spheres?",
+    "Are the distinct spheres (blue, magenta, gray) clearly separated without being fused together?",
+    "Do the yellow lines visually connect the central blue sphere to the surrounding magenta spheres?",
+    "Are the connecting lines free from impossible states, such as ending in empty space rather than connecting specific spheres?"
+  ]
+}

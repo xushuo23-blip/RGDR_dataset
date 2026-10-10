@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_042",
+  "category": "Human",
+  "prompt": "Bhutanese woman dressed in vibrant maroon robes stands by a window, her hands pressed together in a gesture of prayer, framed by lush green foliage outside.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Bhutanese woman in vibrant maroon robes stands beside a window.",
+    "Does the image satisfy the following visual requirement? She presses her hands together in prayer.",
+    "Does the image satisfy the following visual requirement? Lush green foliage is visible outside."
+  ]
+}

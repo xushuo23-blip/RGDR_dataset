@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_034",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the prime editing mechanism for installing the oncogenic S45F mutation in the mouse Ctnnb1 gene via a C•G-to-T•A transition. The Ctnnb1 gene is depicted as a horizontal gray bar with Exon 3 highlighted in red and explicitly labeled as 'Exon3', positioned centrally within the gene structure. Below, the genomic DNA strand is shown as a linear 5’ to 3’ sequence, explicitly labeled with amino acid positions T41, A42, P43, S45, L46, S47, G48, and the PAM sequence 'CCCTGA' immediately downstream of the target site, which is underlined in red to indicate the targeted C•G-to-T•A base change at codon S45. The pegRNA is rendered as a multi-segment RNA molecule aligned beneath the DNA: its Spacer region (blue) is explicitly labeled 'Spacer' and shown complementary to the DNA target; the PBS (green) is labeled 'PBS' and located at the 3’ end, complementary to the DNA upstream of the edit site; and the RT template (purple) is labeled 'RT' and encodes the edited sequence including the T•A substitution and synonymous PAM modification. An arrow labeled 'S45F and PAM modification' points from the wild-type DNA to the edited sequence, visually depicting the directional installation of the serine-to-phenylalanine mutation at position 45. All key nucleotide sequences, labels, and structural relationships are explicitly rendered to demonstrate how the pegRNA guides precise genome editing through primer binding, spacer targeting, and reverse transcription.",
+  "checklist": [
+    "Is the label 'Exon3' spelled correctly and positioned centrally within the gene structure?",
+    "Are the amino acid labels 'T41', 'A42', 'P43', 'S45', 'L46', 'S47', 'G48' spelled correctly and positioned along the genomic DNA strand?",
+    "Is the label 'CCCTGA' spelled correctly and positioned immediately downstream of the target site?",
+    "Is the label 'Spacer' spelled correctly and positioned near the blue region of the pegRNA?",
+    "Is the label 'PBS' spelled correctly and positioned near the green region at the 3’ end of the pegRNA?",
+    "Is the label 'RT' spelled correctly and positioned near the purple region of the pegRNA?",
+    "Is the label 'S45F and PAM modification' spelled correctly and positioned near the arrow pointing from the wild-type DNA to the edited sequence?",
+    "Is the target site at codon S45 visually distinguished by a red underline on the DNA strand?",
+    "Is the PAM sequence visually located downstream of the target site on the DNA strand?",
+    "Is the PBS segment of the pegRNA depicted as complementary to the DNA strand upstream of the edit site?",
+    "Does the diagram contain any impossible base pairings or directional violations, such as the PAM sequence appearing upstream of the target site?",
+    "Is the Ctnnb1 gene depicted as a horizontal gray bar?",
+    "Is Exon 3 visually highlighted in red within the Ctnnb1 gene structure?",
+    "Is the Spacer region of the pegRNA colored blue?",
+    "Is the PBS region of the pegRNA colored green?",
+    "Is the RT template region of the pegRNA colored purple?",
+    "Are the distinct regions of the pegRNA (Spacer, PBS, RT) clearly separated rather than fused into a single undifferentiated color block?",
+    "Is there a directional arrow pointing from the wild-type DNA sequence to the edited sequence?",
+    "Is the pegRNA aligned beneath the DNA strand to visually demonstrate the guiding and binding mechanism?",
+    "Does the diagram avoid flow logic errors, such as the mutation arrow pointing backwards from the edited sequence to the wild-type DNA?"
+  ]
+}

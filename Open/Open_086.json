@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_086",
+  "category": "Open",
+  "prompt": "Charming two-story chalet with wooden balconies and stone accents stands gracefully against a backdrop of lush green hills, featuring a well-maintained lawn, stone pathways, and vibrant landscaping.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A two-story chalet has wooden balconies and stone accents.",
+    "Does the image satisfy the following visual requirement? Lush green hills rise behind the chalet.",
+    "Does the image satisfy the following visual requirement? A maintained lawn, stone paths, and vibrant landscaping surround the chalet."
+  ]
+}

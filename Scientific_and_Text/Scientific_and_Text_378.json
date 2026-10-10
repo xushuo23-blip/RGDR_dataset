@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_378",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, a regulatory network governing the NF-κB signaling pathway is depicted within a dashed rectangular boundary. Three gray oval nodes labeled 'JNK1', 'IKBKB', and 'NIBP' are positioned horizontally at the top; each is topped with a solid red upward-pointing triangle, explicitly indicating their activation or positive regulatory role. A curved black line connects these three nodes collectively to a downward-pointing arrow that terminates at a yellow rounded rectangle labeled 'NF-kB signaling', visually representing their combined positive influence on this central pathway. Below and to the left, a separate gray oval node labeled 'NFKBIA' is shown with a solid blue downward-pointing triangle above it, explicitly indicating its inhibitory or negative regulatory function. A straight black arrow originates from this 'NFKBIA' node and points directly to the 'NF-kB signaling' box, illustrating its direct suppressive effect. All gene names and pathway labels are rendered in bold sans-serif font, with the pathway name 'NF-kB signaling' centered within its yellow container.",
+  "checklist": [
+    "Is the label 'JNK1' spelled correctly and positioned near one of the top gray oval nodes?",
+    "Is the label 'IKBKB' spelled correctly and positioned near one of the top gray oval nodes?",
+    "Is the label 'NIBP' spelled correctly and positioned near one of the top gray oval nodes?",
+    "Is the label 'NF-kB signaling' spelled correctly and positioned inside the yellow rounded rectangle?",
+    "Is the label 'NFKBIA' spelled correctly and positioned near the bottom-left gray oval node?",
+    "Are there three gray oval nodes positioned horizontally at the top of the diagram?",
+    "Is each of the three top nodes topped with a solid red upward-pointing triangle?",
+    "Does a curved black line connect the three top nodes collectively to a downward-pointing arrow terminating at the central container?",
+    "Is the central pathway element depicted as a yellow rounded rectangle?",
+    "Is there a gray oval node positioned below and to the left of the central container?",
+    "Is the bottom-left node topped with a solid blue downward-pointing triangle?",
+    "Does a straight black arrow originate from the bottom-left node and point directly to the central yellow rectangle?",
+    "Is the entire regulatory network diagram enclosed within a dashed rectangular boundary?",
+    "Are the regulatory symbols consistent, ensuring that red triangles do not point downwards and the blue triangle does not point upwards?"
+  ]
+}

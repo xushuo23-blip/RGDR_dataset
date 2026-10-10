@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_899",
+  "category": "Scientific & Text",
+  "prompt": "Emeril's Cooking with Power showcases 100 delicious recipes featuring slow cookers, multi cookers, pressure cookers, and deep fryers, presented alongside vibrant images of prepared dishes and appliances.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A cooking publication or promotional layout identifies Emeril's Cooking with Power and advertises 100 recipes.",
+    "Does the image satisfy the following visual requirement? Prepared-dish imagery appears alongside slow cookers, multi cookers, pressure cookers, and deep fryers."
+  ]
+}

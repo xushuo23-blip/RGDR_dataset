@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_301",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the attosecond photoemission process under excitation by an attosecond pulse train. At the bottom, two discrete electronic states labeled 'A' (orange) and 'B' (blue) are shown just above the vacuum level E_vac, which is explicitly marked with a dashed horizontal line and labeled 'E_vac'. From each state, upward-pointing black arrows indicate photoemission transitions to corresponding kinetic energy levels on the vertical axis labeled 'E_kin', demonstrating energy conservation where photon energy ħω bridges the gap between initial state and final kinetic energy. The green banner at the top explicitly labeled 'asec pulse train' indicates the excitation source generating discrete high-harmonic peaks. Between the main photoelectron peaks from states A and B, intermediate sidebands are formed, visually represented by overlapping orange and blue spectral features, resulting from interference between two excitation pathways involving neighboring harmonics and absorption/emission of an IR photon — this is indicated by a double-headed arrow labeled 'ħω' connecting the two transition paths. The distinct separation of orange (state A) and blue (state B) photoelectron peaks in the kinetic energy spectrum demonstrates state-resolved photoemission enabled by the narrow bandwidth of the attosecond pulse train, allowing differentiation between closely spaced electronic states that would otherwise overlap under broadband excitation.",
+  "checklist": [
+    "Is the label 'A' spelled correctly and associated with the orange electronic state?",
+    "Is the label 'B' spelled correctly and associated with the blue electronic state?",
+    "Is the label 'E_vac' spelled correctly and positioned near the dashed horizontal line?",
+    "Is the label 'E_kin' spelled correctly and positioned near the vertical axis?",
+    "Is the text 'asec pulse train' spelled correctly and positioned on or near the green banner at the top?",
+    "Is the label 'ħω' spelled correctly and associated with the double-headed arrow?",
+    "Are there upward-pointing black arrows indicating photoemission transitions from the initial states?",
+    "Is the vacuum level visually represented by a dashed horizontal line?",
+    "Are intermediate sidebands visually represented by overlapping orange and blue spectral features?",
+    "Does the diagram maintain a consistent energy hierarchy by placing kinetic energy peaks visually higher than the initial states, avoiding impossible energy states?",
+    "Is the excitation source depicted as a green banner positioned at the top of the diagram?",
+    "Is there a double-headed arrow visually connecting the two transition paths?",
+    "Are the orange (state A) and blue (state B) photoelectron peaks visually distinct and separated in the kinetic energy spectrum?",
+    "Do the transition arrows originate specifically from the defined states A and B without hallucinated start points in empty space?"
+  ]
+}

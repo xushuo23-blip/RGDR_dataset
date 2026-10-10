@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_613",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the directed acyclic graph (DAG) for panel C visually represents a violation of standard Mendelian Randomization assumptions due to horizontal pleiotropy. The scene features five black circular nodes: Z, D, Y, X, and Whp. Solid black arrows depict the Mendelian Randomization pathway Z → D → Y and connections from X to Z, D, and Y. Red dashed arrows from Whp to Z, D, and Y illustrate Horizontal Pleiotropy as an invalid alternative pathway. The label 'C' appears in bold at the top left corner.",
+  "checklist": [
+    "Is the label 'C' spelled correctly and positioned at the top left corner?",
+    "Is the label 'Z' spelled correctly and associated with a node?",
+    "Is the label 'D' spelled correctly and associated with a node?",
+    "Is the label 'Y' spelled correctly and associated with a node?",
+    "Is the label 'X' spelled correctly and associated with a node?",
+    "Is the label 'Whp' spelled correctly and associated with a node?",
+    "Are there exactly five circular nodes visible in the diagram?",
+    "Are the circular nodes colored black?",
+    "Are all five nodes distinct and clearly separated without being fused together?",
+    "Is there a solid black arrow pointing from node Z to node D?",
+    "Is there a solid black arrow pointing from node D to node Y?",
+    "Are there solid black arrows connecting node X to nodes Z, D, and Y?",
+    "Are the arrows originating from node Whp colored red and styled as dashed lines?",
+    "Do the red dashed arrows connect node Whp to nodes Z, D, and Y?",
+    "Do all directional arrows clearly originate from one node and terminate at another without forming orphaned loops or pointing to empty space?"
+  ]
+}

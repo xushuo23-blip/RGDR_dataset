@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_269",
+  "category": "Open",
+  "prompt": "A colossal, surreal sea urchin emerges from the depths, its spines supporting a cozy, sunlit chamber where a bed invites rest, defying the boundaries between oceanic life and human comfort.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A colossal sea urchin rises from the ocean depths.",
+    "Does the image satisfy the following visual requirement? Its spines support a sunlit chamber containing a bed.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The chamber feels cozy and inviting."
+  ]
+}

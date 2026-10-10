@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_920",
+  "category": "Scientific & Text",
+  "prompt": "Despicable Me 2 poster featuring two Minions, one yellow wearing denim overalls labeled \"Direct Judge Dalberman,\" and the other purple with text \"Al - Kolak\" below them.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Despicable Me 2-themed poster shows two Minions, one yellow and one purple.",
+    "Does the image satisfy the following visual requirement? The yellow Minion wears denim overalls labeled Direct Judge Dalberman.",
+    "Does the image satisfy the following visual requirement? Al - Kolak appears below the characters."
+  ]
+}

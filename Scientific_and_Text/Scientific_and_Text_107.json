@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_107",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, explicitly labeled as 'Regioconvergent experiments' (Fig. 4b), depicting the outcome of a catalytic reaction where diethyl malonate (EtO2C–CH2–CO2Et, with blue ester groups) attacks an allylic substrate to form compound 3a — a linear alkyl chain bearing a terminal phenyl group (Ph), a central double bond, and two ester substituents (EtO2C and CO2Et) attached to a carbon marked by a red dashed line indicating the chiral center; this product is explicitly labeled '3a, 4% yield, 97:3 er'. Alongside, the unreacted starting material is shown as two structural isomers: compound 7, a skipped diene with a phenyl group and two internal double bonds separated by a methylene unit, labeled 'SM recovered 7, 64%'; and compound 8, a conjugated diene with a phenyl group and two adjacent double bonds, labeled '8, 7%'. The visual contrast between the minor recovery of compound 8 and major recovery of compound 7, combined with the exclusive formation of enantiomerically enriched 3a, illustrates regioconvergence — stereochemical control overriding substrate geometry. The PdH catalyst is not drawn but implied through mechanistic context: its role in initiating hydropalladation and regenerating at cycle closure is inferred from prior figures (Fig. 6).",
+  "checklist": [
+    "Is the label 'Regioconvergent experiments' spelled correctly?",
+    "Is the label '3a, 4% yield, 97:3 er' spelled correctly and associated with compound 3a?",
+    "Is the label 'SM recovered 7, 64%' spelled correctly and associated with compound 7?",
+    "Is the label '8, 7%' spelled correctly and associated with compound 8?",
+    "Does the diethyl malonate structure feature blue-colored ester groups?",
+    "Does compound 3a depict a linear alkyl chain with a terminal phenyl group (Ph) and a central double bond?",
+    "Does compound 3a show two ester substituents (EtO2C and CO2Et) attached to the same carbon atom?",
+    "Is there a red dashed line indicating the chiral center on compound 3a?",
+    "Is compound 7 depicted as a skipped diene with two internal double bonds separated by a methylene unit?",
+    "Is compound 8 depicted as a conjugated diene with two adjacent double bonds?",
+    "Are the chemical structures of compounds 3a, 7, and 8 clearly separated without fused parts or impossible bond overlaps?",
+    "Does the diagram visually present the reaction outcome by showing the formation of compound 3a alongside the recovered starting materials (compounds 7 and 8)?",
+    "Is the diagram free from the visual representation of the PdH catalyst, adhering to the constraint that it is implied but not drawn?"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_743",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the working model of [miR-574 arm-imbalance] in promoting [Synergistic promotion of gastric cancer progression]. At the top, a single [miR-574 biogenesis and strand selection] hairpin structure labeled 'miR-574 precursor' splits into two paths: one leading to 'Mature miR-574-5p' and the other to 'Mature miR-574-3p'. A red upward arrow next to Mature miR-574-5p and a green downward arrow next to Mature miR-574-3p establish the arm-imbalance. On the left, 'TS-noncanonical targets' bind to Mature miR-574-5p, followed by a green downward arrow representing [TDMD-mediated miRNA decay]; on the right, 'Onco-noncanonical targets' bind to Mature miR-574-3p, followed by a red upward arrow indicating TDMD-mediated decay of the opposing strand. Below, 'TS-canonical targets' are repressed by miR-574-5p (green downward arrow), while 'Onco-canonical targets' are derepressed due to low miR-574-3p (red upward arrow). Two curved black arrows converge from both pathways onto 'Promote GC progression', illustrating synergistic oncogenic promotion. The entire process is framed within a vertical gray bar labeled 'GC carcinogenesis', reflecting disrupted [Target-miRNA homeostasis] and implicating [Target RNA directed miRNA degradation (TDMD)] as the underlying mechanism.",
+  "checklist": [
+    "Is the label 'miR-574 precursor' spelled correctly and positioned at the top of the diagram?",
+    "Is the label 'Mature miR-574-5p' spelled correctly and positioned at the end of one of the paths splitting from the precursor?",
+    "Is the label 'Mature miR-574-3p' spelled correctly and positioned at the end of the other path splitting from the precursor?",
+    "Is the label 'TS-noncanonical targets' spelled correctly and positioned on the left side?",
+    "Is the label 'Onco-noncanonical targets' spelled correctly and positioned on the right side?",
+    "Is the label 'TS-canonical targets' spelled correctly and positioned below the non-canonical targets?",
+    "Is the label 'Onco-canonical targets' spelled correctly and positioned below the non-canonical targets?",
+    "Is the label 'Promote GC progression' spelled correctly and positioned where the converging arrows meet?",
+    "Is the label 'GC carcinogenesis' spelled correctly and associated with the vertical gray bar?",
+    "Is there a hairpin structure at the top that visually splits into two distinct paths?",
+    "Is there a red upward arrow visually positioned next to the 'Mature miR-574-5p' element?",
+    "Is there a green downward arrow visually positioned next to the 'Mature miR-574-3p' element?",
+    "Is there a green downward arrow visually associated with the interaction involving 'TS-noncanonical targets'?",
+    "Is there a red upward arrow visually associated with the interaction involving 'Onco-noncanonical targets'?",
+    "Is there a green downward arrow visually associated with the 'TS-canonical targets'?",
+    "Is there a red upward arrow visually associated with the 'Onco-canonical targets'?",
+    "Are there two curved black arrows converging from the canonical target pathways onto the 'Promote GC progression' area?",
+    "Is the entire process visually framed within a vertical gray bar?",
+    "Does the diagram avoid depicting more than two pathways originating directly from the single 'miR-574 precursor' hairpin structure?",
+    "Does the diagram avoid visual contradictions such as a green arrow pointing upward or a red arrow pointing downward where the opposite is specified?"
+  ]
+}

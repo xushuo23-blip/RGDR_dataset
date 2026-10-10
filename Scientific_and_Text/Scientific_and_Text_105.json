@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_105",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the Runx1 gene locus, rendered in a minimalist black-and-white style with selective red highlights for functional elements. The linear genomic axis is depicted as a horizontal black bar labeled 'Runx1' at its left end, explicitly labeled as such. Two transcription start sites are marked by directional arrows: a left-pointing arrow at the upstream region represents the P1 promoter, and a right-pointing arrow closer to the gene body indicates the P2 promoter. Along the gene body, solid black rectangles represent exons, positioned sequentially from left to right. Enhancer elements are shown as small squares positioned above or below the genomic axis, each labeled with a numerical identifier indicating its distance from the Runx1 start codon (e.g., -59, -48, -42/3, +3, +23, +48, +110, +204). Red squares denote enhancers accessible in mesoderm, while gray squares indicate those not overlapping ATAC-seq peaks. Dashed lines connect specific enhancers (notably +23 and +48) to the P2 promoter, illustrating stage-specific enhancer-promoter interactions constrained within the TAD. The convergent orientation of CTCF motifs at TAD boundaries is visually implied by the opposing directions of the two large arrows flanking the gene structure, which align with the known principle that convergently oriented CTCF sites form stable loop anchors. The spatial separation of the gene body from flanking regions, enclosed within a defined genomic interval, demarcates the TAD boundary.",
+  "checklist": [
+    "Is the label 'Runx1' spelled correctly and positioned at the left end of the horizontal black bar?",
+    "Are the numerical identifiers (e.g., '-59', '-48', '+23', '+48') spelled correctly and positioned near the enhancer squares?",
+    "Is the genomic axis depicted as a linear horizontal black bar?",
+    "Is the P1 promoter represented by a left-pointing arrow in the upstream region?",
+    "Is the P2 promoter represented by a right-pointing arrow positioned closer to the gene body?",
+    "Are the exons depicted as solid black rectangles positioned sequentially along the gene body?",
+    "Are there red squares present to represent mesoderm-accessible enhancer elements?",
+    "Are there gray squares present to represent enhancer elements not overlapping ATAC-seq peaks?",
+    "Are the exon rectangles and enhancer squares clearly separated from each other and not fused into a single amorphous shape?",
+    "Do the two large arrows flanking the gene structure point in opposing directions to visually imply convergent orientation?",
+    "Are there dashed lines connecting specific enhancer squares to the P2 promoter region?",
+    "Does the diagram avoid logical contradictions, such as the flanking arrows pointing in the same direction (divergent or parallel) instead of the required convergent opposition?"
+  ]
+}

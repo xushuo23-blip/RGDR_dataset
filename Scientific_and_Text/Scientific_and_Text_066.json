@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_066",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the electric-field-induced AFE-FE phase transition in a layered sodium niobate structure. The image features alternating dark blue (AFE) and light-blue (FE) regions, each with a textured fill pattern, explicitly labeled as 'AFE' and 'FE' at their respective top edges. Within the AFE regions, black double-headed arrows labeled 'Dipole' depict antiparallel polarization vectors. In contrast, the FE regions contain single upward-pointing black arrows indicating aligned polarization. A solid gray layer at the bottom is labeled 'Substrate', providing mechanical support. An upward-pointing black arrow on the left side, labeled 'E', represents the applied electric field along the 3-axis, driving the phase transition. A red upward arrow labeled 'Domain switching' points to an AFE region transforming into an FE domain, visualizing polarization reorientation. Green bidirectional arrows labeled 'Interphase boundary motion' are positioned horizontally along the vertical interfaces between AFE and FE regions, indicating lateral expansion and contraction of phase boundaries under the field. The entire scene is rendered with clear text labels for all key elements, including axis label '3' next to the E-field arrow.",
+  "checklist": [
+    "Is the text 'AFE' spelled correctly and positioned near the top edge of the dark blue regions?",
+    "Is the text 'FE' spelled correctly and positioned near the top edge of the light-blue regions?",
+    "Is the text 'Dipole' spelled correctly and associated with the black double-headed arrows within the AFE regions?",
+    "Is the text 'Substrate' spelled correctly and positioned on or near the solid gray layer at the bottom?",
+    "Is the text 'E' spelled correctly and positioned near the upward-pointing black arrow on the left side?",
+    "Is the text '3' spelled correctly and positioned next to the E-field arrow?",
+    "Is the text 'Domain switching' spelled correctly and associated with the red upward arrow?",
+    "Is the text 'Interphase boundary motion' spelled correctly and associated with the green bidirectional arrows?",
+    "Are the AFE regions depicted as dark blue with a textured fill pattern?",
+    "Are the FE regions depicted as light-blue with a textured fill pattern?",
+    "Is the substrate depicted as a solid gray layer located at the bottom of the structure?",
+    "Do the AFE regions contain black double-headed arrows representing antiparallel dipoles?",
+    "Do the FE regions contain single upward-pointing black arrows representing aligned polarization?",
+    "Are the AFE and FE regions clearly distinct and separated by vertical interfaces, without fusing into a single undefined color block?",
+    "Is there an upward-pointing black arrow on the left side representing the applied electric field?",
+    "Is there a red upward arrow pointing to a region transforming from AFE to FE?",
+    "Are there green bidirectional arrows positioned horizontally along the vertical interfaces between AFE and FE regions?",
+    "Do all directional indicators (arrows) have clear start and end points relative to the diagram elements, without floating aimlessly or forming orphaned loops?",
+    "Does the diagram display an alternating arrangement of dark blue (AFE) and light-blue (FE) regions?",
+    "Is the diagram free of logical contradictions, such as FE regions containing antiparallel double-headed arrows or AFE regions containing aligned single arrows?"
+  ]
+}

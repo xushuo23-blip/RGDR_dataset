@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_429",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a mechanistic probe reaction showing [N-benzyl ketimine 1a] labeled '1a (4.0 equiv)', two electrophiles [Allyl aryl ether 2] and [Allyl aryl ether 2'] labeled '2 (0.5 equiv)' and '2' (0.5 equiv)' respectively, representing a [Competition experiment]. A single reaction arrow leads to product [Homoallylic imine 3aa] labeled '3aa', with reagent [Sodium bis(trimethylsilyl)amide] written above the arrow as 'NaN(SiMe3)2 (8.0 equiv)' and conditions 'Toluene, rt, 3 h, 0.2 M' below. The setup supports a [Substrate-dependent pathway] involving both [Polar mechanism] and [Radical mechanism], consistent with [Hammett analysis] and implied [Leaving group isolation].",
+  "checklist": [
+    "Is the text \"1a (4.0 equiv)\" spelled correctly and associated with the N-benzyl ketimine 1a structure?",
+    "Is the text \"2 (0.5 equiv)\" spelled correctly and associated with the Allyl aryl ether 2 structure?",
+    "Is the text \"2' (0.5 equiv)\" spelled correctly and associated with the Allyl aryl ether 2' structure?",
+    "Is the text \"3aa\" spelled correctly and associated with the Homoallylic imine 3aa structure?",
+    "Is the text \"NaN(SiMe3)2 (8.0 equiv)\" spelled correctly and positioned above the reaction arrow?",
+    "Is the text \"Toluene, rt, 3 h, 0.2 M\" spelled correctly and positioned below the reaction arrow?",
+    "Is the N-benzyl ketimine 1a depicted as a distinct chemical structure?",
+    "Are the two electrophiles (Allyl aryl ether 2 and 2') depicted as distinct chemical structures?",
+    "Is the product Homoallylic imine 3aa depicted as a distinct chemical structure?",
+    "Are the reactant structures (1a, 2, 2') clearly separated from each other, ensuring they are not fused?",
+    "Does the diagram visually represent a competition experiment by showing both electrophiles (2 and 2') as reactants?",
+    "Is there a single reaction arrow leading from the reactants to the product?",
+    "Is the reaction flow depicted without hallucinated intermediate steps or \"ghost\" arrows not described in the prompt?",
+    "Does the reaction scheme depict a unified transformation with a single arrow, consistent with the description of the mechanistic probe?",
+    "Are the chemical structures and reaction arrows arranged logically without defying spatial constraints or creating impossible overlaps?"
+  ]
+}

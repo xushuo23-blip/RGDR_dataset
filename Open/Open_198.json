@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_198",
+  "category": "Open",
+  "prompt": "LinaBell leading her friends Duffy, ShellieMay, and StellaLou on an adventure through a dense, glowing jungle at night, the path illuminated by bioluminescent fungi and her confident expression.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? LinaBell, Duffy, ShellieMay, and StellaLou appear in a dense jungle at night.",
+    "Does the image satisfy the following visual requirement? LinaBell leads the other three characters.",
+    "Does the image satisfy the following visual requirement? Bioluminescent fungi light the path.",
+    "Does the image satisfy the following visual requirement? LinaBell has a confident expression."
+  ]
+}

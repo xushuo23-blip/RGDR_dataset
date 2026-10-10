@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_355",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating a closed photocatalytic cycle driven by 450 nm light excitation, explicitly labeled as '450 nm' on the curved arrow transitioning from ground-state catalyst 6+ to its excited state 6+*. The excited species 6+* initiates radical generation via a Single Electron Transfer (SET) event, depicted by a curved arrow labeled 'SET' connecting 6+* to molecule 2, which transforms into radical cation VIII. This step visually confirms that radical formation occurs through single electron oxidation. Subsequently, the reduced radical species 6• regenerates the original catalyst 6+ through another SET event with intermediate IX, shown by a second curved arrow labeled 'SET' pointing from 6• back to 6+, thereby closing the catalytic cycle and implying redox potential matching for reversible electron transfer. The energy input required to initiate the photoredox process is explicitly annotated on the excitation arrow, establishing 450 nm as a necessary condition. The molecular structures of intermediates are rendered schematically: IX is labeled as R–X–Y⁻ and VIII as R–X–Y•, with both featuring a central R group connected to X and Y moieties, where Y carries either a negative charge or an unpaired electron.",
+  "checklist": [
+    "Is the label '450 nm' spelled correctly and positioned near the curved arrow transitioning from ground-state catalyst 6+ to its excited state 6+*?",
+    "Is the label 'SET' spelled correctly and positioned near the curved arrow connecting 6+* to molecule 2?",
+    "Is the second label 'SET' spelled correctly and positioned near the curved arrow pointing from 6• back to 6+?",
+    "Is the label 'R–X–Y⁻' spelled correctly and associated with intermediate IX?",
+    "Is the label 'R–X–Y•' spelled correctly and associated with intermediate VIII?",
+    "Does a curved arrow visually connect the ground-state catalyst 6+ to the excited state 6+* to represent the excitation step?",
+    "Is there a visual connection indicating interaction or transfer between the excited species 6+* and molecule 2?",
+    "Does the diagram visually depict the regeneration step connecting the reduced species 6• back to the ground-state catalyst 6+?",
+    "Is the diagram free of contradictory flow logic, such as arrows pointing in opposing directions that would physically prevent the cycle from closing?",
+    "Is the overall workflow arranged as a closed circular loop representing a continuous cycle?",
+    "Does the diagram visually show the transformation of molecule 2 into the radical cation VIII?",
+    "Does the visual representation of intermediate VIII include a graphical indicator of an unpaired electron (such as a dot)?",
+    "Does the visual representation of intermediate IX include a graphical indicator of a negative charge (such as a minus sign)?",
+    "Are all process arrows clearly directed between specific chemical species without floating, orphaned, or ambiguous endpoints?"
+  ]
+}

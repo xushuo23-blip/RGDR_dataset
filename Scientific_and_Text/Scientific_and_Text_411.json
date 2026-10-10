@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_411",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the laboratory implementation of a 15-mode receiver using [Time-division multiplexing constraint], [Coherent detection requirement], and [MIMO equalization necessity]. On the left, a [Mode-De-Multiplexer] outputs 15 signal paths grouped into five sets of three; within each group, two signals are delayed by '16.6 μs' and '33.3 μs' before being combined into a single stream per group. Each stream feeds into a [Coherent receiver (CRX)], which performs coherent detection using a [Local oscillator laser (LO)] whose signal is gated by an [Acousto-optic modulator (AOM)] for [Time-division multiplexing (TDM) reception]. Electrical outputs from all five CRX units are routed to a [Real-time oscilloscope] labeled '20 ch - 36GHz - 80 GS/s' for [Coherent detection and digitization] and subsequent MIMO processing.",
+  "checklist": [
+    "Is the label 'Mode-De-Multiplexer' spelled correctly and positioned on or near the component on the left?",
+    "Is the label '16.6 μs' spelled correctly and positioned near the signal delay paths?",
+    "Is the label '33.3 μs' spelled correctly and positioned near the signal delay paths?",
+    "Is the label 'Coherent receiver (CRX)' spelled correctly and associated with the receiver units?",
+    "Is the label 'Local oscillator laser (LO)' spelled correctly and associated with the laser component?",
+    "Is the label 'Acousto-optic modulator (AOM)' spelled correctly and associated with the modulator component?",
+    "Is the label 'Real-time oscilloscope' spelled correctly and positioned on or near the component on the right?",
+    "Is the text '20 ch - 36GHz - 80 GS/s' spelled correctly and positioned on or near the Real-time oscilloscope?",
+    "Are the signal paths from the multiplexer visually grouped into five distinct sets to satisfy the TDM constraint?",
+    "Is the Local Oscillator visually connected to the receiver system to satisfy the coherent detection requirement?",
+    "Are the signal paths free of logical violations, such as signals connecting directly from the source to the oscilloscope without passing through the receivers?",
+    "Is the Mode-De-Multiplexer depicted as a distinct object located on the left side of the diagram?",
+    "Are there five distinct Coherent receiver units visible in the diagram?",
+    "Is the Acousto-optic modulator depicted as a separate component from the Local oscillator laser?",
+    "Is the Real-time oscilloscope depicted as a distinct object located on the right side of the diagram?",
+    "Are the Coherent receiver units and the Real-time oscilloscope clearly separated objects, ensuring they are not fused into a single block?",
+    "Do the signal lines visually originate at the Mode-De-Multiplexer and flow towards the Real-time oscilloscope?",
+    "Do the signal paths visually merge (three paths combining into one) before entering each Coherent receiver?",
+    "Does the connection path flow from the Local Oscillator through the Acousto-optic modulator?",
+    "Are all directional lines or arrows connected to valid start and end points, ensuring no orphaned paths exist?"
+  ]
+}

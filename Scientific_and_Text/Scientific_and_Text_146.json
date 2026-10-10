@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_146",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image presents a side-by-side mechanistic comparison of zinc deposition on bare Zn versus FCOF@Zn surfaces. On the left, the FCOF film's physicochemical structure is detailed: its 2D stacked structure is rendered as multiple parallel layers of hexagonal unit cells, each pore edge explicitly labeled with red 'F' atoms to denote fluorination; beneath this, the 1D fluorinated nanochannels are visualized as vertical cylindrical pores lined with red 'F' atoms, emphasizing their role in ion conduction. To the right, two 3D surface models contrast deposition outcomes: the top model, labeled 'Bare Zn: dendrite formation', shows sharp, irregular purple pyramidal structures growing upward from a light blue Zn substrate, visually representing uncontrolled dendritic growth. Below it, the model labeled 'FCOF@Zn: planar deposition' depicts a smooth, continuous yellow layer conformally coating the same blue Zn substrate, with an overlying textured orange FCOF film explicitly labeled 'FCOF film'. This juxtaposition visually demonstrates how the FCOF’s fluorinated nanochannels and layered framework enforce horizontal platelet growth via surface energy modulation and crystal plane preference, thereby suppressing dendrite formation through uniform ion transport and mechanical barrier effects.",
+  "checklist": [
+    "Is the text 'F' spelled correctly and associated with the pore edges or atoms?",
+    "Is the text 'Bare Zn: dendrite formation' spelled correctly and positioned near the model showing sharp structures?",
+    "Is the text 'FCOF@Zn: planar deposition' spelled correctly and positioned near the model showing smooth layers?",
+    "Is the text 'FCOF film' spelled correctly and associated with the textured orange film?",
+    "Is the FCOF film visually rendered as a 2D stacked structure consisting of multiple parallel layers of hexagonal unit cells?",
+    "Are the 1D fluorinated nanochannels visualized as vertical cylindrical pores?",
+    "Are there red atom-like elements positioned at the pore edges or lining the vertical channels?",
+    "Are the Zn dendrites depicted as sharp, irregular purple pyramidal structures growing upward from a light blue substrate?",
+    "Is the planar Zn deposition illustrated as a smooth, continuous yellow layer?",
+    "Is the FCOF film in the planar deposition model depicted as a textured orange layer?",
+    "Are the hexagonal unit cells and cylindrical pores distinct and geometrically consistent, avoiding impossible structural overlaps or fused shapes?",
+    "Does the image clearly juxtapose a model of uncontrolled dendritic growth (spiky morphology) against a model of smooth planar deposition?",
+    "Does the visualization adhere to the stated deposition logic by ensuring sharp dendritic structures do not appear in the section designated for planar deposition?"
+  ]
+}

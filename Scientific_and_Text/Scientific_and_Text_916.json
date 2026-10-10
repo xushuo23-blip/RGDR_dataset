@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_916",
+  "category": "Scientific & Text",
+  "prompt": "A Pittsburgh Steelers-themed circular mat featuring the team's logo and name is placed on a beige carpet near a wooden door and a potted plant.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A circular Pittsburgh Steelers-themed mat bears the team logo and name.",
+    "Does the image satisfy the following visual requirement? The mat lies on beige carpet near a wooden door and a potted plant."
+  ]
+}

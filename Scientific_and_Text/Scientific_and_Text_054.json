@@ -1,0 +1,28 @@
+{
+  "sample_id": "Scientific_and_Text_054",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the visualization depicts the molecular mechanism of mPing transposon excision and targeted insertion in soybean. On the left, the Donor site is shown as a linear DNA segment with an orange block labeled 'mPing transposon' (430 bp) embedded within it; this block features green arrowheads at its ends representing terminal inverted repeats, explicitly labeled as 'RD' (Right Direct repeat) and 'LD' (Left Direct repeat). Above and below the orange block, complementary DNA sequences are displayed: the top strand reads '5’ AGACAGTCTATTTAT 3’' and the bottom strand '3’ TCTGTCAGATAATA 5’', with the flanking 'TTA/TAA' sequences highlighted in orange boxes to indicate their role as molecular signatures carried over during transposition. A staggered cut is visually represented by offset arrows on the orange blocks, generating three-nucleotide overhangs during excision. On the right, the GFP Target site is rendered as a grey block with a blue block inserted into it, labeled 'LT' (Left Target) and 'RT' (Right Target), indicating the genomic integration locus. The blue block shows a blunt-ended double-strand break created by Cas9 nuclease, with surrounding sequences '5’ TATCTAGGGGTCCC 3’' and '3’ ATAGATCCCCAGGG 5’' explicitly labeled. The model implies that Non-homologous end joining (NHEJ) repairs the junction between the blunt target site and the overhanging transposon ends, resulting in small deletions. The entire process illustrates how ORF1/ORF2 transposase proteins bind the terminal inverted repeats to facilitate excision and protect extrachromosomal DNA, while Cas9 enables targeted insertion via its blunt cleavage activity.",
+  "checklist": [
+    "Is the label 'mPing transposon' spelled correctly and positioned on or near the orange block?",
+    "Is the label 'RD' spelled correctly and positioned near the right end of the orange block?",
+    "Is the label 'LD' spelled correctly and positioned near the left end of the orange block?",
+    "Is the sequence '5’ AGACAGTCTATTTAT 3’' spelled correctly and positioned above the orange block?",
+    "Is the sequence '3’ TCTGTCAGATAATA 5’' spelled correctly and positioned below the orange block?",
+    "Is the label 'LT' spelled correctly and positioned near the blue block?",
+    "Is the label 'RT' spelled correctly and positioned near the blue block?",
+    "Is the sequence '5’ TATCTAGGGGTCCC 3’' spelled correctly and positioned near the blue block?",
+    "Is the sequence '3’ ATAGATCCCCAGGG 5’' spelled correctly and positioned near the blue block?",
+    "Do the orange blocks feature offset arrows to visually represent a staggered cut?",
+    "Does the blue block depict a blunt-ended double-strand break (clean vertical cut) without overhangs?",
+    "Are the flanking sequences (TTA/TAA) visually highlighted within orange boxes?",
+    "Does the diagram avoid depicting the Cas9 cleavage in the blue block as a staggered cut (with overhangs), ensuring it is shown as blunt?",
+    "Is the mPing transposon depicted as an orange block?",
+    "Are green arrowheads visible at the ends of the orange block?",
+    "Is the GFP Target site rendered as a grey block?",
+    "Is a blue block visually inserted into the grey block?",
+    "Are the orange block (Donor) and blue block (Target) distinct structures, ensuring they are not fused into a single undefined shape?",
+    "Is the Donor site (containing the orange block) positioned on the left side of the diagram?",
+    "Is the Target site (containing the grey and blue blocks) positioned on the right side of the diagram?",
+    "Does the diagram avoid depicting the Cas9-induced break (blue block) on the Donor site (left), ensuring it is correctly located at the Target site (right)?"
+  ]
+}

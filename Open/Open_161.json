@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_161",
+  "category": "Open",
+  "prompt": "An intricately crafted Grand Floridian Gingerbread House from 2012, showcasing detailed architectural features and festive decorations.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Grand Floridian Gingerbread House is depicted with intricate architectural details.",
+    "Does the image satisfy the following visual requirement? Festive decorations adorn the gingerbread house."
+  ]
+}

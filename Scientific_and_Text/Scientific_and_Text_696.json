@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_696",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating [Bound state evolution] of [Photon]s in a 1D [Qubit] chain. The vertical axis is labeled 'Qubits', with each [Qubit] represented by a light-gray octagon in a vertical array, connected by dark-blue lines indicating coupling. [Photon]s are depicted as filled purple octagons; their presence is indicated by color fill versus empty (light gray). A [Bound state] is visualized as a cluster of adjacent purple octagons that remain grouped across time steps — labeled 'Adjacent photons' and spanning multiple [Qubit] sites horizontally at each time point. Time evolution proceeds left to right along the horizontal axis labeled 'Time', starting from '0'. [Superposition formation] is shown by multiple columns of adjacent purple octagons separated by '+' symbols, indicating linear combination, underlined by the label 'Superposition'.",
+  "checklist": [
+    "Is the label 'Qubits' spelled correctly and positioned near the vertical axis?",
+    "Is the label 'Adjacent photons' spelled correctly and associated with the cluster of adjacent purple octagons?",
+    "Is the label 'Time' spelled correctly and positioned near the horizontal axis?",
+    "Is the label '0' visible and positioned at the start of the time axis?",
+    "Are the '+' symbols visible and positioned between the columns of adjacent purple octagons?",
+    "Is the label 'Superposition' spelled correctly and positioned underlining the ensemble of states?",
+    "Are the Qubits depicted as light-gray octagons?",
+    "Are the Qubits arranged in a vertical array?",
+    "Are the Qubits connected by dark-blue lines?",
+    "Are the Photons depicted as filled purple octagons?",
+    "Is the Bound state visualized as a cluster of adjacent purple octagons?",
+    "Are the octagons (Qubits and Photons) clearly distinct shapes without being fused into amorphous blobs or overlapping incorrectly?",
+    "Does the time evolution proceed from left to right along the horizontal axis?",
+    "Do the purple octagons remain grouped together as a cluster across the time steps shown?",
+    "Is the Superposition formation shown by multiple columns of adjacent purple octagons?",
+    "Does the diagram show a logical progression along the time axis without hallucinated, unconnected steps or orphaned directional indicators?"
+  ]
+}

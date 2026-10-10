@@ -1,0 +1,13 @@
+{
+  "sample_id": "Scientific_and_Text_815",
+  "category": "Scientific & Text",
+  "prompt": "A hand firmly grips a sleek BlackBerry smartphone, prominently displaying its vibrant home screen filled with a variety of colorful app icons, including recognizable applications such as Facebook, Google Chrome, and others. The device's display shows the current time as 12:21 PM and the day as Friday, with additional details like signal strength, battery level, and Wi-Fi connectivity visible at the top. The home screen is organized into a grid layout, featuring apps for social media, productivity, communication, and entertainment, each represented by distinct and easily identifiable icons. At the bottom of the screen, the website \"www.hwcal.com\" is displayed, along with the BlackBerry logo, reinforcing the brand identity. The background is softly blurred, drawing attention to the phone's interface, which is sharp and clear, highlighting the device's modern design and user-friendly layout. The overall composition emphasizes the smartphone's functionality and aesthetic appeal, set against a neutral, out-of-focus backdrop that enhances the focus on the device itself.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A hand holds a BlackBerry smartphone with a sharp, colorful home screen.",
+    "Does the image satisfy the following visual requirement? The app icons form a grid and include recognizable Facebook and Google Chrome icons alongside other app types.",
+    "Does the image satisfy the following visual requirement? The display shows 12:21 PM and Friday.",
+    "Does the image satisfy the following visual requirement? Signal strength, battery, and Wi-Fi indicators appear at the top.",
+    "Does the image satisfy the following visual requirement? The bottom displays www.hwcal.com and the BlackBerry logo.",
+    "Does the image satisfy the following visual requirement? A neutral softly blurred background emphasizes the phone."
+  ]
+}

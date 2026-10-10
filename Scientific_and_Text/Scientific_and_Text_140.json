@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_140",
+  "category": "Scientific & Text",
+  "prompt": "A schematic diagram illustrating the membrane-free electrochemical cell for Cl2-CCl4 system, rendered in a clean, 2D vector style with distinct color coding and explicit labeling. The central focus is the cylindrical three-electrode cell, shown in both top and sectional views. In the top view, a concentric ring structure is depicted: the innermost green circle represents the working electrode (RuO2-TiO2@C), surrounded by a blue annular region labeled 'NaCl/H2O', which is further enclosed by a black dotted ring labeled 'Counter electrode (activated carbon)'. A separate green region labeled 'CCl4' is shown adjacent to the working electrode, visually confirming phase separation and immiscibility between CCl4 and NaCl/H2O. The sectional view reveals the vertical assembly: a dark green cylindrical core labeled 'Working electrode (RuO2-TiO2@C)' with a thickness of 1.0 mm and inner diameter of 2.0 mm, encased within a black porous ring labeled 'Counter electrode (activated carbon)' with a thickness of 3.0 mm and positioned 3.0 mm away from the working electrode. An orange vertical rod labeled 'Reference electrode (Ag/AgCl)' extends into the electrolyte region. On either side of the cell, two reservoirs are connected via tubing and yellow pumps: the left beaker contains green liquid explicitly labeled 'CCl4', and the right beaker contains blue liquid explicitly labeled 'NaCl/H2O'. Yellow cylindrical pumps, each labeled 'Pump', are situated between the reservoirs and the cell, with green and blue arrows indicating unidirectional flow of CCl4 into the inner channel and NaCl/H2O into the outer annular space, respectively. This entire setup visually supports the claim of a membrane-free design enabled by phase separation, with wetting behavior implied by the full penetration of both liquids into their respective electrode compartments.",
+  "checklist": [
+    "Is the label 'NaCl/H2O' spelled correctly and positioned near the blue annular region?",
+    "Is the label 'Counter electrode (activated carbon)' spelled correctly and positioned near the black dotted ring?",
+    "Is the label 'CCl4' spelled correctly and positioned near the green region adjacent to the working electrode?",
+    "Is the label 'Working electrode (RuO2-TiO2@C)' spelled correctly and positioned near the dark green cylindrical core?",
+    "Is the label 'Reference electrode (Ag/AgCl)' spelled correctly and positioned near the orange vertical rod?",
+    "Is the label 'CCl4' spelled correctly and positioned near the left beaker containing green liquid?",
+    "Is the label 'NaCl/H2O' spelled correctly and positioned near the right beaker containing blue liquid?",
+    "Is the label 'Pump' spelled correctly and positioned near the yellow cylindrical pumps?",
+    "Are the green CCl4 region and blue NaCl/H2O region in the cell depicted as distinct, non-overlapping areas to represent immiscibility?",
+    "Is the diagram free of any visual blending or gradient mixing between the green and blue liquid phases, ensuring the law of phase separation is respected?",
+    "Is the working electrode visually depicted as a green cylindrical core or circle in the center of the cell?",
+    "Is the counter electrode shown as a black ring surrounding the central working electrode?",
+    "Is the reference electrode visualized as an orange vertical rod extending into the electrolyte region?",
+    "Is there a reservoir beaker on the left side containing green liquid?",
+    "Is there a reservoir beaker on the right side containing blue liquid?",
+    "Are yellow cylindrical pumps depicted between the reservoirs and the central cell?",
+    "Are the reservoirs, pumps, and central cell depicted as distinct, connected components without being fused into a single amorphous shape?"
+  ]
+}

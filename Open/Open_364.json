@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_364",
+  "category": "Open",
+  "prompt": "An abstract explosion of digital noise and fragmented geometric shapes, with cascading green binary code overlaid, the entire image is warped and suffers from extreme chromatic aberration, creating a chaotic and disorienting visual, glitch art.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Fragmented geometric shapes and digital noise fill the image.",
+    "Does the image satisfy the following visual requirement? Green binary code is overlaid.",
+    "Does the image satisfy the following visual requirement? Strong warping and chromatic aberration distort the scene.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses chaotic, disorienting glitch art."
+  ]
+}

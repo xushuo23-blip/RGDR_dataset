@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_233",
+  "category": "Open",
+  "prompt": "A cosmic teardrop carved from the desert sand cradles a swirling galaxy, defying gravity as it floats serenely against a starlit sky.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A teardrop-shaped form made of desert sand contains a swirling galaxy.",
+    "Does the image satisfy the following visual requirement? The form floats against a starry sky."
+  ]
+}

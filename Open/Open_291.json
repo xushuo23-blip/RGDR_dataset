@@ -1,0 +1,15 @@
+{
+  "sample_id": "Open_291",
+  "category": "Open",
+  "prompt": "View the bustling Main Concourse of Grand Central Terminal in New York City, a world-famous landmark known for its magnificent Beaux-Arts architecture from a high angle. The expansive hall, with its warm, ambient lighting, is filled with a diverse crowd of commuters and tourists. People are scattered across the polished stone floor, some purposefully striding with luggage in tow, others standing in small groups, and many simply absorbing the grandeur of the space. The central focal point is the iconic, four-faced clock, a recognizable symbol of Grand Central, which sits atop the circular marble and brass information booth. Each face of the clock is made of opalescent glass, often called milk glass, and the entire piece is estimated to be worth millions. A decorative brass acorn finial, a symbol of the Vanderbilt family who originally built the terminal, rests on the very top of the clock. The architectural details are prominent and impressive. The vast space is framed by grand, symmetrical staircases that sweep upwards to a second-level balcony. This balcony, which features restaurants like Cipriani Dolci, is enclosed by an ornate balustrade and offers a commanding view of the concourse below. Above the balcony, massive arched windows allow light to filter into the hall, illuminating the intricate details of the stonework. The overall composition of the photograph, taken from an elevated perspective, emphasizes the immense scale of the hall and the constant, fluid movement of the people within, capturing a timeless moment in one of the world's most visited attractions.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A high-angle photograph shows Grand Central Terminal's expansive Beaux-Arts main concourse.",
+    "Does the image satisfy the following visual requirement? A crowd crosses the polished stone floor, with some people carrying luggage and others gathering in small groups.",
+    "Does the image satisfy the following visual requirement? A four-faced opalescent-glass clock is the focal point above a circular marble-and-brass information booth.",
+    "Does the image satisfy the following visual requirement? A decorative brass acorn finial tops the clock.",
+    "Does the image satisfy the following visual requirement? Grand symmetrical staircases rise to a second-level balcony.",
+    "Does the image satisfy the following visual requirement? The balcony has an ornate balustrade and restaurant areas.",
+    "Does the image satisfy the following visual requirement? Massive arched windows above the balcony illuminate the stonework.",
+    "Does the image satisfy the following visual requirement? Warm ambient light and the elevated viewpoint emphasize the hall's scale."
+  ]
+}

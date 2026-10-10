@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_143",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, photorealistic render style with labeled layers and components. The device structure is depicted as a layered heterostructure: starting from the bottom, a gray Si substrate supports a 300 nm thick purple SiO2 layer, which in turn supports a 50 nm thick yellow Au backgate layer. On top of the Au layer rests a cyan h-BN/graphene/h-BN stack — the bottom h-BN (6 nm) and top h-BN (2 nm) are both labeled 'hBN', sandwiching a black hexagonal lattice monolayer graphene labeled 'Gra'. An AFM tip, rendered as a metallic conical probe, is positioned above the graphene surface; its apex emits red concentric rings to indicate localized near-field excitation and scattering of plasmons. A pink incident light beam strikes the surface at an angle, with black arrows indicating reflection. A voltage source symbol labeled 'Vg' is connected to the Au backgate via a black wire, explicitly showing electrical gating capability. Inset cross-section view at bottom left shows stacked layers with thicknesses indicated by dotted lines and color-coded bands: dark blue for top h-BN, yellow for Au, purple for SiO2, and gray for Si. All key structural elements are explicitly labeled as 'hBN', 'Gra', 'Au', 'SiO2', 'Si', and 'Vg'.",
+  "checklist": [
+    "Is the label 'hBN' spelled correctly and positioned near the cyan layers?",
+    "Is the label 'Gra' spelled correctly and positioned near the black hexagonal lattice?",
+    "Is the label 'Au' spelled correctly and positioned near the yellow layer?",
+    "Is the label 'SiO2' spelled correctly and positioned near the purple layer?",
+    "Is the label 'Si' spelled correctly and positioned near the gray substrate?",
+    "Is the label 'Vg' spelled correctly and positioned near the voltage source symbol?",
+    "Is the h-BN/graphene/h-BN heterostructure depicted as a stack with cyan top and bottom layers?",
+    "Is the graphene layer visually represented as a black hexagonal lattice sandwiched between the h-BN layers?",
+    "Is the Au backgate layer colored yellow and positioned directly beneath the h-BN/graphene stack?",
+    "Is the SiO2 layer colored purple and positioned beneath the Au layer?",
+    "Is the Si substrate colored gray and positioned at the bottom of the structure?",
+    "Is the AFM tip rendered as a metallic conical probe positioned above the graphene surface?",
+    "Are red concentric rings depicted at the apex of the AFM tip?",
+    "Is there an inset cross-section view positioned at the bottom left of the image?",
+    "Are the stacked layers (Si, SiO2, Au, h-BN/Gra/h-BN) distinct and clearly separated, avoiding any structural fusion or impossible overlap?",
+    "Is the voltage source symbol connected specifically to the Au backgate layer via a black wire?",
+    "Is a pink incident light beam shown striking the surface at an angle?",
+    "Are black arrows present to indicate the reflection of the incident light?",
+    "Is the diagram free of impossible physical states, such as the voltage wire terminating in empty space or the light beam passing through opaque layers without reflection?"
+  ]
+}

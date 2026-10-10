@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_045",
+  "category": "Open",
+  "prompt": "In a sepia embrace, love transcends the weight of war, capturing a tender moment where hope and resilience intertwine amidst the echoes of history.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The image uses sepia tones.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes tender love, hope, and resilience against a wartime historical atmosphere."
+  ]
+}

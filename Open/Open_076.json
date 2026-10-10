@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_076",
+  "category": "Open",
+  "prompt": "Eggs rest in a rustic still life composition, with a turquoise ceramic bowl filled with brown eggs placed atop a wooden round board, surrounded by additional eggs scattered on a cream-colored linen cloth, accompanied by a glass bottle of oil in the background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A turquoise ceramic bowl holds brown eggs.",
+    "Does the image satisfy the following visual requirement? The bowl sits on a round wooden board.",
+    "Does the image satisfy the following visual requirement? Additional eggs are scattered on a cream-colored linen cloth.",
+    "Does the image satisfy the following visual requirement? A glass bottle of oil stands in the background.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The arrangement has a rustic still-life style."
+  ]
+}

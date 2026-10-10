@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_312",
+  "category": "Open",
+  "prompt": "A serene Impressionist-style painting by Claude Oscar Monet captures a tranquil promenade lined with lush trees and lampposts, leading towards a calm sea under a bright, cloud-dotted sky, evoking a sense of peaceful nostalgia and natural beauty.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Trees and lampposts line a promenade leading toward a calm sea.",
+    "Does the image satisfy the following visual requirement? Clouds dot a bright sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The painting uses a Claude Monet-inspired Impressionist style and conveys peaceful nostalgia."
+  ]
+}

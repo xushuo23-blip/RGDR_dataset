@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_627",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image illustrates [PC-CAR recognition of pMHC complex] and [Antigen processing and multi-allelic presentation]. At the top, [PHOX2B PC-CAR] is positioned above [PHOX2B peptide QYNPIRTTF], with arrows indicating binding. Below, four [MHC class I molecules] each present the peptide, shown with unique color schemes representing different HLA allotypes. At the bottom, [Full-length PHOX2B protein] displays the highlighted 'QYNPIRTTF' segment with scissors icons indicating cleavage. Labels include 'PHOX2B PC-CAR', 'PHOX2B peptide', 'QYNPIRTTF', and 'Antigen processing and multi-allelic presentation'.",
+  "checklist": [
+    "Is the label 'PHOX2B PC-CAR' spelled correctly and associated with the top structure?",
+    "Is the label 'PHOX2B peptide' spelled correctly?",
+    "Is the text 'QYNPIRTTF' spelled correctly?",
+    "Is the label 'Antigen processing and multi-allelic presentation' spelled correctly?",
+    "Is the PHOX2B PC-CAR structure positioned above the PHOX2B peptide?",
+    "Are there exactly four MHC class I molecules depicted?",
+    "Do the four MHC class I molecules display unique color schemes to represent different allotypes?",
+    "Is the Full-length PHOX2B protein positioned at the bottom of the diagram?",
+    "Is the specific segment corresponding to the peptide visually highlighted within the Full-length PHOX2B protein?",
+    "Are the four MHC molecules clearly separated from each other, ensuring they are not fused into a single amorphous mass?",
+    "Are there arrows indicating a binding interaction between the PHOX2B PC-CAR and the peptide?",
+    "Are scissors icons depicted near the Full-length PHOX2B protein to indicate cleavage?",
+    "Do all directional indicators (arrows or scissors) clearly associate with specific components (e.g., cleavage sites or binding partners) without pointing to empty space or forming orphaned loops?"
+  ]
+}

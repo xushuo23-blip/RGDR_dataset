@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_658",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, a 2D phase space with y-axis labeled 'PRC1 oligomerization⁻¹' and x-axis labeled 'PRC1 Concentration' shows a red region representing PRC1 condensates. Within this region, an inset depicts Chromatin compaction with blue polymer chains surrounding a red core, labeled 'Chromatin Compaction?'. An arrow from the red region indicates PRC1 oligomerization driving Chromatin compaction. Outside the red region, loose chromatin chains illustrate Chromatin de-compaction, connected by a curved arrow labeled 'Chromatin De-compaction?' pointing back to the compacted state. A stylized Nucleus containing PRC1 condensates is shown to the right, linked via dashed lines to the chromatin states, contextualizing EntityStructure within the cell.",
+  "checklist": [
+    "Is the text 'PRC1 oligomerization⁻¹' spelled correctly and positioned near the y-axis?",
+    "Is the text 'PRC1 Concentration' spelled correctly and positioned near the x-axis?",
+    "Is the text 'Chromatin Compaction?' spelled correctly and associated with the compacted chromatin inset?",
+    "Is the text 'Chromatin De-compaction?' spelled correctly and associated with the curved arrow or loose chromatin representation?",
+    "Is there a distinct red region depicted within the 2D phase space diagram?",
+    "Are the compacted chromatin structures visualized as blue polymer chains surrounding a red core?",
+    "Are loose chromatin chains depicted outside the red region of the phase space?",
+    "Is a stylized nucleus depicted on the right side of the image containing PRC1 condensates?",
+    "Are there dashed lines visually connecting the nucleus to the chromatin states?",
+    "Are the blue polymer chains and the red core within the compacted chromatin visually distinct, ensuring they are not fused into a single undefined blob?",
+    "Is there an arrow originating from the red region indicating a relationship with the chromatin compaction inset?",
+    "Is there a curved arrow connecting the loose chromatin chains pointing back towards the compacted chromatin state?",
+    "Do all directional arrows in the diagram have valid start and end points relative to the chromatin states or regions, avoiding orphaned loops or pointers to empty space?"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sample_id": "Human_041",
+  "category": "Human",
+  "prompt": "Stylishly bundled in a vintage-inspired winter ensemble, a woman strides confidently down a snow-covered path, donning a vibrant red double-breasted coat, a cream knit beanie with a fluffy pom-pom, a textured brown sweater, dark jeans, and tall brown suede boots, while carrying a tan leather tote bag.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A woman walks down a snow-covered path.",
+    "Does the image satisfy the following visual requirement? She wears a red double-breasted coat.",
+    "Does the image satisfy the following visual requirement? She wears a cream knit beanie with a fluffy pom-pom.",
+    "Does the image satisfy the following visual requirement? She wears a textured brown sweater and dark jeans.",
+    "Does the image satisfy the following visual requirement? She wears tall brown suede boots.",
+    "Does the image satisfy the following visual requirement? She carries a tan leather tote bag.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? Her ensemble has vintage-inspired winter styling and her pose conveys confidence."
+  ]
+}

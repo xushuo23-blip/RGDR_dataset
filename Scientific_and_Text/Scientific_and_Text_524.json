@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_524",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the structure and tension-sensing mechanism of a vinculin-based FRET sensor. The sensor comprises Vinc-N domain, Vinc-C domain, and an elastic linker (GPGGA)8 connecting them, with fluorophores CFP and YFP represented on either side of the linker. A dashed arrow indicates transition to a stretched state labeled 'High tension/ low FRET', depicting the tension-FRET inverse relationship where elastic linker stretching increases fluorophore distance and reduces FRET efficiency.",
+  "checklist": [
+    "Is the text 'High tension/ low FRET' spelled correctly and positioned near the stretched state representation?",
+    "Is the text '(GPGGA)8' spelled correctly and associated with the elastic linker?",
+    "Is the text 'CFP' spelled correctly and associated with one side of the linker?",
+    "Is the text 'YFP' spelled correctly and associated with the other side of the linker?",
+    "Is the text 'Vinc-N' spelled correctly and associated with its corresponding domain?",
+    "Is the text 'Vinc-C' spelled correctly and associated with its corresponding domain?",
+    "Does the diagram visually depict the sensor comprising two distinct domains (Vinc-N and Vinc-C) connected by a linker?",
+    "Are the fluorophores (CFP and YFP) visually represented as distinct elements on either side of the connecting linker?",
+    "Are the distinct components (Vinc domains, linker, fluorophores) clearly separated and not fused into a single amorphous shape?",
+    "Is there a dashed arrow visually indicating a transition from an initial state to a stretched state?",
+    "Does the stretched state visually depict an increased distance between the fluorophores (or domains) compared to the unstretched state, representing the tension effect?",
+    "Does the diagram avoid the logical contradiction of showing the 'High tension' state with fluorophores closer together or the linker more coiled than in the initial state?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_369",
+  "category": "Open",
+  "prompt": "A charming European street corner with a cozy cafe, its tables spilling onto the cobblestone pavement, depicted in a loose and expressive watercolor illustration style, with vibrant color washes and playful splatters.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A cafe occupies a European street corner.",
+    "Does the image satisfy the following visual requirement? Its tables extend onto cobblestone pavement.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image uses loose expressive watercolor, vibrant washes, and playful splatters, conveying cozy charm."
+  ]
+}

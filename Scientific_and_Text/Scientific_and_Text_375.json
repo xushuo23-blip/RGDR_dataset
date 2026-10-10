@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_375",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the electron bifurcation process catalyzed by the Elp–Hdr complex. The visualization begins on the left with the chemical species '2F420H2', explicitly labeled as the electron donor, from which a single black arrow originates and points to the 'Elp' circle (colored light orange). This arrow is annotated with '(4e⁻)' in blue text, indicating the transfer of four electrons as a unit. The 'Elp' circle is positioned immediately adjacent to and connected by an arrow to the 'Hdr' circle (colored light gray), showing that Elp acts as an intermediate electron carrier before transferring the electrons to the Hdr complex. From the 'Hdr' circle, two divergent black arrows branch out: one curves upward to the label 'Low potential (2e⁻)' and the other curves downward to the label 'High potential (2e⁻)'. Both output labels are rendered with the electron count '(2e⁻)' in blue text, visually emphasizing the core mechanism of electron bifurcation — the simultaneous partitioning of the four incoming electrons into two distinct redox pathways, one low-potential and one high-potential, each carrying two electrons.",
+  "checklist": [
+    "Is the label '2F420H2' spelled correctly and positioned on the left side of the diagram?",
+    "Is the label 'Elp' spelled correctly and associated with the corresponding circular element?",
+    "Is the text '(4e⁻)' spelled correctly and positioned near the arrow connecting the donor to the Elp element?",
+    "Is the label 'Hdr' spelled correctly and associated with the corresponding circular element?",
+    "Is the text 'Low potential (2e⁻)' spelled correctly and positioned near the upward curving arrow?",
+    "Is the text 'High potential (2e⁻)' spelled correctly and positioned near the downward curving arrow?",
+    "Is the 'Elp' circle colored light orange?",
+    "Is the 'Hdr' circle colored light gray?",
+    "Is there a single black arrow originating from the '2F420H2' region and pointing to the 'Elp' circle?",
+    "Is the 'Elp' circle connected by an arrow to the 'Hdr' circle to show intermediate transfer?",
+    "Do exactly two divergent black arrows originate from the 'Hdr' circle?",
+    "Does one of the divergent arrows curve upward and the other curve downward to represent distinct potential pathways?",
+    "Does the diagram avoid logical violations, such as the bifurcation arrows originating from the 'Elp' circle instead of the 'Hdr' circle?",
+    "Are all directional indicators (arrows) clearly defined with valid start and end points, avoiding any orphaned loops or unconnected segments?"
+  ]
+}

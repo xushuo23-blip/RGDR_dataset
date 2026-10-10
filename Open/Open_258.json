@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_258",
+  "category": "Open",
+  "prompt": "A colossal quill, poised like a sentinel, draws an entire industrial civilization into existence with its shadowy strokes, as rivers ripple beneath its tip and smoke billows from distant towers.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A colossal quill draws an industrial civilization with dark strokes.",
+    "Does the image satisfy the following visual requirement? Rivers flow beneath its tip.",
+    "Does the image satisfy the following visual requirement? Smoke rises from distant towers."
+  ]
+}

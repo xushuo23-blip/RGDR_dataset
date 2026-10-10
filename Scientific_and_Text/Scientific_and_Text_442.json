@@ -1,0 +1,30 @@
+{
+  "sample_id": "Scientific_and_Text_442",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, three vertically stacked panels illustrate the effects of stop codon variants on uORF translation: panel i shows a translated uORF with UGA and CDS, ribosome engaged; panel ii shows premature termination at UAG (stop gained), with shortened uORF and no ribosome; panel iii shows earlier termination at UAA (stop strengthened), further shortening uORF and no ribosome. Color-coding reflects stop codon hierarchy (UGA pink, UAG red, UAA bright red) and increasing translation termination efficiency, leading to reduced downstream CDS translation. Labels include 'i. translated uORF', 'ii. stop gained (UTC)', 'iii. stop strengthened', 'uORF', 'UGA', 'UAG', 'UAA', and 'CDS'.",
+  "checklist": [
+    "Is the label 'i. translated uORF' spelled correctly and located near the first panel?",
+    "Is the label 'ii. stop gained (UTC)' spelled correctly and located near the second panel?",
+    "Is the label 'iii. stop strengthened' spelled correctly and located near the third panel?",
+    "Is the label 'uORF' spelled correctly and associated with the upstream open reading frame region?",
+    "Is the label 'UGA' spelled correctly and associated with the stop codon in panel i?",
+    "Is the label 'UAG' spelled correctly and associated with the stop codon in panel ii?",
+    "Is the label 'UAA' spelled correctly and associated with the stop codon in panel iii?",
+    "Is the label 'CDS' spelled correctly and associated with the downstream coding sequence?",
+    "Is the UGA stop codon visually depicted as pink?",
+    "Is the UAG stop codon visually depicted as red?",
+    "Is the UAA stop codon visually depicted as bright red?",
+    "Is the uORF segment in panel ii visually shorter than the uORF segment in panel i?",
+    "Is the uORF segment in panel iii visually shorter than the uORF segment in panel ii?",
+    "Does the diagram avoid impossible states, such as the uORF length increasing in panels ii or iii compared to panel i?",
+    "Are there exactly three vertically stacked panels arranged in the diagram?",
+    "Is a ribosome structure visually present in panel i?",
+    "Is the ribosome structure visually absent in panel ii?",
+    "Is the ribosome structure visually absent in panel iii?",
+    "Is the CDS depicted as a distinct region located downstream of the uORF?",
+    "Are the ribosome and mRNA structures in panel i clearly distinct objects, ensuring they are not fused into a single shape?",
+    "Does panel ii visually indicate premature termination by positioning the stop codon earlier than in panel i?",
+    "Does panel iii visually indicate earlier termination by positioning the stop codon earlier than in panel ii?",
+    "Does the diagram depict only the three requested stages (i, ii, iii) without hallucinated intermediate steps or extra panels?"
+  ]
+}

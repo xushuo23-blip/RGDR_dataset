@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_267",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the consequences of Lima1 loss in embryonic stem cells. At the top, four yellow, star-shaped cells with white centers are explicitly labeled as 'Lima1 KO ESCs', representing embryonic stem cells with genetic deletion of Lima1. Adjacent to these cells, the label 'Blebs' is placed next to their irregular, spiky membrane morphology, visually indicating that loss of Lima1 function leads to membrane blebbing. A downward-pointing black arrow originates from the 'Lima1 KO ESCs' and points to the text 'OxPhos', explicitly labeled with a downward arrowhead to signify reduced oxidative phosphorylation. From this 'OxPhos' label, a curved black arrow extends to a small, solid brown sphere at the bottom right, explicitly labeled 'Teratoma', visually linking decreased OxPhos to impaired teratoma growth. All key labels — 'Lima1 KO ESCs', 'Blebs', 'OxPhos', and 'Teratoma' — are rendered in bold black sans-serif font for clarity, maintaining consistent visual hierarchy and causal flow from genetic perturbation to cellular phenotype and functional outcome.",
+  "checklist": [
+    "Is the label 'Lima1 KO ESCs' spelled correctly and positioned at the top of the diagram?",
+    "Is the label 'Blebs' spelled correctly and positioned adjacent to the star-shaped cells?",
+    "Is the label 'OxPhos' spelled correctly and associated with the downward arrow from the cells?",
+    "Is the label 'Teratoma' spelled correctly and positioned at the bottom right?",
+    "Are there exactly four cells depicted with a star-shaped morphology?",
+    "Are the star-shaped cells colored yellow with white centers?",
+    "Do the cell membranes exhibit an irregular, spiky texture?",
+    "Is the teratoma visually represented as a small, solid brown sphere?",
+    "Are the four star-shaped cells distinct and clearly separated, ensuring they are not fused into a single amorphous mass?",
+    "Is there a downward-pointing black arrow originating from the star-shaped cells and pointing towards the 'OxPhos' region?",
+    "Is there a specific downward arrowhead symbol visually associated with the 'OxPhos' element to signify reduction?",
+    "Is there a curved black arrow extending from the 'OxPhos' region to the brown sphere?",
+    "Do all directional arrows have valid start and end points connecting the described entities, without pointing to empty space or forming orphaned loops?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_753",
+  "category": "Scientific & Text",
+  "prompt": "A schematic diagram of the ventrolateral striatum (VLS) showing bidirectional neuromodulator interaction between CINs and DAN Terminals, with Circuit perturbation by TelC. nAChR-mediated excitation is represented as an arrow from Ach to DAN Terminals labeled 'nAChRs'. D2R-dependent inhibition is represented as a bar-headed line from DA to CINs labeled 'D2Rs'. A magenta 'T' symbol labeled 'TelC' points upward toward Ach from the base of CINs. The entire circuit is enclosed in a rounded rectangle labeled 'VLS', with panel identifier 'a' in the top left.",
+  "checklist": [
+    "Is the label 'nAChRs' spelled correctly and positioned near the arrow connecting Ach to DAN Terminals?",
+    "Is the label 'D2Rs' spelled correctly and positioned near the line connecting DA to CINs?",
+    "Is the label 'TelC' spelled correctly and associated with the magenta 'T' symbol?",
+    "Is the label 'VLS' spelled correctly and associated with the enclosing rounded rectangle?",
+    "Is the panel identifier 'a' visible and positioned in the top left corner?",
+    "Is the connection from Ach to DAN Terminals visually depicted as an arrow (indicating excitation)?",
+    "Is the connection from DA to CINs visually depicted as a bar-headed line (indicating inhibition)?",
+    "Does the diagram maintain symbolic consistency by ensuring the inhibitory (bar-headed) and excitatory (arrowhead) terminators are distinct and not visually conflated or swapped?",
+    "Is the 'T' symbol visually rendered in a magenta color?",
+    "Is the magenta 'T' symbol positioned at the base of the CINs and pointing upward toward Ach?",
+    "Is the entire circuit enclosed within a rounded rectangle?",
+    "Do all directional indicators (arrows and lines) connect specific components (Ach, DA, CINs, Terminals) without terminating in empty space or forming disconnected loops?"
+  ]
+}

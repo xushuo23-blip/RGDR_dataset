@@ -1,0 +1,13 @@
+{
+  "sample_id": "Human_154",
+  "category": "Human",
+  "prompt": "In a moment of exhilarating action, a freestyle skier is suspended in mid-air against a backdrop of a vast, perfectly clear, deep blue sky. The athlete is in a dynamic crouch, with arms outstretched for stability, showcasing expert control as they perform an aerial maneuver. They are fully equipped for the alpine environment, wearing a grey winter jacket, black ski pants, a protective black helmet, black gloves, and a sleek black backpack. Their vibrant orange skis, with intricate bindings, are held parallel as they fly through the air. To the right of the frame, a tall, vertical red flag emblazoned with the white 'thirtytwo' brand logo is planted firmly in the glistening white snow. The lower portion of the image reveals the edge of the snowy slope from which the skier launched, known as a kicker in freestyle skiing. In the distance, a large, rugged mountain dominates the landscape, its peaks and upper slopes covered in a thick blanket of white snow, while its lower regions show a mix of exposed rock and sparse, brown, leafless trees, creating a textured pattern against the white.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A freestyle skier crouches in mid-air with outstretched arms against a clear deep-blue sky.",
+    "Does the image satisfy the following visual requirement? The skier wears a gray jacket, black ski pants, black helmet, black gloves, and black backpack.",
+    "Does the image satisfy the following visual requirement? Orange skis with visible bindings are parallel.",
+    "Does the image satisfy the following visual requirement? A tall red flag on the right displays thirtytwo in white and stands in the snow.",
+    "Does the image satisfy the following visual requirement? The lower foreground shows the edge of a snowy launch slope.",
+    "Does the image satisfy the following visual requirement? A rugged distant mountain has snow-covered upper slopes and exposed rock and sparse brown leafless trees below."
+  ]
+}

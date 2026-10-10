@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_446",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, flat-color scientific illustration style with distinct layering and labeled components. The image depicts a cross-sectional view of a metal-insulator-semiconductor (MIS) photoanode structure, explicitly labeled as 'Metal', 'Insulator', and 'Semiconductor'. A rainbow-colored wavy arrow representing incident light terminates at a black dot within the Semiconductor layer, encoding photogenerated carrier transport. From this point, a dotted black line labeled 'Conducting path' extends vertically through the thick Insulator to the Metal, illustrating localized conduction path formation. At the Metal surface, a blue curved arrow labeled 'OH-' points toward the catalyst, followed by an upward arrow labeled 'O2', depicting the oxygen evolution reaction (OER). The thick Insulator (>50 nm) enforces long-term stability in alkaline solutions, while the conducting path encodes the tradeoff between efficiency and stability in MIS photoanodes.",
+  "checklist": [
+    "Is the label 'Metal' spelled correctly and associated with the top layer?",
+    "Is the label 'Insulator' spelled correctly and associated with the middle layer?",
+    "Is the label 'Semiconductor' spelled correctly and associated with the bottom layer?",
+    "Is the label 'Conducting path' spelled correctly and associated with the dotted black line?",
+    "Is the label 'OH-' spelled correctly and associated with the blue curved arrow?",
+    "Is the label 'O2' spelled correctly and associated with the upward arrow?",
+    "Is the Metal layer visually depicted as the top layer of the structure?",
+    "Is the Insulator layer visually depicted as being sandwiched between the Metal and Semiconductor layers?",
+    "Is the Semiconductor layer visually depicted as the bottom substrate?",
+    "Is the conducting path visually represented as a dotted black line?",
+    "Are the Metal, Insulator, and Semiconductor layers clearly separated visually without fusing into each other?",
+    "Is there a rainbow-colored wavy arrow terminating at a black dot within the Semiconductor layer?",
+    "Is there a blue curved arrow pointing toward the Metal surface?",
+    "Is there an upward pointing arrow originating near the Metal surface?",
+    "Do all directional indicators (wavy arrow, curved arrow, upward arrow) have valid start and end points without forming orphaned loops?",
+    "Is the Insulator layer depicted with a substantial vertical dimension (thick) relative to the other layers to represent the stability constraint?",
+    "Does the dotted conducting path extend vertically through the Insulator layer to connect the Semiconductor and Metal?",
+    "Is the diagram free of impossible states, such as the layers being arranged in a chemically illogical order (e.g., Metal below Semiconductor)?"
+  ]
+}

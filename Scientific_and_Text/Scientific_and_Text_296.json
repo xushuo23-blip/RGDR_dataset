@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_296",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the differential Wnt signaling modulation via extracellular vesicles (EVs) from wild-type (WT) versus ciliary mutant cells. The top panel, explicitly labeled as 'WT', depicts a source cell with a primary cilium shown as a microtubule-based organelle extending from its apical surface, composed of stacked dark cylinders representing the basal body and axoneme. From this WT cell, a limited number of EVs—visualized as small circular structures containing internal triangular cargo symbols—are released from the plasma membrane. These WT EVs are shown being applied to a target cell, labeled 'Target cell', via a pipette icon. Inside the target cell, pink hexagonal complexes labeled 'P' represent proteasome subunits located in the cytoplasm near the nucleus. A red 'X' symbol blocks the interaction between the TCF transcription factor (labeled 'TCF') and DNA, thereby inhibiting Cyclin D1 transcription; Cyclin D1 is depicted as a labeled molecule inside the nucleus associated with DNA. The bottom panel illustrates a ciliary mutant cell releasing a visibly greater quantity of EVs, also carrying internal triangular cargo symbols, compared to the WT cell. Despite fewer mutant EVs being taken up by the target cell, each individual EV exerts a stronger dampening effect on Wnt signaling, as indicated by the same nuclear inhibition mechanism: a red 'X' over the TCF-DNA interaction arrow, suppressing Cyclin D1 expression. The entire schematic integrates the scientific process where increased EV release from ciliary mutants leads to enhanced Wnt dampening in target cells through TCF-mediated transcriptional suppression and proteasomal degradation pathways.",
+  "checklist": [
+    "Is the label 'WT' spelled correctly and positioned near the top panel source cell?",
+    "Is the label 'Target cell' spelled correctly and associated with the target cell?",
+    "Is the label 'P' spelled correctly and positioned on or near the pink hexagonal complexes?",
+    "Is the label 'TCF' spelled correctly and associated with the transcription factor?",
+    "Is the label 'Cyclin D1' spelled correctly and positioned inside the nucleus?",
+    "Is the primary cilium depicted as extending from the apical surface of the source cell?",
+    "Is the primary cilium visually composed of stacked dark cylinders?",
+    "Are the extracellular vesicles (EVs) depicted as small circular structures?",
+    "Do the extracellular vesicles contain internal triangular cargo symbols?",
+    "Are the proteasome subunits depicted as pink hexagonal complexes?",
+    "Are the proteasome subunits located in the cytoplasm near the nucleus?",
+    "Is the TCF transcription factor depicted as a nuclear protein associated with DNA?",
+    "Are the extracellular vesicles depicted as distinct individual units rather than a fused mass or amorphous blob?",
+    "Does the bottom panel illustrate a visibly greater quantity of EVs compared to the top panel?",
+    "Are the EVs shown being released from the plasma membrane of the source cell?",
+    "Is the application of EVs to the target cell visually mediated by a pipette icon?",
+    "Is the inhibition of the TCF-DNA interaction visually indicated by a red 'X' symbol?",
+    "Does the diagram depict the flow of EVs from source to target without any hallucinated intermediate steps or orphaned directional arrows?"
+  ]
+}

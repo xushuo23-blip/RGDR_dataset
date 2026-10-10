@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_250",
+  "category": "Open",
+  "prompt": "A surreal armada of wooden boats, each bearing a row of floating hammers in perfect alignment, glides across a tranquil sea beneath a blood-red moon, led by a regal rooster adorned with a tiny battle helmet.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A fleet of wooden boats travels across a calm sea.",
+    "Does the image satisfy the following visual requirement? Each boat carries a neatly aligned row of floating hammers.",
+    "Does the image satisfy the following visual requirement? A regal rooster wearing a tiny battle helmet leads the fleet.",
+    "Does the image satisfy the following visual requirement? A blood-red moon hangs above."
+  ]
+}

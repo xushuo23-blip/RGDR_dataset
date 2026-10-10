@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_645",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, depict the assembly process of an LED circuit showing [Flipping and transferring Au patterned Si membrane] with an orange curved arrow labeled 'Flip' and a white downward arrow aligning it onto the [Target substrate]. The substrate features a central [Self-aligned transfer on hydrophilic region] outlined by a dotted line, radially arranged [RGB Micro LEDs] connected via conductive traces from the [Au patterned Si membrane], and electrical contacts labeled 'V+' and 'ground symbol'. Include a scale bar labeled '1 cm'.",
+  "checklist": [
+    "Is the label 'Flip' spelled correctly and positioned near the orange curved arrow?",
+    "Is the label 'V+' spelled correctly and positioned near the electrical contacts?",
+    "Is the label '1 cm' spelled correctly and positioned near the scale bar?",
+    "Is there an orange curved arrow depicting the flipping motion of the Au patterned Si membrane?",
+    "Is there a white downward arrow indicating the alignment of the membrane onto the target substrate?",
+    "Are the RGB Micro LEDs connected to the Au patterned Si membrane via conductive traces?",
+    "Do the directional arrows (orange curved and white downward) have valid start and end points, avoiding orphaned loops or pointing into empty space?",
+    "Is the central hydrophilic region on the target substrate outlined by a dotted line?",
+    "Are the RGB Micro LEDs arranged radially on the target substrate?",
+    "Is a visual ground symbol present near the electrical contacts?",
+    "Are the RGB Micro LEDs and the target substrate depicted as distinct, separate structural components without being fused together?"
+  ]
+}

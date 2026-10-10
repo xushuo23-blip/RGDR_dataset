@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_194",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, isometric 3D style with distinct color-coding and labeled layers to illustrate the device architecture and operational principle of a single Si:CQD PVTRI. The structure is vertically stacked: at the bottom, a solid gray block explicitly labeled as 'Al' serves as the backside ohmic contact. Above it sits a uniform blue rectangular block explicitly labeled as 'p-Si', representing the silicon substrate and emitter layer. On top of the p-Si is a granular pink layer composed of spherical nanoparticles, explicitly labeled as 'PbS-I', denoting the n-type quantum dot base film. Further up is a granular yellow layer of spherical nanoparticles, explicitly labeled as 'PbS-EDT', representing the p-type quantum dot collector film. The topmost layer is a transparent, flat, light-blue/white rectangular slab explicitly labeled as 'ITO', acting as the top electrode and window for incident light. A voltage source symbol (V) is connected via blue lines between the ITO and Al electrodes, with the label 'Vbias' placed next to it; the figure caption specifies that this bias must be negative ('Vbias < 0') for proper operation. Three downward-pointing arrows labeled 'Visible or SWIR' strike the ITO layer, visually indicating photon absorption initiating carrier separation within the CQD layers. The sequential stacking of p-Si (blue), PbS-I (pink), and PbS-EDT (yellow) layers visually represents the two rectifying p-n junctions (p-Si:n-CQD and n-CQD:p-CQD) and their associated band offsets, which are critical for photovoltage generation and electrostatic control of the silicon junction.",
+  "checklist": [
+    "Is the label 'Al' spelled correctly and associated with the solid gray block at the bottom?",
+    "Is the label 'p-Si' spelled correctly and associated with the uniform blue rectangular block?",
+    "Is the label 'PbS-I' spelled correctly and associated with the granular pink layer?",
+    "Is the label 'PbS-EDT' spelled correctly and associated with the granular yellow layer?",
+    "Is the label 'ITO' spelled correctly and associated with the transparent top slab?",
+    "Is the label 'Vbias' spelled correctly and placed next to the voltage source symbol?",
+    "Is the label 'Visible or SWIR' spelled correctly and associated with the downward-pointing arrows?",
+    "Is the bottom layer depicted as a solid gray block?",
+    "Is the layer directly above the bottom contact shown as a uniform blue rectangular block?",
+    "Is the layer above the blue block visualized as a granular pink layer composed of spherical nanoparticles?",
+    "Is the layer above the pink layer visualized as a granular yellow layer composed of spherical nanoparticles?",
+    "Is the topmost layer depicted as a transparent, flat, light-blue or white rectangular slab?",
+    "Are the distinct layers (Al, p-Si, PbS-I, PbS-EDT, ITO) clearly separated without being fused or structurally blended?",
+    "Is a voltage source symbol (V) connected via lines specifically between the top ITO electrode and the bottom Al electrode?",
+    "Are there three downward-pointing arrows striking the top ITO layer to represent photon absorption?",
+    "Does the diagram avoid impossible states, such as the voltage source being unconnected or arrows pointing upwards (emitting light)?"
+  ]
+}

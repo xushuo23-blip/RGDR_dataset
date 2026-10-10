@@ -1,0 +1,19 @@
+{
+  "sample_id": "Open_273",
+  "category": "Open",
+  "prompt": "Nestled within the serene embrace of Gatlinburg's natural beauty, the cozy interior of Moonshine Run cabin exudes a rustic charm that invites relaxation and tranquility. Dominating the space is a handcrafted log bed, its warm wooden tones complemented by a gray comforter and decorative pillows featuring floral patterns, creating a harmonious blend of nature-inspired design. Flanking the bed are two matching wooden nightstands, each adorned with a lit lamp casting a soft, inviting glow that enhances the room's welcoming ambiance. Above, a ceiling fan with integrated lights adds both functionality and a touch of elegance, its blades gently blending into the wooden ceiling. The walls, clad in natural wood paneling, echo the cabin's rustic aesthetic, while a framed artwork and smaller picture on the wall add personal touches to the decor. A window with blinds allows soft, diffused light to filter in, enhancing the room's peaceful atmosphere. The carpeted floor provides a comfortable contrast to the wooden elements, completing the inviting and tranquil retreat that Moonshine Run offers.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The image shows a cozy, rustic cabin bedroom.",
+    "Does the image satisfy the following visual requirement? A handcrafted log bed is the dominant piece of furniture.",
+    "Does the image satisfy the following visual requirement? The bed has a gray comforter.",
+    "Does the image satisfy the following visual requirement? The bed has decorative pillows with floral patterns.",
+    "Does the image satisfy the following visual requirement? Two matching wooden nightstands flank the bed.",
+    "Does the image satisfy the following visual requirement? Each nightstand has a lit lamp casting a soft glow.",
+    "Does the image satisfy the following visual requirement? A ceiling fan with integrated lights is installed above the bed.",
+    "Does the image satisfy the following visual requirement? The ceiling is wooden.",
+    "Does the image satisfy the following visual requirement? The walls have natural wood paneling.",
+    "Does the image satisfy the following visual requirement? A framed artwork and a smaller picture hang on the wall.",
+    "Does the image satisfy the following visual requirement? A window fitted with blinds lets in soft, diffused light.",
+    "Does the image satisfy the following visual requirement? The floor is carpeted."
+  ]
+}

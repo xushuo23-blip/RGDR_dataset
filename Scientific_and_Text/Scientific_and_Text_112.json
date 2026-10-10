@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_112",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the molecular mechanism of exon skipping therapy for DMD. The Dystrophin gene is depicted as a linear genomic map with black rectangular blocks representing exons and grey lines for introns, explicitly labeled as 'Exon 44' and 'Exon 54'. In the reference state, a continuous transcript connects Exon 44 to Exon 54, producing a full-length green 3D ribbon protein structure. In Patient 1, a red dotted line connects Exon 44 directly to Exon 54, bypassing deleted exons 46–53, resulting in a faded protein structure labeled 'Frameshift', indicating disrupted folding due to frameshift mutation. Following ASO treatment, a green dotted line connects Exon 44 to Exon 54, representing therapeutic exon skipping; this restores the reading frame and yields a properly folded green protein structure. The ASO target site is marked by a small red square at the boundary between Exon 44 and the first intron, with an arrow pointing to it and labeled 'ASO target site', indicating the precise binding location for antisense oligonucleotides.",
+  "checklist": [
+    "Is the label 'Exon 44' spelled correctly and associated with a black rectangular block?",
+    "Is the label 'Exon 54' spelled correctly and associated with a black rectangular block?",
+    "Is the label 'Frameshift' spelled correctly and associated with the faded protein structure?",
+    "Is the label 'ASO target site' spelled correctly and associated with an arrow pointing to a small red square?",
+    "Are the exons in the genomic map depicted as black rectangular blocks?",
+    "Are the introns in the genomic map depicted as grey lines connecting the exons?",
+    "Is the ASO target site visually represented as a small red square located at the boundary between Exon 44 and the intron?",
+    "Is the reference protein structure depicted as a green 3D ribbon?",
+    "Is the patient protein structure depicted as visually faded compared to the reference protein?",
+    "Are the genomic map elements (blocks and lines) visually distinct and separated from the 3D protein ribbon structures, ensuring no structural fusion between DNA and protein representations?",
+    "Is there a red dotted line connecting Exon 44 directly to Exon 54 to represent the frameshift mutation pathway?",
+    "Is there a green dotted line connecting Exon 44 directly to Exon 54 to represent the therapeutic exon skipping pathway?",
+    "Does the diagram correctly associate the red dotted line pathway with the faded protein structure and the green dotted line pathway with the green protein structure, avoiding any logical contradiction where the mutation leads to the healthy protein?"
+  ]
+}

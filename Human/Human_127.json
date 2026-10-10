@@ -1,0 +1,15 @@
+{
+  "sample_id": "Human_127",
+  "category": "Human",
+  "prompt": "Baby Alice Jane joyfully celebrates her first birthday, seated on a soft white rug in a bright, rustic setting. Behind her, a festive banner strung with gold pennants spells out \"BIRTHDAY,\" adding a cheerful touch to the occasion. To her left, a charming white frosted cake adorned with delicate swirls of frosting and crowned with a vibrant pink \"1\" candle sits elegantly on a white stand, ready for the traditional cake smash. Alice Jane, dressed in a pristine white romper with lace detailing and a matching headband featuring a small pink bow, gazes curiously at the camera with wide, blue eyes, exuding innocence and excitement. The backdrop consists of light wooden planks, enhancing the warm and natural aesthetic of the scene. This beautifully composed moment highlights the simple yet profound joy of a child's first birthday celebration.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A baby girl sits on a soft white rug in a bright rustic setting.",
+    "Does the image satisfy the following visual requirement? A gold-pennant banner behind the baby spells \"BIRTHDAY\".",
+    "Does the image satisfy the following visual requirement? A white frosted cake sits to the baby's left on a white stand.",
+    "Does the image satisfy the following visual requirement? The cake has decorative frosting swirls and a pink candle shaped like the numeral 1.",
+    "Does the image satisfy the following visual requirement? The baby wears a white romper with lace detailing.",
+    "Does the image satisfy the following visual requirement? The baby wears a matching headband with a small pink bow.",
+    "Does the image satisfy the following visual requirement? The baby looks toward the camera with wide blue eyes.",
+    "Does the image satisfy the following visual requirement? Light wooden planks form the backdrop."
+  ]
+}

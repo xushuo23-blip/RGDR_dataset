@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_321",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Condense-seq assay workflow. On the left, a heterogeneous pool of native mononucleosomes is depicted as colorful disc-shaped particles with DNA wrapped around histone cores, each uniquely colored to represent molecular diversity. These nucleosomes are transferred into a conical tube labeled '+Spermine', indicating the addition of the polyamine condensing agent. Following incubation, centrifugation separates the mixture: a dense pellet of aggregated nucleosomes forms at the bottom of the tube, while the soluble supernatant remains above. The text 'Survival probability = Supernatant / Input' is explicitly labeled below the centrifugation step, defining the normalized fraction of nucleosomes retained in solution. Below this, the formula 'Condensability = -log(survival probability)' is displayed, linking the physical outcome to a quantitative metric. An arrow directs the supernatant fraction to a MiSeq machine, labeled 'Next-generation sequencing', which performs genome-wide mapping by identifying and quantifying the genomic locations of surviving nucleosomes based on their survival probability. The entire schematic uses clean line art with minimal shading, consistent with BioRender-style scientific illustrations.",
+  "checklist": [
+    "Is the label '+Spermine' spelled correctly and positioned on or near the conical tube?",
+    "Is the text 'Survival probability = Supernatant / Input' spelled correctly and positioned below the centrifugation step?",
+    "Is the text 'Condensability = -log(survival probability)' spelled correctly and positioned below the survival probability formula?",
+    "Is the label 'Next-generation sequencing' spelled correctly and associated with the MiSeq machine?",
+    "Does the diagram depict a heterogeneous pool of native mononucleosomes as colorful disc-shaped particles with DNA wrapped around histone cores?",
+    "Is there a representation of a MiSeq machine depicted for the sequencing step?",
+    "Is there a directional arrow explicitly connecting the supernatant fraction to the MiSeq machine?",
+    "Does the workflow diagram avoid hallucinated 'ghost' steps, ensuring the arrow connects the supernatant directly to the sequencing machine without undefined intermediate objects?",
+    "Does the conical tube visually demonstrate the principle of condensation by showing a dense pellet of aggregated nucleosomes at the bottom and a soluble supernatant above?",
+    "Is the diagram free of physical impossibilities, such as the dense pellet floating on top of the supernatant or the supernatant appearing solid/opaque?"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_238",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the visualization depicts the EELS measurement process in STEM: a thick orange vertical line explicitly labeled as 'Electron beam' is positioned on the left, representing the incident probe direction striking a light orange rectangular slab explicitly labeled 'Si', which denotes a silicon layer in the sample. Within this Si layer, a gray arrow indicates the direction of the 'line-scan path' across the interface, suggesting spatially resolved data collection along this trajectory. Below the Si layer, a black horizontal bar explicitly labeled 'EELS entrance aperture' acts as a spatial filter for transmitted electrons. From there, an orange curved arrow directs the signal to a gray rectangular block explicitly labeled 'EELS camera', positioned to the right of the aperture, which receives and records the filtered signal. The final output is visualized as a black spectral plot inside a rectangular box on the far right, explicitly labeled 'Vibrational signals', showing multiple peaks above a baseline; the lowest peak in this spectrum is explicitly labeled 'ZLP', appearing as a sharp, intense spike at the bottom of the plot, indicating the zero-loss peak. Directional arrows connect each component—electron beam → Si layer → EELS entrance aperture → EELS camera → Vibrational signals spectrum—demonstrating the complete chain from beam incidence to signal capture.",
+  "checklist": [
+    "Is the label 'Electron beam' spelled correctly and positioned near the thick orange vertical line on the left?",
+    "Is the label 'Si' spelled correctly and positioned near the light orange rectangular slab?",
+    "Is the label 'EELS entrance aperture' spelled correctly and positioned near the black horizontal bar below the Si layer?",
+    "Is the label 'EELS camera' spelled correctly and positioned near the gray rectangular block to the right of the aperture?",
+    "Is the label 'Vibrational signals' spelled correctly and positioned near the black spectral plot inside the rectangular box on the far right?",
+    "Is the label 'ZLP' spelled correctly and positioned near the sharp intense spike at the bottom of the spectral plot?",
+    "Is the electron beam depicted as a thick orange vertical line?",
+    "Is the Si layer depicted as a light orange rectangular slab?",
+    "Is the EELS entrance aperture depicted as a black horizontal bar?",
+    "Is the EELS camera depicted as a gray rectangular block?",
+    "Does the vibrational signals visualization consist of a black spectral plot with multiple peaks inside a rectangular box?",
+    "Is the ZLP depicted as a sharp, intense spike at the bottom of the spectral plot?",
+    "Are the distinct objects (beam, slab, aperture, camera, plot) clearly separated without being fused or structurally impossible?",
+    "Is there a gray arrow located within the Si layer indicating the line-scan path?",
+    "Is there an orange curved arrow directing the signal from the aperture to the EELS camera?",
+    "Are there directional arrows connecting the sequence: Electron beam → Si layer → EELS entrance aperture → EELS camera → Vibrational signals spectrum?",
+    "Do all directional arrows have valid start and end points corresponding to the described components, without orphaned loops or ghost steps?"
+  ]
+}

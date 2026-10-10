@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_309",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for measuring MHCII-mediated antigen presentation by lung APCs leading to IFN-γ production. The process begins with two parallel mouse infection paths: one labeled 'Flu (or naive)' receiving influenza virus particles, and another labeled 'Flu' receiving virus only. Arrows indicate that at 4 days post-infection (dpi), lung APCs are isolated from the first mouse, depicted as a stylized cell with surface receptors and explicitly labeled as 'lung APC'. Simultaneously, splenic T cells are isolated from a second mouse infected 10 dpi, shown as a circular cell with a nucleus and explicitly labeled as 'splenic T cell'. These two cell types are co-cultured, indicated by a plus sign between them, followed by an arrow labeled '14h' pointing to the functional outcome: 'MHCII presentation = IFN-γ production', which is rendered as a text box at the end of the flow to signify the measured biological readout.",
+  "checklist": [
+    "Is the text \"Flu (or naive)\" spelled correctly and associated with the first mouse infection path?",
+    "Is the text \"Flu\" spelled correctly and associated with the second mouse infection path?",
+    "Is the label \"lung APC\" spelled correctly and associated with the stylized cell?",
+    "Is the label \"splenic T cell\" spelled correctly and associated with the circular cell?",
+    "Is the text \"14h\" spelled correctly and associated with the arrow following the co-culture step?",
+    "Is the text \"MHCII presentation = IFN-γ production\" spelled correctly and positioned at the end of the flow?",
+    "Does the diagram visually depict two parallel paths involving mice and virus particles?",
+    "Is the lung APC visually represented as a stylized cell with distinct surface receptors?",
+    "Is the splenic T cell visually represented as a circular cell containing a nucleus?",
+    "Is there a plus sign visually positioned between the lung APC and splenic T cell representations?",
+    "Do all directional arrows clearly originate from a specific step and point towards the next logical stage without floating or disconnected start/end points?",
+    "Is the final functional outcome visually enclosed in a distinct text box or container at the termination of the workflow?",
+    "Is there a visual directional link (arrow) connecting the co-culture step directly to the final readout container?",
+    "Does the diagram maintain logical consistency by ensuring the final readout is visually downstream of the co-culture step, rather than appearing before the cell isolation steps?"
+  ]
+}

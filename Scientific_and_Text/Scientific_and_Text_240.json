@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_240",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram depicting the PT modification-induced activation of phage SW1 within a bacterial cell. The scene features a light green, rod-shaped bacterial cell containing multiple blue circular plasmid DNA molecules scattered throughout its cytoplasm. Red, four-lobed tetrameric FpsR repressor proteins are shown both freely diffusing in the cytoplasm and bound to specific promoter regions on the plasmids. From the right side of the cell, two black arrows point outward toward extracellular blue wavy lines, symbolizing the release of single-stranded phage SW1 DNA during active replication. Below the main cell illustration, two schematic diagrams illustrate the transcriptional state of promoter PA: on the left, a linear DNA segment labeled 'PA' has a red FpsR tetramer bound to it, with a black box explicitly labeled as 'OFF'; on the right, the same promoter PA is shown unbound by FpsR, with a blue box explicitly labeled as 'ON', indicating transcriptional derepression. This visual transition from OFF to ON represents how PT modification alters FpsR binding affinity, thereby releasing the promoter for RNA polymerase access and initiating phage gene expression, ultimately leading to phage ssDNA production and release.",
+  "checklist": [
+    "Is the label 'PA' spelled correctly and associated with the linear DNA segment?",
+    "Is the label 'OFF' spelled correctly and positioned inside or near a black box associated with the bound promoter?",
+    "Is the label 'ON' spelled correctly and positioned inside or near a blue box associated with the unbound promoter?",
+    "Is the bacterial cell depicted as light green and rod-shaped?",
+    "Are there multiple blue circular plasmid DNA molecules scattered within the cytoplasm?",
+    "Are the FpsR repressor proteins depicted as red, four-lobed (tetrameric) structures?",
+    "Are there extracellular blue wavy lines representing the released single-stranded phage DNA?",
+    "Are the bacterial cell, plasmids, and proteins depicted as distinct objects without being fused together structurally?",
+    "Are there two black arrows pointing outward from the right side of the cell toward the extracellular blue wavy lines?",
+    "Does the left schematic diagram show a red FpsR tetramer physically bound to the linear DNA segment?",
+    "Does the right schematic diagram show the linear DNA segment free of the red FpsR tetramer?",
+    "Do the directional arrows originate clearly from the cell and point towards the extracellular DNA without forming orphaned loops or ambiguous directions?"
+  ]
+}

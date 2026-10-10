@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_247",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the visualization presents a genetic inheritance scenario for two siblings. At the top, two vertical chromosome structures are explicitly labeled as 'Paternal haplotype' (in blue text above the left pair) and 'Maternal haplotype' (in red text above the right pair). Each haplotype is composed of alternating blue and red segments, representing distinct genomic regions inherited from each parent. Below these parental references, two sets of vertically aligned chromosomes represent 'Sibling 1' (labeled at the bottom) and 'Sibling 2' (labeled at the bottom to the right of Sibling 1). Each sibling’s chromosomes display a unique mosaic of blue and red segments, visually demonstrating the outcome of interchromosomal phasing — where haplotypes across different chromosomes are aligned based on shared inheritance patterns with the parental references. The recombination events, implied by non-identical segment arrangements compared to the parental haplotypes, illustrate crossover inference. This entire arrangement allows for PofO inference: the parental origin of each sibling’s haplotype is deduced by comparing their segment patterns against the explicitly labeled paternal and maternal reference haplotypes. The figure concludes with the label 'PofO of haplotypes' centered beneath the sibling chromosomes, summarizing the inferred parental origin.",
+  "checklist": [
+    "Is the label 'Paternal haplotype' spelled correctly and positioned above the left chromosome pair?",
+    "Is the label 'Maternal haplotype' spelled correctly and positioned above the right chromosome pair?",
+    "Is the label 'Sibling 1' spelled correctly and positioned at the bottom near the first sibling set?",
+    "Is the label 'Sibling 2' spelled correctly and positioned at the bottom to the right of Sibling 1?",
+    "Is the label 'PofO of haplotypes' spelled correctly and centered beneath the sibling chromosomes?",
+    "Is the Paternal haplotype visually represented as a vertical chromosome structure composed of alternating blue and red segments?",
+    "Is the Maternal haplotype visually represented as a vertical chromosome structure composed of alternating blue and red segments?",
+    "Are Sibling 1 and Sibling 2 depicted as sets of vertically aligned chromosomes displaying a mosaic of blue and red segments?",
+    "Are the chromosome structures clearly defined and distinct, ensuring that the vertical pairs are not fused together or structurally distorted?",
+    "Do the sibling chromosomes display non-identical segment arrangements compared to the parental haplotypes to visually imply crossover inference?",
+    "Are the sibling chromosomes positioned vertically below the parental references to visually demonstrate the flow for PofO inference?",
+    "Does the diagram maintain logical consistency by ensuring sibling chromosomes only contain blue and red segments derived from the parents, without hallucinating undefined colors or patterns?"
+  ]
+}

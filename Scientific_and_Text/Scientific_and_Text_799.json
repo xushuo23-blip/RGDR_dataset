@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_799",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a minimalist scientific illustration style with clean lines and distinct color coding for transcript classes. The central visual element is a horizontal double helix DNA strand, with transcription units annotated along its length. On the left, the text 'Plus minus' is explicitly labeled to indicate strand orientation. Above the DNA, directional arrows show RNA polymerase movement, initiating from promoter or enhancer elements, which are defined in a legend box labeled 'Promoter' and 'Enhancer'. Seven transcript classes—'mRNA', 'eRNA', 'lincRNA', 'conRNA', 'sincRNA', 'uaRNA', and 'asRNA'—are visually represented with distinct shapes and positioned relative to their genomic loci on the plus or minus strand, with arrows indicating direction of synthesis. This schematic illustrates gene class annotation and the spatial organization of transcription kinetics across different RNA types during steady state.",
+  "checklist": [
+    "Is the text 'Plus minus' spelled correctly and positioned on the left side of the image?",
+    "Is the text 'Promoter' spelled correctly and associated with a legend box?",
+    "Is the text 'Enhancer' spelled correctly and associated with a legend box?",
+    "Is the text 'mRNA' spelled correctly?",
+    "Is the text 'eRNA' spelled correctly?",
+    "Is the text 'lincRNA' spelled correctly?",
+    "Is the text 'conRNA' spelled correctly?",
+    "Is the text 'sincRNA' spelled correctly?",
+    "Is the text 'uaRNA' spelled correctly?",
+    "Is the text 'asRNA' spelled correctly?",
+    "Is the central visual element depicted as a horizontal double helix DNA strand?",
+    "Are there directional arrows positioned above the DNA strand indicating RNA polymerase movement?",
+    "Are the transcript classes visually represented with distinct shapes?",
+    "Are the transcript classes distinguished by distinct color coding?",
+    "Are the transcript shapes positioned along the length of the central DNA strand?",
+    "Are there arrows associated with the transcript shapes indicating the direction of synthesis?",
+    "Is there a legend box visually defining the Promoter and Enhancer elements?",
+    "Does the diagram depict the transcription flow without hallucinated 'ghost' steps or disconnected arrows that do not relate to the DNA or transcripts?",
+    "Does the DNA strand maintain a consistent double helix structure without physically impossible geometry or breaks?"
+  ]
+}

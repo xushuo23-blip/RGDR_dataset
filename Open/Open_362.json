@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_362",
+  "category": "Open",
+  "prompt": "The interior of an abandoned 90s shopping mall, bathed in the soft glow of neon signs for forgotten brands. A central fountain with still, reflective water has a lone palm tree growing from it. The floor is a pink and white checkerboard pattern, and the atmosphere is quiet, lonely, and liminal.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? An abandoned 1990s shopping mall is lit by soft neon signs.",
+    "Does the image satisfy the following visual requirement? A central fountain holds still reflective water and a lone palm tree.",
+    "Does the image satisfy the following visual requirement? The floor is pink-and-white checkerboard.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The atmosphere is quiet, lonely, and liminal."
+  ]
+}

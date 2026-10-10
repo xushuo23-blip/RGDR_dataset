@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_146",
+  "category": "Open",
+  "prompt": "An engraving depicting the Salt Lake Temple in the USA, showcasing its grand architecture and surrounding landscape.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Salt Lake Temple and its surrounding landscape are depicted.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image is rendered as an engraving."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "sample_id": "Scientific_and_Text_900",
+  "category": "Scientific & Text",
+  "prompt": "A blue sign with white text reading \"RESPECT @ SCHOOL\" stands against a blurred brick wall background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A blue sign displays RESPECT @ SCHOOL in white against a blurred brick-wall background."
+  ]
+}

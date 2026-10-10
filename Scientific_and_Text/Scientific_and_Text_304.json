@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_304",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the fabrication and transversal-load testing of ultraflexible piezoelectric transducers (UFPTs). At the top, a purple UFPT film is shown initially bonded via a green 100-nm-thick Cytop layer to a blue rectangular 'supporting carrier'; an upward-pointing arrow labeled 'peeling off' indicates the removal of the UFPT from this temporary substrate. A curved blue arrow then directs the peeled UFPT toward a gray box labeled 'rigid/ elastic/ curved carrier', with the word 'attached' written beside a downward-pointing arrow, signifying transfer and adhesion to target substrates. Below, three test configurations are depicted: left panel shows a flat yellow block labeled '(glass: ~70 GPa)' supporting the purple UFPT, with a gray rectangular stamp applying a downward force vector 'F' onto it; middle panel shows a white deformable layer labeled '(rubber: ~1.45 MPa)' supporting the UFPT under identical force 'F'; right panel shows the same rubber carrier pre-bent into a curved shape, also labeled '(rubber: ~1.45 MPa)', with the UFPT conformally attached and subjected to force 'F'. All three bottom panels explicitly render the force symbol 'F' as a gray rectangle with a black downward arrow, visually representing transversal stress perpendicular to the film plane. The entire schematic implicitly demonstrates the piezoelectric effect through the mechanical-to-electrical transduction setup, where applied force generates measurable charge response in the UFPT layer mounted on carriers of differing Young's modulus.",
+  "checklist": [
+    "Is the label 'peeling off' spelled correctly and positioned near an upward-pointing arrow?",
+    "Is the text 'rigid/ elastic/ curved carrier' spelled correctly and associated with a gray box?",
+    "Is the word 'attached' spelled correctly and positioned beside a downward-pointing arrow?",
+    "Is the label '(glass: ~70 GPa)' spelled correctly and associated with a flat yellow block?",
+    "Is the label 'F' spelled correctly and positioned near a gray rectangular stamp or downward arrow?",
+    "Is the label '(rubber: ~1.45 MPa)' spelled correctly and associated with a white deformable or curved layer?",
+    "Is the glass carrier visually represented as a flat yellow block in the left test configuration?",
+    "Is the rubber carrier visually represented as a white deformable layer in the middle test configuration?",
+    "Is the transversal stress visually represented by a gray rectangular stamp with a black downward arrow?",
+    "Does the diagram avoid physical impossibilities, such as the force vector 'F' pointing upwards or the stamp floating without contact to the UFPT surface?",
+    "Does the top section display a purple UFPT film bonded to a blue supporting carrier via a green layer?",
+    "Is the removal of the UFPT visually indicated by an upward-pointing arrow originating from the top assembly?",
+    "Is the transfer process depicted by a curved blue arrow pointing toward a gray box?",
+    "Does the rightmost bottom panel show the rubber carrier bent into a curved shape with the UFPT attached conformally?",
+    "Does the diagram maintain a logical process flow, ensuring arrows lead linearly from fabrication to testing without orphaned loops or steps appearing out of sequence?"
+  ]
+}

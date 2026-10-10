@@ -1,0 +1,8 @@
+{
+  "sample_id": "Human_065",
+  "category": "Human",
+  "prompt": "Kate Burton portrays Sally Langston in the ABC series 'Scandal,' where she serves as Vice President to President Fitzgerald Grant and later runs as an Independent candidate against him.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Kate Burton is depicted as Sally Langston from \"Scandal\"."
+  ]
+}

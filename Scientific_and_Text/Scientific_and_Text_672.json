@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_672",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the pH taxis assay comparing [early procyclic forms] and [late procyclic forms]. The left panel, labeled 'early procyclic forms', shows a central black circle with radiating curved projections indicating [projection formation] and [chemotactic reorientation] away from red vertical lines marking stimulus application sites; blue brackets labeled 'D' denote the fixed distance (1.3 cm) between the central entity and each red line. The right panel, labeled 'late procyclic forms', displays a compact black circle with no projections, indicating no [pH taxis response] to identical stimuli. Side-by-side layout demonstrates differential [pH taxis response].",
+  "checklist": [
+    "Is the label 'early procyclic forms' spelled correctly and positioned near the left panel?",
+    "Is the label 'D' spelled correctly and positioned near the blue brackets?",
+    "Is the label 'late procyclic forms' spelled correctly and positioned near the right panel?",
+    "Does the left panel depict a central black circle?",
+    "Are there radiating curved projections extending outward from the central circle in the left panel?",
+    "Does the right panel display a compact black circle that is devoid of any outward projections?",
+    "Are there red vertical lines present to mark the stimulus application sites?",
+    "Are there blue brackets visually indicating the distance between the central entity and the red lines?",
+    "Are the structural definitions of the two forms distinct, ensuring the 'late' form does not erroneously exhibit the radiating projections characteristic of the 'early' form?",
+    "Do the curved projections in the left panel visually orient or curve away from the red vertical lines?",
+    "Does the diagram visually demonstrate a differential response by showing active projection formation in the left panel versus a static state in the right panel?",
+    "Is the directional logic consistent, ensuring that no projections in the left panel curve towards the red lines (contradicting the reorientation away from stimuli)?"
+  ]
+}

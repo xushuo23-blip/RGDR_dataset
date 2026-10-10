@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_100",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, flat vector style with distinct color-coded molecular entities and labeled compartments. On the left panel, within a cell boundary explicitly labeled as 'WT BMM', a brown circular region labeled 'Nucleolus' contains a green circle labeled 'SP140'. A red T-shaped arrow originates from SP140 and points to a purple rectangular entity labeled 'Resist1/2', which is flanked by DNA double helix symbols, indicating transcriptional repression occurring within the nucleolar compartment. Outside the cell membrane, a red virus particle labeled 'MHV68' has an incoming arrow toward the cell, which is crossed out by a red line originating from SP140, visually representing IFN-I-independent antiviral defense against viral entry. On the right panel, a pink linear strand labeled 'Ifnb1 mRNA' displays a poly-A tail initially shown as 'AAAAAAAA', which shortens to 'AAAA' upon binding of pink cloud-like structures labeled 'TTP family'. These TTP family proteins recruit a dark purple irregular complex labeled 'CCR4-NOT', leading to fragmentation of the mRNA strand, with the final outcome explicitly labeled as 'Deadenylation and destabilization'. The RESIST-mediated inhibition pathway is not depicted here but is implied by the absence of RESIST blocking the CCR4-NOT–TTP interaction in this panel, contrasting with the model’s proposed mechanism.",
+  "checklist": [
+    "Is the label 'WT BMM' spelled correctly and positioned near the cell boundary?",
+    "Is the label 'Nucleolus' spelled correctly and positioned near the brown circular region?",
+    "Is the label 'SP140' spelled correctly and positioned near the green circle?",
+    "Is the label 'Resist1/2' spelled correctly and positioned near the purple rectangular entity?",
+    "Is the label 'MHV68' spelled correctly and positioned near the red virus particle?",
+    "Is the label 'Ifnb1 mRNA' spelled correctly and positioned near the pink linear strand?",
+    "Is the text 'AAAAAAAA' spelled correctly and positioned on the initial poly-A tail?",
+    "Is the text 'AAAA' spelled correctly and positioned on the shortened poly-A tail?",
+    "Is the label 'TTP family' spelled correctly and positioned near the pink cloud-like structures?",
+    "Is the label 'CCR4-NOT' spelled correctly and positioned near the dark purple irregular complex?",
+    "Is the label 'Deadenylation and destabilization' spelled correctly and positioned near the final fragmentation outcome?",
+    "Is the SP140 entity depicted as a green circle visually contained within the brown circular Nucleolus region?",
+    "Is the Resist1/2 entity depicted as a purple rectangle flanked by DNA double helix symbols?",
+    "Is the MHV68 virus particle depicted as red and positioned outside the cell membrane?",
+    "Are the TTP family proteins depicted as pink cloud-like structures?",
+    "Are the distinct molecular entities (SP140, Nucleolus, Resist1/2) clearly separated without structural fusion?",
+    "Is there a red T-shaped arrow originating from the green circle and pointing to the purple rectangle?",
+    "Is the incoming arrow from the red virus particle crossed out by a red line originating from the SP140 entity?",
+    "Does the diagram visually depict the shortening of the poly-A tail from a longer segment to a shorter segment?",
+    "Is the final state of the mRNA strand depicted as fragmented?",
+    "Do all directional arrows (e.g., from SP140, from MHV68) have valid start and end points without orphaned loops?",
+    "Is the transcriptional repression event (T-shaped arrow) visually constrained within the nucleolar compartment?",
+    "Is the RESIST protein visually absent from the interaction between CCR4-NOT and TTP family in the right panel?",
+    "Is the diagram free of logical contradictions, such as the poly-A tail lengthening instead of shortening during the deadenylation phase?"
+  ]
+}

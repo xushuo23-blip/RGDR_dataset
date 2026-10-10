@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_366",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the reversible electrocatalytic behavior of IrNi/C-HT under controlled galvanostatic conditions. The top half depicts the 'Water splitting mode' with input 2H₂O entering the anode chamber, producing 2H₂ at the cathode and O₂ as a byproduct, visualized via dashed arrows indicating mass transport; protons (4H⁺) are shown moving upward through the PEM membrane, indicated by a red arrow within a yellow box labeled '4H⁺'. The bottom half shows the 'Reverse potential mode', where 2H₂ and O₂ are fed into the cell to regenerate 2H₂O, with dashed arrows reversed to reflect inverted reactant/product flow; here, 4H⁺ moves downward through the PEM, again marked in a yellow box with a red arrow. A central bidirectional red arrow labeled 'Convert mode (@ 40 mA cm⁻² for 20 min)' connects the two identical PEM cell units, enforcing the constraint that reversibility is only valid under this fixed current density and time interval. The symmetric layout, with opposing proton flux directions and mirrored reaction stoichiometry, visually encodes the principle of electrochemical reversibility under polarity switching. All text elements including 'Water splitting mode', 'Reverse potential mode', 'Convert mode (@ 40 mA cm⁻² for 20 min)', 'PEM', and chemical formulas '2H₂O', '2H₂', 'O₂', '4H⁺' are explicitly rendered as labeled components.",
+  "checklist": [
+    "Is the text 'Water splitting mode' spelled correctly and associated with the top half of the diagram?",
+    "Is the text 'Reverse potential mode' spelled correctly and associated with the bottom half of the diagram?",
+    "Is the text 'Convert mode (@ 40 mA cm⁻² for 20 min)' spelled correctly and positioned near the central bidirectional arrow?",
+    "Is the label 'PEM' spelled correctly and associated with the membrane structure?",
+    "Is the chemical formula '2H₂O' spelled correctly and associated with the relevant input/output streams?",
+    "Is the chemical formula '2H₂' spelled correctly and associated with the relevant input/output streams?",
+    "Is the chemical formula 'O₂' spelled correctly and associated with the relevant input/output streams?",
+    "Is the label '4H⁺' spelled correctly and positioned within or near the yellow box indicators?",
+    "Is there a central bidirectional red arrow connecting the top and bottom PEM cell units?",
+    "Are the top and bottom cell units arranged in a symmetric layout to reflect the mirrored reaction stoichiometry?",
+    "Does the diagram avoid showing protons moving in the same direction (e.g., both up or both down) in both the top and bottom halves, which would violate the principle of polarity switching?",
+    "Does the top half depict dashed arrows indicating the input of water and the output of hydrogen and oxygen?",
+    "Is the proton flow in the top half visualized as a red arrow moving upward inside a yellow box?",
+    "Does the bottom half depict dashed arrows indicating the input of hydrogen and oxygen and the output of water?",
+    "Is the proton flow in the bottom half visualized as a red arrow moving downward inside a yellow box?",
+    "Does the diagram avoid including any 'ghost' reaction steps or orphaned arrows that do not connect to the specified reactant or product flows?"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_013",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the tilted 1D Fermi-Hubbard model. The scene depicts a linear lattice chain extending horizontally along the x-axis, explicitly labeled as 'x' with an arrow indicating direction. The chain consists of alternating potential wells marked beneath as 'e' (even sites) and 'o' (odd sites), forming a periodic 1D array. Each well is drawn as a black sinusoidal curve, collectively tilted upward from left to right, visually representing the tilt energy scale Δ; this tilt is explicitly labeled with a dashed diagonal line annotated 'Δ', indicating the energy difference between even and odd sites. Within these wells reside fermions: spin-up particles are shown as solid red spheres, spin-down as solid blue spheres, each consistently colored to denote their spin state and positioned on either even or odd sites. Kinetic constraints are implied by the restricted motion of these particles — movement occurs only between adjacent sites via bidirectional curved arrows labeled 'J', denoting tunneling amplitude. A doublon formation event is visualized at one site where a red and a blue sphere co-occupy the same well, with the label 'U' positioned directly above them, signifying the on-site interaction energy cost. Emergent dipole conservation is suggested by the spatial separation of red and blue particles across the lattice, constrained by the tilt-induced potential gradient Δ, enforcing correlated motion that preserves overall dipole moment. Resonant tunneling is depicted through J-labeled arrows connecting neighboring wells, particularly active under energy-matching conditions such as |U| ≈ 2Δ, as seen in regime ①. Charge-density wave relaxation is implied by the initial localization of particles on even sites ('e'), with time evolution allowing partial occupation of odd sites ('o'). Bloch oscillations are conceptually supported by the limited spatial range of particle positions within each well’s curvature, determined by the J/Δ ratio. Finite-time connectivity measurement is not directly rendered but is structurally implied by the fragmented Hilbert space: only states reachable within T_𝒩=1000τ participate, as suggested by the sparse connectivity pathways and kinetic constraints.",
+  "checklist": [
+    "Is the label 'x' spelled correctly and positioned near the linear lattice chain?",
+    "Is the label 'e' spelled correctly and positioned beneath the potential wells?",
+    "Is the label 'o' spelled correctly and positioned beneath the potential wells?",
+    "Is the label 'Δ' spelled correctly and positioned near the dashed diagonal line?",
+    "Is the label 'J' spelled correctly and positioned near the bidirectional curved arrows?",
+    "Is the label 'U' spelled correctly and positioned directly above the site containing two spheres?",
+    "Are the sinusoidal potential wells collectively tilted upward from left to right?",
+    "Is the on-site interaction visually represented by a red sphere and a blue sphere co-occupying the same potential well?",
+    "Does the diagram avoid depicting the potential tilt reversing direction (sloping downwards) or becoming flat, ensuring a consistent energy gradient?",
+    "Are the spin-up fermions rendered as solid red spheres?",
+    "Are the spin-down fermions rendered as solid blue spheres?",
+    "Are the potential wells drawn as black sinusoidal curves?",
+    "Are the red and blue spheres structurally distinct objects, avoiding any fusion into a single hybrid-colored object?",
+    "Are there bidirectional curved arrows connecting adjacent potential wells?",
+    "Is the x-axis depicted with an arrow explicitly indicating the horizontal direction?",
+    "Do the tunneling arrows strictly connect adjacent wells, avoiding 'ghost' connections to non-adjacent sites or empty space?"
+  ]
+}

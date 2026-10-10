@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_095",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the genetic architecture and hybridization history of Rosa canina, rendered in a clean, minimalist scientific illustration style with distinct color coding for subgenomes. The diagram features three progenitor lineages arranged horizontally: on the left, the 'Synstylae (S): Caninae progenitor' is depicted with two purple chromosomes and a matching purple circular Plastid DNA structure; in the center, the 'Rosa (R) progenitors' are shown with two orange chromosome pairs and two orange Plastid DNA circles; on the right, the 'Synstylae (S): Rubigineae progenitor' displays two light blue chromosomes and a light blue Plastid DNA circle. Each lineage is explicitly labeled as such. Below each set of chromosomes, male (♂) and female (♀) gamete symbols are positioned, with connecting lines indicating hybridization events. A central text label 'Independent stepwise hybridizations' is placed below the intersection of these lines, with arrows originating from male and female gametes of different progenitors to show sequential, non-simultaneous crosses. Chromosome pairing is visualized by homologous chromosomes within the same color group (e.g., two purple chromosomes from Synstylae Caninae) connected via lines to both male and female symbols, representing bivalent formation and biparental transmission. In contrast, unpaired chromosomes (univalents) from divergent subgenomes (e.g., orange Rosa chromosomes) are shown connected only to the female symbol, visually supporting univalent drive and exclusive maternal inheritance. The asymmetric inheritance is implied by the unequal contribution: the female parent contributes 28 chromosomes (tetraploid egg), while the male contributes only 7 (haploid pollen), as suggested by the chromosome sets and their connections. The resulting hybrid offspring, though not drawn, is understood to contain five chromosome sets (pentaploid, 5x), combining S1, S2, R3, R4 subgenomes, as indicated by the multiple progenitor contributions. All key labels — 'Plastid DNA', 'Synstylae (S): Caninae progenitor', 'Rosa (R) progenitors', 'Synstylae (S): Rubigineae progenitor', and 'Independent stepwise hybridizations' — are explicitly rendered in black sans-serif font adjacent to their respective elements.",
+  "checklist": [
+    "Is the label 'Synstylae (S): Caninae progenitor' spelled correctly and positioned on the left side of the diagram?",
+    "Is the label 'Rosa (R) progenitors' spelled correctly and positioned in the center of the diagram?",
+    "Is the label 'Synstylae (S): Rubigineae progenitor' spelled correctly and positioned on the right side of the diagram?",
+    "Is the label 'Independent stepwise hybridizations' spelled correctly and positioned centrally below the intersection of the connecting lines?",
+    "Is the label 'Plastid DNA' spelled correctly and positioned adjacent to the circular DNA structures?",
+    "Are homologous chromosomes within the same color group connected via lines to both male (♂) and female (♀) symbols to represent bivalent formation?",
+    "Are unpaired chromosomes (e.g., orange) connected only to the female (♀) symbol to visually support univalent drive and exclusive maternal inheritance?",
+    "Is the diagram free of logical contradictions, such as unpaired chromosomes connecting to the male symbol (violating the rule of exclusive maternal inheritance)?",
+    "Does the left section depict purple chromosomes accompanied by a matching purple circular Plastid DNA structure?",
+    "Does the center section depict orange chromosome pairs accompanied by orange Plastid DNA circles?",
+    "Does the right section depict light blue chromosomes accompanied by a light blue Plastid DNA circle?",
+    "Are male (♂) and female (♀) gamete symbols visually present below each set of chromosomes?",
+    "Are the three progenitor lineages (purple, orange, light blue) clearly separated horizontally without fusing into an indistinct mass?",
+    "Are there connecting lines and arrows originating from male and female gametes of different progenitors to indicate sequential hybridization events?",
+    "Is the flow of hybridization logical, ensuring arrows originate from valid gamete sources and do not form orphaned loops or point backwards in time?"
+  ]
+}

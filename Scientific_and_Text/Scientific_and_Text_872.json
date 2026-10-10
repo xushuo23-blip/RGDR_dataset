@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_872",
+  "category": "Scientific & Text",
+  "prompt": "A vibrant flower with purple petals transitioning to pink near the center, labeled \"BLUE BOUNDARIES\" at the top and \"STOUT Gardens at Dancing tree\" at the bottom, stands out against a blurred green background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A flower has purple petals transitioning to pink near the center against a blurred green background.",
+    "Does the image satisfy the following visual requirement? BLUE BOUNDARIES appears at the top, and STOUT Gardens at Dancing tree at the bottom."
+  ]
+}

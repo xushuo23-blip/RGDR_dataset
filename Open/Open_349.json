@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_349",
+  "category": "Open",
+  "prompt": "A Fauvist still life of a bowl of fruit on a tabletop. The apples are electric blue, the bananas are fiery red, and the tablecloth is a pattern of vibrant green and purple stripes. The perspective is flattened, and the colors are applied with bold, visible brushstrokes.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A bowl of fruit sits on a table.",
+    "Does the image satisfy the following visual requirement? The apples are electric blue.",
+    "Does the image satisfy the following visual requirement? The bananas are fiery red.",
+    "Does the image satisfy the following visual requirement? The tablecloth has green and purple stripes.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The still life uses Fauvist color, flattened perspective, and bold visible brushstrokes."
+  ]
+}

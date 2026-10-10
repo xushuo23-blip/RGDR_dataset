@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_365",
+  "category": "Open",
+  "prompt": "An enchanted forest where the trees and foliage grow in mesmerizing fractal patterns. The branches of the trees spiral outwards in a Fibonacci sequence, and the leaves are shaped like tiny, repeating ferns. Ethereal light filters through the canopy, illuminating the mathematical beauty of this organic, fractal world. The style is a blend of fantasy art and mathematical fractal art.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Forest trees and foliage grow in repeating fractal patterns.",
+    "Does the image satisfy the following visual requirement? Branches spiral outward in Fibonacci-like arrangements.",
+    "Does the image satisfy the following visual requirement? Leaves resemble small repeating ferns.",
+    "Does the image satisfy the following visual requirement? Ethereal light filters through the canopy.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image blends fantasy and mathematical fractal art."
+  ]
+}

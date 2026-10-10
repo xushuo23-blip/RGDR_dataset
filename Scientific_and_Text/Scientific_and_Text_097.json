@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_097",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the figure illustrates the conversion of RaPID-derived cyclic peptides into protein grafts. On the left, the 'RaPID selection' process begins with a large library (>10^12 diversity) of random linear peptides, depicted as multi-colored bead chains, which are screened against a gray, irregularly shaped target protein with a binding pocket. A selected thioether cyclic peptide is shown as a circular chain of colored beads connected by a yellow sulfur atom forming a covalent S-C bond between its N- and C-termini, closing the loop. This cyclic structure is then converted into an open 'Pharmacophore' linear peptide, retaining the same color-coded residue sequence but now linearized. A large blue arrow points to the right-hand box labeled 'lasso-grafting', where two grafting strategies are presented. In sub-process (i) 'Dimer grafting', the linear peptide is inserted between the C-terminus of one blue bean-shaped monomer and the N-terminus of another, resulting in a fused dimeric protein with the peptide displayed at the interface; both termini are explicitly labeled as 'N' and 'C'. In sub-process (ii) 'Loop grafting', the linear peptide is inserted into the middle of an exposed loop on a single blue bean-shaped monomeric protein, indicated by a break and reconnection point in the loop, again with 'N' and 'C' termini labeled. The final products in both cases are labeled as 'lasso-grafted proteins (soluble, biocompatible)', shown interacting with the target protein, visually implying that the central region of the grafted peptide retains binding competence while the terminal regions involved in cyclization are less directly engaged.",
+  "checklist": [
+    "Is the label 'RaPID selection' spelled correctly and positioned near the process on the left?",
+    "Is the label 'Pharmacophore' spelled correctly and associated with the linear peptide?",
+    "Is the label 'lasso-grafting' spelled correctly and positioned on or near the right-hand box?",
+    "Is the label 'Dimer grafting' spelled correctly and associated with the first sub-process?",
+    "Is the label 'Loop grafting' spelled correctly and associated with the second sub-process?",
+    "Are the labels 'N' and 'C' spelled correctly and positioned at the termini of the peptides or proteins where specified?",
+    "Is the text 'lasso-grafted proteins (soluble, biocompatible)' spelled correctly and associated with the final products?",
+    "Is the thioether cyclic peptide visually depicted as a circular chain closed by a yellow sulfur atom (S-C bond)?",
+    "Does the diagram visually show the target protein interacting with the central region of the grafted peptide rather than the termini?",
+    "Does the diagram avoid showing the 'Pharmacophore' linear peptide as a closed loop, ensuring it is visually distinct from the cyclic precursor?",
+    "Is the target protein depicted as a gray, irregularly shaped entity with a binding pocket?",
+    "Is the 'Pharmacophore' linear peptide shown as an open chain of multi-colored beads?",
+    "Are the protein monomers in the grafting section depicted as blue, bean-shaped structures?",
+    "Are the individual beads in the peptide chains clearly separated and not fused into a single solid mass?",
+    "Is there a large blue arrow pointing to the right-hand box to indicate the transition to lasso-grafting?",
+    "Does the 'Dimer grafting' visualization show the linear peptide being inserted between two distinct monomers?",
+    "Does the 'Loop grafting' visualization show the linear peptide being inserted into a break in a loop on a single monomer?",
+    "Do the directional arrows flow logically from the library to the final grafted proteins without any backward loops or orphaned indicators?"
+  ]
+}

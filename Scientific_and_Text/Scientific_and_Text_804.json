@@ -1,0 +1,12 @@
+{
+  "sample_id": "Scientific_and_Text_804",
+  "category": "Scientific & Text",
+  "prompt": "Elegant baby shower tablescape featuring a royal prince theme, with a tiered white cake adorned with gold accents and a \"M\" monogram, surrounded by blue-and-white patterned plates, yellow napkins, and crown-shaped cookies, all set against a light blue tablecloth dotted with colorful confetti.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A royal-prince-themed baby-shower table displays a tiered white cake.",
+    "Does the image satisfy the following visual requirement? Gold accents decorate the cake.",
+    "Does the image satisfy the following visual requirement? A legible \"M\" monogram appears on the cake.",
+    "Does the image satisfy the following visual requirement? Blue-and-white patterned plates, yellow napkins, and crown-shaped cookies surround it.",
+    "Does the image satisfy the following visual requirement? Colorful confetti is scattered on a light blue tablecloth."
+  ]
+}

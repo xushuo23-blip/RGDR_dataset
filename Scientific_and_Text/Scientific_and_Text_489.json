@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_489",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the photoinduced desulfurative borylation mechanism. The scene includes Alkyl-TT⁺ paired with OTf⁻, reacting with B₂cat₂·DMA to form the EDA complex labeled 'EDA complex'. Upon photoexcitation (hv), a curved arrow labeled 'SET' originates from the EDA complex and points to intermediate C, with 'radical initiation' written above this transition. A bold black arrow labeled 'SET' indicates SET-induced fragmentation from the EDA complex to alkyl radical B and TT. Intermediate C is associated with OTf⁻, and the full pathway culminates in borylated products.",
+  "checklist": [
+    "Is the label 'EDA complex' spelled correctly and associated with the EDA complex structure?",
+    "Is the text 'hv' spelled correctly and associated with the photoexcitation step?",
+    "Is the label 'SET' spelled correctly and positioned near the curved arrow originating from the EDA complex?",
+    "Is the text 'radical initiation' spelled correctly and positioned above the transition from the EDA complex to intermediate C?",
+    "Is the label 'SET' spelled correctly and positioned near the bold black arrow indicating fragmentation?",
+    "Is the label 'OTf⁻' spelled correctly and associated with the relevant structures?",
+    "Is there a curved arrow visually originating from the EDA complex and pointing to intermediate C?",
+    "Is there a bold black arrow visually indicating fragmentation from the EDA complex to alkyl radical B and TT?",
+    "Are the directional arrows (curved and bold) logically connected to their source and destination entities without pointing into empty space or defying the described electron transfer logic?",
+    "Is the Alkyl-TT⁺ structure visually depicted as being paired with the OTf⁻ anion?",
+    "Is the B₂cat₂·DMA structure visually present in the reaction scheme?",
+    "Is Intermediate C visually depicted as being associated with an OTf⁻ anion?",
+    "Are the distinct chemical entities (Alkyl-TT⁺, B₂cat₂·DMA, EDA complex) clearly separated without being fused into unrecognizable shapes?",
+    "Is the photoexcitation step visually represented as the initiator of the reaction sequence?",
+    "Does the visual flow clearly depict the fragmentation of the EDA complex into alkyl radical B and TT?",
+    "Does the overall reaction pathway visually flow towards the formation of borylated products?",
+    "Is the diagram free of orphaned arrows or flow indicators that do not connect valid reaction steps?"
+  ]
+}

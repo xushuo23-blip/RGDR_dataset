@@ -1,0 +1,13 @@
+{
+  "sample_id": "Scientific_and_Text_827",
+  "category": "Scientific & Text",
+  "prompt": "Furting 0.9\" OLED Display, presented in its thinner version, features a compact and sleek design highlighted by a 128 x 64 Dot Matrix display, which is clearly visible against a black background. The display is mounted on a PCB with a COG + Z4 ZIF FPC structure, ensuring robust connectivity and compatibility with various interfaces such as 6800/8080/SPI/I2C. The device is showcased alongside two rulers, one vertical and one horizontal, providing precise scale measurements that emphasize its compact dimensions. The vertical ruler, marked in centimeters, indicates the height, while the horizontal ruler, marked in millimeters, highlights the width, both reinforcing the display's slim profile. The overall composition is clean and technical, with clear annotations pointing out key features like the dot matrix resolution and interface compatibility, making it ideal for applications requiring a small yet versatile display solution. The image style is photorealistic, focusing on clarity and detail to convey the product's specifications effectively.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A compact thin OLED display mounted on a PCB is photographed against black.",
+    "Does the image satisfy the following visual requirement? Annotations identify Furting 0.9-inch OLED Display and 128 x 64 Dot Matrix.",
+    "Does the image satisfy the following visual requirement? The PCB connection structure is identified as COG + Z4 ZIF FPC.",
+    "Does the image satisfy the following visual requirement? Interface annotations include 6800/8080/SPI/I2C.",
+    "Does the image satisfy the following visual requirement? A vertical ruler marked in centimeters and a horizontal ruler marked in millimeters frame the device for scale.",
+    "Does the image satisfy the following visual requirement? The technical product image is clear, detailed, and photorealistic."
+  ]
+}

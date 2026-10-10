@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_939",
+  "category": "Scientific & Text",
+  "prompt": "A white paper clipped to a blue wooden background displays the bold text \"THE SNOW IS FALLING MOUNTAINS ARE CALLING\" with \"SVGSUPPLY.COM\" written in red at the bottom.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? White paper is clipped to a blue wooden background.",
+    "Does the image satisfy the following visual requirement? It displays THE SNOW IS FALLING MOUNTAINS ARE CALLING in bold lettering.",
+    "Does the image satisfy the following visual requirement? SVGSUPPLY.COM appears in red at the bottom."
+  ]
+}

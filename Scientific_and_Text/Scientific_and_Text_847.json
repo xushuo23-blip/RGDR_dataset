@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_847",
+  "category": "Scientific & Text",
+  "prompt": "A cozy bedroom features a neatly arranged bed with colorful pillows and blankets, accompanied by a vase of greenery on a side table, while the wall above displays the humorous quote \"WHY FALL IN LOVE, WHEN YOU CAN... FALL ASLEEP?\" in bold black letters.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A cozy bedroom has a neatly arranged bed with colorful pillows and blankets.",
+    "Does the image satisfy the following visual requirement? A side table holds a vase of greenery.",
+    "Does the image satisfy the following visual requirement? The wall above the bed displays WHY FALL IN LOVE, WHEN YOU CAN... FALL ASLEEP? in bold black letters."
+  ]
+}

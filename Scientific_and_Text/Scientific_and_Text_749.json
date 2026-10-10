@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_749",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the Markovian regime for the evolution of an open spin system, showing reduced density matrix evolution within T(H_s) via discrete dynamical maps S_k+1,k, trace-out operation tr_Φ from T(H_s ⊗ H_Φ) to T(H_s), and enforcing the semigroup property; labels include T(H_s ⊗ H_Φ), T(H_s), ρ̂(τ_k), ρ̂(τ_k+1), Û(τ_k+Δτ, τ_k), tr_Φ, ρ̂_s(τ_k), ρ̂_s(τ_k+1), and S_k+1,k.",
+  "checklist": [
+    "Is the label \"T(H_s ⊗ H_Φ)\" spelled correctly?",
+    "Is the label \"T(H_s)\" spelled correctly?",
+    "Is the label \"ρ̂(τ_k)\" spelled correctly?",
+    "Is the label \"ρ̂(τ_k+1)\" spelled correctly?",
+    "Is the label \"Û(τ_k+Δτ, τ_k)\" spelled correctly?",
+    "Is the label \"tr_Φ\" spelled correctly and positioned near the operation connecting the two manifolds?",
+    "Is the label \"ρ̂_s(τ_k)\" spelled correctly?",
+    "Is the label \"ρ̂_s(τ_k+1)\" spelled correctly?",
+    "Is the label \"S_k+1,k\" spelled correctly and positioned near the evolution arrow within the lower manifold?",
+    "Does the diagram visually depict the Markovian regime as a discrete, step-wise evolution rather than a continuous flow?",
+    "Is the semigroup property represented by a consistent, sequential connection between state points?",
+    "Is the diagram free of logical contradictions such as arrows pointing backwards in time or disconnected evolution paths?",
+    "Is the reduced density matrix evolution visualized as a trajectory contained within the lower manifold?",
+    "Is the trace-out operation depicted by directional indicators (such as dashed arrows) pointing from the upper manifold to the lower manifold?",
+    "Are the discrete dynamical maps shown as directed arrows connecting the initial state to the subsequent state within the lower manifold?",
+    "Do all directional flow indicators (arrows) have valid start and end points, avoiding orphaned loops or ambiguous terminations?"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sample_id": "Open_296",
+  "category": "Open",
+  "prompt": "A first-person point-of-view shot from behind a scuba mask, capturing the serene reality of a dive over a sunlit coral reef. I am perfectly buoyant, hovering weightlessly at about 40 feet, with the only sounds being the rhythmic hiss of my regulator and the soft fizz of my own silvery bubbles rising up the right side of my view. In the lower-left corner, the edge of my dive computer is just visible, a grounding detail in this alien world. The water is crystal clear, yet alive with tiny, glittering particles of marine snow dancing in the gentle current. Bright, heavenly shafts of sunlight pierce the surface, illuminating a bustling reef below. Directly in front of me, a magnificent Green Sea Turtle glides effortlessly, its ancient, wise eye calm and observant. The intricate, mosaic-like scutes of its shell are a patchwork of olive and gold, and its leathery skin wrinkles softly at its neck and flippers, which propel it with slow, powerful strokes. The reef itself is a vibrant metropolis of life, with fields of branching staghorn coral next to massive, convoluted brain corals. Delicate purple sea fans sway in unison with the current over a bright, white sand bottom. In the background, a school of vivid yellow and blue Parrotfish creates a distant crunching sound as they nibble on coral, while a family of Clownfish cautiously peeks from the waving tentacles of a sea anemone. Further in the blue-green haze of the mid-water, a trio of sleek, silver Barracuda hangs motionless, silent observers to this peaceful, awe-inspiring scene.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A first-person view through a scuba mask looks over a sunlit coral reef.",
+    "Does the image satisfy the following visual requirement? Silvery bubbles rise on the right, and part of a dive computer appears at the lower left.",
+    "Does the image satisfy the following visual requirement? Clear water contains tiny glittering marine particles and shafts of sunlight from above.",
+    "Does the image satisfy the following visual requirement? A green-sea-turtle-like animal swims directly in front with an olive-and-gold mosaic shell and wrinkled neck and flipper skin.",
+    "Does the image satisfy the following visual requirement? Branching staghorn-like coral and large folded brain-like coral occupy the reef.",
+    "Does the image satisfy the following visual requirement? Purple sea fans rise above a white sandy bottom.",
+    "Does the image satisfy the following visual requirement? Yellow-and-blue parrotfish-like fish nibble on coral in the background.",
+    "Does the image satisfy the following visual requirement? Clownfish peek from a sea anemone.",
+    "Does the image satisfy the following visual requirement? Three sleek silver barracuda-like fish appear in the blue-green mid-water haze."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_243",
+  "category": "Open",
+  "prompt": "Sun-kissed peaks dissolve into molten gold as shadowy birds ascend, defying gravity, in a landscape where mountains fold inward like pages of an ancient, celestial book.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Sunlit mountain peaks dissolve into molten gold.",
+    "Does the image satisfy the following visual requirement? Dark birds rise above them.",
+    "Does the image satisfy the following visual requirement? The mountains fold inward like pages of a book."
+  ]
+}

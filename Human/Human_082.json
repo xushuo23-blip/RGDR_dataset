@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_082",
+  "category": "Human",
+  "prompt": "A powerful image of Leonardo DiCaprio addressing the United Nations, passionately speaking about climate change with world leaders in the background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Leonardo DiCaprio addresses a United Nations gathering.",
+    "Does the image satisfy the following visual requirement? World leaders appear behind him.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? His speaking pose conveys passion."
+  ]
+}

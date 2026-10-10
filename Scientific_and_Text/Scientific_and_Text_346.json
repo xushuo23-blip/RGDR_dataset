@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_346",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the coupling of sulfide oxidation to iron(III) oxide reduction in Desulfurivibrionaceae bacteria. The scene features two green rod-shaped bacterial cells, with one cell labeled 'Desulfurivibrionaceae' at the bottom. On the left, an arrow labeled 'HS⁻' enters the cell, indicating the uptake of sulfide as electron donor; this arrow traverses the cell and terminates at 'SO₄²⁻', explicitly labeled as the product of oxidation. Inside the cell, the enzymatic pathway is annotated with text labels 'DsrAB', 'AprAB', and 'Sat', positioned along the intracellular path of the reaction. On the right, a second curved arrow originates from 'Iron(III) oxides', explicitly labeled outside the cell, passes through the bacterial membrane, and ends at 'Fe(II)', explicitly labeled as the reduced soluble product. Along this extracellular electron transfer (EET) pathway, key outer membrane cytochromes are labeled: 'OmcS', 'OmcZ', and 'PCC'. The spatial arrangement visually separates the electron donor (HS⁻) on the left and acceptor (Iron(III) oxides) on the right, with curved arrows crossing the cell interior to imply EET. All text elements — including 'HS⁻', 'SO₄²⁻', 'Iron(III) oxides', 'Fe(II)', 'DsrAB', 'AprAB', 'Sat', 'OmcS', 'OmcZ', 'PCC', and 'Desulfurivibrionaceae' — are rendered in black sans-serif font, clearly legible against the white background.",
+  "checklist": [
+    "Is the label 'Desulfurivibrionaceae' spelled correctly and positioned at the bottom of the cell?",
+    "Is the label 'HS⁻' spelled correctly and positioned near the arrow entering the cell on the left?",
+    "Is the label 'SO₄²⁻' spelled correctly and positioned at the termination of the oxidation arrow?",
+    "Is the label 'DsrAB' spelled correctly and positioned along the intracellular reaction path?",
+    "Is the label 'AprAB' spelled correctly and positioned along the intracellular reaction path?",
+    "Is the label 'Sat' spelled correctly and positioned along the intracellular reaction path?",
+    "Is the label 'Iron(III) oxides' spelled correctly and positioned outside the cell on the right?",
+    "Is the label 'Fe(II)' spelled correctly and positioned at the end of the reduction arrow?",
+    "Is the label 'OmcS' spelled correctly and positioned along the extracellular electron transfer pathway?",
+    "Is the label 'OmcZ' spelled correctly and positioned along the extracellular electron transfer pathway?",
+    "Is the label 'PCC' spelled correctly and positioned along the extracellular electron transfer pathway?",
+    "Does the scene feature two rod-shaped bacterial cells rendered in green?",
+    "Is there an arrow originating from the left indicating the uptake of sulfide?",
+    "Does the sulfide pathway arrow traverse the cell and terminate at the oxidation product?",
+    "Is there a curved arrow originating from the right side outside the cell?",
+    "Does the arrow from the right pass through the bacterial membrane and end at the reduced product?",
+    "Are the electron donor (left) and acceptor (right) spatially separated as described?",
+    "Are the directional flow arrows valid, having clear start and end points without orphaned loops or disconnected segments?",
+    "Is the diagram free of logical contradictions, such as the fusion of distinct donor and acceptor regions or impossible spatial overlaps?"
+  ]
+}

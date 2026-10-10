@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_140",
+  "category": "Open",
+  "prompt": "Vividly rendered rolling hills and lush greenery dominate the foreground and midground of 'Wood on the Downs' by Paul Nash, 1930, showcasing Ivanhoe Beacon on the Ridgeway in the Chilterns, with a winding path cutting through golden fields dotted with white wildflowers, all beneath a serene sky filled with fluffy cumulus clouds.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Rolling hills and lush greenery fill the foreground and middle ground.",
+    "Does the image satisfy the following visual requirement? The scene depicts Ivanhoe Beacon on the Ridgeway in the Chilterns.",
+    "Does the image satisfy the following visual requirement? A winding path crosses golden fields with white wildflowers.",
+    "Does the image satisfy the following visual requirement? Cumulus clouds fill the sky.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The rendering recalls Paul Nash's \"Wood on the Downs\"."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_067",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the operation principle of a quantum heat engine. The central element is a solid green sphere explicitly labeled as 'engine', representing a single Cs atom. Above it, a rectangular region with a pink fill is explicitly labeled as 'high-energy bath' in red text; this region contains multiple orange spheres, each with a downward-pointing arrow indicating spin orientation. Below the engine, a second rectangular region with a light blue fill is explicitly labeled as 'low-energy bath' in blue text, containing orange spheres with upward-pointing arrows. A thick red arrow labeled <QH> points downward from the high-energy bath to the engine, visualizing the heat absorption stage. A thick blue arrow labeled <QC> points downward from the engine to the low-energy bath, visualizing the heat release stage. A horizontal green arrow labeled <W> extends rightward from the engine, symbolizing work extraction. A gray wavy arrow labeled <QL> branches leftward from the main heat input path (between the high-energy bath and the engine), visually encoding irreversible energy dissipation characteristic of an endoreversible machine. The discrete, non-overlapping nature of the heat flow arrows (<QH>, <QC>) and work output arrow (<W>) implicitly supports the adiabatic condition described in the caption. The quantized nature of the heat transfer is implied by the discrete arrows and the underlying physics of spin-exchange collisions. The asymmetry in energy flow—where <QL> branches off from the high-energy bath while the engine only absorbs <QH> and releases <QC>—visually encodes the Landé factor difference between Cs and Rb atoms, which causes the bath to lose more energy than the engine captures.",
+  "checklist": [
+    "Is the label 'engine' spelled correctly and positioned on or near the central green sphere?",
+    "Is the label 'high-energy bath' spelled correctly and positioned on or near the upper rectangular region?",
+    "Is the label 'low-energy bath' spelled correctly and positioned on or near the lower rectangular region?",
+    "Is the label 'QH' spelled correctly and positioned on or near the red downward arrow?",
+    "Is the label 'QC' spelled correctly and positioned on or near the blue downward arrow?",
+    "Is the label 'W' spelled correctly and positioned on or near the green rightward arrow?",
+    "Is the label 'QL' spelled correctly and positioned on or near the gray wavy arrow?",
+    "Is the central element depicted as a solid green sphere?",
+    "Is there a rectangular region with a pink fill positioned above the central sphere?",
+    "Does the upper pink region contain multiple orange spheres with downward-pointing arrows?",
+    "Is there a rectangular region with a light blue fill positioned below the central sphere?",
+    "Does the lower blue region contain orange spheres with upward-pointing arrows?",
+    "Are the central sphere and the two rectangular bath regions clearly separated distinct objects, not fused together?",
+    "Is there a thick red arrow pointing downward from the upper bath to the central engine?",
+    "Is there a thick blue arrow pointing downward from the central engine to the lower bath?",
+    "Is there a horizontal green arrow extending rightward from the central engine?",
+    "Do all directional arrows (red, blue, green) have valid start and end points without forming orphaned loops?",
+    "Is there a gray wavy arrow branching leftward from the main heat input path between the upper bath and the engine?",
+    "Is the diagram free of impossible states, such as arrows defying the described flow logic or objects floating without spatial context?"
+  ]
+}

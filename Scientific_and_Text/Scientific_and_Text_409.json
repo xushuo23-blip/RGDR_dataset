@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_409",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the molecular design and conjugation strategy for generating dual-drug antibody-drug conjugates (ADCs). The visual includes [N297A Trastuzumab] labeled at Q295, a [Tri-arm linker] with azide, methyltetrazine, and primary amine arms, [MMAE payload] and [MMAF payload] each connected via [PEG3-GluValCit-PABC] spacers to DBCO and TCO respectively. Process steps are labeled: '1) MTGase-mediated linker conjugation' and '2) Double click reactions (one pot)', leading to [Dual-drug ADC MMAE/F 4+2]. Orthogonal click chemistry is indicated by color-coded non-interfering pathways: azide–DBCO (pink) and methyltetrazine–TCO (blue). An arrow labeled 'Cathepsins in lysosomes' points to cleavage of the linker, followed by 'traceless payload release', illustrating [Lysosomal payload release]. The structure enforces [Drug-to-antibody ratio (DAR) control] through defined stoichiometry and [In vivo stability requirement] via the GluValCit–PABC linker. All key elements reflect [Orthogonal click chemistry] and [Cathepsin-mediated cleavage].",
+  "checklist": [
+    "Is the label 'N297A Trastuzumab' spelled correctly and positioned near the antibody structure?",
+    "Is the label 'Tri-arm linker' spelled correctly?",
+    "Is the label 'MMAE payload' spelled correctly?",
+    "Is the label 'MMAF payload' spelled correctly?",
+    "Is the label 'PEG3-GluValCit-PABC' spelled correctly?",
+    "Is the text '1) MTGase-mediated linker conjugation' spelled correctly?",
+    "Is the text '2) Double click reactions (one pot)' spelled correctly?",
+    "Is the label 'Dual-drug ADC MMAE/F 4+2' spelled correctly?",
+    "Is the text 'Cathepsins in lysosomes' spelled correctly?",
+    "Is the text 'traceless payload release' spelled correctly?",
+    "Are the azide–DBCO reaction pathways visually distinguished by the color pink?",
+    "Are the methyltetrazine–TCO reaction pathways visually distinguished by the color blue?",
+    "Does the diagram visually depict the cleavage of the linker structure associated with the lysosomal process?",
+    "Does the final ADC structure visually reflect the '4+2' stoichiometry (multiple payloads attached)?",
+    "Are the distinct chemical pathways (pink and blue) visually separated without impossible cross-connections between incompatible groups?",
+    "Is the 'N297A Trastuzumab' visually depicted as a Y-shaped antibody structure?",
+    "Does the 'Tri-arm linker' visually feature a central core with three extending arms?",
+    "Is the 'MMAE payload' visually connected to a DBCO group via a spacer?",
+    "Is the 'MMAF payload' visually connected to a TCO group via a spacer?",
+    "Are the antibody, linker, and payload components depicted as distinct structural entities rather than a fused, amorphous mass?",
+    "Is there a directional arrow representing step 1 connecting the antibody/linker to an intermediate?",
+    "Is there a directional arrow representing step 2 leading to the final dual-drug ADC?",
+    "Is the lysosomal release process visually indicated by an arrow pointing to a linker cleavage event?",
+    "Do all process arrows have valid start and end points without forming orphaned loops or unconnected paths?"
+  ]
+}

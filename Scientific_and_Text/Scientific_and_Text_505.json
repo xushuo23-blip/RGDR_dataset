@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_505",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of human mitochondrial tRNA^Thr (mt-tRNA^Thr), rendered in a clean, minimalist scientific illustration style with explicit nucleotide annotations and structural highlights. The molecule is depicted as a canonical cloverleaf secondary structure labeled 'mt-tRNA^Thr', with four arms: acceptor stem (5' to 3'), D-arm, anticodon arm, and TΨC arm. Total length '52 nt' is indicated near the 5' end. The anticodon stem-loop (ASL) is highlighted by a purple dashed oval encompassing the anticodon triplet UGU and the modified nucleotide C32 labeled 'C' as the site of m3C32 modification. Other modified nucleotides 'm1A', 'm2G', and 't6A' are labeled at positions 9, 10, and 37, respectively. A blue solid line labeled 'primer (20 nt)' binds to the primer binding site at the 3' end of the acceptor stem. Dashed lines indicate cDNA extension products stalling before the 5' end due to reverse transcriptase stalling at m3C32, illustrating the principle of the primer extension assay. The 5' and 3' termini are marked with directional labels.",
+  "checklist": [
+    "Is the label 'mt-tRNA^Thr' spelled correctly?",
+    "Is the text '52 nt' spelled correctly and positioned near the 5' end?",
+    "Is the label 'C' spelled correctly and associated with the C32 position in the anticodon stem-loop?",
+    "Is the label 'm1A' spelled correctly and positioned near position 9?",
+    "Is the label 'm2G' spelled correctly and positioned near position 10?",
+    "Is the label 't6A' spelled correctly and positioned near position 37?",
+    "Is the text 'primer (20 nt)' spelled correctly and associated with the blue solid line?",
+    "Are the directional labels '5'' and '3'' present at the termini?",
+    "Is the text 'UGU' spelled correctly and positioned within the anticodon loop?",
+    "Is the molecule depicted as a canonical cloverleaf secondary structure with four distinct arms (acceptor, D-arm, anticodon, and TΨC)?",
+    "Is the anticodon stem-loop (ASL) visually highlighted by a purple dashed oval?",
+    "Is there a blue solid line visually attached to the 3' end of the acceptor stem?",
+    "Are the four arms of the tRNA clearly defined and connected as a single molecule, without being fused into an amorphous shape or containing disconnected segments?",
+    "Do the dashed lines representing cDNA extension visually terminate or stall near the C32 position in the anticodon loop?",
+    "Does the diagram avoid showing the dashed cDNA lines extending fully past the C32 site to the 5' end, ensuring the stalling logic is preserved?"
+  ]
+}

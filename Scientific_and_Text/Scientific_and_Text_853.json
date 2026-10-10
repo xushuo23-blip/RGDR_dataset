@@ -1,0 +1,10 @@
+{
+  "sample_id": "Scientific_and_Text_853",
+  "category": "Scientific & Text",
+  "prompt": "A young climate activist stands at a podium marked \"COP24\" and \"2018,\" addressing an audience with flags of the United Nations and Poland in the background.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A young climate activist addresses an audience from a podium.",
+    "Does the image satisfy the following visual requirement? The podium is marked COP24 and 2018.",
+    "Does the image satisfy the following visual requirement? United Nations and Polish flags appear in the background."
+  ]
+}

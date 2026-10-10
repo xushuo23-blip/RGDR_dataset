@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_017",
+  "category": "Human",
+  "prompt": "Radiant serenity emanates from the golden Dorje Shugden statue, its intricate details and vibrant hues symbolizing eternal protection and spiritual wisdom, while the soft hum of devotion and the faint scent of incense envelop the sacred space.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A golden statue of Dorje Shugden is depicted.",
+    "Does the image satisfy the following visual requirement? The statue has intricate details and vibrant colors.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes serenity, devotion, spiritual protection, and wisdom."
+  ]
+}

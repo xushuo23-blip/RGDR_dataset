@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_364",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the filament formation model in a threshold memristor junction, explicitly labeled as 'Pictorial representation of filament formation model.' The horizontal axis is labeled 'V' and spans from -V_set to V_set, with vertical black lines marking the critical thresholds: -V_set, -V_res, V_res, and V_set. The vertical axis is labeled 'Λ' and ranges from -Λ_max to Λ_max, with explicit labels for Λ_max, Λ_crit, -Λ_crit, and -Λ_max at their respective positions. Red arrows, proportional to the filament growth rate (dΛ/dt), are distributed across the plane: upward-pointing arrows dominate the region V > V_set, indicating filament growth toward Λ_max; downward-pointing arrows fill the region V < -V_set, indicating filament decay toward -Λ_max. In the central region between -V_res and V_res, and also within the hatched zones between ±V_res and ±V_set, red text explicitly states 'dΛ/dt = 0', signifying static state conditions where no filament evolution occurs. Horizontal black bars at Λ = Λ_max and Λ = -Λ_max visually denote state saturation, with no arrows present to indicate cessation of growth or decay. The entire visualization integrates voltage-controlled switching dynamics, with abrupt transitions in arrow direction and static zones precisely aligned with the labeled voltage thresholds.",
+  "checklist": [
+    "Is the text 'Pictorial representation of filament formation model' spelled correctly?",
+    "Is the label 'V' spelled correctly and positioned near the horizontal axis?",
+    "Are the labels '-V_set', '-V_res', 'V_res', and 'V_set' spelled correctly and positioned along the horizontal axis?",
+    "Is the label 'Λ' spelled correctly and positioned near the vertical axis?",
+    "Are the labels 'Λ_max', 'Λ_crit', '-Λ_crit', and '-Λ_max' spelled correctly and positioned along the vertical axis?",
+    "Is the text 'dΛ/dt = 0' spelled correctly and positioned in the central region or hatched zones?",
+    "Are there vertical black lines marking the critical voltage thresholds?",
+    "Are there hatched zones visually distinguishing the regions between ±V_res and ±V_set?",
+    "Are there horizontal black bars located at the top and bottom boundaries (Λ = ±Λ_max)?",
+    "Is the diagram free of visual contradictions, such as growth/decay arrows appearing inside the static zones marked for dΛ/dt = 0?",
+    "Are there red arrows distributed across the plane to represent the filament growth rate?",
+    "Do the arrows point upward in the region where V > V_set?",
+    "Do the arrows point downward in the region where V < -V_set?",
+    "Is the flow logic conserved, ensuring no upward arrows appear in the negative voltage decay region (V < -V_set)?"
+  ]
+}

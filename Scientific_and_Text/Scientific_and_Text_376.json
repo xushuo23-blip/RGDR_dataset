@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_376",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, a light blue, star-shaped osteoblast cell is centrally depicted with a purple circular nucleus labeled 'Osteoblast' inside its body. On the upper left membrane of the osteoblast, a black transmembrane receptor explicitly labeled as 'PTH1R' protrudes outward, bound to a yellow spherical ligand explicitly labeled as 'PTH'. From this receptor, a vertical black arrow labeled 'AC / Erk' descends into the cytoplasm toward the nucleus, indicating intracellular signaling activation. Positioned below the nucleus within the osteoblast’s cytoplasm, the text 'SLPI' is explicitly rendered, signifying its expression as a downstream product of the AC/Erk pathway. Two thick black arrows originate from the lower edge of the osteoblast and point diagonally outward toward two small icons in the top right: one is a blue star-shaped cell representing an osteoblast, and the other is a red spiky cell representing an osteoclast — both are included as visual references for the target cells involved in SLPI-mediated adhesion. The entire scene visually reconstructs the multi-step process where PTH binding initiates signaling that upregulates SLPI, which then promotes osteoblast-osteoclast adhesion to enhance bone formation.",
+  "checklist": [
+    "Is the label 'Osteoblast' spelled correctly and positioned inside or associated with the purple circular nucleus?",
+    "Is the label 'PTH1R' spelled correctly and positioned near or associated with the black transmembrane receptor?",
+    "Is the label 'PTH' spelled correctly and positioned near or associated with the yellow spherical ligand?",
+    "Is the label 'AC / Erk' spelled correctly and positioned near or associated with the vertical black arrow?",
+    "Is the label 'SLPI' spelled correctly and positioned below the nucleus within the cytoplasm?",
+    "Is the yellow spherical ligand visually bound to or touching the black transmembrane receptor on the upper left membrane?",
+    "Is there a vertical black arrow descending from the receptor area toward the central nucleus?",
+    "Is the ligand (PTH) correctly positioned on the membrane or exterior, ensuring it is not erroneously placed inside the nucleus?",
+    "Are there two thick black arrows originating from the lower edge of the central osteoblast?",
+    "Do the two thick black arrows point diagonally outward toward two small icons located in the top right area?",
+    "Is one of the top right icons depicted as a blue star-shaped cell?",
+    "Is the other top right icon depicted as a red spiky cell?",
+    "Do the directional arrows clearly connect the central cell to the target icons without forming isolated loops or pointing to unrelated empty regions?"
+  ]
+}

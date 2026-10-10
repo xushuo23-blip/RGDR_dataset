@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_832",
+  "category": "Scientific & Text",
+  "prompt": "Full-page yearly calendar for 2025 is presented on a crisp white background. Dominating the top of the image is the year \"2025\", rendered in a large, elegant, dark blue serif typeface. This numerical header features a long, stylized drop shadow that extends diagonally, composed of parallel stripes in soft, retro shades of light blue, pale red, and light yellow. Below the main header, the twelve months of the year are meticulously organized into a grid of four rows and three columns. Each month is neatly enclosed within its own box, which has a thin, colored border and softly rounded corners. The color scheme for the borders is varied and vibrant: January is yellow, February is red, March is blue, April is green, May is green, June is blue, July is yellow, August is red, September is red, October is yellow, November is green, and December is blue. Inside each monthly module, the name of the month is written at the top in capital letters. Directly beneath the month's name is a header for the days of the week, abbreviated as S, M, T, W, T, F, S, indicating Sunday through Saturday. A notable design choice is that the initial 'S' for Sunday and all the corresponding Sunday dates in the grid below are highlighted in a vibrant red color, setting them apart from the rest of the week. This color-coding helps to visually distinguish weekends or important dates at a glance. The other days of the week and their dates are printed in a simple black, sans-serif font, ensuring clarity and readability. The overall aesthetic is clean, modern, and visually appealing, using a bright and cheerful color palette to create a well-organized and user-friendly planner for the year. ",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A full-page 2025 calendar appears on a white background.",
+    "Does the image satisfy the following visual requirement? A large dark-blue serif 2025 header has a long diagonal striped shadow in light blue, pale red, and light yellow.",
+    "Does the image satisfy the following visual requirement? Twelve months form four rows and three columns in individual thin-bordered rounded boxes.",
+    "Does the image satisfy the following visual requirement? January, July, and October have yellow borders; February, August, and September have red borders.",
+    "Does the image satisfy the following visual requirement? March, June, and December have blue borders; April, May, and November have green borders.",
+    "Does the image satisfy the following visual requirement? Each month name appears in capitals above weekday headers S, M, T, W, T, F, S.",
+    "Does the image satisfy the following visual requirement? The initial Sunday S and Sunday dates are red; other weekday headers and dates are black sans-serif.",
+    "Does the image satisfy the following visual requirement? The day grids show valid 2025 monthly dates aligned under the corresponding weekdays."
+  ]
+}

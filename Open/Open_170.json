@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_170",
+  "category": "Open",
+  "prompt": "The Hogwarts Express steam train pulling into the grand, celestial-painted main concourse of Grand Central Station, New York City.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Hogwarts Express steam train enters the main concourse of Grand Central Station in New York City.",
+    "Does the image satisfy the following visual requirement? The concourse has a celestial-painted ceiling."
+  ]
+}

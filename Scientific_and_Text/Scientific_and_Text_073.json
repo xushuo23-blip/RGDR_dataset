@@ -1,0 +1,31 @@
+{
+  "sample_id": "Scientific_and_Text_073",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the visual narrative begins with green rod-shaped M. massiliensis bacteria depicted inside a flask filled with red medium, explicitly labeled as 'M. massiliensis' and 'Bacterial supernatant', with small red spheres representing soluble metabolites being released into the medium. An arrow directs these red spheres from the flask to a blue culture well containing a large purple sphere labeled 'CD8+ T cell', which is simultaneously engaged by Y-shaped antibodies labeled 'α-CD3' and 'α-CD28', and surrounded by small yellow circles labeled 'IL-2'. A rightward arrow labeled '3 days' connects this activated state to a mature purple sphere labeled 'CTL', now shown secreting three distinct effector molecules: smaller purple circles labeled 'IFN-γ', 'TNF-α', and 'GrzB', positioned in the extracellular space around the CTL. The entire process visually encodes the causal law that SCFA exposure triggers epigenetic reprogramming via HDAC class I inhibition and mTOR pathway activation, with the 3-day time frame serving as a critical boundary condition for functional differentiation.",
+  "checklist": [
+    "Is the label 'M. massiliensis' spelled correctly and associated with the green rod-shaped bacteria?",
+    "Is the label 'Bacterial supernatant' spelled correctly and associated with the flask or red medium?",
+    "Is the label 'CD8+ T cell' spelled correctly and associated with the large purple sphere?",
+    "Is the label 'α-CD3' spelled correctly and associated with the Y-shaped antibodies?",
+    "Is the label 'α-CD28' spelled correctly and associated with the Y-shaped antibodies?",
+    "Is the label 'IL-2' spelled correctly and associated with the small yellow circles?",
+    "Is the label '3 days' spelled correctly and positioned near the rightward arrow?",
+    "Is the label 'CTL' spelled correctly and associated with the mature purple sphere?",
+    "Is the label 'IFN-γ' spelled correctly and associated with the smaller purple circles?",
+    "Is the label 'TNF-α' spelled correctly and associated with the smaller purple circles?",
+    "Is the label 'GrzB' spelled correctly and associated with the smaller purple circles?",
+    "Are the M. massiliensis bacteria depicted visually as green, rod-shaped structures?",
+    "Is the flask depicted containing red medium with small red spheres?",
+    "Is the CD8+ T cell depicted as a large purple sphere located within a blue culture well?",
+    "Are the antibodies engaging the T cell depicted as Y-shaped structures?",
+    "Are the IL-2 molecules depicted as small yellow circles surrounding the T cell?",
+    "Are the effector molecules (IFN-γ, TNF-α, GrzB) depicted as smaller purple circles?",
+    "Are the distinct cellular and molecular entities (bacteria, T cells, antibodies) clearly separated without being fused into amorphous blobs?",
+    "Is there a visual indication (such as an arrow) directing red spheres from the flask to the blue culture well?",
+    "Is there a rightward arrow connecting the activated T cell state to the mature CTL?",
+    "Does the diagram depict the CTL secreting effector molecules into the surrounding extracellular space?",
+    "Do all directional arrows have clear start and end points without forming orphaned loops or pointing to empty space?",
+    "Does the visual arrangement strictly follow the causal sequence: Flask/Supernatant -> Activated T Cell -> 3 Days -> Mature CTL?",
+    "Is the diagram free of impossible states, such as the mature CTL appearing before the differentiation period or effector molecules appearing in the initial flask?"
+  ]
+}

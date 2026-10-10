@@ -1,0 +1,19 @@
+{
+  "sample_id": "Human_155",
+  "category": "Human",
+  "prompt": "From a high-angle viewpoint, a person dressed in a light-colored, insulated winter jacket is crouched in the snow, extending their hands over a vibrant campfire to absorb its warmth. Bright orange and yellow flames leap from a stack of split logs, which are arranged in a teepee-style structure.The fire casts a warm, inviting glow on the individual's hands and the surrounding snowy terrain. The intense heat has melted the snow at the fire's base, creating a small depression. To the left of the fire, a simple wooden bow lies on the white surface. To the right, a dark, insulated thermos stands in the snow, suggesting a warm beverage is nearby. The overall scene appears to be set at dusk, with the cool, dim ambient light contrasting sharply with the lively, dancing light of the bonfire, creating a sense of peaceful solitude and cozy comfort in a cold environment. ",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The scene is viewed from a high angle.",
+    "Does the image satisfy the following visual requirement? A person crouches in the snow beside a campfire.",
+    "Does the image satisfy the following visual requirement? The person wears a light-colored insulated winter jacket.",
+    "Does the image satisfy the following visual requirement? The person extends their hands over the campfire.",
+    "Does the image satisfy the following visual requirement? The fire has bright orange and yellow flames.",
+    "Does the image satisfy the following visual requirement? The fire burns a stack of split logs arranged in a teepee-like structure.",
+    "Does the image satisfy the following visual requirement? The fire casts a warm glow on the person's hands and the surrounding snow.",
+    "Does the image satisfy the following visual requirement? A small depression of melted snow surrounds the base of the fire.",
+    "Does the image satisfy the following visual requirement? A simple wooden bow lies on the snow to the left of the fire.",
+    "Does the image satisfy the following visual requirement? A dark insulated thermos stands on the snow to the right of the fire.",
+    "Does the image satisfy the following visual requirement? The scene appears to be set at dusk.",
+    "Does the image satisfy the following visual requirement? Cool, dim ambient light contrasts with the bright warm light of the campfire."
+  ]
+}

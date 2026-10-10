@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_181",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the experimental setup for generating and imaging an atom laser is depicted. A red, vertically oriented beam labeled 'atom laser' originates from the region of a maroon-colored beam labeled '1064 nm trap', which represents the dipole trap confining the 87Rb BEC before coherent out-coupling. The atom laser propagates downward along the negative z-axis under the influence of effective gravity, visually indicated by a black downward-pointing arrow explicitly labeled as '∇B', representing the magnetic gradient that combines with gravity to accelerate the atomic flow. This accelerated motion establishes the reference frame necessary for caustic formation, as predicted by catastrophe theory. At the intersection point, a blue beam labeled 'barrier beam' crosses the atom laser path at a dichroic mirror — a gray circular optical element explicitly labeled 'dichroic mirror' — where the barrier beam creates a repulsive potential that scatters the atom laser. The entire interaction region is imaged by a black box labeled 'camera', positioned along the negative y-direction, capturing the absorption image of the atom laser’s flow profile after encountering the potential. The spatial orientation of the system is defined by a right-handed Cartesian coordinate system with axis labeled 'x', 'y', and 'z', where the z-axis points upward, the x-axis extends leftward, and the y-axis extends toward the viewer.",
+  "checklist": [
+    "Is the label 'atom laser' spelled correctly and positioned near the red, vertically oriented beam?",
+    "Is the label '1064 nm trap' spelled correctly and positioned near the maroon-colored beam?",
+    "Is the label '∇B' spelled correctly and positioned near the black downward-pointing arrow?",
+    "Is the label 'barrier beam' spelled correctly and positioned near the blue beam?",
+    "Is the label 'dichroic mirror' spelled correctly and positioned near the gray circular optical element?",
+    "Is the label 'camera' spelled correctly and positioned near the black box?",
+    "Are the axis labels 'x', 'y', and 'z' spelled correctly and positioned near their respective axes?",
+    "Is the atom laser depicted visually as a red, vertically oriented beam?",
+    "Is the dipole trap depicted visually as a maroon-colored beam?",
+    "Is the barrier beam depicted visually as a blue beam?",
+    "Is the dichroic mirror depicted visually as a gray circular optical element?",
+    "Is the camera depicted visually as a black box?",
+    "Is the coordinate system depicted with the z-axis pointing upward, the x-axis extending leftward, and the y-axis extending toward the viewer?",
+    "Are the distinct optical components (beams, mirror, camera) clearly separated without being fused into a single amorphous shape?",
+    "Does the black arrow representing the magnetic gradient point visually downward?",
+    "Does the atom laser beam propagate downward along the negative z-axis as required by the effective gravity description?",
+    "Does the barrier beam intersect the atom laser path specifically at the location of the dichroic mirror?",
+    "Does the diagram avoid impossible states, such as the atom laser beam flowing upwards against the indicated gravity/gradient vector?"
+  ]
+}

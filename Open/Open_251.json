@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_251",
+  "category": "Open",
+  "prompt": "Two colossal heads emerge from rocky terrain, their voluminous, flowing hair intertwining to form a surreal cobblestone pathway that stretches toward a starlit horizon, defying the boundaries between human form and landscape.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two colossal heads emerge from rocky ground.",
+    "Does the image satisfy the following visual requirement? Their flowing hair intertwines into a cobblestone path.",
+    "Does the image satisfy the following visual requirement? The path extends toward a starry horizon."
+  ]
+}

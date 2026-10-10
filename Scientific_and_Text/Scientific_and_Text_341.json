@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_341",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the selective regulation of β-catenin transcriptional outputs in intestinal epithelial stem cells. The top row depicts two molecular scenarios: on the left, wild-type β-catenin (labeled 'β-catenin') is shown with its N-terminus bound to green 'bc[9/9l' cofactors and its C-terminus bound to red 'C-term cofactors', both interacting with a grey 'TCF/Lef' transcription factor complex, leading to 'normal Wnt output'. On the right, the mutant 'β-catenin-ΔC' lacks functional C-terminal binding sites, indicated by red 'X' marks over the C-terminus and the TCF/Lef interaction arrow, resulting in 'no C-term. output'. Below each molecular panel, a tissue-level outcome is depicted within a U-shaped crypt structure labeled 'CRYPT HOMEOSTASIS': the left crypt shows a dense cluster of pink/red nuclei at the base representing a 'self-renewing stem cell pool', while the right crypt displays fewer, greyed-out cells at the base, explicitly labeled as 'loss of stem cells'. The diagram visually links molecular interactions to cellular phenotypes via downward-pointing arrows, emphasizing that C-terminal co-activators are required for basal signaling and stem cell maintenance, while their blockade leads to proliferative arrest and stem cell depletion.",
+  "checklist": [
+    "Is the label 'β-catenin' spelled correctly and positioned near the wild-type molecule on the left?",
+    "Is the label 'bc[9/9l' spelled correctly and positioned near the green cofactors?",
+    "Is the label 'C-term cofactors' spelled correctly and positioned near the red cofactors?",
+    "Is the label 'TCF/Lef' spelled correctly and positioned near the grey transcription factor complex?",
+    "Is the text 'normal Wnt output' spelled correctly and associated with the left molecular scenario?",
+    "Is the label 'β-catenin-ΔC' spelled correctly and positioned near the mutant molecule on the right?",
+    "Is the text 'no C-term. output' spelled correctly and associated with the right molecular scenario?",
+    "Is the label 'CRYPT HOMEOSTASIS' spelled correctly and positioned near the U-shaped crypt structures?",
+    "Is the label 'self-renewing stem cell pool' spelled correctly and positioned near the base of the left crypt?",
+    "Is the label 'loss of stem cells' spelled correctly and positioned near the base of the right crypt?",
+    "Does the left molecular scenario visually depict β-catenin bound to both green N-terminal cofactors and red C-terminal cofactors?",
+    "Does the right molecular scenario visually include red 'X' marks over the C-terminus or interaction arrow to indicate blocked binding?",
+    "Does the left crypt structure visually display a dense cluster of pink or red nuclei at the base?",
+    "Does the right crypt structure visually display fewer, greyed-out cells at the base compared to the left crypt?",
+    "Is the diagram free of visual contradictions, such as the 'loss of stem cells' phenotype appearing denser or healthier than the 'self-renewing' phenotype?",
+    "Are there downward-pointing arrows visually linking the molecular interactions in the top row to the cellular phenotypes in the bottom row?",
+    "Are the tissue-level outcomes depicted within distinct U-shaped crypt structures?",
+    "Is the flow logic valid, ensuring arrows connect molecular causes to tissue effects without pointing upwards or forming orphaned loops?"
+  ]
+}

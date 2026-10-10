@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_704",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of a human pedigree illustrating Autosomal recessive inheritance, explicitly labeled as 'D.1', 'D.2', 'D.3', and 'D.4' with genotypes 'mut/wt' for parents and 'mut/mut' for affected offspring, demonstrating Biallelic loss-of-function mutation and Segregation analysis through standard pedigree symbols and connecting lines.",
+  "checklist": [
+    "Is the label 'D.1' spelled correctly and positioned near the specific parent individual it designates?",
+    "Is the label 'D.2' spelled correctly and positioned near the specific parent individual it designates?",
+    "Is the label 'D.3' spelled correctly and positioned near the specific affected offspring it designates?",
+    "Is the label 'D.4' spelled correctly and positioned near the specific affected offspring it designates?",
+    "Is the genotype label 'mut/wt' spelled correctly and positioned near the parent individuals?",
+    "Is the genotype label 'mut/mut' spelled correctly and positioned near the affected offspring?",
+    "Are the affected offspring (D.3, D.4) visually distinguished from the parents (D.1, D.2) using standard pedigree conventions, such as filled/shaded symbols versus unfilled/open symbols?",
+    "Are the parents (D.1 and D.2) connected by a horizontal line indicating a mating pair?",
+    "Are the offspring (D.3 and D.4) connected to the parental generation via vertical descent lines?",
+    "Does the diagram avoid impossible biological states, such as symbols that are ambiguous (neither clearly square nor circle) or connections that defy standard pedigree logic (e.g., offspring connected to no parents)?",
+    "Is the generational flow clearly depicted with the parental generation positioned physically above the offspring generation?",
+    "Does the diagram depict only the requested pedigree generations without hallucinated 'ghost' steps, such as extra generations or unrelated individuals not specified in the prompt?"
+  ]
+}

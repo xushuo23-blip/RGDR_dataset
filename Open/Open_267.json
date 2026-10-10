@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_267",
+  "category": "Open",
+  "prompt": "A lone figure stands dwarfed by a procession of towering, conical mountains cloaked in snow, each perched on slender, mechanical legs that stride across a glassy, reflective plain, creating an otherworldly tableau where nature and machinery converge.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A lone figure stands beside towering snow-covered conical mountains.",
+    "Does the image satisfy the following visual requirement? Each mountain walks on slender mechanical legs.",
+    "Does the image satisfy the following visual requirement? The ground is glassy and reflective.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene contrasts the small figure with immense hybrids of nature and machinery."
+  ]
+}

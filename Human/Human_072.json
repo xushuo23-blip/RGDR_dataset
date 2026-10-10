@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_072",
+  "category": "Human",
+  "prompt": "A hyper-realistic photograph of Nikola Tesla standing at the base of a roaring Niagara Falls at night, with bolts of electricity arcing from his hands to a massive Tesla coil.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Nikola Tesla stands at the base of Niagara Falls at night.",
+    "Does the image satisfy the following visual requirement? Electricity arcs from his hands to a massive Tesla coil.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The image is rendered as a hyper-realistic photograph."
+  ]
+}

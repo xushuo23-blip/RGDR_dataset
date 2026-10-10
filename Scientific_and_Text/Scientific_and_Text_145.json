@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_145",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic, 3D-rendered scientific illustration style, the left side features a transparent wireframe cube labeled 'Primitive BZ', rendered with internal red-orange shading to represent the volume of the Brillouin zone. Inside this cube, multiple smooth, rounded, orange-yellow lobes labeled 'Fermi surface' are clustered near the corners and faces, partially embedded within the cube’s volume, indicating regions of constant energy in reciprocal space. From this 3D structure, four semi-transparent pink rectangular sheets extend horizontally to the right, stacked vertically along the z-axis and explicitly labeled as 'kz1' (bottom), 'kz2', 'kz3', and 'kz4' (top). Each sheet represents a kz-plane and intersects the Fermi surface projection, displaying on its surface an orange elliptical contour — a closed loop mapping the intersection of the 3D Fermi surface with that 2D plane. The size and orientation of these elliptical contours vary across planes, visually demonstrating the kz-plane dependence of the Fermi surface. Within the kz2 plane, a thin blue arrow with arrowheads at both ends, explicitly labeled 'q', spans horizontally between two points on the same elliptical contour, illustrating a dominant intra-pocket scattering vector. The coordinate system is indicated at the bottom right with axis labels 'kx' and 'ky'.",
+  "checklist": [
+    "Is the label 'Primitive BZ' spelled correctly and associated with the wireframe cube?",
+    "Is the label 'Fermi surface' spelled correctly and associated with the orange-yellow lobes?",
+    "Is the label 'kz1' spelled correctly and positioned near the bottom rectangular sheet?",
+    "Is the label 'kz2' spelled correctly and positioned near the second rectangular sheet from the bottom?",
+    "Is the label 'kz3' spelled correctly and positioned near the third rectangular sheet from the bottom?",
+    "Is the label 'kz4' spelled correctly and positioned near the top rectangular sheet?",
+    "Is the label 'q' spelled correctly and associated with the blue arrow on the kz2 plane?",
+    "Is the label 'kx' spelled correctly and positioned near the coordinate system at the bottom right?",
+    "Is the label 'ky' spelled correctly and positioned near the coordinate system at the bottom right?",
+    "Is the Primitive BZ depicted as a transparent wireframe cube positioned on the left side?",
+    "Does the wireframe cube feature internal red-orange shading?",
+    "Are the Fermi surface pockets rendered as smooth, rounded, orange-yellow lobes inside the cube?",
+    "Are there four semi-transparent pink rectangular sheets extending horizontally to the right?",
+    "Are the pink sheets stacked vertically along the z-axis?",
+    "Do the pink sheets display orange elliptical contours on their surfaces?",
+    "Is the scattering vector depicted as a thin blue arrow with arrowheads at both ends?",
+    "Are the four kz-planes clearly separated vertically without fusing into each other or the background?",
+    "Do the size and orientation of the elliptical contours vary across the different kz-planes?",
+    "Does the blue arrow connect two points on the same elliptical contour within the kz2 plane?",
+    "Is the diagram free of logical contradictions, such as the scattering vector 'q' pointing into empty space or connecting unrelated objects?"
+  ]
+}

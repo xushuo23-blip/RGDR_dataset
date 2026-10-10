@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_395",
+  "category": "Scientific & Text",
+  "prompt": "A schematic diagram, rendered in a clean, cartoon-style illustration with bold outlines and flat colors, depicts the reprogramming of Chicken Embryonic Fibroblasts (CEFs) into induced Pluripotent Stem Cells (iPSCs) under three distinct chemical conditions, converging toward an Embryonic Stem Cell (ESC)-like state. At the top, four colored dots explicitly labeled as 'Oct4' (red), 'Sox2' (green), 'Nanog' (pink), and 'Lin28A' (purple) represent the OSNL reprogramming factors initiating transformation. Below them, a cluster of yellow, elongated, spindle-shaped CEFs is shown on the left. Three curved black arrows originate from this CEF cluster: one unlabeled arrow points to an intermediate population of green-stained cells; a second arrow labeled '+2i' in red text points to an intermediate population of blue-stained cells; and a third arrow labeled '+VC+VPA' in red text points to an intermediate population of purple-stained cells. Each intermediate population consists of cells transitioning from elongated to more rounded morphology. From each intermediate cluster, a straight right-pointing black arrow leads to a final cluster of uniformly round, densely packed cells — green for OSNL-only, blue for +2i, and purple for +VC+VPA — visually representing the endpoint of iPSC induction. At the bottom right, a separate cluster of red, round ESCs is explicitly labeled 'ESCs', positioned spatially aligned with the three iPSC clusters to indicate convergence toward an ESC-like identity. The entire layout follows a left-to-right temporal progression, encoding the stepwise biological process from somatic cell to pluripotent state under different epigenetic and metabolic modulators.",
+  "checklist": [
+    "Is the label 'Oct4' spelled correctly and associated with a red dot?",
+    "Is the label 'Sox2' spelled correctly and associated with a green dot?",
+    "Is the label 'Nanog' spelled correctly and associated with a pink dot?",
+    "Is the label 'Lin28A' spelled correctly and associated with a purple dot?",
+    "Is the text '+2i' spelled correctly and positioned near the second arrow?",
+    "Is the text '+VC+VPA' spelled correctly and positioned near the third arrow?",
+    "Is the label 'ESCs' spelled correctly and associated with the red cluster at the bottom right?",
+    "Are there exactly four distinct colored dots positioned at the top of the diagram?",
+    "Does the first (unlabeled) arrow branch lead to a green-stained cell population?",
+    "Does the second arrow branch (associated with the 2i condition) lead to a blue-stained cell population?",
+    "Does the third arrow branch (associated with the VC+VPA condition) lead to a purple-stained cell population?",
+    "Is the red ESC cluster positioned spatially aligned with the final green, blue, and purple iPSC clusters?",
+    "Are the specific color assignments for the cell populations (Green, Blue, Purple) maintained without swapping colors between the distinct pathways?",
+    "Is the initial cluster of CEFs depicted as yellow, elongated, and spindle-shaped on the left side?",
+    "Do three distinct curved arrows originate from the single CEF cluster?",
+    "Do the intermediate cell populations visually show a transition from elongated to rounded morphology?",
+    "Do straight right-pointing arrows connect the intermediate clusters to the final round cell clusters?",
+    "Does the diagram follow a clear left-to-right layout representing temporal progression?",
+    "Are all directional arrows strictly linear or progressive, ensuring no reverse-pointing or circular arrows that would violate the temporal flow?"
+  ]
+}

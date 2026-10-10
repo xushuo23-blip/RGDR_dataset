@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_104",
+  "category": "Human",
+  "prompt": "Two figures with translucent, spherical heads sit beneath a massive tree, its roots forming a natural library shelf filled with books. As they read, golden seed-like orbs dangle from the branches, falling like drops of knowledge into their open books below.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Two figures with translucent spherical heads sit beneath a massive tree reading.",
+    "Does the image satisfy the following visual requirement? The tree's roots form bookshelves filled with books.",
+    "Does the image satisfy the following visual requirement? Golden seed-like orbs hang from the branches.",
+    "Does the image satisfy the following visual requirement? Orbs are depicted falling into the figures' open books."
+  ]
+}

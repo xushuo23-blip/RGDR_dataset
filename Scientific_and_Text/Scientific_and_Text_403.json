@@ -1,0 +1,27 @@
+{
+  "sample_id": "Scientific_and_Text_403",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the visualization depicts [photoexcitation] and [charge transfer] in DC-IN-Boc, emphasizing [rotation suppression] leading to [fluorescence ON]. The ground state is shown as a planar structure composed of a yellow rectangular block labeled 'A−π' adjacent to a blue rectangular block labeled 'IN−Boc'. Upon [photoexcitation], the system follows a curved black potential energy surface (PES) line rising to a transition state peak, then descending to a stable planar excited state. A red double-headed vertical arrow labeled 'Δθ ≈ 0°' spans between two nearly coplanar molecular blocks, indicating minimal dihedral angle change. In the locally excited (LE) state, partial charges are depicted as slightly separated but connected blocks labeled 'δ−' and 'δ+'. These evolve into fully separated blocks labeled 'A−' and 'D+', representing complete [charge transfer]. A blue vertical arrow labeled 'ΔERDE < 0' points downward from E(90°) to E(0°), illustrating negative [intramolecular rotation driving energy] that suppresses rotation. The flat PES profile and final planar excited state with separated charges support [fluorescence ON].",
+  "checklist": [
+    "Is the label 'A−π' spelled correctly and positioned near the yellow rectangular block?",
+    "Is the label 'IN−Boc' spelled correctly and positioned near the blue rectangular block?",
+    "Is the label 'Δθ ≈ 0°' spelled correctly and positioned near the red double-headed arrow?",
+    "Is the label 'δ−' spelled correctly and positioned near the partially charged block?",
+    "Is the label 'δ+' spelled correctly and positioned near the partially charged block?",
+    "Is the label 'A−' spelled correctly and positioned near the fully separated block?",
+    "Is the label 'D+' spelled correctly and positioned near the fully separated block?",
+    "Is the label 'ΔERDE < 0' spelled correctly and positioned near the blue vertical arrow?",
+    "Is there a blue vertical arrow pointing downward?",
+    "Is there a red double-headed vertical arrow spanning between two molecular blocks?",
+    "Is there a curved black potential energy surface (PES) line rising to a peak and then descending?",
+    "Does the diagram maintain logical consistency by ensuring the blue energy arrow points downward (indicating negative energy difference) rather than upward?",
+    "Is the A−π unit depicted as a yellow rectangular block?",
+    "Is the IN−Boc unit depicted as a blue rectangular block?",
+    "Are the D+ and A− moieties depicted as fully separated yellow and blue blocks?",
+    "Are the δ+ and δ− partial charges depicted as slightly separated but connected blocks?",
+    "Are the distinct objects (yellow and blue blocks) clearly defined without being amorphously fused in the fully separated state?",
+    "Does the diagram show a progression from a ground state following a PES line to a stable excited state?",
+    "Is the evolution from partial charges (connected blocks) to full charges (separated blocks) visually depicted?",
+    "Does the flow of the diagram proceed logically without hallucinated steps or arrows pointing in contradictory directions regarding the charge transfer timeline?"
+  ]
+}

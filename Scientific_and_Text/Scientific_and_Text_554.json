@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_554",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the scene depicts a [Topological insulator (TI)] with helical surface states representing [Spin-momentum locking], supporting a centered [Magnetic tunnel junction (MTJ)] exhibiting opposing [Spin polarization (σ)] arrows aligned with the [Easy axis (EA)] labeled as the y-axis; the label 'σ ∥ EA' indicates [Field-free switching], enabled by collinear alignment and confirmed by the absence of external magnetic fields, while asymmetric spin current flow in the MTJ illustrates [Mirror symmetry breaking].",
+  "checklist": [
+    "Is the label 'σ ∥ EA' spelled correctly and positioned near the device?",
+    "Is the label 'y-axis' (or 'y') spelled correctly and associated with the coordinate axis?",
+    "Is the Topological insulator (TI) visualized as a rectangular slab?",
+    "Is the Magnetic tunnel junction (MTJ) depicted as a cylindrical or layered stack centered on the TI?",
+    "Are there opposing arrows representing Spin polarization (σ) visible inside the MTJ layers?",
+    "Is the Easy axis (EA) visually represented as a line or axis aligned with the MTJ?",
+    "Are the MTJ and the Topological insulator depicted as distinct structures, ensuring they are not fused into a single undefined object?",
+    "Do the surface states on the TI exhibit a helical or alternating pattern representing spin-momentum locking?",
+    "Are the spin polarization arrows aligned collinearly with the indicated Easy axis (y-axis)?",
+    "Is the diagram free of external magnetic field vectors, consistent with the requirement for field-free switching?",
+    "Is there a visual indication of asymmetric spin current flow in the MTJ to illustrate mirror symmetry breaking?",
+    "Does the visualization avoid logical contradictions, such as depicting external magnetic field lines despite the field-free switching condition?"
+  ]
+}

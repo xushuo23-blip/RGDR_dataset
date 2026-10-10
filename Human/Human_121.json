@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_121",
+  "category": "Human",
+  "prompt": "A lone astronaut, encased in a transparent dome, floats serenely inside a vintage typewriter suspended in the vastness of space, typing words that seem to ripple into the cosmos.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A lone astronaut is enclosed in a transparent dome.",
+    "Does the image satisfy the following visual requirement? The astronaut floats inside a vintage typewriter suspended in space.",
+    "Does the image satisfy the following visual requirement? Typed words appear to ripple outward into the cosmos.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene feels serene."
+  ]
+}

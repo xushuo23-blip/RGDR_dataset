@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_001",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the bending actuation of an MR yarn under a magnetic field. The scene is composed of three main visual elements: on the left, a grey cylindrical MR yarn with a visible helical twist pattern is shown in its initial, straight vertical state, cantilevered at its top end to a fixed horizontal surface indicated by diagonal hatching. In the center, the same yarn is depicted in a curved, bent state labeled 'Bending', with a red curved arrow explicitly labeled as 'M_bending' originating from its base and wrapping around its lower half, visually representing the magnetic torque responsible for the deformation. A double-headed arrow labeled 'On' (pointing right) and 'Off' (pointing left) connects the straight and bent states, indicating the reversible nature of the actuation. On the right, a Cartesian coordinate system with x and y axes is shown, where the magnetic field vector 'B' is rendered as a solid red arrow pointing into the fourth quadrant; this quadrant is shaded pink to indicate the spatial range over which the field can be applied. The angular misalignment between the yarn's axis and the direction of 'B' is visually implied by the orientation of the bent yarn relative to the field vector, which is the physical basis for torque generation. All key components — the helical structure of the yarn, the cantilevered mounting, the directional field 'B', and the resultant bending moment 'M_bending' — are explicitly labeled to convey the scientific process of field-induced, reversible bending actuation.",
+  "checklist": [
+    "Is the label 'Bending' spelled correctly and associated with the curved, bent yarn?",
+    "Is the label 'M_bending' spelled correctly and positioned near the red curved arrow at the base of the yarn?",
+    "Is the label 'On' spelled correctly and positioned near the arrow pointing right?",
+    "Is the label 'Off' spelled correctly and positioned near the arrow pointing left?",
+    "Is the label 'B' spelled correctly and positioned near the solid red arrow in the coordinate system?",
+    "Is the MR yarn depicted as a grey cylindrical object with a visible helical twist pattern?",
+    "Is the top end of the yarn attached to a horizontal surface that features diagonal hatching?",
+    "Is the magnetic field vector visually represented as a solid red arrow?",
+    "Is the yarn depicted as a continuous, coherent structure without being broken or floating detached from the top mounting surface?",
+    "Is there a double-headed arrow connecting the straight yarn state to the bent yarn state?",
+    "Is there a red curved arrow originating from the base of the bent yarn and wrapping around its lower half?",
+    "Are the directional indicators (arrows) logically connected to the yarn states, avoiding orphaned arrows that point to empty space with no clear start or end?",
+    "Is the fourth quadrant of the Cartesian coordinate system shaded pink?",
+    "Does the red arrow representing the magnetic field vector point specifically into the fourth quadrant?",
+    "Is the Cartesian coordinate system depicted with standard orthogonal axes, avoiding distorted or non-perpendicular lines that would violate geometric rules?"
+  ]
+}

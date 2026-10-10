@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_211",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the experimental workflow for inducing liver metastasis epithelialization via hepatocyte-specific Plxnb2 overexpression. On the far left, a grey cartoon mouse with a pink liver is explicitly labeled as 'Alb-cre;dCas9-SPH'. From this mouse, small green spherical particles with spike-like protrusions, explicitly labeled as 'AAV8-mediated delivery of sgRNAs targeting Plxnb2', are shown moving rightward toward a central cluster of green polygonal cells. This cluster is explicitly labeled 'Hepatocytes uniformly overexpress Plxnb2', representing the genetically modified target tissue. An arrow above this transition is labeled 'AAV8-mediated delivery of sgRNAs targeting Plxnb2', indicating the first step of genetic perturbation. To the right, a white cartoon mouse with visible pink liver and spleen receives an intrasplenic injection; the syringe and injected red circular entities are explicitly labeled 'Intrasplenic injection of AKPS organoids'. These red organoids are depicted migrating to the final panel on the far right: a green liver organ containing multiple red circular nodules, explicitly labeled 'Liver', visually representing the endpoint process of 'Liver metastasis formation' following tumor cell seeding into the modified hepatic microenvironment.",
+  "checklist": [
+    "Is the label \"Alb-cre;dCas9-SPH\" spelled correctly and associated with the grey mouse on the far left?",
+    "Is the label \"AAV8-mediated delivery of sgRNAs targeting Plxnb2\" spelled correctly and associated with the green spherical particles?",
+    "Is the label \"Hepatocytes uniformly overexpress Plxnb2\" spelled correctly and associated with the central cluster of green cells?",
+    "Is the label \"AAV8-mediated delivery of sgRNAs targeting Plxnb2\" spelled correctly and associated with the arrow above the transition?",
+    "Is the label \"Intrasplenic injection of AKPS organoids\" spelled correctly and associated with the syringe or injected red entities?",
+    "Is the label \"Liver\" spelled correctly and associated with the green organ on the far right?",
+    "Is the mouse on the far left depicted as a grey cartoon with a pink liver?",
+    "Are the viral particles depicted as small green spheres with spike-like protrusions?",
+    "Is the central cell cluster composed of green polygonal cells?",
+    "Is the mouse to the right depicted as a white cartoon with a visible pink liver and spleen?",
+    "Are the AKPS organoids depicted as red circular entities?",
+    "Does the liver on the far right appear as a green organ containing multiple red circular nodules?",
+    "Are the distinct biological entities (mice, cells, organoids) clearly separated without structurally impossible fusions?",
+    "Is there an arrow pointing from the grey mouse towards the central cluster of hepatocytes?",
+    "Is there a visual depiction of a syringe injecting into the spleen of the white mouse?",
+    "Is there a visual indication of red organoids migrating from the white mouse towards the final liver panel?",
+    "Does the workflow proceed logically from left to right without any arrows pointing backwards or disconnected steps?"
+  ]
+}

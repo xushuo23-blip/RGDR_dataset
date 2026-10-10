@@ -1,0 +1,10 @@
+{
+  "sample_id": "Open_256",
+  "category": "Open",
+  "prompt": "Origami cranes, crafted from the very peaks of snow-capped mountains, glide serenely above a sea of clouds, defying gravity as they soar into the ethereal expanse of the sky.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Origami cranes are formed from snow-capped mountain peaks.",
+    "Does the image satisfy the following visual requirement? They fly above a sea of clouds.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene feels serene and ethereal."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_094",
+  "category": "Human",
+  "prompt": "Walter White from 'Breaking Bad' in his yellow hazmat suit, standing alone in the vast, sun-scorched New Mexico desert, the iconic RV in the background, as a storm brews on the horizon.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Walter White wears a yellow hazmat suit and stands alone in a sun-scorched New Mexico desert.",
+    "Does the image satisfy the following visual requirement? The characteristic \"Breaking Bad\" RV appears behind him.",
+    "Does the image satisfy the following visual requirement? A storm develops on the horizon."
+  ]
+}

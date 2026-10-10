@@ -1,0 +1,15 @@
+{
+  "sample_id": "Human_153",
+  "category": "Human",
+  "prompt": "Argentinian soccer star Lionel Messi in the heat of the 2022 FIFA World Cup Final against France. He is dynamically poised on the lush green grass of the pitch, about to strike the ball with his left foot. His body is angled, with his right arm extended for balance and his focus intensely directed downwards at the ball. Messi is wearing the iconic Argentinian national team home kit, which consists of a jersey with light blue and white vertical stripes, white shorts, and white socks. The number \"10\" is clearly visible on his chest and shorts. On his left arm, he wears a blue captain's armband with a white FIFA logo. Tattoos are visible covering his right forearm. The official final match ball, the Adidas Al Hilm, is positioned perfectly in front of him, showcasing its white, gold, and red design. In the background, the scene is populated by other players and a packed stadium. To Messi's left, a French player in a solid blue uniform with the number 18, identified as Dayot Upamecano, is seen out of focus. To the right, another French player, Adrien Rabiot wearing number 14, is also in blue and adopts a low, watchful stance. The stadium's stands are filled with a massive, blurred crowd, indicating a large attendance and emphasizing the shallow depth of field that keeps Messi as the primary subject. The bright, even lighting suggests a night game under powerful stadium lights.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A Messi-like player on a green soccer pitch prepares to strike a ball with his left foot, extending his right arm for balance and looking down.",
+    "Does the image satisfy the following visual requirement? His Argentina-style kit has light-blue-and-white vertical stripes, white shorts, and white socks.",
+    "Does the image satisfy the following visual requirement? 10 is visible on his chest and shorts.",
+    "Does the image satisfy the following visual requirement? A blue captain's armband with a white FIFA logo is on his left arm, and tattoos cover his right forearm.",
+    "Does the image satisfy the following visual requirement? A white, gold, and red Al Hilm-style ball sits directly before him.",
+    "Does the image satisfy the following visual requirement? To his left is a blurred blue-uniformed player identified by the prompt as Dayot Upamecano, wearing 18.",
+    "Does the image satisfy the following visual requirement? To his right is a blue-uniformed player identified as Adrien Rabiot, wearing 14 and adopting a low watchful stance.",
+    "Does the image satisfy the following visual requirement? A large blurred stadium crowd and bright even night-game lighting frame the focused main player."
+  ]
+}

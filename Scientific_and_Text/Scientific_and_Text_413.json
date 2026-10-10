@@ -1,0 +1,24 @@
+{
+  "sample_id": "Scientific_and_Text_413",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the central panel displays a DFT band structure of a TMD quantum well with axes labeled 'Energy [eV]' and 'M-K-Λ-Γ-M', showing two subband wave functions at the Γ-point (orange and blue). A red arrow labeled 'intersubband transition' connects these subbands within a dashed box. Two brown arrows branch from this transition: one labeled 'plasmon generation' points to a graphene sheet with a red wavy line indicating plasmon emission; the other labeled 'e-h pair generation' points to a Fermi-level diagram with a red arrow showing electron-hole pair excitation across E_F. The structure implies a perfect conductor as part of the quantum well boundary.",
+  "checklist": [
+    "Is the label 'Energy [eV]' spelled correctly and positioned along the axis?",
+    "Is the label 'M-K-Λ-Γ-M' spelled correctly and positioned along the axis?",
+    "Is the label 'intersubband transition' spelled correctly and associated with the central transition arrow?",
+    "Is the label 'plasmon generation' spelled correctly and associated with the arrow pointing to the graphene sheet?",
+    "Is the label 'e-h pair generation' spelled correctly and associated with the arrow pointing to the Fermi-level diagram?",
+    "Is the label 'E_F' spelled correctly and positioned within the Fermi-level diagram?",
+    "Are there two subband wave functions colored orange and blue located at the Γ-point?",
+    "Is there a visual representation of a graphene sheet (e.g., hexagonal lattice) present?",
+    "Is there a Fermi-level diagram visually distinct from the main band structure plot?",
+    "Are the graphene sheet and the Fermi-level diagram depicted as separate entities without being fused together?",
+    "Is there a red arrow connecting the orange and blue subbands?",
+    "Is the red arrow connecting the subbands enclosed within a dashed box?",
+    "Are there two brown arrows branching specifically from the intersubband transition area?",
+    "Does one brown arrow point towards the graphene sheet with a red wavy line indicating plasmon emission?",
+    "Does the second brown arrow point towards the Fermi-level diagram with a red arrow showing excitation across E_F?",
+    "Do all directional arrows (red and brown) have clear start and end points without forming orphaned loops?",
+    "Is the diagram free of impossible geometric states, such as arrows pointing away from their labeled destinations or overlapping text rendering the diagram unreadable?"
+  ]
+}

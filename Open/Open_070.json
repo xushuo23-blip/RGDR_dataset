@@ -1,0 +1,11 @@
+{
+  "sample_id": "Open_070",
+  "category": "Open",
+  "prompt": "Modern Ford Mustang-based station wagon parked prominently in an open lot, showcasing sleek black paint, aggressive front grille, and distinctive red-accented wheels against a backdrop of tall lampposts and distant trees.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A modern Ford Mustang-based station wagon is parked in an open lot.",
+    "Does the image satisfy the following visual requirement? The car has sleek black paint and an aggressive front grille.",
+    "Does the image satisfy the following visual requirement? Its wheels have distinctive red accents.",
+    "Does the image satisfy the following visual requirement? Tall lampposts and distant trees form the backdrop."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_488",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating vibrational wave-packet dynamics in a [PbBr64− octahedral unit] under ultrafast excitation. The left panel depicts the [Harmonic oscillator approximation]: a black parabolic potential well labeled 'G.S.' contains equally spaced horizontal energy levels explicitly labeled as 'n', 'n+1', 'n+2', 'n+3'. A blue lightning bolt labeled 'Pump' strikes the [Ground state (G.S.) potential well], exciting a superposition of these levels to form a [Vibrational wave packet]. Above it, an [Excited state (E.S.) potential well] is shown as a higher-energy parabola, with a vertical blue arrow indicating electronic transition. The right panel illustrates [Anharmonicity constant]: the [Ground state (G.S.) potential well] is now steeper and asymmetric, resembling a [Morse potential], with energy levels converging at higher energies. Multiple [Vibrational wave packet]s oscillate within this well along the Qi (a.u.) axis, representing [Wave packet oscillation]. Red, green, and blue vertical arrows connect non-adjacent levels (e.g., n to n+2), violating the [Selection rule (Δn = ±1)] and illustrating [Overtone transition]. A network of blue arrows between different vibrational modes implies [Energy transfer into combination bands]. The vertical axis is labeled 'Energy (a.u.)' and the horizontal axis is labeled 'Qi (a.u.)' in both panels.",
+  "checklist": [
+    "Is the label 'G.S.' spelled correctly and positioned near the black parabolic potential well?",
+    "Is the label 'n' spelled correctly and positioned near the lowest energy level shown?",
+    "Is the label 'n+1' spelled correctly and positioned near the energy level above 'n'?",
+    "Is the label 'n+2' spelled correctly and positioned near the energy level above 'n+1'?",
+    "Is the label 'n+3' spelled correctly and positioned near the energy level above 'n+2'?",
+    "Is the label 'Pump' spelled correctly and positioned near the blue lightning bolt?",
+    "Is the label 'Energy (a.u.)' spelled correctly and positioned along the vertical axis?",
+    "Is the label 'Qi (a.u.)' spelled correctly and positioned along the horizontal axis?",
+    "Is the potential well in the left panel depicted as a parabolic shape with equally spaced horizontal energy levels?",
+    "Is the potential well in the right panel depicted as asymmetric and steeper, resembling a Morse potential?",
+    "Do the energy levels in the right panel visually converge at higher energies?",
+    "Are the energy levels in the left panel (harmonic approximation) depicted without converging or crossing, maintaining equal spacing?",
+    "Is a black parabolic curve visible in the left panel representing the Ground State potential well?",
+    "Is a higher-energy parabola depicted above the Ground State well representing the Excited State potential well?",
+    "Are vibrational wave packets visually represented within the potential wells?",
+    "Are the Ground State and Excited State potential wells clearly distinct and separated vertically, without being fused into a single object?",
+    "Is a blue lightning bolt depicted striking the Ground State potential well?",
+    "Is a vertical blue arrow shown indicating an electronic transition to the Excited State well?",
+    "Are multiple wave packets shown oscillating along the Qi axis in the right panel?",
+    "Are there red, green, and blue vertical arrows connecting non-adjacent energy levels (e.g., n to n+2) in the right panel?",
+    "Is there a network of blue arrows connecting different vibrational modes in the right panel?",
+    "Do all directional arrows (transitions and energy transfer) have clear start and end points without forming orphaned loops?"
+  ]
+}

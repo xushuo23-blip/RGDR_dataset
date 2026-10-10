@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_521",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the 4f optical system, with Collimated light source labeled 'Collimated light λ = 550 nm', Sample at the first focal plane (f), two Biconvex lenses labeled 'f=60mm' spaced symmetrically at 2f, and Flat optics based wavefront sensor at the final focal plane (f) showing high spatial sampling density; green wavy lines from Sample to sensor indicate angular dynamic range; optical axis annotated with 'f', '2f', 'f'.",
+  "checklist": [
+    "Is the text \"Collimated light λ = 550 nm\" spelled correctly and associated with the light source?",
+    "Is the text \"f=60mm\" spelled correctly and associated with the biconvex lenses?",
+    "Is the text \"f\" spelled correctly and associated with the optical axis?",
+    "Is the text \"2f\" spelled correctly and associated with the optical axis?",
+    "Are the two lenses positioned symmetrically along the optical axis to form the 4f configuration?",
+    "Are green wavy lines depicted extending from the Sample towards the sensor?",
+    "Does the wavefront sensor visually exhibit a high-density pattern (such as a grid) to represent spatial sampling density?",
+    "Is the diagram free of impossible optical physics, such as light rays bending sharply in free space without interacting with an optical element?",
+    "Is the collimated light source visually represented by parallel rays?",
+    "Is a distinct object representing the Sample visible at the first focal plane?",
+    "Do the optical elements identified as lenses exhibit a biconvex shape?",
+    "Is the wavefront sensor depicted as a flat optical component?",
+    "Are the lenses, sample, and sensor depicted as distinct, separate objects without being fused together?"
+  ]
+}

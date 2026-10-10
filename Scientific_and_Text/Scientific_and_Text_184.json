@@ -1,0 +1,26 @@
+{
+  "sample_id": "Scientific_and_Text_184",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the differential Wnt signaling activity in control versus ciliary mutant cells. On the left, the control cell is depicted with numerous small red triangles labeled as 'Wnt related molecules' scattered throughout the cytoplasm, each annotated with '= weaker effect'. These molecules interact with a pink hexagonal β-Catenin molecule bearing a phosphate group (P), which is shown being targeted for degradation via a red 'X' symbol blocking its translocation to the nucleus. Inside the nuclear region (dashed oval), the TCF transcription factor (rectangular box labeled 'TCF') is bound to the Cyclin D1 gene (DNA double helix labeled 'Cyclin D1'), but transcription is inhibited by a red 'X' on the arrow from TCF to Cyclin D1, indicating suppressed expression. On the right, the ciliary mutant cell contains fewer but larger and darker red triangles representing 'Wnt related molecules', explicitly labeled with '= stronger effect'. Despite lower abundance, these molecules are shown to more effectively stabilize β-Catenin (pink hexagon with P), allowing it to enter the nucleus and activate TCF-mediated transcription of Cyclin D1 — visually indicated by the absence of the red 'X' on the TCF-to-Cyclin D1 arrow, implying enhanced transcriptional output. The legend at the bottom explicitly labels: a red triangle as 'Wnt related molecules', a rectangle as 'TCF Transcriptionfactor', a pink hexagon as 'β-Catenin', and a circle with 'P' as 'Phosphate group'.",
+  "checklist": [
+    "Is the label 'Wnt related molecules' spelled correctly and positioned near the red triangles or in the legend?",
+    "Is the text '= weaker effect' spelled correctly and positioned near the small red triangles in the control cell (left)?",
+    "Is the label 'TCF' spelled correctly and positioned on or near the rectangular box?",
+    "Is the label 'Cyclin D1' spelled correctly and positioned near the DNA double helix?",
+    "Is the text '= stronger effect' spelled correctly and positioned near the larger red triangles in the mutant cell (right)?",
+    "Is the label 'TCF Transcriptionfactor' spelled correctly and positioned in the legend?",
+    "Is the label 'β-Catenin' spelled correctly and positioned in the legend?",
+    "Is the label 'Phosphate group' spelled correctly and positioned in the legend?",
+    "Is the text 'P' spelled correctly and positioned on or near the phosphate group circle?",
+    "Are the Wnt related molecules visually depicted as red triangles?",
+    "Is the β-Catenin molecule visually depicted as a pink hexagon?",
+    "Is the TCF transcription factor visually depicted as a rectangular box?",
+    "Is the Cyclin D1 gene visually depicted as a DNA double helix?",
+    "Is the nuclear region visually depicted as a dashed oval?",
+    "Are the red triangles in the control cell (left) depicted as smaller and more numerous compared to those in the mutant cell (right)?",
+    "Are the distinct shapes (triangles, hexagons, rectangles, DNA helix) clearly separated and not fused together?",
+    "In the control cell (left), is there a red 'X' symbol visually indicating the blocking of translocation or the inhibition of the TCF-to-Cyclin D1 interaction?",
+    "In the mutant cell (right), is the arrow from TCF to Cyclin D1 free of a red 'X', visually indicating activated transcription?",
+    "Does the diagram avoid the impossible state of showing the 'weaker effect' molecules (left) leading to uninhibited (no 'X') transcriptional activation?"
+  ]
+}

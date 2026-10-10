@@ -1,0 +1,16 @@
+{
+  "sample_id": "Scientific_and_Text_640",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the cleavage of glycopolypeptide branches from a glycobrush polymer. On the left, an intact structure shows a polypeptide backbone with glycopolypeptide sidechains attached via Met residues; a black arrow labeled 'CNBr' points to the right, where the polypeptide backbone and detached glycopolypeptide sidechains are shown separately, enabling separate analysis of glycobrushes and branches. The top-left corner is labeled 'e)'.",
+  "checklist": [
+    "Is the label 'CNBr' spelled correctly and associated with the black arrow?",
+    "Is the label 'e)' spelled correctly and positioned in the top-left corner?",
+    "Is the polypeptide backbone depicted as a distinct central structure within the intact assembly on the left?",
+    "Are the glycopolypeptide sidechains visually distinguishable as branches attached to the backbone on the left?",
+    "Are the Met residues visually represented at the specific attachment points between the backbone and the sidechains?",
+    "Are the detached sidechains on the right clearly distinct from the backbone without being structurally fused or overlapping ambiguously?",
+    "Is there a black arrow pointing to the right indicating the direction of the reaction?",
+    "Does the diagram visually demonstrate the separation of the sidechains from the backbone on the right side of the arrow?",
+    "Does the diagram depict the cleavage flow directly without hallucinated intermediate steps or orphaned directional loops?"
+  ]
+}

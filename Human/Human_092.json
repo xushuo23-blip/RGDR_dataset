@@ -1,0 +1,11 @@
+{
+  "sample_id": "Human_092",
+  "category": "Human",
+  "prompt": "Chihiro from 'Spirited Away' standing on the bridge to the bathhouse, the vibrant, lantern-lit structure bustling with spirits and gods of all shapes and sizes, while Haku in his dragon form flies gracefully overhead.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Chihiro stands on the bridge to the bathhouse from \"Spirited Away\".",
+    "Does the image satisfy the following visual requirement? The brightly colored bathhouse is lit with lanterns.",
+    "Does the image satisfy the following visual requirement? Spirits and gods of varied forms fill the bathhouse.",
+    "Does the image satisfy the following visual requirement? Haku flies overhead in dragon form."
+  ]
+}

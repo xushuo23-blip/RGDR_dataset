@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_157",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the uniaxial birefringence and polarization-dependent Raman effect in LiTaO3 crystal. The red outer ellipse explicitly labeled as 'eo' represents the extraordinary refractive index axis, while the blue inner circle explicitly labeled as 'o' represents the ordinary axis, visually depicting the weakly positive birefringence (ΔnLT = 0.004) of LiTaO3. A Cartesian coordinate system is shown with the vertical z-axis labeled 'z eo' and the horizontal y-axis labeled 'y o', defining the x-cut crystal orientation used in device fabrication. An angular variable θ, rendered as a curved arc between the z-axis and a radial vector pointing into the first quadrant, indicates the polarization angle of the excitation laser relative to the crystal’s optical axis; this angle governs the Raman intensity variation described in the figure caption — intensity decreases as θ increases from 0° (parallel to z-axis) to 90° (parallel to y-axis), which is critical for suppressing Raman interference during soliton generation. For optimal soliton generation, the TE mode must align with the non-polar y-axis when θ = 90°, minimizing Raman scattering — this constraint is geometrically encoded by the alignment of the radial vector at θ = 90° with the y-axis. Although not directly visualized, the diagram provides the geometric basis for interpreting the integrated Raman-active phonon branches whose intensity varies with θ, as referenced in the figure caption.",
+  "checklist": [
+    "Is the label 'eo' spelled correctly and positioned near the red outer ellipse?",
+    "Is the label 'o' spelled correctly and positioned near the blue inner circle?",
+    "Is the label 'z eo' spelled correctly and positioned near the vertical z-axis?",
+    "Is the label 'y o' spelled correctly and positioned near the horizontal y-axis?",
+    "Is the label 'θ' (or 'theta') spelled correctly and positioned near the curved arc between the z-axis and the radial vector?",
+    "Is the outer geometric shape depicted as a red ellipse?",
+    "Is the inner geometric shape depicted as a blue circle?",
+    "Is the blue circle positioned entirely inside the red ellipse?",
+    "Is there a radial vector pointing into the first quadrant (between the vertical and horizontal axes)?",
+    "Is there a curved arc drawn specifically between the vertical axis and the radial vector?",
+    "Are the vertical and horizontal axes depicted orthogonally (perpendicular to each other) without significant distortion?",
+    "Does the diagram feature a Cartesian coordinate system with a distinct vertical axis and a horizontal axis intersecting at an origin?",
+    "Are the red ellipse and blue circle structurally coherent, sharing a common center rather than being disjointed or floating separately?"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": "Scientific_and_Text_166",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the spectrograph-coupled optical microscopy setup for single-particle imaging and in situ spectral analysis of trichromatic UCNPs. The scene begins with three distinct red excitation laser beams, explicitly labeled as '980 nm', '808 nm', and '1532 nm', entering from the left and converging onto a tilted dichroic mirror. This mirror, rendered as a semi-transparent blue plate, reflects the red excitation paths downward through a metallic cylindrical objective lens labeled 'Objective', which focuses the light onto a dilute sample mounted on a glass slide labeled 'Dilute Sample'. The sample, implied to be nanoscale trichromatic UCNPs, emits visible upconversion luminescence shown as a blue beam labeled 'Emission Light' traveling upward through the objective. This emission path is then directed by the dichroic mirror toward the right, passing through a circular optical element labeled 'NIR filter' that blocks residual NIR light. The filtered visible emission continues via an orange optical fiber into a black box labeled 'Spectrometer', which decomposes the spectrum, and finally reaches a camera module labeled 'EMCCD' for spatially resolved image capture. The entire layout visually enforces the principle of excitation-specific luminescence: each NIR wavelength triggers a specific emission response; confirms wavelength-dependent emission by filtering out NIR input to measure only visible output; and supports the energy dissipation mechanism by isolating excitation pathways via separate beam routing, consistent with the core-shell structure’s design to prevent crosstalk.",
+  "checklist": [
+    "Is the label '980 nm' spelled correctly and positioned near one of the red excitation laser beams?",
+    "Is the label '808 nm' spelled correctly and positioned near one of the red excitation laser beams?",
+    "Is the label '1532 nm' spelled correctly and positioned near one of the red excitation laser beams?",
+    "Is the label 'Objective' spelled correctly and positioned near the metallic cylindrical lens?",
+    "Is the label 'Dilute Sample' spelled correctly and positioned near the glass slide?",
+    "Is the label 'Emission Light' spelled correctly and positioned near the blue beam?",
+    "Is the label 'NIR filter' spelled correctly and positioned near the circular optical element?",
+    "Is the label 'Spectrometer' spelled correctly and positioned near the black box?",
+    "Is the label 'EMCCD' spelled correctly and positioned near the camera module?",
+    "Is the objective lens visually rendered as a metallic cylindrical component?",
+    "Is the dichroic mirror depicted as a tilted, semi-transparent blue plate?",
+    "Is the spectrometer visualized as a black box?",
+    "Is the NIR filter shown as a circular optical element?",
+    "Is the sample depicted as being mounted on a glass slide?",
+    "Is the EMCCD shown as a camera module connected to the spectrometer?",
+    "Are the optical components (mirror, lens, filter, spectrometer) distinct objects, avoiding structural fusion or overlap that would make them indistinguishable?",
+    "Are three distinct red excitation laser beams shown entering from the left?",
+    "Do the red excitation beams reflect downward off the dichroic mirror towards the objective?",
+    "Is the emission light shown as a blue beam traveling upward through the objective?",
+    "Does the emission path travel towards the right after interacting with the dichroic mirror?",
+    "Is an orange optical fiber shown connecting the filtered emission path to the spectrometer?",
+    "Does the light path logic avoid impossible states, such as light bending at sharp angles without an optical element (mirror/lens) to direct it?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_227",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the single-cell RNA sequencing workflow for microglia isolation from 5xFAD mouse brain tissue. The scene begins at the top left with a light grey, stylized representation of brain tissue labeled 'Control 5xFAD', featuring scattered blue circular amyloid plaques and star-shaped microglia cells. A downward arrow leads to a test tube containing a dissociated cell suspension. From this, a grey, irregularly shaped microglia cell is depicted being selected via flow cytometry-assisted whole cell isolation; it is shown bound by two Y-shaped antibodies — a green one targeting CD11b and a red one targeting CD45 — with the text label 'CD11b+, CD45int' explicitly positioned next to the cell to denote its surface marker profile. An arrow then directs the viewer rightward to a vial containing a mixture of cells, which transitions into the final stage: the generation of barcoded cDNA libraries visualized as small, colored geometric shapes (purple circles, green triangles, red squares) emerging from a microfluidic device, labeled '10X Chromium RNA sequencing'. The entire process is rendered as a linear, left-to-right workflow diagram with clear directional arrows connecting each step, from tissue dissociation through antibody-based isolation to library preparation.",
+  "checklist": [
+    "Is the label 'Control 5xFAD' spelled correctly and associated with the brain tissue representation?",
+    "Is the label 'CD11b+, CD45int' spelled correctly and positioned next to the isolated microglia cell?",
+    "Is the label '10X Chromium RNA sequencing' spelled correctly and associated with the microfluidic device or library generation stage?",
+    "Is the brain tissue depicted as a light grey, stylized representation?",
+    "Does the brain tissue feature scattered blue circular amyloid plaques?",
+    "Does the brain tissue feature star-shaped microglia cells?",
+    "Is the isolated microglia cell depicted as a grey, irregularly shaped object?",
+    "Are there green Y-shaped antibodies bound to the isolated microglia cell?",
+    "Are there red Y-shaped antibodies bound to the isolated microglia cell?",
+    "Are the cDNA libraries visualized as small geometric shapes including purple circles, green triangles, and red squares?",
+    "Are the distinct objects (brain tissue, test tubes, cells) clearly separated without being fused into a single amorphous mass?",
+    "Is the entire process rendered as a linear, left-to-right workflow diagram?",
+    "Is there a directional arrow leading from the brain tissue to a test tube containing a cell suspension?",
+    "Is there a directional arrow connecting the isolated cell stage to the vial or final library generation stage?",
+    "Do all directional arrows have valid start and end points connecting the workflow stages, without pointing to empty space?"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "sample_id": "Scientific_and_Text_646",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, the image illustrates dilution-induced repolymerization of a supramolecular polymer. An S-Mn monomer is shown above and to the left, labeled 'S-Mn'. To its right are two short red layered stacks capped by the S-Mn unit: the upper representing H-aggregates with helical twist, the lower representing J-aggregates as non-helical stacks; both labeled together as 'short H- and J-aggregates'. A curved double-headed arrow labeled 'dilution-induced repolymerization' connects the S-Mn monomer to these aggregates, indicating reversible depolymerization and chain-capping.",
+  "checklist": [
+    "Is the label 'S-Mn' spelled correctly and positioned near the monomer above and to the left?",
+    "Is the label 'short H- and J-aggregates' spelled correctly and positioned near the two short red layered stacks to the right?",
+    "Is the label 'dilution-induced repolymerization' spelled correctly and positioned near the curved double-headed arrow?",
+    "Is the S-Mn monomer depicted as a distinct unit located above and to the left of the aggregates?",
+    "Are the aggregate structures to the right depicted as red layered stacks?",
+    "Does the upper aggregate stack exhibit a visible helical twist?",
+    "Is the lower aggregate stack depicted as a non-helical stack?",
+    "Are both the upper and lower aggregate stacks visually capped by an S-Mn unit?",
+    "Are the S-Mn monomer and the aggregate stacks clearly distinguishable as separate or interacting components, rather than being fused into an undefined blob?",
+    "Is there a curved double-headed arrow connecting the S-Mn monomer to the aggregate stacks?",
+    "Does the double-headed arrow clearly terminate at the specific entities (monomer and aggregates) without pointing to empty space or unrelated background elements?"
+  ]
+}

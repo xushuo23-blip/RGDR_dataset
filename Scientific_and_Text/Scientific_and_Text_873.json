@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_873",
+  "category": "Scientific & Text",
+  "prompt": "A gray and navy blue raglan hoodie features a prominent \"USA\" logo with an American flag design and the text \"TABLE TENNIS\" below it, paired with a front pocket and drawstrings.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A gray-and-navy raglan hoodie has drawstrings and a front pocket.",
+    "Does the image satisfy the following visual requirement? A prominent USA logo incorporates an American flag design, with TABLE TENNIS below it."
+  ]
+}

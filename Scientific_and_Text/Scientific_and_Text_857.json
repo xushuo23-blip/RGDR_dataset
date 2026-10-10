@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_857",
+  "category": "Scientific & Text",
+  "prompt": "A pair of white New Balance sneakers featuring blue accents, with the iconic \"N\" logo on the side and \"new balance\" branding inside the tongue, showcasing a classic and stylish design.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A pair of white New Balance sneakers has blue accents.",
+    "Does the image satisfy the following visual requirement? An N logo is visible on the side, and new balance branding appears inside the tongue."
+  ]
+}

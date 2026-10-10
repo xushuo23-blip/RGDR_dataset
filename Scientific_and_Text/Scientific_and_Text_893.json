@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_893",
+  "category": "Scientific & Text",
+  "prompt": "A close-up portrait of a man with intense green eyes and a rugged beard, set against a dark background, with the text \"JUSTIFIED\" prominently displayed below, followed by \"THE COMPLETE SERIES DVD.\"",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A close-up portrait shows a rugged bearded man with intense green eyes against dark surroundings.",
+    "Does the image satisfy the following visual requirement? Below him, JUSTIFIED appears prominently, followed by THE COMPLETE SERIES DVD."
+  ]
+}

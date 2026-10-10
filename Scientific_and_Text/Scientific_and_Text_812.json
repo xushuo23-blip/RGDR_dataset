@@ -1,0 +1,15 @@
+{
+  "sample_id": "Scientific_and_Text_812",
+  "category": "Scientific & Text",
+  "prompt": "Vibrantly showcasing a love for London, this white t-shirt from Anglotees features a charming composition centered around iconic symbols of the city. At the top, the phrase \"MY HEART LIVES IN\" is boldly printed in black, setting the tone for the design. Below, a series of familiar London landmarks and symbols are meticulously arranged: a classic red double-decker bus on the left, the iconic Big Ben clock tower in the center, and a vintage red-and-white bus on the right. These elements are complemented by multiple Union Jack flags scattered throughout, symbolizing British pride, and a prominent red heart positioned centrally, emphasizing affection for the city. The word \"LONDON\" is prominently displayed at the bottom in large, bold letters, tying the design together. The background features a partial depiction of the British flag, enhancing the patriotic theme. The overall style is bright, cheerful, and nostalgic, capturing the essence of London's charm and cultural identity. Additional branding elements include the Anglotees logo in the top left corner and a small graphic in the bottom right corner, indicating collaboration with \"THANATS & SETS.\" This t-shirt is a vibrant celebration of London's iconic imagery and national pride.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A white T-shirt bears a cheerful London-themed design.",
+    "Does the image satisfy the following visual requirement? MY HEART LIVES IN appears in bold black text at the top.",
+    "Does the image satisfy the following visual requirement? A red double-decker bus appears on the left, Big Ben in the center, and a vintage red-and-white bus on the right.",
+    "Does the image satisfy the following visual requirement? Union Jack flags are distributed through the design with a prominent red heart in the center.",
+    "Does the image satisfy the following visual requirement? LONDON appears in large bold letters at the bottom.",
+    "Does the image satisfy the following visual requirement? A partial British flag forms part of the design background.",
+    "Does the image satisfy the following visual requirement? An Anglotees logo appears at the upper left.",
+    "Does the image satisfy the following visual requirement? A small lower-right graphic includes THANATS & SETS."
+  ]
+}

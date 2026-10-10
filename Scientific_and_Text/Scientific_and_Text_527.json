@@ -1,0 +1,25 @@
+{
+  "sample_id": "Scientific_and_Text_527",
+  "category": "Scientific & Text",
+  "prompt": "In a schematic diagram style, visualize the near-field nano-probing of excitons in atomically thin transition metal dichalcogenides (TMDs), showing [Metallized AFM tip] labeled 'Metallized AFM tip', [Atomically thin TMD monolayer] labeled 'Atomically thin TMD monolayer', [Bound electron-hole pair (exciton)] labeled 'Bound electron-hole pair (exciton)', and [Localized near-field interaction zone] labeled 'Localized near-field interaction zone'. Illustrate incident light as a rainbow beam labeled 'Incident light (rainbow beam)' interacting only with the tip apex, back-scattered light as red arrows labeled 'Back-scattered light (red arrows)', and the dielectric screening effect as a red glow labeled 'Dielectric screening zone (red glow)', representing [Dielectric screening], [Exciton binding energy], and [Near-field optical microscopy constraint].",
+  "checklist": [
+    "Is the label 'Metallized AFM tip' spelled correctly and associated with the probe?",
+    "Is the label 'Atomically thin TMD monolayer' spelled correctly and associated with the lattice layer?",
+    "Is the label 'Bound electron-hole pair (exciton)' spelled correctly and associated with the paired spheres?",
+    "Is the label 'Localized near-field interaction zone' spelled correctly and associated with the glowing region?",
+    "Is the label 'Incident light (rainbow beam)' spelled correctly and associated with the incoming light beam?",
+    "Is the label 'Back-scattered light (red arrows)' spelled correctly and associated with the outgoing arrows?",
+    "Is the label 'Dielectric screening zone (red glow)' spelled correctly and associated with the red glow?",
+    "Is the Metallized AFM tip depicted as a conical metallic probe with a sharp apex?",
+    "Is the AFM tip positioned vertically above the sample surface?",
+    "Is the TMD monolayer rendered as a single-layer atomic lattice composed of distinct spheres?",
+    "Are the bound electron-hole pairs (excitons) visualized as paired spheres (representing positive and negative charges) within the lattice?",
+    "Is the localized near-field interaction zone shown as a distinct glowing region situated directly beneath the tip apex?",
+    "Are the individual atoms in the TMD monolayer clearly defined without being fused into a solid, featureless slab?",
+    "Is the dielectric screening effect represented by a red glow or interaction zone near the tip-sample interface?",
+    "Is the exciton binding energy visually suggested by the close pairing or encircling of the electron and hole representations?",
+    "Does the incident light (rainbow beam) focus specifically on the tip apex to represent the near-field constraint?",
+    "Are the back-scattered light indicators (red arrows) shown originating from the tip-sample interaction region?",
+    "Does the diagram avoid showing the incident light beam passing through the solid metallic tip (violating physical opacity)?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sample_id": "Human_116",
+  "category": "Human",
+  "prompt": "Laborers in orange attire scale the ethereal rings of Saturn, harvesting glowing, crystalline orbs that dangle like fruit, defying gravity against a backdrop of cosmic splendor.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? Workers in orange clothing climb Saturn's rings.",
+    "Does the image satisfy the following visual requirement? They harvest glowing crystalline orbs hanging like fruit.",
+    "Does the image satisfy the following visual requirement? A cosmic landscape forms the backdrop."
+  ]
+}

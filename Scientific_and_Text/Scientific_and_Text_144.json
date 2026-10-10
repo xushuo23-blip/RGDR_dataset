@@ -1,0 +1,21 @@
+{
+  "sample_id": "Scientific_and_Text_144",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, isometric 3D style with semi-transparent components to reveal internal structure. The scene depicts a solar-powered CO2 reduction system. At the top, a stylized sun icon emits orange arrows representing sunlight onto a rectangular 'Solar Panel' labeled explicitly as 'Solar Panel', which features multiple black grid-like photovoltaic cells on its surface and is connected via gold-colored wires to a multi-layered electrolyzer stack positioned below. The electrolyzer is shown as a transparent block composed of several stacked plates, with internal channels implied by its layered design. On its leftmost layer, a beige cylindrical port is explicitly labeled 'Oxygen'. Below it, on an intermediate layer, another beige port is labeled 'Liquid Products'. On the rightmost layer, a third beige port is labeled 'Gaseous Products', accompanied by a small arrow labeled 'CC' pointing away from the port to indicate gas flow direction. All labels are rendered in a clear, sans-serif font. The entire assembly is set against a plain white background to emphasize component relationships and energy/product flow.",
+  "checklist": [
+    "Is the label 'Solar Panel' spelled correctly and associated with the rectangular device?",
+    "Is the label 'Oxygen' spelled correctly and associated with the beige port on the leftmost layer?",
+    "Is the label 'Liquid Products' spelled correctly and associated with the beige port on an intermediate layer?",
+    "Is the label 'Gaseous Products' spelled correctly and associated with the beige port on the rightmost layer?",
+    "Is the label 'CC' spelled correctly and positioned on the small arrow near the Gaseous Products port?",
+    "Is the 'Solar Panel' depicted as a rectangular object featuring multiple black grid-like photovoltaic cells?",
+    "Are there gold-colored wires visually connecting the Solar Panel to the electrolyzer stack?",
+    "Is the 'Electrolyzer' rendered as a transparent block composed of visible stacked plates?",
+    "Is the 'Oxygen' outlet depicted as a beige cylindrical port located on the leftmost layer of the stack?",
+    "Is the 'Liquid Products' outlet depicted as a beige cylindrical port located on an intermediate layer of the stack?",
+    "Is the 'Gaseous Products' outlet depicted as a beige cylindrical port located on the rightmost layer of the stack?",
+    "Is there a stylized sun icon positioned at the top emitting orange arrows towards the Solar Panel?",
+    "Are the distinct components (Solar Panel, Electrolyzer, ports) clearly separated without being fused into a single amorphous mesh?",
+    "Does the diagram maintain logical consistency by ensuring the gold wires connect the energy source (Solar Panel) directly to the load (Electrolyzer) without terminating in empty space or forming impossible loops?"
+  ]
+}

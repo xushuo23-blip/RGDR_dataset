@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_109",
+  "category": "Open",
+  "prompt": "Interior view of a sleek 2014 Ferrari 458 Spider showcasing a black dashboard with red stitching, a central steering wheel featuring the iconic Ferrari prancing horse logo, and sporty seats with matching red accents, all set against a luxurious and high-performance design typical of luxury sports cars in Greenwich, CT.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The image depicts the interior of a 2014 Ferrari 458 Spider.",
+    "Does the image satisfy the following visual requirement? The black dashboard has red stitching.",
+    "Does the image satisfy the following visual requirement? The steering wheel prominently displays the Ferrari prancing-horse logo.",
+    "Does the image satisfy the following visual requirement? Sporty seats have matching red accents.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The interior has a luxurious sports-car design."
+  ]
+}

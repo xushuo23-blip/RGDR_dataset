@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_169",
+  "category": "Open",
+  "prompt": "A sleek, humanoid AI robot delicately tending to the lush, cascading flora of the legendary Hanging Gardens of Babylon.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A sleek humanoid robot tends plants in the Hanging Gardens of Babylon.",
+    "Does the image satisfy the following visual requirement? The plants are lush and cascading."
+  ]
+}

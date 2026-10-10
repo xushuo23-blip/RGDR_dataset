@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_216",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the mechanism of HHIP-mediated antagonism of Hedgehog (HH) signaling via cell surface GAG clustering. The image depicts a grey lipid bilayer membrane at the bottom, representing the cell surface, with yellow hexagonal chains labeled 'HSPG' anchored to it, forming a proteoglycan scaffold. Above this, multiple HHIP molecules are shown as composite entities: each consists of a purple β-propeller-shaped domain labeled 'HHIP-C' and a light purple globular domain labeled 'HHIP-N', connected by a flexible linker. These HHIP units bind along the HSPG chain, assembling into linear arrays explicitly labeled as 'HHIP:GAG oligomers'. The HHIP-C domains directly interact with orange spherical SHH molecules, which bear small green and black dots indicating lipid modifications. On the right side of the image, a separate cluster labeled 'SHH multimer' is shown, composed of multiple orange SHH spheres linked by wavy orange lines, representing higher-order morphogen assemblies. The process visualized is the sequestration of SHH by the HHIP:GAG oligomeric platform, preventing SHH from engaging its signaling receptors. All key components — HHIP-C, HHIP-N, HSPG, SHH, and SHH multimer — are explicitly labeled, and the entire scene is rendered in a clean, schematic style with distinct color coding to differentiate molecular entities and their interactions.",
+  "checklist": [
+    "Is the label 'HSPG' spelled correctly and positioned near the yellow hexagonal chains?",
+    "Is the label 'HHIP-C' spelled correctly and positioned near the purple β-propeller-shaped domain?",
+    "Is the label 'HHIP-N' spelled correctly and positioned near the light purple globular domain?",
+    "Is the label 'HHIP:GAG oligomers' spelled correctly and positioned near the linear arrays of molecules?",
+    "Is the label 'SHH multimer' spelled correctly and positioned on the right side of the image near the cluster of spheres?",
+    "Are yellow hexagonal chains depicted anchored to a grey lipid bilayer membrane at the bottom of the image?",
+    "Is the HHIP molecule depicted as a composite entity consisting of a purple β-propeller-shaped domain and a light purple globular domain?",
+    "Are the SHH molecules depicted as orange spheres bearing small green and black dots on their surface?",
+    "Is the SHH multimer shown as multiple orange spheres linked together by wavy orange lines?",
+    "Are the distinct molecular entities (HHIP domains, SHH, HSPG) clearly separated without structural fusion or amorphous blending?",
+    "Are the HHIP units arranged along the HSPG chains to form linear arrays?",
+    "Is the purple HHIP-C domain depicted directly interacting with the orange SHH molecules?",
+    "Does the diagram depict the sequestration process without hallucinating unrequested signaling receptors or downstream pathway elements?"
+  ]
+}

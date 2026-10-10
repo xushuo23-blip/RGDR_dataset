@@ -1,0 +1,12 @@
+{
+  "sample_id": "Open_001",
+  "category": "Open",
+  "prompt": "Amidst the golden glow of a sunrise-drenched cityscape, the morning rush hour unfolds as a symphony of movement and solitude, where the vibrant red buses and cloaked figures navigate the transient dance of urban life, evoking both the anonymity of the crowd and the quiet introspection of individual journeys.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? A cityscape is illuminated by golden sunrise light.",
+    "Does the image satisfy the following visual requirement? The scene depicts morning rush-hour activity.",
+    "Does the image satisfy the following visual requirement? Vibrant red buses appear in the city.",
+    "Does the image satisfy the following visual requirement? Cloaked figures appear in the city.",
+    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The scene evokes both crowd anonymity and individual solitude and introspection."
+  ]
+}

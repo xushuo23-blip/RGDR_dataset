@@ -1,0 +1,17 @@
+{
+  "sample_id": "Scientific_and_Text_636",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the process of grafting 6 CDRs from NC-Cow1 Fab onto a human Fab scaffold. NC-Cow1 Fab is shown with a framework, CDR-H3 as a blue knob, and remaining CDRs as red loops, all enclosed in a dashed box labeled 'grafting 6 CDRs'. An arrow indicates transfer to the human Fab scaffold, which after grafting displays the same CDR-H3 and remaining CDRs on its framework. Labeled 'NC-Cow1 Fab', 'human Fab scaffold', and 'grafting 6 CDRs'.",
+  "checklist": [
+    "Is the label 'grafting 6 CDRs' spelled correctly and associated with the dashed box?",
+    "Is the label 'NC-Cow1 Fab' spelled correctly and associated with the source Fab structure?",
+    "Is the label 'human Fab scaffold' spelled correctly and associated with the recipient Fab structure?",
+    "Is the CDR-H3 on the NC-Cow1 Fab visually represented as a blue knob?",
+    "Are the remaining CDRs on the NC-Cow1 Fab visually represented as red loops?",
+    "Is the NC-Cow1 Fab structure enclosed within a dashed box?",
+    "Does the human Fab scaffold visually display the blue knob (CDR-H3) and red loops (remaining CDRs) on its framework?",
+    "Are the NC-Cow1 Fab and human Fab scaffold depicted as distinct, separate structures without being visually fused?",
+    "Is there a directional arrow indicating the transfer from the NC-Cow1 Fab to the human Fab scaffold?",
+    "Does the directional arrow have a valid start and end point, connecting the source to the recipient without being an orphaned loop?"
+  ]
+}

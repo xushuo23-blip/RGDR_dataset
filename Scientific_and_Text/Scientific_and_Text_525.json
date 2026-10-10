@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_525",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram depicting the output polarization states of a polarization-switchable TAM plate, labeled 'Output Polarization'. Two side-by-side plots in an Ex-Ey coordinate system show an Elliptical polarization ellipse for each Polarization eigenstate: |(λ⁺)*⟩ (left) and |(λ⁻)*⟩ (right), representing Chirality inversion. Each plot overlays an Experimental data trace ('Exp') and a Simulated data trace ('Sim'), with distinct colors indicating Orthogonal polarization states.",
+  "checklist": [
+    "Is the label 'Output Polarization' spelled correctly and associated with the diagram?",
+    "Is the label 'Exp' spelled correctly and associated with the experimental data trace?",
+    "Is the label 'Sim' spelled correctly and associated with the simulated data trace?",
+    "Is the label '|(λ⁺)*⟩' spelled correctly and positioned near the left plot?",
+    "Is the label '|(λ⁻)*⟩' spelled correctly and positioned near the right plot?",
+    "Do the two side-by-side plots visually represent chirality inversion, such as displaying mirrored or inverted elliptical orientations relative to each other?",
+    "Are distinct colors used to visually differentiate the polarization states within the plots?",
+    "Does the diagram avoid depicting the two eigenstates as identical, non-inverted duplicates, which would violate the logic of chirality inversion?",
+    "Do the plots clearly display elliptical shapes to represent the polarization ellipses?",
+    "Are the plots presented within a visible Cartesian coordinate system (representing Ex-Ey axes)?",
+    "Does each plot visually overlay two distinct traces (representing the Experimental and Simulated data)?",
+    "Does the diagram avoid structural confusion, such as merging the two side-by-side plots into a single undefined region or failing to separate the two distinct plots?"
+  ]
+}

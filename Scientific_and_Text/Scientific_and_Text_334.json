@@ -1,0 +1,23 @@
+{
+  "sample_id": "Scientific_and_Text_334",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean, minimalist scientific illustration style with distinct color-coded components and clear directional arrows. The top panel depicts a petri dish containing a single pink-outlined 'HyPep Cell' labeled explicitly as such, which is being illuminated by a yellow cone of light labeled 'Optogenetic Stimulation'. From this cell, numerous small blue dots, representing the HyPep neuropeptide, are shown exiting vesicle-like structures and diffusing into the surrounding medium, visually demonstrating neuropeptide release. A large, curved blue arrow labeled 'HyPep+ Solution' originates from this top dish and points downward to a pipette transferring the solution into a second, separate petri dish below. This bottom dish contains a green-outlined 'HyCal Cell', also explicitly labeled, which houses a green cylindrical structure labeled 'GCaMP Imaging' pointing to it. Upon arrival of the blue dots (HyPep) from the transferred solution, an orange receptor on the surface of the HyCal Cell binds them, triggering an inward-pointing arrow labeled 'Ca²⁺', indicating calcium ion influx into the cell. This entire arrangement, with physically separated dishes and signaling via soluble factors, visually constructs an orthogonal system that supports volume transmission, where the neuropeptide diffuses through the extracellular space rather than being confined to a synaptic cleft.",
+  "checklist": [
+    "Is the label 'HyPep Cell' spelled correctly and associated with the pink-outlined cell in the top panel?",
+    "Is the label 'Optogenetic Stimulation' spelled correctly and associated with the yellow cone of light?",
+    "Is the label 'HyPep+ Solution' spelled correctly and associated with the large curved blue arrow?",
+    "Is the label 'HyCal Cell' spelled correctly and associated with the green-outlined cell in the bottom panel?",
+    "Is the label 'GCaMP Imaging' spelled correctly and associated with the green cylindrical structure?",
+    "Is the label 'Ca²⁺' spelled correctly and associated with the inward-pointing arrow on the HyCal Cell?",
+    "Are the blue dots (neuropeptides) depicted diffusing into the surrounding medium rather than being confined to a synaptic cleft?",
+    "Are the top and bottom petri dishes depicted as physically separated entities to represent an orthogonal system?",
+    "Is there an arrow pointing inward into the HyCal Cell to visually represent the principle of calcium flux?",
+    "Is the diagram free of direct physical connections (such as axons or gap junctions) between the HyPep Cell and the HyCal Cell?",
+    "Is a yellow cone of light depicted shining onto the HyPep Cell?",
+    "Are small blue dots shown exiting vesicle-like structures from the HyPep Cell?",
+    "Is there a large curved blue arrow pointing downward from the top dish to the bottom dish?",
+    "Is there a green cylindrical structure located within or near the HyCal Cell?",
+    "Is there an orange receptor depicted on the surface of the HyCal Cell?",
+    "Are all directional indicators (arrows) logically consistent, pointing from the source (top dish) to the target (bottom dish) without any reverse flow or orphaned loops?"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": "Scientific_and_Text_198",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram, rendered in a clean 3D wireframe style with semi-transparent hexagonal prism representing the Brillouin zone. The horizontal plane is explicitly labeled as k_x and k_y axes, forming the momentum space base, while the vertical axis is labeled n_λ(k), indicating the occupation number for each eigenvalue λ of the 2×2 Green’s function matrix G̃(k). Two distinct sets of parallel planes are layered within the prism: red planes labeled λ=2 (on the left side) and blue planes labeled λ=1 (on the right side), both extending across the entire k-space. The red planes (λ=2) consistently lie at higher n_λ(k) values near 1, indicating nearly fully occupied states, while the blue planes (λ=1) lie near 0, indicating almost empty states — visually demonstrating the two-sublattice structure and Slater determinant-like ground state. A numerical label '1' is centered on the vertical axis to denote the scale of full occupation. The visualization directly supports the charge density n_λ(k) description from Fig. 3d, showing clear separation between filled and empty bands across the Brillouin zone.",
+  "checklist": [
+    "Is the label 'k_x' spelled correctly and positioned near the horizontal plane?",
+    "Is the label 'k_y' spelled correctly and positioned near the horizontal plane?",
+    "Is the label 'n_λ(k)' spelled correctly and positioned near the vertical axis?",
+    "Is the label 'λ=2' spelled correctly and positioned near the red planes on the left side?",
+    "Is the label 'λ=1' spelled correctly and positioned near the blue planes on the right side?",
+    "Is the numerical label '1' visible and positioned centered on the vertical axis?",
+    "Is the Brillouin zone depicted as a semi-transparent hexagonal prism in a 3D wireframe style?",
+    "Are there red planes visible on the left side of the prism?",
+    "Are there blue planes visible on the right side of the prism?",
+    "Are the red and blue planes clearly separated into distinct sets without being fused or merged?",
+    "Do the red planes lie at a higher vertical position (near the value 1) relative to the blue planes?",
+    "Do the blue planes lie at a lower vertical position (near the value 0) relative to the red planes?",
+    "Does the visualization avoid impossible states, such as the occupation planes being oriented vertically (perpendicular to the k-plane) instead of horizontally layered?"
+  ]
+}

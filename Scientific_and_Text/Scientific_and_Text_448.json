@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_448",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the electrical switching mechanism of a [Bioinspired nanocomposite film] via [Joule heating]. The visualization depicts two states: an upper 'Stiff' state and a lower 'Soft' state, connected by a large black downward arrow labeled 'U·I → ΔT', indicating that [DC voltage control] induces [Thermal softening], driving [Reversible mechanical adaptation]. In the 'Stiff' state, the film contains [Cellulose nanofibrils (CNFs)] embedded in a [Hydrogen-bonded polymer matrix]; copper electrodes are attached on both sides. A magnified inset shows intact [Thermo-reversible supramolecular bonds]. The DC power supply is marked 'OFF'. In the 'Soft' state, the matrix exhibits thermal softening, while CNFs remain intact; the molecular inset shows broken supramolecular bonds, and the DC supply is marked 'ON'. Labels 'Stiff', 'Soft', 'U·I → ΔT', 'DC', 'OFF', and 'ON' are rendered for clarity.",
+  "checklist": [
+    "Is the label 'Stiff' spelled correctly and positioned near the upper state?",
+    "Is the label 'Soft' spelled correctly and positioned near the lower state?",
+    "Is the label 'U·I → ΔT' spelled correctly and positioned on or near the large black downward arrow?",
+    "Is the label 'DC' spelled correctly and associated with the power supply?",
+    "Is the label 'OFF' spelled correctly and associated with the power supply in the 'Stiff' state?",
+    "Is the label 'ON' spelled correctly and associated with the power supply in the 'Soft' state?",
+    "Does the magnified inset for the 'Stiff' state visually depict intact or interlocked supramolecular bonds?",
+    "Does the magnified inset for the 'Soft' state visually depict broken or separated supramolecular bonds?",
+    "Are the molecular states consistent with the power settings, ensuring the 'OFF' state does not erroneously depict broken bonds (impossible state)?",
+    "Are copper-colored electrodes visually attached to both sides of the film?",
+    "Are fibrillar structures (CNFs) visible embedded within the polymer matrix?",
+    "Are the electrodes structurally integrated with the film, ensuring they are not floating disjointedly (structural hallucination)?",
+    "Is there a large black downward arrow visually connecting the upper 'Stiff' state to the lower 'Soft' state?",
+    "Does the polymer matrix exhibit a distinct visual change (such as color or texture) between the 'Stiff' and 'Soft' states to represent thermal softening?",
+    "Does the diagram depict a single directional flow from 'Stiff' to 'Soft' without hallucinated loops or reverse arrows?"
+  ]
+}

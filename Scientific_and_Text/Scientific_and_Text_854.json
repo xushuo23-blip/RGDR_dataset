@@ -1,0 +1,9 @@
+{
+  "sample_id": "Scientific_and_Text_854",
+  "category": "Scientific & Text",
+  "prompt": "A group of individuals stands in front of a red-and-white tent labeled \"AAA COUNSELLING MEDICINE COUNSELING,\" holding papers, likely participating in a community health initiative.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? People holding papers stand in front of a red-and-white tent.",
+    "Does the image satisfy the following visual requirement? The tent label reads AAA COUNSELLING MEDICINE COUNSELING."
+  ]
+}

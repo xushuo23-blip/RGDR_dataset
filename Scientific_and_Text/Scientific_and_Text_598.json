@@ -1,0 +1,19 @@
+{
+  "sample_id": "Scientific_and_Text_598",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram of the [Li1/3Ti2/3]Ch2 cation ordering in the a-b plane, showing cation ordering domains labeled 'Titanium rich (13% Li antisite defect)' and 'Lithium rich (26% Li antisite defect)', fully disordered anion sites labeled 'Fully disordered anion site (80% S, 20% Se)', octahedral interstices occupied by Li and Ti cations within a close-packed chalcogenide anion framework, with crystallographic axes labeled 'a', 'b', and 'c'.",
+  "checklist": [
+    "Is the label 'Titanium rich (13% Li antisite defect)' spelled correctly and associated with a specific domain region?",
+    "Is the label 'Lithium rich (26% Li antisite defect)' spelled correctly and associated with a specific domain region?",
+    "Is the label 'Fully disordered anion site (80% S, 20% Se)' spelled correctly and associated with anion sites?",
+    "Is the label 'a' spelled correctly and associated with a crystallographic axis?",
+    "Is the label 'b' spelled correctly and associated with a crystallographic axis?",
+    "Is the label 'c' spelled correctly and associated with a crystallographic axis?",
+    "Does the diagram visually distinguish between distinct cation ordering regions (Titanium-rich vs. Lithium-rich) in the a-b plane?",
+    "Are the anion sites depicted with visual variation (e.g., mixed colors) to represent the disordered mixture of S and Se?",
+    "Does the diagram avoid showing chemically impossible bonds or floating atoms unconnected to the lattice structure?",
+    "Are the Li and Ti cations positioned within the interstices of the anion framework?",
+    "Is the anion framework depicted as a close-packed arrangement?",
+    "Are the individual atoms (cations and anions) clearly distinguishable as separate entities rather than being fused into undefined blobs?"
+  ]
+}

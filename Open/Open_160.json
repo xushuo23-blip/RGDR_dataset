@@ -1,0 +1,9 @@
+{
+  "sample_id": "Open_160",
+  "category": "Open",
+  "prompt": "Imposing red towers and spires of the Moscow Kremlin stand majestically along the banks of the Moskva River, showcasing the historic architecture of Moscow, Russia.",
+  "checklist": [
+    "Does the image satisfy the following visual requirement? The Moscow Kremlin's red towers and spires stand beside the Moskva River.",
+    "Does the image satisfy the following visual requirement? The scene depicts the requested historic Moscow architecture."
+  ]
+}

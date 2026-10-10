@@ -1,0 +1,22 @@
+{
+  "sample_id": "Scientific_and_Text_266",
+  "category": "Scientific & Text",
+  "prompt": "Schematic diagram illustrating the in vitro 5′-end RNA decay assay. On the left, a cluster of beige, irregularly shaped ovals is explicitly labeled as 'Yeast Cell Extract (WT or xrn1Δ)'. To the right, two parallel reaction pathways are shown: the top pathway features a red wavy line representing RNA with an orange circle at its 5' end labeled 'NAD' and a yellow circle near its 3' end labeled 'Biotin'; the bottom pathway shows a similar red wavy line with a purple pentagon at its 5' end labeled 'm⁷G' and the same yellow 'Biotin' circle near the 3' end. Both RNA strands are depicted with their 3' ends blocked, indicated by the text 'Blocked 3′ end' pointing to the biotin moiety. Two brown circles linked together, labeled 'Streptavidin beads', are shown binding to the biotin tag on each RNA strand, anchoring them for the assay. The yeast cell extract is shown being added to the immobilized RNA via a '+' symbol, indicating that proteins within the extract interact with the RNA's 5' cap structure to initiate decay. All key components — including the text labels 'NAD', 'm⁷G', 'Biotin', 'Streptavidin beads', 'Blocked 3′ end', and 'Yeast Cell Extract (WT or xrn1Δ)' — are rendered in black sans-serif font for clarity.",
+  "checklist": [
+    "Is the text \"Yeast Cell Extract (WT or xrn1Δ)\" spelled correctly and positioned on the left side of the image?",
+    "Is the label \"NAD\" spelled correctly and associated with the orange circle at the 5' end of the top pathway?",
+    "Is the label \"Biotin\" spelled correctly and associated with the yellow circle near the 3' end of the RNA?",
+    "Is the label \"m⁷G\" spelled correctly and associated with the purple pentagon at the 5' end of the bottom pathway?",
+    "Is the text \"Blocked 3′ end\" spelled correctly and positioned pointing to or near the biotin moiety?",
+    "Is the label \"Streptavidin beads\" spelled correctly and associated with the brown circles?",
+    "Is the yeast cell extract visually depicted as a cluster of beige, irregularly shaped ovals?",
+    "Is the top RNA strand depicted as a red wavy line with an orange circle at one end?",
+    "Is the bottom RNA strand depicted as a red wavy line with a purple pentagon at one end?",
+    "Is the biotin moiety represented visually as a yellow circle near the end of the RNA strands?",
+    "Are the streptavidin beads depicted as two brown circles linked together?",
+    "Are the RNA strands and streptavidin beads clearly distinguishable as separate components, rather than being fused into a single amorphous object?",
+    "Is there a '+' symbol or visual indicator showing the addition of the yeast cell extract to the RNA setup?",
+    "Are the streptavidin beads shown physically binding to the biotin tags on the RNA strands to represent anchoring?",
+    "Is the diagram free of hallucinated extra reaction pathways or unconnected arrows not described in the prompt?"
+  ]
+}
