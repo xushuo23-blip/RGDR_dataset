@@ -1,9 +1,0 @@
-{
-  "sample_id": "Human_055",
-  "category": "Human",
-  "prompt": "Professor Yann LeCun smiles while seated at a desk, holding a pen and notebook, ready to work on his world model project.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? Yann LeCun smiles while sitting at a desk.",
-    "Does the image satisfy the following visual requirement? He holds a pen and notebook."
-  ]
-}

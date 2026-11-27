@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_931",
-  "category": "Scientific & Text",
-  "prompt": "A Ford rescue vehicle labeled \"INDIAN BICN RESCUE SQUAD\" with the number \"0-1563\" is parked near a body of water, towing a small boat.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A Ford rescue vehicle is parked near water towing a small boat.",
-    "Does the image satisfy the following visual requirement? It displays INDIAN BICN RESCUE SQUAD and 0-1563."
-  ]
-}

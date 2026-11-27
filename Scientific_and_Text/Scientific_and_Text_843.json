@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_843",
-  "category": "Scientific & Text",
-  "prompt": "A silhouette of an airport featuring control towers, cranes, and a terminal building against an orange sunset, with a road sign reading \"TOWER!\" pointing towards the structures.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? An airport silhouette includes control towers, cranes, and a terminal against an orange sunset.",
-    "Does the image satisfy the following visual requirement? A road sign reading TOWER! points toward the structures."
-  ]
-}

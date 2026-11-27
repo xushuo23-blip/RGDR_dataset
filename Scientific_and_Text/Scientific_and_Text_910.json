@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_910",
-  "category": "Scientific & Text",
-  "prompt": "FS presents a black laptop battery labeled '100% compatible,' featuring CE and RoHS certifications, with the website www.FsS.ock.com displayed.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A black laptop battery is labeled 100% compatible.",
-    "Does the image satisfy the following visual requirement? CE and RoHS marks and the website www.FsS.ock.com are visible."
-  ]
-}

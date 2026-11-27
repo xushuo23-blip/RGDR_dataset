@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_855",
-  "category": "Scientific & Text",
-  "prompt": "A glowing red neon sign reading \"FUNK & SOUL\" is mounted on a brick wall, illuminated against a city street backdrop at dusk.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A glowing red neon sign reading FUNK & SOUL is mounted on a brick wall.",
-    "Does the image satisfy the following visual requirement? A city street at dusk forms the backdrop."
-  ]
-}

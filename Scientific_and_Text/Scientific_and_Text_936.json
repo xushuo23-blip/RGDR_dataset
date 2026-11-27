@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_936",
-  "category": "Scientific & Text",
-  "prompt": "A glass mug filled with a rich, amber-colored beverage topped with frothy foam displays the word \"BUTTERBEER\" prominently on its side.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A glass mug contains an amber drink topped with frothy foam.",
-    "Does the image satisfy the following visual requirement? BUTTERBEER is prominent on the mug's side."
-  ]
-}

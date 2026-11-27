@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_898",
-  "category": "Scientific & Text",
-  "prompt": "Two swatches of Maybelline Color Sensational Lipstick in Toffee Cream are shown side-by-side, labeled \"WITHOUT FLASH\" and \"WITH FLASH,\" demonstrating the difference in appearance under varying lighting conditions.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? Two lipstick swatches of the same Toffee Cream shade appear side by side under visibly different lighting.",
-    "Does the image satisfy the following visual requirement? One is labeled WITHOUT FLASH and the other WITH FLASH."
-  ]
-}

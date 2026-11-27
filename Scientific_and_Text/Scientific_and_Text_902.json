@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_902",
-  "category": "Scientific & Text",
-  "prompt": "A modern building facade features a prominent red and white \"wirecard\" sign above a glass entrance with interior lighting and greenery inside.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A modern facade has a prominent red-and-white wirecard sign above a glass entrance.",
-    "Does the image satisfy the following visual requirement? Interior lighting and greenery are visible through the entrance."
-  ]
-}

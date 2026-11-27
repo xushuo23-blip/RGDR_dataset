@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_894",
-  "category": "Scientific & Text",
-  "prompt": "A red t-shirt features \"UNLV\" in bold white letters above a basketball graphic on the front, with \"PERGNAJAZIRY\" printed in white on the back.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A red T-shirt has bold white UNLV above a basketball graphic on its front.",
-    "Does the image satisfy the following visual requirement? PERGNAJAZIRY appears in white on its back."
-  ]
-}

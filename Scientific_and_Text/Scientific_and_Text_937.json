@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_937",
-  "category": "Scientific & Text",
-  "prompt": "A glamorous figure in a sparkling gold dress poses confidently on the red carpet at the Golden Globe Awards, with signage behind reading \"GOLDEN GLOBE AWARDS.\"",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A figure in a sparkling gold dress poses on a red carpet.",
-    "Does the image satisfy the following visual requirement? Background signage reads GOLDEN GLOBE AWARDS."
-  ]
-}

@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_908",
-  "category": "Scientific & Text",
-  "prompt": "A sleek black smartwatch with a silver bezel features a colorful display showing app icons labeled \"Pedometer,\" \"Audio Player,\" \"Messaging,\" and \"Settings.\"",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A black smartwatch has a silver bezel and colorful display.",
-    "Does the image satisfy the following visual requirement? App icons are labeled Pedometer, Audio Player, Messaging, and Settings."
-  ]
-}

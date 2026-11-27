@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_938",
-  "category": "Scientific & Text",
-  "prompt": "A stack of pizza boxes features a red maple leaf design on top, with the word \"PIZZA\" prominently displayed on the side.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A stack of pizza boxes has a red maple-leaf design on top.",
-    "Does the image satisfy the following visual requirement? PIZZA appears prominently on the side."
-  ]
-}

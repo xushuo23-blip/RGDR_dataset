@@ -1,9 +1,0 @@
-{
-  "sample_id": "Open_187",
-  "category": "Open",
-  "prompt": "A moody, atmospheric photo of the Golden Gate Bridge partially obscured by the famous San Francisco fog, with only the tops of the towers visible.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? Fog obscures the Golden Gate Bridge so that only the tops of its towers are visible.",
-    "Does the image convey the following requested qualitative quality, allowing reasonable artistic interpretation? The photograph has a moody atmosphere."
-  ]
-}

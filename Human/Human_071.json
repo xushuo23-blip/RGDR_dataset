@@ -1,9 +1,0 @@
-{
-  "sample_id": "Human_071",
-  "category": "Human",
-  "prompt": "A model wearing Paris Saint-Germain-themed underwear featuring the club's iconic blue, red, and white stripes, showcasing the brand's collaboration with the French football club.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A model wears Paris Saint-Germain-themed underwear.",
-    "Does the image satisfy the following visual requirement? The underwear features blue, red, and white stripes."
-  ]
-}

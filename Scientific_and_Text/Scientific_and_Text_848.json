@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_848",
-  "category": "Scientific & Text",
-  "prompt": "A man wearing a white racing suit adorned with logos, including Marlboro, Champion, Tecate, and others, stands confidently against a plain background.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A man stands confidently against a plain background in a white racing suit.",
-    "Does the image satisfy the following visual requirement? The suit displays readable Marlboro, Champion, and Tecate branding among its logos."
-  ]
-}

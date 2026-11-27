@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_906",
-  "category": "Scientific & Text",
-  "prompt": "Data Virtualization diagram illustrates the flow between Front End, Desktop Application, Mobile API, Internal Inventory/Accounting, Data Mischuse, and Metadata Repository, showcasing connections to WebLN, lPO, and Boof_fing.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A data-virtualization diagram shows connected components labeled Front End, Desktop Application, Mobile API, Internal Inventory/Accounting, Data Mischuse, and Metadata Repository.",
-    "Does the image satisfy the following visual requirement? Connections also lead to components labeled WebLN, lPO, and Boof_fing."
-  ]
-}

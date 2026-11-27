@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_909",
-  "category": "Scientific & Text",
-  "prompt": "A close-up of a dark blue and white checked slim-fit shirt featuring white buttons and an orange label inside the collar displaying \"BOSS\" and size information \"S01 AM-1750.\"",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A close-up shows a dark-blue-and-white checked slim-fit shirt with white buttons.",
-    "Does the image satisfy the following visual requirement? An orange label inside the collar displays BOSS and S01 AM-1750."
-  ]
-}

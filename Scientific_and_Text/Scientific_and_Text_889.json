@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_889",
-  "category": "Scientific & Text",
-  "prompt": "A bowl of vibrant yellow rice mixed with chunks of chicken, labeled \"CROCK--POT 6 Nacho chicken and Rice\" from RecipesThatCROCK.com, sits ready to serve.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A bowl contains bright-yellow rice mixed with chicken chunks.",
-    "Does the image satisfy the following visual requirement? The label reads CROCK--POT 6 Nacho chicken and Rice and includes RecipesThatCROCK.com attribution."
-  ]
-}

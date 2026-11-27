@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_934",
-  "category": "Scientific & Text",
-  "prompt": "An ornate temple interior features grand columns and a central fountain, with the title 'THE COVENANT PATH' prominently displayed, followed by the subtitle 'FINDING THE TEMPLE IN THE BOOK OF MORMON.'",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? An ornate temple interior has grand columns and a central fountain.",
-    "Does the image satisfy the following visual requirement? THE COVENANT PATH appears prominently, followed by FINDING THE TEMPLE IN THE BOOK OF MORMON."
-  ]
-}

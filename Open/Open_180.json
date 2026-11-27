@@ -1,9 +1,0 @@
-{
-  "sample_id": "Open_180",
-  "category": "Open",
-  "prompt": "The spectacular natural phenomenon of the Aurora Borealis, with vibrant green and purple lights dancing across the night sky over a frozen landscape in northern Norway.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? Green and purple aurora lights cross the night sky.",
-    "Does the image satisfy the following visual requirement? A frozen northern Norwegian landscape lies below."
-  ]
-}

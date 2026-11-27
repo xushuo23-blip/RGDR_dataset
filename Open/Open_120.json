@@ -1,9 +1,0 @@
-{
-  "sample_id": "Open_120",
-  "category": "Open",
-  "prompt": "Lush green grass stretches across Central Park's Sheep Meadow, dotted with people enjoying the sunny day, framed by dense trees and towering skyscrapers in the background.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? People occupy the green grass of Central Park's Sheep Meadow on a sunny day.",
-    "Does the image satisfy the following visual requirement? Dense trees and tall skyscrapers frame the meadow."
-  ]
-}

@@ -1,23 +1,37 @@
-# RGDR Dataset
+# RGDR Rectification Dataset
 
-This task library is compiled from PRISM-Bench and SciIR-Bench for image generation and rectification research. It contains 1,500 tasks: 700 from PRISM-Bench and 800 from SciIR-Bench. Each task is stored in a separate JSON file.
+This repository provides 400 tasks for fine-grained rectification research. The evaluation set is curated from a pool of 1,500 tasks compiled from PRISM-Bench and SciIR-Bench. The source pool contains 700 PRISM-Bench tasks and 800 SciIR-Bench tasks.
 
-Original repositories and papers:
+The 400-task set focuses on fine-grained rectification of residual errors after initial image generation or editing. Each task is paired with a prompt, a checklist, and starting configurations for selected text-to-image and image-editing models.
 
-- **PRISM-Bench**: [Repository](https://github.com/rongyaofang/prism-bench) · [Paper](https://arxiv.org/abs/2509.09680).
-- **SciIR-Bench**: [Repository](https://github.com/MAIR-Lab-HUST/SciIR) · [Paper](https://arxiv.org/abs/2606.30124).
+| Category | Main experiment tasks | Ablation subset tasks |
+|---|---:|---:|
+| Human | 100 | 50 |
+| Open | 100 | 50 |
+| Scientific & Text | 200 | 100 |
+| Total | 400 | 200 |
 
-The tasks are organized into three categories:
+```text
+Human/
+Open/
+Scientific_and_Text/
+Ablation_Study/
+    task_ids.txt
+```
 
-- **Human**: 176 tasks in `Human/`, covering human poses, hand gestures, and interactions.
-- **Open**: 384 tasks in `Open/`, covering objects, attributes, spatial relationships, and environmental conditions in general scenes.
-- **Scientific & Text**: 940 tasks in `Scientific_and_Text/`, covering scientific diagrams, structures and processes, diagram labels, and text rendering.
+Each category directory contains `prompts.jsonl`, `checklists.jsonl`, and `starting_points/`.
 
-Each JSON file contains four fields:
+- `prompts.jsonl` pairs each task ID with its prompt.
+- `checklists.jsonl` pairs each task ID with its evaluation checklist.
+- `starting_points/` contains model-specific configuration files for SD3.5 Medium, SANA, FLUX.1-dev, and Qwen Image Edit. Each record includes the task ID, selected candidate number, model, random seed, and generation parameters. Qwen records also include the SD3.5 input-generation configuration and the editing instruction.
 
-- `sample_id`: Task identifier.
-- `category`: Task category.
-- `prompt`: Complete image generation task description.
-- `checklist`: A list of questions for evaluating the generated image.
+Use `task_id` to match records across files. `task_number` is the position within the category. Task IDs are retained from the curated task list and may have gaps.
 
-Use `prompt` as the generation input, and provide the prompt, generated image, and corresponding checklist to an evaluator or vision-language model (VLM). The evaluator assesses fulfillment using the task requirements, visual evidence, and question semantics, and returns judgments and scores according to the evaluation protocol.
+`Ablation_Study/task_ids.txt` lists the 200 tasks used for the direction ablation, with one task ID per line. These tasks are a subset of the 400 main experiment tasks and use the same prompts, checklists, and starting configurations.
+
+The files provide the settings for generating the designated starting images and applying subsequent rectification methods.
+
+Original sources and papers
+
+- **PRISM-Bench** — [Repository](https://github.com/rongyaofang/prism-bench) · [Paper](https://arxiv.org/abs/2509.09680).
+- **SciIR-Bench** — [Repository](https://github.com/MAIR-Lab-HUST/SciIR) · [Paper](https://arxiv.org/abs/2606.30124).

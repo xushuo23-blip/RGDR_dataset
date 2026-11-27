@@ -1,9 +1,0 @@
-{
-  "sample_id": "Human_057",
-  "category": "Human",
-  "prompt": "Jack Skellington stands elegantly in a forested setting, donning his iconic striped suit and bow tie.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? Jack Skellington stands in a forest.",
-    "Does the image satisfy the following visual requirement? He wears his characteristic striped suit and bow tie."
-  ]
-}

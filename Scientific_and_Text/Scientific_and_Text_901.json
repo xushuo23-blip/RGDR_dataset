@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_901",
-  "category": "Scientific & Text",
-  "prompt": "A young child smiles while wearing a dark gray t-shirt featuring a friendly ghost design with the text \"Casbuster\" above and \"I ain't afraid of no friends\" below.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? A smiling young child wears a dark-gray T-shirt with a friendly ghost graphic.",
-    "Does the image satisfy the following visual requirement? Casbuster appears above the ghost and I ain't afraid of no friends below it."
-  ]
-}

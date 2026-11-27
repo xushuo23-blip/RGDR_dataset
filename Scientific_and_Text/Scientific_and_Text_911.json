@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_911",
-  "category": "Scientific & Text",
-  "prompt": "Air Fryer Steak & Chips™ served on a white plate with golden fries and a slice of tomato, accompanied by the website RecipeThis.com.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? Steak and golden fries with a tomato slice are served on a white plate.",
-    "Does the image satisfy the following visual requirement? RecipeThis.com appears alongside the dish."
-  ]
-}

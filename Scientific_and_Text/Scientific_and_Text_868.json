@@ -1,9 +1,0 @@
-{
-  "sample_id": "Scientific_and_Text_868",
-  "category": "Scientific & Text",
-  "prompt": "Six gold picture frames with crowns at the top, each displaying \"I love you\" and \"RIVO\" on white backgrounds, arranged on a wooden surface with a golden ribbon.",
-  "checklist": [
-    "Does the image satisfy the following visual requirement? Six gold picture frames have crowns at their tops and are arranged on wood with a golden ribbon.",
-    "Does the image satisfy the following visual requirement? Each frame displays I love you and RIVO against white."
-  ]
-}
